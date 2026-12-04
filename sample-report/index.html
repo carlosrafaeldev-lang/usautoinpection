@@ -669,6 +669,11 @@ document.addEventListener('keydown', function(e){
     if (busy()) { setTimeout(tryShow, 6000); return; }
     shown = true;
     prompt.classList.add('show');
+    setTimeout(function(){
+      prompt.classList.remove('show');
+      dismissed = true;
+      try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
+    }, 5000);
   }
   function onScroll(){
     var h = document.documentElement;
