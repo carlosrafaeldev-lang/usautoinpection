@@ -464,6 +464,7 @@ function toggleMobileMenu(force){
   var open = typeof force==='boolean' ? force : !m.classList.contains('open');
   m.classList.toggle('open', open); m.setAttribute('aria-hidden', open?'false':'true');
   document.body.style.overflow = open ? 'hidden' : '';
+  if (open) m.scrollTop = 0;
 }
 window.dataLayer = window.dataLayer || [];
 function trackAction(name, type){ window.dataLayer.push({event:'site_action', action:name, action_type:type||''}); }
