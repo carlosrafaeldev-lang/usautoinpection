@@ -133,16 +133,16 @@
     <h1>Pre-Purchase Inspection in <span class="gold">Port Charlotte, FL</span> — Before You Buy.</h1>
     <form class="hero-widget" onsubmit="event.preventDefault(); return heroVehicleGo();">
       <div class="hw-fields">
-        <select id="hwYear" aria-label="Vehicle year">
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">1</span><select id="hwYear" aria-label="Vehicle year">
           <option value="" disabled selected>Year</option>
-        </select>
-        <select id="hwMake" aria-label="Vehicle make">
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">2</span><select id="hwMake" aria-label="Vehicle make">
           <option value="" disabled selected>Make</option>
-        </select>
-        <select id="hwModel" aria-label="Vehicle model" disabled>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">3</span><select id="hwModel" aria-label="Vehicle model" disabled>
           <option value="" disabled selected>Model</option>
-        </select>
-        <select id="hwCity" aria-label="City where the car is">
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">4</span><select id="hwCity" aria-label="City where the car is">
           <option value="" disabled selected>City where the car is</option>
           <option value="Cape Coral">Cape Coral</option>
           <option value="Fort Myers">Fort Myers</option>
@@ -156,7 +156,7 @@
           <option value="Sanibel">Sanibel</option>
           <option value="Fort Myers Beach">Fort Myers Beach</option>
           <option value="Other / Not listed">Other / Not listed</option>
-        </select>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </div>
       <button class="btn btn-gold book-attention" type="submit" onclick="trackBookClick('hero_widget')">Get My Inspection</button>
     </form>
@@ -233,9 +233,21 @@
         var other = document.createElement('option'); other.value = 'Other model'; other.textContent = 'Other model'; modelSel.appendChild(other);
         modelSel.disabled = false;
       });
+      var hwBtn = document.querySelector('.hero-widget .btn');
+      function hwSync(){
+        var done = 0;
+        ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
+          var s = document.getElementById(id);
+          var ok = !!s.value;
+          s.closest('.hw-field').classList.toggle('is-done', ok);
+          if (ok) done++;
+        });
+        if (hwBtn) hwBtn.classList.toggle('hw-ready', done === 4);
+      }
       ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
-        document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); });
+        document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); hwSync(); });
       });
+      hwSync();
     })();
     function heroVehicleGo(){
       var year = document.getElementById('hwYear'), make = document.getElementById('hwMake'),
