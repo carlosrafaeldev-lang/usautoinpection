@@ -764,3 +764,31 @@ details .a{animation:graftFadeSlide .3s ease}
   .hdr-social svg{width:17px;height:17px}
   .menu-btn{width:40px;height:40px;margin-left:0}
 }
+
+/* ===== Fix 23 — GOOGLE CARD UNDER THE HEADLINE, HERO BRAND BLOCK GONE =====
+   Owner corrections (Dec 4, 2026): the Google rating card does NOT
+   belong in the header (8:27 AM, superseding Fix 21's placement), the
+   homepage hero's repeated brand block (big logo + name + slogan) is
+   deleted entirely — "ya está arriba en el header — no repetitivo"
+   (8:32 AM) — and the card sits directly below the headline, "debajo
+   de Today." (8:39 AM), between the headline and the subcopy. The
+   .hdr-reviews pill styling above stays as the card's base; the rules
+   below adapt it to the hero context: centered on its own line (the
+   hero column is text-align:center), sized as a deliberate trust line
+   at every width — the <=700/<=560 header-fit shrinks in the Fix 21
+   block no longer reach it, because the hero-scoped selectors below
+   override them. The .hero-brand* rules stay: the Locations hero
+   still carries its brand block. */
+.hero-reviews{margin-top:20px;padding:10px 20px 10px 14px;gap:9px;
+  box-shadow:0 2px 6px rgba(15,23,42,.10)}
+.hero-reviews img{width:22px;height:22px}
+.hero-reviews .hr-stars{font-size:1.3rem}
+.hero-reviews .hr-score{font-size:1.05rem}
+.hero-reviews .hr-count{font-size:.95rem}
+@media(max-width:560px){
+  .hero-reviews{margin-top:16px;padding:8px 15px 8px 11px;gap:7px}
+  .hero-reviews img{width:18px;height:18px}
+  .hero-reviews .hr-stars{font-size:1.12rem}
+  .hero-reviews .hr-score{font-size:.95rem}
+  .hero-reviews .hr-count{font-size:.85rem}
+}
