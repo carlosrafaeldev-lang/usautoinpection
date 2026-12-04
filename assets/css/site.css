@@ -666,12 +666,9 @@ details .a{animation:graftFadeSlide .3s ease}
 .form-field input.field-invalid,.form-field textarea.field-invalid,.form-field select.field-invalid{border-color:var(--red);background:#FFF7F7;box-shadow:0 0 0 4px rgba(225,29,46,.12)}
 .field-error{color:#B81524;font-size:.88rem;font-weight:500;margin-top:6px}
 .form-summary{background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:.95rem;font-weight:500;padding:12px 14px;margin:14px 0 4px}
-.turnstile-help{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;color:#92400E;font-size:.93rem;padding:12px 14px;margin-top:10px}
-.turnstile-help a{color:var(--blue);font-weight:700}
 
 /* Fix 18 — Turnstile error-state prominence (live-test follow-up). */
 .turnstile-status.error{display:block;background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:1rem;font-weight:700;padding:10px 12px}
-.turnstile-help{border:2px solid #F59E0B;font-size:.98rem;padding:14px 16px}
 
 /* ===== Fix 20 — CLEAN HEADER (owner, Dec 4, 2026) =====
    The header is now only: LEFT the logo with the company name and the
@@ -927,4 +924,50 @@ details .a{animation:graftFadeSlide .3s ease}
 @media(prefers-reduced-motion:reduce){
   .hw-badge,.hw-check{transition:none}
   .hero-widget .btn.hw-ready{animation:none;box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 4px rgba(225,29,46,.35)}
+}
+
+/* ===== Fix 32 — ALL BOOK BUTTONS TURN GREEN AT 4/4 (owner, Dec 4, 2026) =====
+   hwSync() toggles body.hw-all-done when the hero widget reaches 4/4.
+   Every primary Book CTA — the .btn-gold family (header, mobile menu,
+   widget submit, section CTAs, booking prompt, booking-form submit) and
+   the sticky bar's Book — switches from brand red to green; dropping
+   below 4/4 restores red. Shade: white on the functional green #16A34A
+   measures 3.30:1, below this site's 4.5:1 text floor, so the button
+   face uses the same hue's darker scale step #15803D (white: 5.02:1);
+   hover #166534 (5.94:1). The widget submit keeps its Fix 31 pulse —
+   only its face color changes. */
+.btn-gold{transition:background .25s ease,box-shadow .25s ease,border-color .25s ease,transform .18s ease}
+.sticky-bar a.book{transition:background .25s ease,box-shadow .25s ease,transform .18s ease}
+body.hw-all-done .btn-gold{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+body.hw-all-done .btn-gold:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+body.hw-all-done .sticky-bar a.book{background:#15803d;box-shadow:0 8px 20px rgba(21,128,61,.3)}
+body.hw-all-done .sticky-bar a.book:hover{background:#166534}
+body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::before{background:rgba(21,128,61,.18)}
+@media(prefers-reduced-motion:reduce){
+  .btn-gold,.sticky-bar a.book{transition:none}
+}
+
+/* ===== Fix 35 — HOMEPAGE FIRST-SCREEN COMPACTION (owner, Dec 4, 2026) =====
+   Homepage hero only (.hero-home scope), mobile only: the full
+   first-screen set — eyebrows, H1, Google card, widget, subcopy,
+   Why card and the request note with the sample-report link — fits
+   the 390x844 screen above the sticky bar. Spacing/padding/rhythm
+   only; no text cut, no block dropped, body text stays >= 15px. */
+@media(max-width:760px){
+  .hero-home .hero-in{padding-top:2px}
+  .hero-home .eyebrow-svc{margin-bottom:2px;line-height:1.3}
+  .hero-home .eyebrow-loc{margin-bottom:8px;line-height:1.3;font-size:.68rem;letter-spacing:.06em}
+  .hero-home h1{font-size:1.875rem;line-height:1.07}
+  .hero-home .hero-reviews{margin-top:6px;padding:6px 16px 6px 12px}
+  .hero-home .hero-widget{margin-top:6px;padding:10px}
+  .hero-home .hw-fields{gap:8px;margin-bottom:8px}
+  .hero-home .hw-fields select{padding-top:9px;padding-bottom:9px}
+  .hero-home .hero-widget .btn{padding-top:8px;padding-bottom:8px}
+  .hero-home .sub{margin-top:6px;margin-bottom:0;font-size:15px;line-height:1.35}
+  .hero-home .hero-why{margin:6px auto 0;padding:8px 12px}
+  .hero-home .why-title{margin-bottom:4px}
+  .hero-home .why-items{gap:3px}
+  .hero-home .why-item svg{width:19px;height:19px}
+  .hero-home .why-item strong{line-height:1.25}
+  .hero-home .hero-note{margin-top:4px;font-size:.9375rem;line-height:1.28}
 }
