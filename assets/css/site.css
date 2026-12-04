@@ -112,7 +112,7 @@ h3{font-size:1.12rem;font-weight:600}
   width:46px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
 .menu-btn i{display:block;width:20px;height:2px;background:var(--muted)}
 .mobile-menu{position:fixed;inset:0;background:#fff;z-index:80;padding:22px;
-  display:flex;flex-direction:column;gap:4px;transform:translateY(-102%);transition:transform .28s ease}
+  display:flex;flex-direction:column;gap:4px;transform:translateY(-102%);transition:transform .28s ease;overflow-y:auto;overscroll-behavior:contain}
 .mobile-menu.open{transform:translateY(0)}
 .mobile-menu .mm-head{display:flex;justify-content:space-between;align-items:center;color:var(--ink);font-weight:700;margin-bottom:14px}
 .mobile-menu .mm-close{background:#fff;border:1px solid var(--line);color:var(--muted);border-radius:999px;width:44px;height:44px;font-size:1.2rem;cursor:pointer}
