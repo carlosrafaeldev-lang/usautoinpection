@@ -413,6 +413,10 @@
             <input id="dealer" type="text" name="dealer" placeholder="Dealership name and its address">
           </div>
           <div class="form-field full">
+            <label for="dealerContact" id="dealerContactLabel">Salesperson name &amp; phone number</label>
+            <input id="dealerContact" type="text" name="dealerContact" placeholder="e.g. Brandon — 239-999-1416">
+          </div>
+          <div class="form-field full">
             <label for="vehicle">VIN, Listing Link, or Year/Make/Model</label>
             <input id="vehicle" type="text" name="vehicle" placeholder="VIN, listing URL, or vehicle details">
           </div>
@@ -2139,7 +2143,11 @@ function sellerTypeValue() {
   var inp = document.getElementById('dealer');
   var v = inp ? inp.value.trim() : '';
   var p = st ? st.value : 'Dealership';
-  return v ? p + ' \u2014 ' + v : p;
+  var out = v ? p + ' \u2014 ' + v : p;
+  var cInp = document.getElementById('dealerContact');
+  var c = cInp ? cInp.value.trim() : '';
+  if (c) out += ' \u00b7 ' + (p === 'Private seller' ? 'Phone: ' : 'Salesperson: ') + c;
+  return out;
 }
 (function () {
   function syncSellerType() {
@@ -2149,6 +2157,10 @@ function sellerTypeValue() {
     var inp = document.getElementById('dealer');
     if (lbl) lbl.textContent = priv ? 'Seller name & address' : 'Dealership name & address';
     if (inp) inp.placeholder = priv ? "The private seller's name and the address where the car is" : 'Dealership name and its address';
+    var cLbl = document.getElementById('dealerContactLabel');
+    var cInp = document.getElementById('dealerContact');
+    if (cLbl) cLbl.textContent = priv ? 'Seller phone number' : 'Salesperson name & phone number';
+    if (cInp) cInp.placeholder = priv ? 'e.g. 239-555-0147' : 'e.g. Brandon \u2014 239-999-1416';
   }
   var radios = document.querySelectorAll('input[name="sellerType"]');
   for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', syncSellerType);
