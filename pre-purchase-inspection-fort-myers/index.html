@@ -123,7 +123,6 @@
   <a class="mm-link" href="../#how-it-works" onclick="toggleMobileMenu(false)">How It Works</a>
   <a class="mm-link" href="../sample-report/" onclick="toggleMobileMenu(false)">Sample Report</a>
   <a class="mm-link" href="../#reviews" onclick="toggleMobileMenu(false)">Reviews</a>
-  <a class="mm-link" href="../#areas" onclick="toggleMobileMenu(false)">Service Areas</a>
   <a class="mm-link" href="../#faq" onclick="toggleMobileMenu(false)">FAQ</a>
   <a class="mm-link" href="../gallery/" onclick="toggleMobileMenu(false)">Gallery</a>
   <a class="mm-link" href="../locations/" onclick="toggleMobileMenu(false)">Locations &amp; Service Areas</a>
@@ -383,22 +382,27 @@
     <p class="lede">Send the details for the Fort Myers vehicle — it takes two minutes and costs nothing. We review everything first, confirm your inspection and availability in writing, and reply within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM).</p>
     <div class="form-card" style="margin-top:28px">
       <form id="bookingForm" novalidate onsubmit="event.preventDefault(); return submitBookingRequest();">
+        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
         <div class="form-grid">
           <div class="form-field full">
-            <label for="name">Your Name</label>
-            <input id="name" type="text" name="name" placeholder="John Doe" autocomplete="name">
+            <label for="name" class="required-label">Your Name</label>
+            <input id="name" type="text" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true" aria-describedby="nameError">
+            <p class="field-error" id="nameError" aria-live="polite" hidden></p>
           </div>
           <div class="form-field">
-            <label for="phone">Phone Number</label>
-            <input id="phone" type="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel">
+            <label for="phone" class="required-label">Phone Number</label>
+            <input id="phone" type="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" aria-describedby="phoneError">
+            <p class="field-error" id="phoneError" aria-live="polite" hidden></p>
           </div>
           <div class="form-field">
-            <label for="email">Email</label>
-            <input id="email" type="text" name="email" placeholder="john@example.com" autocomplete="email">
+            <label for="email" class="required-label">Email</label>
+            <input id="email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true" aria-describedby="emailError">
+            <p class="field-error" id="emailError" aria-live="polite" hidden></p>
           </div>
           <div class="form-field full">
-            <label for="location">Vehicle Location / Dealership Address</label>
-            <input id="location" type="text" name="location" placeholder="Cape Coral dealership, Fort Myers seller, or full address">
+            <label for="location" class="required-label">Vehicle Location / Dealership Address</label>
+            <input id="location" type="text" name="location" placeholder="Cape Coral dealership, Fort Myers seller, or full address" required aria-required="true" aria-describedby="locationError">
+            <p class="field-error" id="locationError" aria-live="polite" hidden></p>
           </div>
           <div class="form-field full">
             <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
@@ -422,16 +426,18 @@
             <input id="dealerContact" type="text" name="dealerContact" placeholder="e.g. Brandon — 239-999-1416">
           </div>
           <div class="form-field full">
-            <label for="vehicle">VIN, Listing Link, or Year/Make/Model</label>
-            <input id="vehicle" type="text" name="vehicle" placeholder="VIN, listing URL, or vehicle details">
+            <label for="vehicle" class="required-label">VIN, Listing Link, or Year/Make/Model</label>
+            <input id="vehicle" type="text" name="vehicle" placeholder="VIN, listing URL, or vehicle details" required aria-required="true" aria-describedby="vehicleError">
+            <p class="field-error" id="vehicleError" aria-live="polite" hidden></p>
           </div>
           <div class="form-field full">
             <label for="trim">Vehicle Trim / Version (optional — if you know it)</label>
             <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
           </div>
           <div class="form-field full">
-            <label for="mileage">Vehicle Mileage</label>
-            <input id="mileage" type="text" name="mileage" placeholder="Example: 62500">
+            <label for="mileage" class="required-label">Vehicle Mileage</label>
+            <input id="mileage" type="text" name="mileage" placeholder="Example: 62500" required aria-required="true" aria-describedby="mileageError">
+            <p class="field-error" id="mileageError" aria-live="polite" hidden></p>
           </div>
           <input id="date" type="hidden" name="date" value="">
           <input id="flexibility" type="hidden" name="flexibility" value="">
@@ -448,8 +454,10 @@
         <div class="turnstile-wrap">
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
           <p id="turnstileStatus" class="turnstile-status">Verification required</p>
+          <div id="turnstileHelp" class="turnstile-help" role="alert" hidden><strong>Security check help:</strong> <span id="turnstileHelpText">The security check has not been completed yet. Complete it above and press the button again — or text us and we will take your request directly.</span> <a href="sms:+12396725543">Text (239) 672-5543</a></div>
         </div>
-        <button id="bookingSubmit" class="btn btn-gold btn-block" type="submit" disabled>Request Used Car Inspection</button>
+        <div id="bookingFormSummary" class="form-summary" role="alert" tabindex="-1" hidden></div>
+        <button id="bookingSubmit" class="btn btn-gold btn-block" type="submit">Request Used Car Inspection</button>
         <p class="form-note">No upfront payment is required to submit this request. We review the vehicle details, location and availability before sending your secure payment link. The inspection is officially booked once the invoice is paid.</p>
       </form>
       <div id="bookingSuccess" class="booking-success" role="status">
@@ -1013,512 +1021,417 @@ function toggleMobileMenu(
 }
 
 
-let bookingFormStarted =
-  false;
+let bookingFormStarted = false;
 
-let turnstileToken =
-  '';
+let turnstileToken = '';
+
+let bookingSubmitting = false;
 
 
 const BOOKING_WORKER_URL =
   'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
 
 
-function onTurnstileSuccess(
-  token
-) {
+const BOOKING_REQUIRED_FIELDS = [
+  { id: 'name', label: 'Your Name' },
+  {
+    id: 'phone',
+    label: 'Phone Number',
+    validate: function(value) {
+      let digits = value.replace(/\D/g, '');
+      if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
+      return digits.length === 10 ? '' : 'Enter a valid 10-digit phone number.';
+    }
+  },
+  {
+    id: 'email',
+    label: 'Email',
+    validate: function(value) {
+      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? '' : 'Enter a valid email address.';
+    }
+  },
+  { id: 'location', label: 'Vehicle Location / Dealership Address' },
+  { id: 'vehicle', label: 'VIN, Listing Link, or Year/Make/Model' },
+  {
+    id: 'mileage',
+    label: 'Vehicle Mileage',
+    validate: function(value) {
+      return /^\d+$/.test(value.replace(/[,\s]/g, '')) ? '' : 'Enter the vehicle mileage using numbers only.';
+    }
+  }
+];
 
-  turnstileToken =
-    token || '';
 
-  const status =
-    document.getElementById(
-      'turnstileStatus'
-    );
+function bookingFieldLabel(field) {
+  if (field.id === 'dealer') {
+    const label = document.getElementById('dealerLabel');
+    const text = label ? label.textContent.replace(/\*/g, '').trim() : '';
+    return text || field.label;
+  }
+  return field.label;
+}
 
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
 
+function showBookingSummary(message) {
+  const summary = document.getElementById('bookingFormSummary');
+  if (!summary) return;
+  summary.textContent = message;
+  summary.hidden = false;
+}
+
+
+function hideBookingSummary() {
+  const summary = document.getElementById('bookingFormSummary');
+  if (!summary) return;
+  summary.textContent = '';
+  summary.hidden = true;
+}
+
+
+function setBookingFieldError(input, message) {
+  if (!input) return;
+  input.classList.add('field-invalid');
+  input.setAttribute('aria-invalid', 'true');
+  const error = document.getElementById(input.id + 'Error');
+  if (error) {
+    error.textContent = message;
+    error.hidden = false;
+  }
+}
+
+
+function clearBookingFieldError(input) {
+  if (!input) return;
+  input.classList.remove('field-invalid');
+  input.removeAttribute('aria-invalid');
+  const error = document.getElementById(input.id + 'Error');
+  if (error) {
+    error.textContent = '';
+    error.hidden = true;
+  }
+}
+
+
+function refreshBookingSummaryFromErrors() {
+  const labels = [];
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    const error = document.getElementById(field.id + 'Error');
+    if (error && !error.hidden && error.textContent.trim() !== '') {
+      labels.push(bookingFieldLabel(field));
+    }
+  });
+  if (labels.length) {
+    showBookingSummary('Please complete the following fields: ' + labels.join(', ') + '.');
+  } else {
+    hideBookingSummary();
+  }
+  return labels;
+}
+
+
+function validateBookingField(field) {
+  const input = document.getElementById(field.id);
+  if (!input) return true;
+  const label = bookingFieldLabel(field);
+  const value = input.value.trim();
+  let message = '';
+  if (value === '') {
+    message = label + ' is required.';
+  } else if (typeof field.validate === 'function') {
+    message = field.validate(value) || '';
+  }
+  if (message) {
+    setBookingFieldError(input, message);
+    return false;
+  }
+  clearBookingFieldError(input);
+  return true;
+}
+
+
+function validateBookingForm() {
+  const invalid = [];
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    if (!validateBookingField(field)) invalid.push(field);
+  });
+  if (!invalid.length) {
+    hideBookingSummary();
+    return true;
+  }
+  const labels = invalid.map(bookingFieldLabel);
+  showBookingSummary('Please complete the following fields: ' + labels.join(', ') + '.');
+  const first = document.getElementById(invalid[0].id);
+  if (first) {
+    first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    window.setTimeout(function() { first.focus({ preventScroll: true }); }, 350);
+  }
+  return false;
+}
+
+
+function clearBookingValidation() {
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    clearBookingFieldError(document.getElementById(field.id));
+  });
+  hideBookingSummary();
+}
+
+
+function showTurnstileHelp(message) {
+  const help = document.getElementById('turnstileHelp');
+  const text = document.getElementById('turnstileHelpText');
+  if (text && message) text.textContent = message;
+  if (help) help.hidden = false;
+}
+
+
+function hideTurnstileHelp() {
+  const help = document.getElementById('turnstileHelp');
+  if (help) help.hidden = true;
+}
+
+
+function onTurnstileSuccess(token) {
+  turnstileToken = token || '';
+  const status = document.getElementById('turnstileStatus');
+  const submit = document.getElementById('bookingSubmit');
   if (status) {
-
-    status.textContent =
-      '✓ Secure verification complete';
-
-    status.className =
-      'turnstile-status ok';
+    status.textContent = '✓ Secure verification complete';
+    status.className = 'turnstile-status ok';
   }
-
-  if (submit) {
-
-    submit.disabled =
-      !turnstileToken;
-  }
+  if (submit) submit.disabled = bookingSubmitting;
+  if (turnstileToken) hideTurnstileHelp();
 }
 
 
 function onTurnstileExpired() {
-
-  turnstileToken =
-    '';
-
-  const status =
-    document.getElementById(
-      'turnstileStatus'
-    );
-
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
-
+  turnstileToken = '';
+  const status = document.getElementById('turnstileStatus');
+  const submit = document.getElementById('bookingSubmit');
   if (status) {
-
-    status.textContent =
-      'Verification expired. Please verify again.';
-
-    status.className =
-      'turnstile-status error';
+    status.textContent = 'Verification expired. Please complete the security check again.';
+    status.className = 'turnstile-status error';
   }
-
-  if (submit) {
-
-    submit.disabled =
-      true;
-  }
+  if (submit) submit.disabled = bookingSubmitting;
+  showBookingSummary('Your security verification expired, so your request has not been sent. Complete the check again — or text us at (239) 672-5543 and we will take your request directly.');
+  showTurnstileHelp('Your security verification expired. Complete the check above and press the button again — or text us and we will take your request directly.');
 }
 
 
 function onTurnstileError() {
-
-  turnstileToken =
-    '';
-
-  const status =
-    document.getElementById(
-      'turnstileStatus'
-    );
-
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
-
+  turnstileToken = '';
+  const status = document.getElementById('turnstileStatus');
+  const submit = document.getElementById('bookingSubmit');
   if (status) {
-
-    status.textContent =
-      'Verification could not load. Please try again.';
-
-    status.className =
-      'turnstile-status error';
+    status.textContent = 'Verification could not load. Please try again.';
+    status.className = 'turnstile-status error';
   }
+  if (submit) submit.disabled = bookingSubmitting;
+  showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
+  showTurnstileHelp('The security check could not load. Check your connection and try again — or text us and we will take your request directly.');
+}
 
-  if (submit) {
 
-    submit.disabled =
-      true;
+function resetTurnstileVerification(message) {
+  turnstileToken = '';
+  const status = document.getElementById('turnstileStatus');
+  const submit = document.getElementById('bookingSubmit');
+  if (submit) submit.disabled = bookingSubmitting;
+  if (status) {
+    status.textContent = message || 'Verification required';
+    status.className = 'turnstile-status';
+  }
+  if (window.turnstile && typeof window.turnstile.reset === 'function') {
+    try {
+      window.turnstile.reset();
+    } catch (e) {
+      showTurnstileHelp('The security check could not be restarted. Reload the page and try again — or text us and we will take your request directly.');
+    }
   }
 }
 
 
-function resetTurnstileVerification(
-  message
-) {
+function setupBookingValidation() {
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    const input = document.getElementById(field.id);
+    if (!input) return;
+    input.addEventListener('input', function() {
+      if (input.classList.contains('field-invalid')) {
+        validateBookingField(field);
+        refreshBookingSummaryFromErrors();
+      }
+    });
+    input.addEventListener('blur', function() {
+      if (input.classList.contains('field-invalid')) {
+        validateBookingField(field);
+        refreshBookingSummaryFromErrors();
+      }
+    });
+  });
+}
 
-  turnstileToken =
-    '';
 
-  const status =
-    document.getElementById(
-      'turnstileStatus'
-    );
-
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
-
-  if (submit) {
-
-    submit.disabled =
-      true;
-  }
-
-  if (status) {
-
-    status.textContent =
-      message ||
-      'Verification required';
-
-    status.className =
-      'turnstile-status';
-  }
-
-  if (
-    window.turnstile &&
-    typeof window.turnstile.reset ===
-      'function'
-  ) {
-
-    try {
-
-      window.turnstile.reset();
-
-    } catch (e) {}
-  }
+function setupTurnstileWatchdog() {
+  window.setTimeout(function() {
+    if (!turnstileToken && !window.turnstile) {
+      const status = document.getElementById('turnstileStatus');
+      if (status) {
+        status.textContent = 'Verification could not load. Please try again.';
+        status.className = 'turnstile-status error';
+      }
+      showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
+      showTurnstileHelp('The security check did not load. Check your connection and reload the page — or text us and we will take your request directly.');
+    }
+  }, 5000);
 }
 
 
 async function submitBookingRequest() {
+  const form = document.getElementById('bookingForm');
+  const success = document.getElementById('bookingSuccess');
+  const honeypot = document.getElementById('companyWebsite');
+  const submit = document.getElementById('bookingSubmit');
+  const status = document.getElementById('turnstileStatus');
 
-  const form =
-    document.getElementById(
-      'bookingForm'
-    );
+  if (!form) return false;
+  if (bookingSubmitting) return false;
 
-  const success =
-    document.getElementById(
-      'bookingSuccess'
-    );
-
-  const honeypot =
-    document.getElementById(
-      'companyWebsite'
-    );
-
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
-
-  const status =
-    document.getElementById(
-      'turnstileStatus'
-    );
-
-  if (!form) {
-    return false;
-  }
-  if (
-    honeypot &&
-    honeypot.value.trim() !== ''
-  ) {
-
+  if (honeypot && honeypot.value.trim() !== '') {
+    showBookingSummary('We could not submit this request. Please do not fill the hidden Company Website field — or text us at (239) 672-5543 and we will take your request directly.');
+    showTurnstileHelp('If you are seeing this message, your browser may have auto-filled a hidden field. Text us and we will take your request directly.');
     return false;
   }
 
+  if (!validateBookingForm()) return false;
 
-  if (
-    !turnstileToken
-  ) {
-
+  if (!turnstileToken) {
     if (status) {
-
-      status.textContent =
-        'Please complete the security verification.';
-
-      status.className =
-        'turnstile-status error';
+      status.textContent = 'Please complete the security verification.';
+      status.className = 'turnstile-status error';
+      status.scrollIntoView({ behavior: 'smooth', block: 'center' });
     }
-
+    showBookingSummary('Please complete the security verification below before sending. If the check does not appear, text us at (239) 672-5543 and we will take your request directly.');
+    showTurnstileHelp('The security check has not been completed yet. Complete it above and press the button again — or text us and we will take your request directly.');
+    if (submit) window.setTimeout(function() { submit.focus({ preventScroll: true }); }, 350);
     return false;
   }
 
+  let payload;
+  try {
+    payload = {
+      name: document.getElementById('name')?.value.trim() || '',
+      phone: document.getElementById('phone')?.value.trim() || '',
+      email: document.getElementById('email')?.value.trim() || '',
+      location: document.getElementById('location')?.value.trim() || '',
+      dealer: sellerTypeValue(),
+      vehicle: document.getElementById('vehicle')?.value.trim() || '',
+      trim: document.getElementById('trim')?.value.trim() || '',
+      mileage: document.getElementById('mileage')?.value.trim() || '',
+      date: document.getElementById('date')?.value.trim() || '',
+      flexibility: document.getElementById('flexibility')?.value.trim() || '',
+      notes: document.getElementById('notes')?.value.trim() || '',
+      turnstileToken: turnstileToken
+    };
+  } catch (error) {
+    console.error('Booking payload error:', error);
+    showBookingSummary('Something went wrong while preparing your request, so nothing was sent. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
+    showTurnstileHelp('Your request could not be prepared in this browser. Text us and we will take your request directly.');
+    if (status) {
+      status.textContent = 'Your request could not be prepared. Please try again or text us.';
+      status.className = 'turnstile-status error';
+    }
+    return false;
+  }
 
-  const payload = {
-
-    name:
-      document
-        .getElementById(
-          'name'
-        )
-        ?.value
-        .trim() || '',
-
-    phone:
-      document
-        .getElementById(
-          'phone'
-        )
-        ?.value
-        .trim() || '',
-
-    email:
-      document
-        .getElementById(
-          'email'
-        )
-        ?.value
-        .trim() || '',
-
-    location:
-      document
-        .getElementById(
-          'location'
-        )
-        ?.value
-        .trim() || '',
-
-    dealer:
-      sellerTypeValue(),
-
-    vehicle:
-      document
-        .getElementById(
-          'vehicle'
-        )
-        ?.value
-        .trim() || '',
-
-    trim:
-      document
-        .getElementById(
-          'trim'
-        )
-        ?.value
-        .trim() || '',
-
-    mileage:
-      document
-        .getElementById(
-          'mileage'
-        )
-        ?.value
-        .trim() || '',
-
-    date:
-      document
-        .getElementById(
-          'date'
-        )
-        ?.value
-        .trim() || '',
-
-    flexibility:
-      document
-        .getElementById(
-          'flexibility'
-        )
-        ?.value
-        .trim() || '',
-
-    notes:
-      document
-        .getElementById(
-          'notes'
-        )
-        ?.value
-        .trim() || '',
-
-    turnstileToken:
-      turnstileToken
-  };
-
-
+  bookingSubmitting = true;
   if (submit) {
-
-    submit.disabled =
-      true;
-
-    submit.textContent =
-      'Sending Request...';
+    submit.disabled = true;
+    submit.textContent = 'Sending Request...';
   }
-
-
   if (status) {
-
-    status.textContent =
-      'Secure verification complete. Sending...';
-
-    status.className =
-      'turnstile-status ok';
+    status.textContent = 'Secure verification complete. Sending...';
+    status.className = 'turnstile-status ok';
   }
-
 
   try {
-
-    const response =
-      await fetch(
-        BOOKING_WORKER_URL,
-        {
-          method:
-            'POST',
-
-          headers: {
-            'Content-Type':
-              'application/json'
-          },
-
-          body:
-            JSON.stringify(
-              payload
-            )
-        }
-      );
-
+    const response = await fetch(BOOKING_WORKER_URL, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    });
 
     let result = {};
-
-
     try {
-
-      result =
-        await response.json();
-
+      result = await response.json();
     } catch (e) {}
 
-
-    if (
-      !response.ok ||
-      !result.ok
-    ) {
-
-      throw new Error(
-        result.error ||
-        'Unable to submit booking request.'
-      );
+    if (!response.ok || !result.ok) {
+      throw new Error(result.error || 'Unable to submit booking request.');
     }
 
+    turnstileToken = '';
+    hideTurnstileHelp();
+    hideBookingSummary();
 
-    turnstileToken =
-      '';
-
-
-    if (
-      form &&
-      success
-    ) {
-
-      form.style.display =
-        'none';
-
-      success.classList.add(
-        'show'
-      );
-
-      success.scrollIntoView(
-        {
-          behavior:
-            'smooth',
-
-          block:
-            'center'
-        }
-      );
-
-
-      trackAction(
-        'booking_form_submit',
-        'booking',
-        {
-          form_name:
-            'pre_purchase_inspection_request',
-
-          method:
-            'cloudflare_turnstile_worker',
-
-          conversion_trigger:
-            'secure_worker_success'
-        }
-      );
+    if (form && success) {
+      form.style.display = 'none';
+      success.classList.add('show');
+      success.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      try {
+        trackAction('booking_form_submit', 'booking', {
+          form_name: 'pre_purchase_inspection_request',
+          method: 'cloudflare_turnstile_worker',
+          conversion_trigger: 'secure_worker_success'
+        });
+      } catch (e) {
+        console.error('Booking tracking error:', e);
+      }
     }
 
-
+    bookingSubmitting = false;
     return true;
-
-
   } catch (error) {
-
-    console.error(
-      'Secure booking submission error:',
-      error
-    );
-
-
+    console.error('Secure booking submission error:', error);
+    bookingSubmitting = false;
     if (submit) {
-
-      submit.textContent =
-        'Request Used Car Inspection';
+      submit.disabled = false;
+      submit.textContent = 'Request Used Car Inspection';
     }
-
-
-    resetTurnstileVerification(
-
-      error &&
-      error.message
-
-        ? error.message +
-          ' Please verify again.'
-
-        : 'Unable to submit the request. Please verify again.'
-    );
-
-
+    const detail = error && error.message ? error.message : 'Unable to submit the request.';
+    showBookingSummary('Your request could not be sent: ' + detail + ' Please complete the security verification again and resend — or text us at (239) 672-5543 and we will take your request directly.');
+    showTurnstileHelp('The request was not sent. Complete the security check again and press the button — or text us and we will take your request directly.');
+    resetTurnstileVerification(detail + ' Please verify again.');
     return false;
   }
 }
 
 
 function resetBookingForm() {
+  const form = document.getElementById('bookingForm');
+  const success = document.getElementById('bookingSuccess');
 
-  const form =
-    document.getElementById(
-      'bookingForm'
-    );
-
-  const success =
-    document.getElementById(
-      'bookingSuccess'
-    );
-
+  bookingSubmitting = false;
+  clearBookingValidation();
+  hideTurnstileHelp();
 
   if (form) {
-
     form.reset();
-
-    form.style.display =
-      'block';
+    form.style.display = 'block';
   }
 
+  if (success) success.classList.remove('show');
 
-  if (success) {
-
-    success.classList.remove(
-      'show'
-    );
-  }
-
-
-  const submit =
-    document.getElementById(
-      'bookingSubmit'
-    );
-
-
+  const submit = document.getElementById('bookingSubmit');
   if (submit) {
-
-    submit.textContent =
-      'Request Used Car Inspection';
-
-    submit.disabled =
-      true;
+    submit.textContent = 'Request Used Car Inspection';
+    submit.disabled = false;
   }
 
+  bookingFormStarted = false;
 
-  bookingFormStarted =
-    false;
+  resetTurnstileVerification('Verification required');
 
-
-  resetTurnstileVerification(
-    'Verification required'
-  );
-
-
-  trackAction(
-    'booking_form_reset',
-    'engagement'
-  );
+  trackAction('booking_form_reset', 'engagement');
 }
 
 
@@ -1921,6 +1834,8 @@ document.addEventListener(
   function() {
 
     setupFormStartTracking();
+    setupBookingValidation();
+    setupTurnstileWatchdog();
     setupScrollDepthTracking();
     setupSectionViewTracking();
     setupGenericClickTracking();
