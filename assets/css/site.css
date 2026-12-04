@@ -892,3 +892,39 @@ details .a{animation:graftFadeSlide .3s ease}
   .hw-fields select{padding-top:10px;padding-bottom:10px}
   .hero-why{margin:16px auto 20px}
 }
+
+/* ===== Fix 31 — WIDGET STEP FEEDBACK (owner, Dec 4, 2026) =====
+   Each hero-widget field is wrapped in .hw-field: a numbered step disc
+   (.hw-badge, 1-2-3-4) sits inside the pill's left edge; on a valid
+   selection the wrapper gains .is-done — the disc turns functional
+   green, a green circle-check (.hw-check) fades in before the chevron,
+   and the pill takes a green border + light green tint. With all four
+   done, the submit gains .hw-ready: a continuous gentle pulse (scale +
+   expanding brand-red halo) layered over the idle signature animation.
+   prefers-reduced-motion: no pulse/transitions; the ready state still
+   reads via a static halo. */
+.hw-field{position:relative}
+.hw-badge{position:absolute;left:8px;top:50%;transform:translateY(-50%);z-index:2;
+  width:23px;height:23px;border-radius:50%;background:var(--bg-soft);
+  border:1.5px solid var(--line);color:var(--muted);
+  font-size:.72rem;font-weight:700;line-height:1;
+  display:flex;align-items:center;justify-content:center;pointer-events:none;
+  transition:background .25s ease,border-color .25s ease,color .25s ease}
+.hw-fields select{padding-left:40px;padding-right:56px}
+.hw-check{position:absolute;right:34px;top:50%;z-index:2;pointer-events:none;
+  opacity:0;transform:translateY(-50%) scale(.5);
+  transition:opacity .25s ease,transform .25s ease}
+.hw-field.is-done select{border-color:var(--green);background-color:rgba(22,163,74,.06)}
+.hw-field.is-done .hw-badge{background:var(--green);border-color:var(--green);color:#fff}
+.hw-field.is-done .hw-check{opacity:1;transform:translateY(-50%) scale(1)}
+.hw-field.is-done select:focus{border-color:var(--blue)}
+@keyframes hwReadyPulse{
+  0%{transform:scale(1);box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 0 rgba(225,29,46,.35)}
+  50%{transform:scale(1.025)}
+  70%{box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 12px rgba(225,29,46,0)}
+  100%{transform:scale(1);box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 0 rgba(225,29,46,0)}}
+.hero-widget .btn.hw-ready{animation:hwReadyPulse 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){
+  .hw-badge,.hw-check{transition:none}
+  .hero-widget .btn.hw-ready{animation:none;box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 4px rgba(225,29,46,.35)}
+}
