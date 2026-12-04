@@ -263,6 +263,8 @@
       var v = [year.value, make.value, model.value].join(' ').replace(/\s+/g,' ').trim();
       var veh = document.getElementById('vehicle'); if (veh && v) veh.value = v;
       var loc = document.getElementById('location'); if (loc && city.value) loc.value = city.value;
+      // Fix 41: pre-filled hand-off values arrive GREEN, not neutral.
+      if (typeof syncBookingDoneStates === 'function') syncBookingDoneStates();
       var target = document.getElementById('contact'); if (target) target.scrollIntoView({behavior:'smooth'});
       var name = document.getElementById('name'); if (name) setTimeout(function(){ name.focus({preventScroll:true}); }, 650);
       return false;
@@ -452,8 +454,8 @@
           </div>
         </div>
         <div class="hp" aria-hidden="true">
-          <label for="companyWebsite">Company Website</label>
-          <input id="companyWebsite" type="text" name="companyWebsite" tabindex="-1" autocomplete="off">
+          <label for="fieldRef">Leave this field blank</label>
+          <input id="fieldRef" type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true">
         </div>
         <div class="turnstile-wrap">
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
@@ -1042,27 +1044,25 @@ const BOOKING_REQUIRED_FIELDS = [
     id: 'phone',
     label: 'Phone Number',
     validate: function(value) {
-      let digits = value.replace(/\D/g, '');
-      if (digits.length === 11 && digits.charAt(0) === '1') digits = digits.slice(1);
-      return digits.length === 10 ? '' : 'Enter a valid 10-digit phone number.';
+      // Fix 42: any human formatting passes — an entry carrying at
+      // least 7 digits is a phone number we can work with.
+      return value.replace(/\D/g, '').length >= 7 ? '' : 'Enter a valid phone number.';
     }
   },
   {
     id: 'email',
     label: 'Email',
     validate: function(value) {
-      return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value) ? '' : 'Enter a valid email address.';
+      // Fix 42: an entry with an @ in it is enough — exactness is
+      // confirmed when we reply, never at the form.
+      return value.indexOf('@') !== -1 ? '' : 'Enter a valid email address.';
     }
   },
   { id: 'location', label: 'Vehicle Location / Dealership Address' },
   { id: 'vehicle', label: 'VIN, Listing Link, or Year/Make/Model' },
-  {
-    id: 'mileage',
-    label: 'Vehicle Mileage',
-    validate: function(value) {
-      return /^\d+$/.test(value.replace(/[,\s]/g, '')) ? '' : 'Enter the vehicle mileage using numbers only.';
-    }
-  }
+  // Fix 42: mileage is free text ("120k", "about 90,000 miles") —
+  // non-empty is the only rule, so this entry has no validate fn.
+  { id: 'mileage', label: 'Vehicle Mileage' }
 ];
 
 
@@ -1262,6 +1262,63 @@ function setupBookingValidation() {
       }
     });
   });
+  setupBookingDoneStates();
+}
+
+
+function bookingFieldIsValid(field) {
+  // Fix 41: PURE validity read — the same rules validateBookingField
+  // enforces (the BOOKING_REQUIRED_FIELDS config, loosened by
+  // Fix 42), with none of its error-presentation side effects.
+  const input = document.getElementById(field.id);
+  if (!input) return false;
+  const value = input.value.trim();
+  if (value === '') return false;
+  if (typeof field.validate === 'function') return !field.validate(value);
+  return true;
+}
+
+
+function syncBookingDoneStates() {
+  // Fix 41: each required field shows the widget's done state
+  // (green border/tint + check) the moment its value is valid, and
+  // the submit turns green only while ALL six are valid — the
+  // "ready to send" signal. Optional fields never take part.
+  let validCount = 0;
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    const input = document.getElementById(field.id);
+    if (!input) return;
+    const ok = bookingFieldIsValid(field);
+    const wrap = input.closest('.form-field');
+    if (wrap) wrap.classList.toggle('field-done', ok);
+    if (ok) validCount++;
+  });
+  const submit = document.getElementById('bookingSubmit');
+  // Fix 43: while a send is in flight the submit stays RED — the
+  // green "ready" state never re-lights until the send settles.
+  if (submit) submit.classList.toggle('form-ready', !bookingSubmitting && validCount === BOOKING_REQUIRED_FIELDS.length);
+}
+
+
+function setupBookingDoneStates() {
+  BOOKING_REQUIRED_FIELDS.forEach(function(field) {
+    const input = document.getElementById(field.id);
+    if (!input) return;
+    input.addEventListener('input', syncBookingDoneStates);
+    input.addEventListener('change', syncBookingDoneStates);
+    input.addEventListener('blur', syncBookingDoneStates);
+  });
+  // Fix 40: the hidden trap starts empty and is re-emptied whenever
+  // the browser restores the page — its DOM value is never trusted.
+  const trap = document.getElementById('fieldRef');
+  if (trap) {
+    trap.value = '';
+    window.addEventListener('pageshow', function() { trap.value = ''; });
+  }
+  // Fix 41: the validity pass runs on load, so values that arrive
+  // pre-filled (widget hand-off, browser restore) render in the
+  // done state immediately, not neutral.
+  syncBookingDoneStates();
 }
 
 
@@ -1281,17 +1338,24 @@ function setupTurnstileWatchdog() {
 async function submitBookingRequest() {
   const form = document.getElementById('bookingForm');
   const success = document.getElementById('bookingSuccess');
-  const honeypot = document.getElementById('companyWebsite');
+  const honeypot = document.getElementById('fieldRef');
   const submit = document.getElementById('bookingSubmit');
   const status = document.getElementById('turnstileStatus');
 
   if (!form) return false;
   if (bookingSubmitting) return false;
 
-  if (honeypot && honeypot.value.trim() !== '') {
-    showBookingSummary('We could not submit this request. Please do not fill the hidden Company Website field — or text us at (239) 672-5543 and we will take your request directly.');
-    return false;
-  }
+  // Fix 40: the hidden trap's state is FORCED to the human value
+  // here — its DOM content is never trusted and can never block a
+  // request. Mobile autofill engines ignore autocomplete="off" and
+  // fill off-screen fields whose name/label match a profile slot
+  // (the trap's original name was exactly that), which is how a
+  // real phone submit was rejected on Dec 4, 2026. The payload
+  // contract carries no trap field, so forcing the trap empty makes
+  // every submit reach the worker exactly as a human's should; the
+  // gate that actually rejects bots is the worker's server-side
+  // Turnstile verification, unchanged.
+  if (honeypot) honeypot.value = '';
 
   if (!validateBookingForm()) return false;
 
@@ -1330,6 +1394,9 @@ async function submitBookingRequest() {
 
   bookingSubmitting = true;
   if (submit) {
+    // Fix 43: green -> RED the moment the send begins.
+    submit.classList.remove('form-ready');
+    submit.classList.add('form-sending');
     submit.disabled = true;
     submit.textContent = 'Sending Request...';
   }
@@ -1372,15 +1439,23 @@ async function submitBookingRequest() {
       }
     }
 
+    // Fix 43: the send settled — the submit keeps its red
+    // .form-sending face behind the success panel, and
+    // resetBookingForm() restores it for the next fresh form.
     bookingSubmitting = false;
     return true;
   } catch (error) {
     console.error('Secure booking submission error:', error);
     bookingSubmitting = false;
     if (submit) {
+      // Fix 43: the send failed — drop the in-flight red state and
+      // re-run the done-state sync below: if the form is still fully
+      // valid the button returns to green (ready to retry).
+      submit.classList.remove('form-sending');
       submit.disabled = false;
       submit.textContent = 'Request Used Car Inspection';
     }
+    syncBookingDoneStates();
     const detail = error && error.message ? error.message : 'Unable to submit the request.';
     showBookingSummary('Your request could not be sent: ' + detail + ' The automatic security check will run again — please resend, or text us at (239) 672-5543 and we will take your request directly.');
     resetTurnstileVerification(detail + ' Please try again.');
@@ -1405,9 +1480,14 @@ function resetBookingForm() {
 
   const submit = document.getElementById('bookingSubmit');
   if (submit) {
+    // Fix 43: a fresh form starts red — clear the in-flight state;
+    // the sync below lights green only when the form is complete.
+    submit.classList.remove('form-sending');
     submit.textContent = 'Request Used Car Inspection';
     submit.disabled = false;
   }
+
+  syncBookingDoneStates();
 
   bookingFormStarted = false;
 
@@ -1951,58 +2031,6 @@ document.addEventListener(
 
 
 </script>
-<div class="proof-toast" id="proofToast" role="status" aria-live="polite" onclick="proofToastGo()">
-  <span class="pt-ic"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><path d="M20 6L9 17l-5-5"/></svg></span>
-  <span class="pt-body"><strong id="ptTitle"></strong><span class="pt-sub" id="ptSub"></span></span>
-  <button class="pt-close" type="button" aria-label="Dismiss notification" onclick="dismissProofToast(event)">&times;</button>
-</div>
-<script>
-(function(){
-  var items = [
-    {t:'2017 Jaguar F-TYPE SVR — Fort Myers', s:'Inspected recently · report delivered the same day'},
-    {t:'2018 Lexus GS 350 F Sport — Fort Myers', s:'Inspected recently · full report delivered'},
-    {t:'2021 Mercedes-Benz S 560 — Fort Myers', s:'Inspected recently · full report delivered'},
-    {t:'2019 Mercedes-Benz SL 550 — Fort Myers', s:'Inspected recently · full report delivered'},
-    {t:'2016 Bentley Continental GTC — Naples', s:'Inspected recently · full report delivered'},
-    {t:'2020 Mercedes-AMG GT 63 S — Naples', s:'Inspected recently · full report delivered'},
-    {t:'2016 Toyota RAV4 — Cape Coral', s:'Inspected recently · full report delivered'}
-  ];
-  var toast = document.getElementById('proofToast');
-  if (!toast) return;
-  var idx = 0, shows = 0, dismissed = false, timers = [];
-  try { if (sessionStorage.getItem('ptDismissed') === '1') dismissed = true; } catch(e) {}
-  function later(fn, ms){ timers.push(setTimeout(fn, ms)); }
-  function formBusy(){
-    var a = document.activeElement;
-    return !!(a && a.closest && a.closest('#bookingForm') && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA'));
-  }
-  function showProofToast(){
-    if (dismissed || shows >= 4) return;
-    if (formBusy()) { later(showProofToast, 8000); return; }
-    var it = items[idx % items.length]; idx++; shows++;
-    document.getElementById('ptTitle').textContent = it.t;
-    document.getElementById('ptSub').textContent = it.s;
-    toast.classList.add('show');
-    later(function(){ toast.classList.remove('show'); }, 5000);
-    if (shows < 4) later(showProofToast, 25000);
-  }
-  window.showProofToast = showProofToast;
-  window.dismissProofToast = function(ev){
-    if (ev) ev.stopPropagation();
-    dismissed = true;
-    try { sessionStorage.setItem('ptDismissed', '1'); } catch(e) {}
-    toast.classList.remove('show');
-    timers.forEach(clearTimeout); timers = [];
-  };
-  window.proofToastGo = function(){
-    if (typeof trackBookClick === 'function') trackBookClick('proof_toast');
-    var target = document.getElementById('contact');
-    if (target) target.scrollIntoView({behavior:'smooth'});
-  };
-  if (!dismissed) later(showProofToast, 6000);
-})();
-</script>
-
 <!-- Scroll-triggered booking prompt (global, graft) -->
 <div class="book-prompt" id="bookPrompt" role="status" aria-live="polite">
   <button class="bp-close" type="button" aria-label="Dismiss" onclick="dismissBookPrompt(event)">&times;</button>
