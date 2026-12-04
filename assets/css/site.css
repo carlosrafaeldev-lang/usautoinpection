@@ -104,9 +104,6 @@ h3{font-size:1.12rem;font-weight:600}
   box-shadow:0 1px 4px rgba(15,23,42,.25)}
 .brand .b-name{font-weight:700;font-size:1.08rem;line-height:1.15;color:var(--ink)}
 .brand .b-tag{color:var(--brand-gold-text);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
-.main-nav{display:none;margin-left:auto;gap:26px}
-.main-nav a{color:var(--muted);text-decoration:none;font-weight:500;font-size:.95rem}
-.main-nav a:hover{color:var(--ink)}
 .header-cta{display:none;margin-left:26px;align-items:center;gap:14px}
 .menu-btn{margin-left:auto;background:#fff;border:1px solid var(--line);border-radius:999px;
   width:46px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
@@ -119,7 +116,7 @@ h3{font-size:1.12rem;font-weight:600}
 .mobile-menu a.mm-link{color:var(--ink);text-decoration:none;font-size:1.25rem;font-weight:500;padding:13px 6px;border-bottom:1px solid var(--line-soft)}
 .mobile-menu .btn{margin-top:18px}
 @media(min-width:960px){
-  .main-nav{display:flex}.header-cta{display:flex}.menu-btn{display:none}
+  .header-cta{display:flex}
 }
 
 /* ---------- Hero (Google-home composition, OUR brand) ---------- */
@@ -321,6 +318,21 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .footer-grid{display:grid;gap:30px}
 @media(min-width:860px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:.84rem;color:var(--footer-faint)}
+/* ---------- Footer social row (Fix 19) ----------
+   The sample-report footer's "Follow Us" row: four network glyphs plus
+   the Google mark. The brand SVGs carry a viewBox but no width/height,
+   so without an explicit rule they default to the full column width
+   (measured 350x350 each, stacked). Same geometry as the header pills
+   (38px circles, 19px glyphs), restyled for the dark footer: translucent
+   white ring, white glyph, soft white hover wash. */
+.social-row{display:flex;align-items:center;gap:10px;margin:2px 0 12px}
+.social-row a{width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.28);
+  color:#fff;display:flex;align-items:center;justify-content:center;flex:none;
+  text-decoration:none;transition:background .18s,transform .18s ease}
+.social-row a:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-1px)}
+.social-row a:focus-visible{outline:2px solid var(--link-on-dark);outline-offset:2px}
+.social-row svg{width:19px;height:19px;display:block}
+.social-row img{width:19px;height:19px;display:block}
 .area-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
 .area-chips a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
   text-decoration:none;font-weight:500;font-size:.9rem;color:var(--ink)}
@@ -539,30 +551,14 @@ details .a{animation:graftFadeSlide .3s ease}
    3) The booking form fits a 390px phone: min-width guards,
       unified date/select styling (no blank box, no stray
       native chevron).
-   4) A SMALL Google reviews pill lives in the header of every
-      page, always visible (see .hdr-reviews).
+   4) A SMALL Google reviews pill lived in the header of every
+      page (removed again by Fix 20, Dec 4 — owner's clean header).
    5) Findings gallery cards (see .finding-card).
    ================================================================ */
 
-/* ---------- Fix 4 · Header Google reviews pill ---------- */
-.hdr-reviews{display:inline-flex;align-items:center;gap:7px;flex:none;white-space:nowrap;
-  text-decoration:none;color:var(--ink);background:#fff;border:1px solid var(--line);
-  border-radius:999px;padding:7px 13px 7px 10px;box-shadow:0 1px 2px rgba(15,23,42,.10);
-  transition:background .18s,box-shadow .18s,transform .18s ease}
-.hdr-reviews:hover{background:var(--bg-soft);box-shadow:var(--shadow);transform:translateY(-1px)}
-.hdr-reviews img{width:18px;height:18px;flex:none;display:block}
-.hdr-reviews .hr-score{font-weight:700;font-size:.93rem;line-height:1;color:var(--ink)}
-.hdr-reviews .hr-stars{color:var(--yellow);font-size:1.05rem;letter-spacing:.5px;line-height:1}
-.hdr-reviews .hr-count{color:var(--muted);font-size:.86rem;font-weight:500;line-height:1}
 @media(max-width:560px){
   .header-in{gap:8px}
-  .brand>span{display:none}
   .brand img{width:44px;height:44px}
-  .hdr-reviews{gap:5px;padding:6px 10px 6px 8px}
-  .hdr-reviews .hr-stars{font-size:.95rem;letter-spacing:0}
-  .hdr-reviews .hr-score{font-size:.88rem}
-  .hdr-reviews .hr-count{font-size:.8rem}
-  .hs-phone,.hs-site{font-size:.79rem}
 }
 
 /* ---------- Fix 1 · Reviews carousel ---------- */
@@ -617,27 +613,15 @@ details .a{animation:graftFadeSlide .3s ease}
 .finding-note{color:var(--muted);font-size:.85rem;line-height:1.55;margin-top:5px}
 @media(prefers-reduced-motion:reduce){.finding-card figure img{transition:none}}
 
-/* Fix 8 (reverses the Fix 4 desktop compromise): the phone number and
-   the website now live in the always-visible .header-strip under the
-   header row, at every width; the old .header-phone link is gone.
-   Mid widths tighten nav/CTA instead of wrapping. */
+/* Fix 8 mid-width tightening (the header-strip it introduced was
+   removed again by Fix 20 — see the Fix 20 block at the end). */
 @media(max-width:1199px) and (min-width:960px){
-  .main-nav a{padding:.5rem .62rem}
   .header-cta{margin-left:14px;padding:.68rem 1.15rem}
 }
-@media(max-width:1199px) and (min-width:561px){.b-tag{display:none}}
 .header-cta{flex:none;white-space:nowrap}
 @media(max-width:1199px) and (min-width:561px){.header-in{gap:10px}.brand img{width:48px;height:48px}}
 
 
-/* ---------- Fix 8 - Header contact strip ---------- */
-.header-strip{display:flex;align-items:center;justify-content:space-between;gap:10px;
-  padding-top:5px;padding-bottom:7px;border-top:1px solid var(--line-soft)}
-.hs-phone,.hs-site{display:inline-flex;align-items:center;gap:6px;font-size:.84rem;
-  font-weight:700;color:var(--ink);text-decoration:none;white-space:nowrap;line-height:1.1}
-.hs-phone svg{color:var(--red);flex:none}
-.hs-site{color:var(--blue);font-weight:600}
-.hs-phone:hover,.hs-site:hover{text-decoration:underline}
 @media(max-width:1199px){.header-in{flex-wrap:wrap}}
 
 /* ---------- Header social icons (owner directive, Dec 3 2026) ----------
@@ -663,7 +647,6 @@ details .a{animation:graftFadeSlide .3s ease}
   .hdr-social{gap:6px}
   .hdr-social a{width:34px;height:34px}
   .hdr-social svg{width:17px;height:17px}
-  .hdr-reviews{order:10}
 }
 
 /* ===== Fix 12 — homepage hero eyebrow as a structured pair =====
@@ -688,3 +671,35 @@ details .a{animation:graftFadeSlide .3s ease}
 /* Fix 18 — Turnstile error-state prominence (live-test follow-up). */
 .turnstile-status.error{display:block;background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:1rem;font-weight:700;padding:10px 12px}
 .turnstile-help{border:2px solid #F59E0B;font-size:.98rem;padding:14px 16px}
+
+/* ===== Fix 20 — CLEAN HEADER (owner, Dec 4, 2026) =====
+   The header is now only: LEFT the logo with the company name and the
+   slogan under it; RIGHT the four social pills and the hamburger. The
+   desktop nav row, the phone/website strip and the Google rating pill
+   are removed from the markup, and the hamburger menu panel is the
+   only navigation at EVERY width (its Fix 15 mechanism — internal
+   scroll, clean close, body scroll lock — is unchanged). At >=960 the
+   social group takes the auto margin so pills + hamburger sit grouped
+   at the right, mirroring the <=959 arrangement. At <=560 the header
+   wrap narrows its inset and the brand type steps down so logo +
+   name/slogan + pills + hamburger share one row with nothing wrapped
+   or clipped. */
+@media(min-width:960px){
+  .hdr-social{margin-left:auto}
+  .menu-btn{margin-left:8px}
+}
+@media(max-width:1199px) and (min-width:561px){
+  .brand .b-tag{font-size:.64rem;letter-spacing:.09em}
+}
+@media(max-width:560px){
+  .site-header .wrap{width:min(1160px,100% - 16px)}
+  .header-in{gap:6px}
+  .brand{gap:6px}
+  .brand img{width:36px;height:36px}
+  .brand>span{min-width:0}
+  .brand .b-name{font-size:.86rem;white-space:nowrap}
+  .brand .b-tag{font-size:.53rem;letter-spacing:.05em;white-space:nowrap}
+  .hdr-social{gap:4px}
+  .hdr-social a{width:30px;height:30px}
+  .menu-btn{width:42px;height:42px;margin-left:0}
+}
