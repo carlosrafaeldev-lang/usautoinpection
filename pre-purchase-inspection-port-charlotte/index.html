@@ -243,6 +243,7 @@
           if (ok) done++;
         });
         if (hwBtn) hwBtn.classList.toggle('hw-ready', done === 4);
+        document.body.classList.toggle('hw-all-done', done === 4);
       }
       ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
         document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); hwSync(); });
@@ -275,7 +276,7 @@
 <!-- ================= TRUST STRIP ================= -->
 <div class="trust">
   <div class="wrap trust-in">
-    <a class="t-item" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_trust','reviews')">
+    <a class="t-item" href="https://share.google/1oUbB8XQR8v7MXddo" onclick="trackAction('reviews_click_trust','reviews')">
       <img class="g-logo" src="../assets/img/google-logo.svg" alt="Google" width="24" height="24">
       <span><span class="stars" aria-hidden="true">★★★★★</span> 5.0<small>187 Google reviews — read them</small></span>
     </a>
@@ -457,7 +458,6 @@
         <div class="turnstile-wrap">
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
           <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
-          <div id="turnstileHelp" class="turnstile-help" role="alert" hidden><strong>Security check help:</strong> <span id="turnstileHelpText">The automatic security check has not finished yet. It runs on its own — no click is needed. Give it a moment and press the button again, or text us and we will take your request directly.</span> <a href="sms:+12396725543">Text (239) 672-5543</a></div>
         </div>
         <div id="bookingFormSummary" class="form-summary" role="alert" tabindex="-1" hidden></div>
         <button id="bookingSubmit" class="btn btn-gold btn-block" type="submit">Request Used Car Inspection</button>
@@ -493,7 +493,7 @@
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
           <li><a href="mailto:mflautomotivegroup@gmail.com" onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
           <li>Mon–Fri · 8:00 AM–4:00 PM</li>
-          <li><a href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Google Business Profile</a></li>
+          <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
         </ul>
       </div>
       <div>
@@ -1027,6 +1027,7 @@ function toggleMobileMenu(
 let bookingFormStarted = false;
 
 let turnstileToken = '';
+let turnstileResponded = false;
 
 let bookingSubmitting = false;
 
@@ -1180,75 +1181,65 @@ function clearBookingValidation() {
 }
 
 
-function showTurnstileHelp(message) {
-  const help = document.getElementById('turnstileHelp');
-  const text = document.getElementById('turnstileHelpText');
-  if (text && message) text.textContent = message;
-  if (help) help.hidden = false;
-}
-
-
-function hideTurnstileHelp() {
-  const help = document.getElementById('turnstileHelp');
-  if (help) help.hidden = true;
+function setTurnstileState(state, message) {
+  // Fix 37 — ONE status presentation for the security check. Every
+  // Turnstile state (pending / complete / error / expired / not
+  // loaded) renders ONLY in the #turnstileStatus line under the
+  // widget; an error state is a single block carrying what happened
+  // plus the text-us fallback link. A later state fully replaces
+  // the earlier one — success always clears any error before it.
+  const status = document.getElementById('turnstileStatus');
+  if (!status) return;
+  if (state === 'ok') {
+    status.textContent = '\u2713 Secure verification complete';
+    status.className = 'turnstile-status ok';
+  } else if (state === 'error') {
+    status.innerHTML = message + ' <a href="sms:+12396725543">Text (239) 672-5543</a>';
+    status.className = 'turnstile-status error';
+  } else {
+    status.textContent = message || 'Automatic security verification';
+    status.className = 'turnstile-status';
+  }
 }
 
 
 function onTurnstileSuccess(token) {
   turnstileToken = token || '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = '✓ Secure verification complete';
-    status.className = 'turnstile-status ok';
-  }
+  setTurnstileState('ok');
   if (submit) submit.disabled = bookingSubmitting;
-  if (turnstileToken) hideTurnstileHelp();
 }
 
 
 function onTurnstileExpired() {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = 'Verification expired. The automatic check will run again on its own.';
-    status.className = 'turnstile-status error';
-  }
+  setTurnstileState('error', 'Your security verification expired, so your request has not been sent. The check runs again automatically \u2014 give it a moment and press the button again, or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
-  showBookingSummary('Your security verification expired, so your request has not been sent. The check runs again automatically — or text us at (239) 672-5543 and we will take your request directly.');
-  showTurnstileHelp('Your security verification expired. The automatic check above runs again on its own — press the button again in a moment, or text us and we will take your request directly.');
 }
 
 
 function onTurnstileError() {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = 'Verification could not load. Please try again.';
-    status.className = 'turnstile-status error';
-  }
+  setTurnstileState('error', 'The security check could not load, so your request cannot be sent yet. Check your connection and try again \u2014 or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
-  showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-  showTurnstileHelp('The security check could not load. Check your connection and try again — or text us and we will take your request directly.');
 }
 
 
 function resetTurnstileVerification(message) {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
   const submit = document.getElementById('bookingSubmit');
   if (submit) submit.disabled = bookingSubmitting;
-  if (status) {
-    status.textContent = message || 'Automatic security verification';
-    status.className = 'turnstile-status';
-  }
+  setTurnstileState('pending', message);
   if (window.turnstile && typeof window.turnstile.reset === 'function') {
     try {
       window.turnstile.reset();
     } catch (e) {
-      showTurnstileHelp('The security check could not be restarted. Reload the page and try again — or text us and we will take your request directly.');
+      setTurnstileState('error', 'The security check could not be restarted. Reload the page and try again \u2014 or text us and we will take your request directly:');
     }
   }
 }
@@ -1276,14 +1267,12 @@ function setupBookingValidation() {
 
 function setupTurnstileWatchdog() {
   window.setTimeout(function() {
-    if (!turnstileToken && !window.turnstile) {
-      const status = document.getElementById('turnstileStatus');
-      if (status) {
-        status.textContent = 'Verification could not load. Please try again.';
-        status.className = 'turnstile-status error';
-      }
-      showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-      showTurnstileHelp('The security check did not load. Check your connection and reload the page — or text us and we will take your request directly.');
+    // Fix 37: fires ONLY when the Turnstile API never loaded AND no
+    // widget callback has responded. Once the widget renders or
+    // answers, its own state machine owns the status line and this
+    // watchdog stays silent.
+    if (!turnstileToken && !turnstileResponded && !window.turnstile) {
+      setTurnstileState('error', 'The security check did not load, so your request cannot be sent yet. Check your connection and reload the page \u2014 or text us and we will take your request directly:');
     }
   }, 5000);
 }
@@ -1301,20 +1290,14 @@ async function submitBookingRequest() {
 
   if (honeypot && honeypot.value.trim() !== '') {
     showBookingSummary('We could not submit this request. Please do not fill the hidden Company Website field — or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('If you are seeing this message, your browser may have auto-filled a hidden field. Text us and we will take your request directly.');
     return false;
   }
 
   if (!validateBookingForm()) return false;
 
   if (!turnstileToken) {
-    if (status) {
-      status.textContent = 'Security verification is not ready yet.';
-      status.className = 'turnstile-status error';
-      status.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-    showBookingSummary('The automatic security check below has not finished yet, so your request has not been sent. Give it a moment and press the button again — if the check does not appear, text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('The automatic security check has not finished yet. It runs on its own — no click is needed. Give it a moment and press the button again, or text us and we will take your request directly.');
+    setTurnstileState('error', 'The security check has not finished yet, so your request has not been sent. It runs on its own \u2014 no click is needed. Give it a moment and press the button again, or text us and we will take your request directly:');
+    if (status) status.scrollIntoView({ behavior: 'smooth', block: 'center' });
     if (submit) window.setTimeout(function() { submit.focus({ preventScroll: true }); }, 350);
     return false;
   }
@@ -1338,7 +1321,6 @@ async function submitBookingRequest() {
   } catch (error) {
     console.error('Booking payload error:', error);
     showBookingSummary('Something went wrong while preparing your request, so nothing was sent. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('Your request could not be prepared in this browser. Text us and we will take your request directly.');
     if (status) {
       status.textContent = 'Your request could not be prepared. Please try again or text us.';
       status.className = 'turnstile-status error';
@@ -1373,7 +1355,6 @@ async function submitBookingRequest() {
     }
 
     turnstileToken = '';
-    hideTurnstileHelp();
     hideBookingSummary();
 
     if (form && success) {
@@ -1402,7 +1383,6 @@ async function submitBookingRequest() {
     }
     const detail = error && error.message ? error.message : 'Unable to submit the request.';
     showBookingSummary('Your request could not be sent: ' + detail + ' The automatic security check will run again — please resend, or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('The request was not sent. The automatic security check runs again on its own — press the button to resend, or text us and we will take your request directly.');
     resetTurnstileVerification(detail + ' Please try again.');
     return false;
   }
@@ -1415,7 +1395,6 @@ function resetBookingForm() {
 
   bookingSubmitting = false;
   clearBookingValidation();
-  hideTurnstileHelp();
 
   if (form) {
     form.reset();
