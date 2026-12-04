@@ -1002,6 +1002,19 @@ function toggleMobileMenu(
     'open',
     shouldOpen
   );
+
+  menu.setAttribute(
+    'aria-hidden',
+    shouldOpen ? 'false' : 'true'
+  );
+
+  document.body.style.overflow =
+    shouldOpen ? 'hidden' : '';
+
+  if (shouldOpen) {
+
+    menu.scrollTop = 0;
+  }
 }
 
 
