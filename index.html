@@ -782,7 +782,7 @@
     </div>
     <div class="map-card">
       <div class="map-embed" id="homeMapEmbed">
-        <iframe id="homeMapFrame" title="U.S. Auto Inspection service area map — Cape Coral, Fort Myers and surrounding areas (11 cities)" src="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc&ehbc=2E312F" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe id="homeMapFrame" title="U.S. Auto Inspection service area map — Cape Coral, Fort Myers and surrounding areas (11 cities)" src="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <div class="map-fallback" id="homeMapFallback" hidden>
         <span class="map-pin" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span>
@@ -791,7 +791,7 @@
         <div class="area-chips map-chips"><a href="/pre-purchase-inspection-cape-coral/">Cape Coral</a><a href="/pre-purchase-inspection-fort-myers/">Fort Myers</a><a href="/pre-purchase-inspection-naples/">Naples</a><a href="/pre-purchase-inspection-lehigh-acres/">Lehigh Acres</a><a href="/pre-purchase-inspection-bonita-springs/">Bonita Springs</a><a href="/pre-purchase-inspection-estero/">Estero</a><a href="/pre-purchase-inspection-punta-gorda/">Punta Gorda</a><a href="/pre-purchase-inspection-port-charlotte/">Port Charlotte</a><a href="/pre-purchase-inspection-north-fort-myers/">North Fort Myers</a><a href="/pre-purchase-inspection-sanibel/">Sanibel</a><a href="/pre-purchase-inspection-fort-myers-beach/">Fort Myers Beach</a></div>
       </div>
     </div>
-    <p class="map-note">Pins mark city coverage — we inspect the vehicle wherever it sits inside the city: the dealership, the seller’s home, or your office. <a href="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc&ehbc=2E312F" target="_blank" rel="noopener" style="color:#2563EB;font-weight:600">Open the interactive map in Google Maps</a></p>
+    <p class="map-note">Pins mark city coverage — we inspect the vehicle wherever it sits inside the city: the dealership, the seller’s home, or your office. <a href="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc" target="_blank" rel="noopener" style="color:#2563EB;font-weight:600">Open the interactive map in Google Maps</a></p>
   </div>
 </section>
 
@@ -1443,6 +1443,19 @@ function toggleMobileMenu(
     'open',
     shouldOpen
   );
+
+  menu.setAttribute(
+    'aria-hidden',
+    shouldOpen ? 'false' : 'true'
+  );
+
+  document.body.style.overflow =
+    shouldOpen ? 'hidden' : '';
+
+  if (shouldOpen) {
+
+    menu.scrollTop = 0;
+  }
 }
 
 
@@ -2590,20 +2603,27 @@ document.addEventListener(
 })();
 </script>
 <script>
-/* Homepage Service Areas map: 8s load watchdog. If the Google embed has
-   not loaded in time, the red-pin coverage fallback replaces it so the
-   section never shows a blank box (same behavior as the preview's
-   Locations map repair). */
+/* Homepage Service Areas map: load-event watchdog (Fix 16). The
+   red-pin coverage fallback appears ONLY if the Google embed has
+   not fired its load event within 20s; the timer is cancelled the
+   moment the embed loads, and if the embed loads after the fallback
+   appeared, the map is restored — a loaded map can never be
+   replaced by the fallback. */
 (function () {
   var frame = document.getElementById('homeMapFrame');
   var embed = document.getElementById('homeMapEmbed');
   var fb = document.getElementById('homeMapFallback');
   if (!frame || !embed || !fb) return;
   var loaded = false;
-  frame.addEventListener('load', function () { loaded = true; });
-  setTimeout(function () {
+  var timer = setTimeout(function () {
     if (!loaded) { embed.hidden = true; fb.hidden = false; }
-  }, 8000);
+  }, 20000);
+  frame.addEventListener('load', function () {
+    loaded = true;
+    clearTimeout(timer);
+    embed.hidden = false;
+    fb.hidden = true;
+  });
 })();
 </script>
 <script>
