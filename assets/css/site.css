@@ -25,7 +25,7 @@
    Shapes: pill buttons (999px), white cards 24px radius,
    soft slate shadows. Font: Inter (the live site's font).
    Motion: live site's signature CTA animation (ctaNudge /
-   ctaRing / ctaBubble) + rebuild reveal / carousel / toast —
+   ctaRing / ctaBubble) + rebuild reveal / carousel —
    nothing ships static; prefers-reduced-motion respected.
    ============================================================ */
 :root{
@@ -413,23 +413,6 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .section .i-apply p,.section .g-close p{color:var(--band-muted)}
 .section .i-apply a:not(.btn),.section .g-close a:not(.btn){color:var(--link-on-dark)}
 
-/* ---------- Social-proof toast (white Google-style card) ---------- */
-.proof-toast{position:fixed;left:16px;bottom:16px;z-index:75;width:min(360px,calc(100vw - 32px));
-  background:#fff;border:1px solid var(--line-soft);border-radius:20px;
-  box-shadow:var(--shadow-lg);padding:14px 38px 14px 16px;display:flex;gap:11px;align-items:flex-start;
-  cursor:pointer;opacity:0;transform:translateY(14px);pointer-events:none;transition:opacity .45s ease,transform .45s ease}
-.proof-toast.show{opacity:1;transform:none;pointer-events:auto}
-.proof-toast .pt-ic{flex:none;width:30px;height:30px;border-radius:50%;background:var(--green-soft);color:var(--green);
-  display:flex;align-items:center;justify-content:center}
-.proof-toast .pt-body{min-width:0}
-.proof-toast strong{display:block;color:var(--ink);font-size:.93rem;font-weight:500;line-height:1.3}
-.proof-toast .pt-sub{display:block;color:var(--muted);font-size:.82rem;margin-top:2px}
-.proof-toast .pt-close{position:absolute;top:5px;right:7px;background:none;border:none;font-size:1.2rem;line-height:1;
-  color:var(--muted);cursor:pointer;padding:5px}
-.proof-toast .pt-close:hover{color:var(--ink)}
-@media(max-width:959px){.proof-toast{bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px) + 12px)}}
-@media(prefers-reduced-motion:reduce){.proof-toast{transition:none}}
-
 /* ---------- Location pages (structural additions, Dec 3, 2026) ----------
    New selectors only — no existing rule is touched. Breadcrumb bar and
    neighborhood chips for the 11 location pages, in the Google-style palette. */
@@ -528,7 +511,7 @@ details .a{animation:graftFadeSlide .3s ease}
 /* ---------- Scroll-triggered booking prompt (global) ----------
    Slides in once per session when the visitor is engaged
    (deep scroll or time on page), never while they are typing
-   in the booking form or while the social-proof toast is up. */
+   in the booking form. */
 .book-prompt{position:fixed;right:16px;bottom:16px;z-index:76;width:min(350px,calc(100vw - 32px));
   background:#fff;border:1px solid var(--line-soft);border-radius:20px;box-shadow:var(--shadow-lg);
   padding:18px 40px 18px 18px;opacity:0;transform:translateY(16px);pointer-events:none;
@@ -667,7 +650,11 @@ details .a{animation:graftFadeSlide .3s ease}
 .field-error{color:#B81524;font-size:.88rem;font-weight:500;margin-top:6px}
 .form-summary{background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:.95rem;font-weight:500;padding:12px 14px;margin:14px 0 4px}
 
-/* Fix 18 — Turnstile error-state prominence (live-test follow-up). */
+/* Fix 18 — Turnstile error-state prominence (live-test follow-up).
+   Fix 37 — TURNSTILE SINGLE-STATE PRESENTATION: this block is the
+   one consolidated presentation every Turnstile error state renders
+   in (see setTurnstileState in the form script). Banner restored
+   Dec 4, 2026 — the rule never left; its Fix 37 header had. */
 .turnstile-status.error{display:block;background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:1rem;font-weight:700;padding:10px 12px}
 
 /* ===== Fix 20 — CLEAN HEADER (owner, Dec 4, 2026) =====
@@ -947,27 +934,98 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
   .btn-gold,.sticky-bar a.book{transition:none}
 }
 
-/* ===== Fix 35 — HOMEPAGE FIRST-SCREEN COMPACTION (owner, Dec 4, 2026) =====
-   Homepage hero only (.hero-home scope), mobile only: the full
-   first-screen set — eyebrows, H1, Google card, widget, subcopy,
-   Why card and the request note with the sample-report link — fits
-   the 390x844 screen above the sticky bar. Spacing/padding/rhythm
-   only; no text cut, no block dropped, body text stays >= 15px. */
+/* ===== Fix 44 — HOMEPAGE HERO: LEMON SQUAD ELEMENT COUNT (owner, Dec 4, 2026) =====
+   The owner compared the two mobile first screens and found ours
+   "muy cargada": the homepage hero now carries the SAME 8 element
+   blocks as Lemon Squad's first screen — header (brand + hamburger
+   only) · ONE badge line ("Serving Cape Coral · Fort Myers and SWFL
+   Florida") · H1 (text unchanged) · ONE short paragraph · ONE
+   lead-in line · the widget · ONE CTA · ONE trust line. This
+   SUPERSEDES the Fix 23 hero Google card, the Fix 27 Why Choose Us
+   card placement and the Fix 35 first-screen SET (the Google
+   Reviews SECTION still follows the hero; the Why points live on
+   in the trust line; the request note + sample-report link moved
+   directly above the booking form). City heroes are untouched.
+   Widget step states (homepage script only): the first incomplete
+   step is .is-active — fully lit, ink border, its "Step X of 4"
+   tag showing; steps after it that are not done are .is-waiting
+   (muted to 50%); completed steps keep the Fix 31 green .is-done.
+   Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
+   takes Lemon Squad's dark photographic background treatment. The
+   photo is the existing real inspection asset
+   assets/img/cover-amg-g63.jpg (2020 Mercedes-AMG G 63, Cape Coral),
+   dimmed under a navy overlay; the booking widget remains the
+   bright white card and its CTA remains red. Homepage only. */
+.hero.hero-home{color:#fff;background-color:#050a14;
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/cover-amg-g63.jpg");
+  background-position:center 38%;background-repeat:no-repeat;background-size:cover}
+.hero-home .eyebrow-loc{color:#bfdbfe}
+.hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
+.hero-home h1 .gold{color:#fbbf24}
+.hero-home .sub,.hero-home .hw-lead{color:#fff}
+.hero-home .hero-trust{color:#e8eaed}
+.hero-home .hero-widget{background:#fff;border-color:rgba(255,255,255,.72);
+  box-shadow:0 24px 60px rgba(0,0,0,.42),var(--shadow-search)}
+.hero-home .hero-widget .btn-gold{background:var(--orange-cta);color:#fff}
+.hw-lead{text-align:center;color:var(--muted);font-size:1rem;margin:18px auto 0}
+.hero-trust{text-align:center;color:var(--muted);font-size:.92rem;line-height:1.5;margin:14px auto 0;max-width:62ch}
+.pre-form-note{text-align:center;margin:28px auto 4px}
+.mm-social{display:flex;gap:10px;margin-top:18px}
+.mm-social a{width:38px;height:38px;border-radius:50%;background:var(--bg-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.mm-social svg{width:19px;height:19px}
+.hw-field{transition:opacity .25s ease}
+.hw-field.is-waiting{opacity:.5}
+.hw-field.is-active select{border-color:var(--ink)}
+.hw-steptag{position:absolute;top:-9px;left:14px;z-index:3;pointer-events:none;white-space:nowrap;
+  background:var(--navy-brand);color:#fff;font-size:.6rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;
+  opacity:0;transform:translateY(2px);transition:opacity .25s ease,transform .25s ease}
+.hw-field.is-active .hw-steptag{opacity:1;transform:translateY(0)}
+.hero-home .hw-fields{row-gap:18px}
+@media(prefers-reduced-motion:reduce){
+  .hw-field,.hw-steptag{transition:none}
+}
 @media(max-width:760px){
   .hero-home .hero-in{padding-top:2px}
-  .hero-home .eyebrow-svc{margin-bottom:2px;line-height:1.3}
   .hero-home .eyebrow-loc{margin-bottom:8px;line-height:1.3;font-size:.68rem;letter-spacing:.06em}
   .hero-home h1{font-size:1.875rem;line-height:1.07}
-  .hero-home .hero-reviews{margin-top:6px;padding:6px 16px 6px 12px}
-  .hero-home .hero-widget{margin-top:6px;padding:10px}
-  .hero-home .hw-fields{gap:8px;margin-bottom:8px}
+  .hero-home .sub{margin:8px auto 0;font-size:15px;line-height:1.4}
+  .hero-home .hw-lead{margin-top:10px;font-size:15px}
+  .hero-home .hero-widget{margin-top:8px;padding:10px}
+  .hero-home .hw-fields{gap:16px 8px;margin-bottom:8px}
   .hero-home .hw-fields select{padding-top:9px;padding-bottom:9px}
   .hero-home .hero-widget .btn{padding-top:8px;padding-bottom:8px}
-  .hero-home .sub{margin-top:6px;margin-bottom:0;font-size:15px;line-height:1.35}
-  .hero-home .hero-why{margin:6px auto 0;padding:8px 12px}
-  .hero-home .why-title{margin-bottom:4px}
-  .hero-home .why-items{gap:3px}
-  .hero-home .why-item svg{width:19px;height:19px}
-  .hero-home .why-item strong{line-height:1.25}
-  .hero-home .hero-note{margin-top:4px;font-size:.9375rem;line-height:1.28}
+  .hero-home .hero-trust{margin-top:10px;font-size:.85rem;line-height:1.45}
 }
+
+
+/* ===== Fixes 40-42 — BOOKING FORM: TRAP, DONE STATES, EASY RULES (owner, Dec 4, 2026) =====
+   Fix 40 is markup/JS only (the trap field renamed to the
+   non-semantic fieldRef; the .hp rule above is unchanged).
+   Fix 42 changed only the JS validation rules — no CSS.
+   Fix 41: a required field whose value currently validates takes
+   the widget's done language — green border, light green tint and
+   the green circle-check at the input's right edge (the .hw-check
+   disc rendered as a background, so no markup changes) — driven by
+   the .field-done class syncBookingDoneStates() toggles on the
+   .form-field wrapper. The submit button turns the Fix 32 green
+   (#15803D face / #166534 hover) only while EVERY required field
+   is valid (.form-ready). The two #bookingSubmit rules below take
+   this one button out of Fix 32's body.hw-all-done sweep: its color
+   is governed by the FORM's readiness, so a completed widget alone
+   no longer greens it (the owner's Fix 41 order supersedes that
+   single inclusion — every other Book CTA keeps Fix 32 behavior). */
+.form-field.field-done input:not(.field-invalid){border-color:var(--green);background-color:rgba(22,163,74,.06);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%2316A34A'/%3E%3Cpath d='M8.2 12.6l2.5 2.5 5.1-5.6' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 13px center;background-size:19px 19px;padding-right:2.7rem}
+.form-field.field-done input:focus{border-color:var(--blue);background-color:#fff}
+#bookingSubmit.form-ready{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+#bookingSubmit.form-ready:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0 12px 26px rgba(225,29,46,.28)}
+/* Fix 43 (owner, Dec 4, 2026): the moment a valid send begins, the
+   submit drops .form-ready and gains .form-sending — the RED face for
+   the whole flight. The done-state sync is gated on bookingSubmitting,
+   so green cannot re-light mid-flight; on failure the class is removed
+   and the sync restores green only if the form is still fully valid;
+   after success + reset the button stays red (fields empty again). */
+#bookingSubmit.form-sending{background:#E11D2E;box-shadow:0 12px 26px rgba(225,29,46,.28)}
