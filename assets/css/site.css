@@ -129,7 +129,7 @@ h3{font-size:1.12rem;font-weight:600}
 .hero-brand-tag{margin-top:3px;color:var(--brand-gold-text);font-size:.82rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
 .hero .eyebrow{text-align:center}
 .hero h1{color:var(--ink);font-size:clamp(2rem,6.4vw,3.3rem);font-weight:700;letter-spacing:-.01em;max-width:22ch;margin-inline:auto}
-.hero h1 .gold{color:var(--red)}
+.hero h1 .gold{color:var(--orange-dark)}
 .hero .sub{margin:16px auto 6px;font-size:1.08rem;color:var(--muted);max-width:56ch}
 .hero-points{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;justify-content:center}
 .chip{display:inline-flex;align-items:center;gap:.45rem;background:#fff;
@@ -792,3 +792,72 @@ details .a{animation:graftFadeSlide .3s ease}
   .hero-reviews .hr-score{font-size:.95rem}
   .hero-reviews .hr-count{font-size:.85rem}
 }
+
+/* ===== Fix 24 — TONALITY: LIGHT TINTED BANDS THAT DIVIDE THE SECTIONS + HERO ADVANTAGE ROW (owner, Dec 4, 2026) =====
+   Palette (patriotic family, all light): hero blue-steel gradient
+   #E6EDF7 -> #EEF3F9 -> #F7FAFC; steel tint #EDF1F7 (every .section.soft);
+   trust-strip steel divider #E4EAF2; warm red-tinted neutral #FAF2EF
+   (homepage #reviews and #limitations). Adjacent bands always differ.
+   Contrast measured in tools/verify-fix24.js (WCAG ratios printed). */
+.hero{background:linear-gradient(180deg,#e6edf7 0%,#eef3f9 52%,#f7fafc 100%)}
+.hero .eyebrow-svc{color:#c8102e}
+.hero .eyebrow-loc{color:#1d4ed8}
+.section.soft{background:#edf1f7}
+.trust{background:#e4eaf2}
+#reviews{background:#faf2ef}
+#limitations{background:#faf2ef}
+/* Hero advantage row — the three professional trust elements that
+   supersede the two Fix-era chips (folded in, never duplicated). */
+.hero-adv{max-width:1040px;margin-left:auto;margin-right:auto}
+.adv{display:flex;gap:12px;align-items:flex-start;text-align:left;background:#fff;
+  border:1px solid var(--line);border-radius:16px;padding:13px 16px;box-shadow:var(--shadow);
+  flex:1 1 290px;max-width:336px}
+.adv svg{flex:none;margin-top:2px}
+.adv strong{display:block;font-size:.97rem;font-weight:700;color:var(--ink);line-height:1.3}
+.adv small{display:block;margin-top:2px;font-size:.83rem;font-weight:400;color:var(--muted);line-height:1.45}
+@media(max-width:560px){.adv{flex:1 1 100%;max-width:none}}
+
+/* ===== Fix 26 — HOME BUTTON + SEAMLESS HEADER + LEGIBILITY (owner, Dec 4, 2026) =====
+   The header gains an explicit HOME button (a house glyph in the
+   social pills' own circular language) in the right-side group, so
+   "back to the start" is one tap from anywhere. The bar itself is
+   unified: at <=560 the socials leave the Fix 21 2x2 grid (a leftover
+   of the header-pill era) and return to ONE row beside the brand,
+   home button and hamburger; at 960–1199 the stray padding on the
+   .header-cta container (which inflated the bar to 95px there while
+   it is 74px at desktop) is removed, so the bar is one clean line at
+   a constant height at every width. Legibility corrections, all in
+   the palette's own AA tokens: small red text uses --orange-dark
+   (the token the system designates for small red text) instead of
+   the bright CTA red — the bright red measured 4.19–4.30 on the
+   steel/warm/hero-tint bands, under the 4.5 body-text floor; the
+   navy-band eyebrow takes a light red that holds 6.9 on navy; the
+   green step badge, verdict pills and compare symbols take the deep
+   green #166534 (white/green pairings measured 3.3 before). */
+.hdr-home{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;
+  text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.08);flex:none;margin-left:8px;
+  transition:background .18s,color .18s,box-shadow .18s,transform .18s ease}
+.hdr-home:hover{background:var(--blue-soft);color:var(--blue);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hdr-home:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.hdr-home svg{width:19px;height:19px;display:block}
+@media(max-width:1199px) and (min-width:960px){
+  .header-cta{padding:0}
+}
+@media(max-width:700px){
+  .hdr-home{width:32px;height:32px}
+  .hdr-home svg{width:17px;height:17px}
+}
+@media(max-width:560px){
+  .hdr-social{display:flex;grid-template-columns:none;gap:3px}
+  .hdr-home{width:28px;height:28px;margin-left:0}
+  .hdr-home svg{width:16px;height:16px}
+}
+.eyebrow{color:var(--orange-dark)}
+.section.band-navy .eyebrow{color:#f87171}
+.process-step:nth-child(2) .num{background:#166534}
+.pill-good{color:#166534}
+.snap b.pill-good{color:#166534}
+.cmp-x{color:var(--orange-dark)}
+.cmp-c{color:#166534}
+.verdict .v-value{color:#166534}
