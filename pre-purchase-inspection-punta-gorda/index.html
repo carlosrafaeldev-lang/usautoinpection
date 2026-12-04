@@ -125,6 +125,11 @@
   <a class="mm-link" href="../#reviews" onclick="toggleMobileMenu(false)">Reviews</a>
   <a class="mm-link" href="../#areas" onclick="toggleMobileMenu(false)">Service Areas</a>
   <a class="mm-link" href="../#faq" onclick="toggleMobileMenu(false)">FAQ</a>
+  <a class="mm-link" href="../gallery/" onclick="toggleMobileMenu(false)">Gallery</a>
+  <a class="mm-link" href="../locations/" onclick="toggleMobileMenu(false)">Locations &amp; Service Areas</a>
+  <a class="mm-link" href="../coverage/" onclick="toggleMobileMenu(false)">Licensed &amp; Insured</a>
+  <a class="mm-link" href="https://www.usautoinspection.com/vin-review/" onclick="toggleMobileMenu(false)">VIN Review — $25</a>
+  <a class="mm-link" href="../become-an-inspector/" onclick="toggleMobileMenu(false)">Become an Inspector</a>
   <a class="btn btn-gold" href="#contact" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')">Book My Inspection</a>
   <a class="btn btn-outline" href="tel:+12396725543" onclick="trackAction('phone_click_menu','phone')">Call/Text (239) 672-5543</a>
 </div>
@@ -2072,7 +2077,7 @@ document.addEventListener(
     document.getElementById('ptTitle').textContent = it.t;
     document.getElementById('ptSub').textContent = it.s;
     toast.classList.add('show');
-    later(function(){ toast.classList.remove('show'); }, 7000);
+    later(function(){ toast.classList.remove('show'); }, 5000);
     if (shows < 4) later(showProofToast, 25000);
   }
   window.showProofToast = showProofToast;
@@ -2125,6 +2130,11 @@ document.addEventListener(
     if (busy()) { setTimeout(tryShow, 6000); return; }
     shown = true;
     prompt.classList.add('show');
+    setTimeout(function(){
+      prompt.classList.remove('show');
+      dismissed = true;
+      try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
+    }, 5000);
   }
   function onScroll(){
     var h = document.documentElement;
