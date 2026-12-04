@@ -164,169 +164,6 @@
 
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span>Locations</span></div></nav>
 
-<!-- ================= HERO ================= -->
-<section class="hero">
-  <div class="wrap hero-in">
-    <p class="eyebrow">Mobile Pre-Purchase Inspection · Service Areas</p>
-    <h1>Pre-Purchase Inspections in <span class="gold">Cape Coral, Fort Myers and Surrounding Areas</span></h1>
-    <form class="hero-widget" onsubmit="event.preventDefault(); return heroVehicleGo();">
-      <div class="hw-fields">
-        <div class="hw-field"><span class="hw-badge" aria-hidden="true">1</span><select id="hwYear" aria-label="Vehicle year">
-          <option value="" disabled selected>Year</option>
-        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="hw-field"><span class="hw-badge" aria-hidden="true">2</span><select id="hwMake" aria-label="Vehicle make">
-          <option value="" disabled selected>Make</option>
-        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="hw-field"><span class="hw-badge" aria-hidden="true">3</span><select id="hwModel" aria-label="Vehicle model" disabled>
-          <option value="" disabled selected>Model</option>
-        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-        <div class="hw-field"><span class="hw-badge" aria-hidden="true">4</span><select id="hwCity" aria-label="City where the car is">
-          <option value="" disabled selected>City where the car is</option>
-          <option value="Cape Coral">Cape Coral</option>
-          <option value="Fort Myers">Fort Myers</option>
-          <option value="Naples">Naples</option>
-          <option value="Lehigh Acres">Lehigh Acres</option>
-          <option value="Bonita Springs">Bonita Springs</option>
-          <option value="Estero">Estero</option>
-          <option value="Punta Gorda">Punta Gorda</option>
-          <option value="Port Charlotte">Port Charlotte</option>
-          <option value="North Fort Myers">North Fort Myers</option>
-          <option value="Sanibel">Sanibel</option>
-          <option value="Fort Myers Beach">Fort Myers Beach</option>
-          <option value="Other / Not listed">Other / Not listed</option>
-        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
-      </div>
-      <button class="btn btn-gold book-attention" type="submit" onclick="trackBookClick('hero_widget')">Get My Inspection</button>
-    </form>
-    <p class="sub">We come to the car — at the dealership or the seller — anywhere in our 11-city service area, and inspect it in person, checking the condition and the systems a listing cannot show, including problems a seller may not mention. You receive a 30+ page report with 60+ photos and a full diagnostic scan, so you know exactly what you are paying for before you commit. You do not need to be present, and you do not need to travel.<br>Buying from out of state? We inspect the car where it sits and document everything for you.</p>
-    <div class="hero-points hero-why">
-      <p class="why-title">Why Choose Us</p>
-      <div class="why-items">
-        <div class="why-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B45309" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><strong>Your report in about 2 hours</strong></div>
-        <div class="why-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2563EB" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg><strong>Same-day or next-day inspections</strong></div>
-        <div class="why-item"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#B81524" stroke-width="2" aria-hidden="true"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7l8-4z"/><path d="M9.5 12l2 2 3.5-4"/></svg><strong>No payment until your inspection is confirmed</strong></div>
-      </div>
-    </div>
-    <div class="hero-brand">
-      <img class="hero-logo" src="../assets/img/logo.jpg" alt="U.S. Auto Inspection shield logo" width="92" height="92">
-      <div class="hero-brand-name">U.S. Auto Inspection</div>
-      <div class="hero-brand-tag">Inspect Before You Invest!</div>
-    </div>
-    <script>
-    var HW_MODELS = {
-      "Acura": ["Integra","TLX","ILX","RDX","MDX","ZDX","NSX"],
-      "Alfa Romeo": ["Giulia","Giulia Quadrifoglio","Stelvio","Stelvio Quadrifoglio","Tonale","4C"],
-      "Audi": ["A3","A4","A5","A6","A7","A8","S3","S4","S5","RS 3","RS 5","Q3","Q5","Q7","Q8","SQ5","e-tron","TT","R8"],
-      "Bentley": ["Bentayga","Continental GT","Continental GTC","Flying Spur"],
-      "BMW": ["2 Series","3 Series","4 Series","5 Series","7 Series","8 Series","X1","X2","X3","X4","X5","X6","X7","XM","Z4","M2","M3","M4","M5","M8","i4","i5","i7","iX"],
-      "Buick": ["Encore","Encore GX","Envision","Enclave","Envista"],
-      "Cadillac": ["CT4","CT5","Escalade","XT4","XT5","XT6","Lyriq","CTS","ATS","SRX"],
-      "Chevrolet": ["Malibu","Camaro","Corvette","Cruze","Impala","Spark","Equinox","Traverse","Tahoe","Suburban","Blazer","Trailblazer","Trax","Colorado","Silverado 1500","Silverado 2500HD","Bolt EV","Blazer EV","Equinox EV","Silverado EV"],
-      "Chrysler": ["Pacifica","Voyager","300"],
-      "Dodge": ["Charger","Challenger","Durango","Hornet","Journey","Grand Caravan","Viper"],
-      "Ferrari": ["458 Italia","488","F8 Tributo","Roma","Portofino","SF90 Stradale","296 GTB","Purosangue","California","812 Superfast"],
-      "Ford": ["Fiesta","Focus","Fusion","Taurus","Mustang","Escape","EcoSport","Edge","Explorer","Expedition","Bronco","Bronco Sport","Maverick","Ranger","F-150","F-250 Super Duty","F-350 Super Duty","Mustang Mach-E","Transit"],
-      "Genesis": ["G70","G80","G90","GV60","GV70","GV80"],
-      "GMC": ["Terrain","Acadia","Yukon","Yukon XL","Canyon","Sierra 1500","Sierra 2500HD","Hummer EV","Envoy","Savana"],
-      "Honda": ["Civic","Accord","Insight","Fit","HR-V","CR-V","Passport","Pilot","Ridgeline","Odyssey","Element"],
-      "Hyundai": ["Accent","Elantra","Sonata","Veloster","Venue","Kona","Tucson","Santa Fe","Palisade","Santa Cruz","Ioniq 5","Ioniq 6","Nexo"],
-      "Infiniti": ["Q50","Q60","G37","QX50","QX55","QX60","QX80","FX35"],
-      "Jaguar": ["XE","XF","XJ","F-TYPE","E-PACE","F-PACE","I-PACE"],
-      "Jeep": ["Renegade","Compass","Cherokee","Grand Cherokee","Wrangler","Gladiator","Wagoneer","Grand Wagoneer","Patriot","Liberty"],
-      "Kia": ["Rio","Forte","K5","Optima","Stinger","Cadenza","Soul","Seltos","Sportage","Sorento","Telluride","Carnival","Niro","EV6","EV9"],
-      "Lamborghini": ["Gallardo","Huracán","Aventador","Urus","Revuelto"],
-      "Land Rover": ["Range Rover","Range Rover Sport","Range Rover Evoque","Range Rover Velar","Defender","Discovery","Discovery Sport","Freelander"],
-      "Lexus": ["IS","ES","GS","LS","RC","LC","UX","NX","RX","GX","LX","TX","RZ"],
-      "Lincoln": ["Corsair","Nautilus","Aviator","Navigator","MKC","MKZ","Continental"],
-      "Lucid": ["Air"],
-      "Maserati": ["Ghibli","Quattroporte","Levante","Grecale","GranTurismo","MC20"],
-      "Mazda": ["Mazda2","Mazda3","Mazda6","MX-5 Miata","CX-3","CX-30","CX-5","CX-50","CX-70","CX-9","CX-90"],
-      "McLaren": ["570S","720S","765LT","GT","Artura","P1"],
-      "Mercedes-Benz": ["A-Class","C-Class","E-Class","S-Class","CLA","CLS","GLA","GLB","GLC","GLE","GLS","G-Class","SL","AMG GT","EQE","EQS","Maybach"],
-      "MINI": ["Cooper","Cooper S","Countryman","Clubman","Convertible"],
-      "Mitsubishi": ["Mirage","Lancer","Outlander","Outlander Sport","Outlander PHEV","Eclipse Cross"],
-      "Nissan": ["Versa","Sentra","Altima","Maxima","Leaf","Juke","Kicks","Rogue","Rogue Sport","Murano","Pathfinder","Armada","Frontier","Titan","Z","GT-R","Ariya"],
-      "Porsche": ["718 Cayman","718 Boxster","911","Taycan","Panamera","Macan","Cayenne"],
-      "Ram": ["1500","2500","3500","ProMaster","ProMaster City"],
-      "Rivian": ["R1T","R1S"],
-      "Rolls-Royce": ["Ghost","Phantom","Cullinan","Wraith","Dawn"],
-      "Subaru": ["Impreza","Legacy","Crosstrek","Outback","Forester","Ascent","WRX","BRZ","Solterra"],
-      "Tesla": ["Model 3","Model Y","Model S","Model X","Cybertruck"],
-      "Toyota": ["Corolla","Camry","Avalon","Prius","Mirai","GR86","GR Supra","GR Corolla","C-HR","Corolla Cross","RAV4","Venza","Highlander","Grand Highlander","4Runner","Sequoia","Land Cruiser","Tacoma","Tundra","Sienna"],
-      "Volkswagen": ["Jetta","Passat","Arteon","Golf","Golf GTI","Golf R","Beetle","CC","Taos","Tiguan","Atlas","Atlas Cross Sport","ID.4"],
-      "Volvo": ["S60","S90","V60","V90","XC40","XC60","XC90","C40","EX30","EX90"]
-    };
-    (function(){
-      var yearSel = document.getElementById('hwYear');
-      for (var y = 2027; y >= 1995; y--) {
-        var yo = document.createElement('option'); yo.value = y; yo.textContent = y; yearSel.appendChild(yo);
-      }
-      var old = document.createElement('option'); old.value = 'Older'; old.textContent = 'Older (before 1995)'; yearSel.appendChild(old);
-      var makeSel = document.getElementById('hwMake');
-      Object.keys(HW_MODELS).forEach(function(mk){
-        var o = document.createElement('option'); o.value = mk; o.textContent = mk; makeSel.appendChild(o);
-      });
-      var modelSel = document.getElementById('hwModel');
-      makeSel.addEventListener('change', function(){
-        modelSel.innerHTML = '';
-        var ph = document.createElement('option'); ph.value = ''; ph.disabled = true; ph.selected = true; ph.textContent = 'Model'; modelSel.appendChild(ph);
-        (HW_MODELS[makeSel.value] || []).forEach(function(md){
-          var o = document.createElement('option'); o.value = md; o.textContent = md; modelSel.appendChild(o);
-        });
-        var other = document.createElement('option'); other.value = 'Other model'; other.textContent = 'Other model'; modelSel.appendChild(other);
-        modelSel.disabled = false;
-      });
-      var hwBtn = document.querySelector('.hero-widget .btn');
-      function hwSync(){
-        var done = 0;
-        ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
-          var s = document.getElementById(id);
-          var ok = !!s.value;
-          s.closest('.hw-field').classList.toggle('is-done', ok);
-          if (ok) done++;
-        });
-        if (hwBtn) hwBtn.classList.toggle('hw-ready', done === 4);
-      }
-      ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
-        document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); hwSync(); });
-      });
-      hwSync();
-    })();
-    function heroVehicleGo(){
-      var year = document.getElementById('hwYear'), make = document.getElementById('hwMake'),
-          model = document.getElementById('hwModel'), city = document.getElementById('hwCity');
-      var fields = [year, make, model, city];
-      var missing = fields.filter(function(s){ return !s.value; });
-      if (missing.length) {
-        fields.forEach(function(s){ s.classList.toggle('hw-missing', !s.value); });
-        missing[0].focus();
-        return false;
-      }
-      var v = [year.value, make.value, model.value].join(' ').replace(/\s+/g,' ').trim();
-      var veh = document.getElementById('vehicle'); if (veh && v) veh.value = v;
-      var loc = document.getElementById('location'); if (loc && city.value) loc.value = city.value;
-      var target = document.getElementById('contact'); if (target) target.scrollIntoView({behavior:'smooth'});
-      var name = document.getElementById('name'); if (name) setTimeout(function(){ name.focus({preventScroll:true}); }, 650);
-      return false;
-    }
-    </script>
-    <p class="hero-note"><strong>Request first, pay when ready.</strong> We reply within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM). <a href="#map">See the service area map below</a></p>
-  </div>
-</section>
-
-<!-- ================= TRUST STRIP ================= -->
-<div class="trust">
-  <div class="wrap trust-in">
-    <a class="t-item" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_trust','reviews')">
-      <img class="g-logo" src="../assets/img/google-logo.svg" alt="Google" width="24" height="24">
-      <span><span class="stars" aria-hidden="true">★★★★★</span> 5.0<small>187 Google reviews — read them</small></span>
-    </a>
-    <span class="t-item"><span>30+ page report<small>Findings, photos &amp; verdict</small></span></span>
-    <span class="t-item"><span>Full diagnostic scan<small>System report included</small></span></span>
-    <span class="t-item"><span>Independent &amp; local<small>We work for the buyer — never the seller</small></span></span>
-  </div>
-</div>
-
 <!-- ================= SERVICE AREA MAP ================= -->
 <section class="section" id="map" style="padding-top:54px">
   <div class="wrap">
@@ -377,6 +214,114 @@
   });
 })();
 </script>
+
+<!-- ================= BOOKING FORM ================= -->
+<section class="section" id="contact">
+  <div class="wrap">
+    <p class="eyebrow">Book Your Inspection</p>
+    <h2>Ready to Inspect the Vehicle Before You Buy?</h2>
+    <p class="lede">Send the details for the vehicle — it takes two minutes and costs nothing. We review everything first, confirm your inspection and availability in writing, and reply within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM).</p>
+    <div class="form-card" style="margin-top:28px">
+      <form id="bookingForm" novalidate onsubmit="event.preventDefault(); return submitBookingRequest();">
+        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
+        <div class="form-grid">
+          <div class="form-field full">
+            <label for="name" class="required-label">Your Name</label>
+            <input id="name" type="text" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true" aria-describedby="nameError">
+            <p class="field-error" id="nameError" aria-live="polite" hidden></p>
+          </div>
+          <div class="form-field">
+            <label for="phone" class="required-label">Phone Number</label>
+            <input id="phone" type="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" aria-describedby="phoneError">
+            <p class="field-error" id="phoneError" aria-live="polite" hidden></p>
+          </div>
+          <div class="form-field">
+            <label for="email" class="required-label">Email</label>
+            <input id="email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true" aria-describedby="emailError">
+            <p class="field-error" id="emailError" aria-live="polite" hidden></p>
+          </div>
+          <div class="form-field full">
+            <label for="location" class="required-label">Vehicle Location / Dealership Address</label>
+            <input id="location" type="text" name="location" placeholder="Cape Coral dealership, Fort Myers seller, or full address" required aria-required="true" aria-describedby="locationError">
+            <p class="field-error" id="locationError" aria-live="polite" hidden></p>
+          </div>
+          <div class="form-field full">
+            <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
+            <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
+              <label class="seller-pill">
+                <input type="radio" name="sellerType" value="Dealership" checked>
+                <span>Dealership</span>
+              </label>
+              <label class="seller-pill">
+                <input type="radio" name="sellerType" value="Private seller">
+                <span>Private seller</span>
+              </label>
+            </div>
+          </div>
+          <div class="form-field full">
+            <label for="dealer" id="dealerLabel">Dealership name &amp; address</label>
+            <input id="dealer" type="text" name="dealer" placeholder="Dealership name and its address">
+          </div>
+          <div class="form-field full">
+            <label for="dealerContact" id="dealerContactLabel">Salesperson name &amp; phone number</label>
+            <input id="dealerContact" type="text" name="dealerContact" placeholder="e.g. Brandon — 239-999-1416">
+          </div>
+          <div class="form-field full">
+            <label for="vehicle" class="required-label">VIN, Listing Link, or Year/Make/Model</label>
+            <input id="vehicle" type="text" name="vehicle" placeholder="VIN, listing URL, or vehicle details" required aria-required="true" aria-describedby="vehicleError">
+            <p class="field-error" id="vehicleError" aria-live="polite" hidden></p>
+          </div>
+          <div class="form-field full">
+            <label for="trim">Vehicle Trim / Version (optional — if you know it)</label>
+            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
+          </div>
+          <div class="form-field full">
+            <label for="mileage" class="required-label">Vehicle Mileage</label>
+            <input id="mileage" type="text" name="mileage" placeholder="Example: 62500" required aria-required="true" aria-describedby="mileageError">
+            <p class="field-error" id="mileageError" aria-live="polite" hidden></p>
+          </div>
+          <input id="date" type="hidden" name="date" value="">
+          <input id="flexibility" type="hidden" name="flexibility" value="">
+          <p class="field-note"><strong>We schedule the day and time.</strong> U.S. Auto Inspection confirms your inspection day and exact arrival window with you personally when we reply, so the visit fits the seller's schedule and our route.</p>
+          <div class="form-field full">
+            <label for="notes">Seller Contact, Notes, or Focus Areas</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="Salesperson name/phone, seller contact, warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
+          </div>
+        </div>
+        <div class="hp" aria-hidden="true">
+          <label for="companyWebsite">Company Website</label>
+          <input id="companyWebsite" type="text" name="companyWebsite" tabindex="-1" autocomplete="off">
+        </div>
+        <div class="turnstile-wrap">
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
+          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
+        </div>
+        <div id="bookingFormSummary" class="form-summary" role="alert" tabindex="-1" hidden></div>
+        <button id="bookingSubmit" class="btn btn-gold btn-block" type="submit">Request Used Car Inspection</button>
+        <p class="form-note">No upfront payment is required to submit this request. We review the vehicle details, location and availability before sending your secure payment link. The inspection is officially booked once the invoice is paid.</p>
+      </form>
+      <div id="bookingSuccess" class="booking-success" role="status">
+        <h3>Request received — thank you.</h3>
+        <p style="color:var(--muted)">We are reviewing the vehicle details now. Expect our reply with everything confirmed and the next step within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM).</p>
+        <p style="margin-top:16px"><button class="btn btn-outline-dark" type="button" onclick="resetBookingForm()">Send Another Request</button></p>
+      </div>
+    </div>
+    <p style="margin-top:18px;color:var(--muted)">Prefer to text? <a href="sms:+12396725543" style="color:#2563EB;font-weight:700" onclick="trackAction('sms_click_contact','sms')">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
+  </div>
+</section>
+
+<!-- ================= TRUST STRIP ================= -->
+<div class="trust">
+  <div class="wrap trust-in">
+    <a class="t-item" href="https://share.google/1oUbB8XQR8v7MXddo" onclick="trackAction('reviews_click_trust','reviews')">
+      <img class="g-logo" src="../assets/img/google-logo.svg" alt="Google" width="24" height="24">
+      <span><span class="stars" aria-hidden="true">★★★★★</span> 5.0<small>187 Google reviews — read them</small></span>
+    </a>
+    <span class="t-item"><span>30+ page report<small>Findings, photos &amp; verdict</small></span></span>
+    <span class="t-item"><span>Full diagnostic scan<small>System report included</small></span></span>
+    <span class="t-item"><span>Independent &amp; local<small>We work for the buyer — never the seller</small></span></span>
+  </div>
+</div>
 
 <!-- ================= CITY GRID ================= -->
 <section class="section soft" id="cities">
@@ -462,102 +407,6 @@
   </div>
 </section>
 
-<!-- ================= BOOKING FORM ================= -->
-<section class="section" id="contact">
-  <div class="wrap">
-    <p class="eyebrow">Book Your Inspection</p>
-    <h2>Ready to Inspect the Vehicle Before You Buy?</h2>
-    <p class="lede">Send the details for the vehicle — it takes two minutes and costs nothing. We review everything first, confirm your inspection and availability in writing, and reply within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM).</p>
-    <div class="form-card" style="margin-top:28px">
-      <form id="bookingForm" novalidate onsubmit="event.preventDefault(); return submitBookingRequest();">
-        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
-        <div class="form-grid">
-          <div class="form-field full">
-            <label for="name" class="required-label">Your Name</label>
-            <input id="name" type="text" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true" aria-describedby="nameError">
-            <p class="field-error" id="nameError" aria-live="polite" hidden></p>
-          </div>
-          <div class="form-field">
-            <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" aria-describedby="phoneError">
-            <p class="field-error" id="phoneError" aria-live="polite" hidden></p>
-          </div>
-          <div class="form-field">
-            <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true" aria-describedby="emailError">
-            <p class="field-error" id="emailError" aria-live="polite" hidden></p>
-          </div>
-          <div class="form-field full">
-            <label for="location" class="required-label">Vehicle Location / Dealership Address</label>
-            <input id="location" type="text" name="location" placeholder="Cape Coral dealership, Fort Myers seller, or full address" required aria-required="true" aria-describedby="locationError">
-            <p class="field-error" id="locationError" aria-live="polite" hidden></p>
-          </div>
-          <div class="form-field full">
-            <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
-            <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Dealership" checked>
-                <span>Dealership</span>
-              </label>
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Private seller">
-                <span>Private seller</span>
-              </label>
-            </div>
-          </div>
-          <div class="form-field full">
-            <label for="dealer" id="dealerLabel">Dealership name &amp; address</label>
-            <input id="dealer" type="text" name="dealer" placeholder="Dealership name and its address">
-          </div>
-          <div class="form-field full">
-            <label for="dealerContact" id="dealerContactLabel">Salesperson name &amp; phone number</label>
-            <input id="dealerContact" type="text" name="dealerContact" placeholder="e.g. Brandon — 239-999-1416">
-          </div>
-          <div class="form-field full">
-            <label for="vehicle" class="required-label">VIN, Listing Link, or Year/Make/Model</label>
-            <input id="vehicle" type="text" name="vehicle" placeholder="VIN, listing URL, or vehicle details" required aria-required="true" aria-describedby="vehicleError">
-            <p class="field-error" id="vehicleError" aria-live="polite" hidden></p>
-          </div>
-          <div class="form-field full">
-            <label for="trim">Vehicle Trim / Version (optional — if you know it)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
-          </div>
-          <div class="form-field full">
-            <label for="mileage" class="required-label">Vehicle Mileage</label>
-            <input id="mileage" type="text" name="mileage" placeholder="Example: 62500" required aria-required="true" aria-describedby="mileageError">
-            <p class="field-error" id="mileageError" aria-live="polite" hidden></p>
-          </div>
-          <input id="date" type="hidden" name="date" value="">
-          <input id="flexibility" type="hidden" name="flexibility" value="">
-          <p class="field-note"><strong>We schedule the day and time.</strong> U.S. Auto Inspection confirms your inspection day and exact arrival window with you personally when we reply, so the visit fits the seller's schedule and our route.</p>
-          <div class="form-field full">
-            <label for="notes">Seller Contact, Notes, or Focus Areas</label>
-            <textarea id="notes" name="notes" rows="4" placeholder="Salesperson name/phone, seller contact, warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
-          </div>
-        </div>
-        <div class="hp" aria-hidden="true">
-          <label for="companyWebsite">Company Website</label>
-          <input id="companyWebsite" type="text" name="companyWebsite" tabindex="-1" autocomplete="off">
-        </div>
-        <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-callback="onTurnstileSuccess" data-expired-callback="onTurnstileExpired" data-error-callback="onTurnstileError"></div>
-          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
-          <div id="turnstileHelp" class="turnstile-help" role="alert" hidden><strong>Security check help:</strong> <span id="turnstileHelpText">The automatic security check has not finished yet. It runs on its own — no click is needed. Give it a moment and press the button again, or text us and we will take your request directly.</span> <a href="sms:+12396725543">Text (239) 672-5543</a></div>
-        </div>
-        <div id="bookingFormSummary" class="form-summary" role="alert" tabindex="-1" hidden></div>
-        <button id="bookingSubmit" class="btn btn-gold btn-block" type="submit">Request Used Car Inspection</button>
-        <p class="form-note">No upfront payment is required to submit this request. We review the vehicle details, location and availability before sending your secure payment link. The inspection is officially booked once the invoice is paid.</p>
-      </form>
-      <div id="bookingSuccess" class="booking-success" role="status">
-        <h3>Request received — thank you.</h3>
-        <p style="color:var(--muted)">We are reviewing the vehicle details now. Expect our reply with everything confirmed and the next step within 30 minutes during business hours (Mon–Fri, 8 AM–4 PM).</p>
-        <p style="margin-top:16px"><button class="btn btn-outline-dark" type="button" onclick="resetBookingForm()">Send Another Request</button></p>
-      </div>
-    </div>
-    <p style="margin-top:18px;color:var(--muted)">Prefer to text? <a href="sms:+12396725543" style="color:#2563EB;font-weight:700" onclick="trackAction('sms_click_contact','sms')">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
-  </div>
-</section>
-
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
@@ -578,7 +427,7 @@
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
           <li><a href="mailto:mflautomotivegroup@gmail.com" onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
           <li>Mon–Fri · 8:00 AM–4:00 PM</li>
-          <li><a href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Google Business Profile</a></li>
+          <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
         </ul>
       </div>
       <div>
@@ -1103,6 +952,7 @@ function toggleMobileMenu(
 let bookingFormStarted = false;
 
 let turnstileToken = '';
+let turnstileResponded = false;
 
 let bookingSubmitting = false;
 
@@ -1256,75 +1106,65 @@ function clearBookingValidation() {
 }
 
 
-function showTurnstileHelp(message) {
-  const help = document.getElementById('turnstileHelp');
-  const text = document.getElementById('turnstileHelpText');
-  if (text && message) text.textContent = message;
-  if (help) help.hidden = false;
-}
-
-
-function hideTurnstileHelp() {
-  const help = document.getElementById('turnstileHelp');
-  if (help) help.hidden = true;
+function setTurnstileState(state, message) {
+  // Fix 37 — ONE status presentation for the security check. Every
+  // Turnstile state (pending / complete / error / expired / not
+  // loaded) renders ONLY in the #turnstileStatus line under the
+  // widget; an error state is a single block carrying what happened
+  // plus the text-us fallback link. A later state fully replaces
+  // the earlier one — success always clears any error before it.
+  const status = document.getElementById('turnstileStatus');
+  if (!status) return;
+  if (state === 'ok') {
+    status.textContent = '\u2713 Secure verification complete';
+    status.className = 'turnstile-status ok';
+  } else if (state === 'error') {
+    status.innerHTML = message + ' <a href="sms:+12396725543">Text (239) 672-5543</a>';
+    status.className = 'turnstile-status error';
+  } else {
+    status.textContent = message || 'Automatic security verification';
+    status.className = 'turnstile-status';
+  }
 }
 
 
 function onTurnstileSuccess(token) {
   turnstileToken = token || '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = '✓ Secure verification complete';
-    status.className = 'turnstile-status ok';
-  }
+  setTurnstileState('ok');
   if (submit) submit.disabled = bookingSubmitting;
-  if (turnstileToken) hideTurnstileHelp();
 }
 
 
 function onTurnstileExpired() {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = 'Verification expired. The automatic check will run again on its own.';
-    status.className = 'turnstile-status error';
-  }
+  setTurnstileState('error', 'Your security verification expired, so your request has not been sent. The check runs again automatically \u2014 give it a moment and press the button again, or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
-  showBookingSummary('Your security verification expired, so your request has not been sent. The check runs again automatically — or text us at (239) 672-5543 and we will take your request directly.');
-  showTurnstileHelp('Your security verification expired. The automatic check above runs again on its own — press the button again in a moment, or text us and we will take your request directly.');
 }
 
 
 function onTurnstileError() {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
+  turnstileResponded = true;
   const submit = document.getElementById('bookingSubmit');
-  if (status) {
-    status.textContent = 'Verification could not load. Please try again.';
-    status.className = 'turnstile-status error';
-  }
+  setTurnstileState('error', 'The security check could not load, so your request cannot be sent yet. Check your connection and try again \u2014 or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
-  showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-  showTurnstileHelp('The security check could not load. Check your connection and try again — or text us and we will take your request directly.');
 }
 
 
 function resetTurnstileVerification(message) {
   turnstileToken = '';
-  const status = document.getElementById('turnstileStatus');
   const submit = document.getElementById('bookingSubmit');
   if (submit) submit.disabled = bookingSubmitting;
-  if (status) {
-    status.textContent = message || 'Automatic security verification';
-    status.className = 'turnstile-status';
-  }
+  setTurnstileState('pending', message);
   if (window.turnstile && typeof window.turnstile.reset === 'function') {
     try {
       window.turnstile.reset();
     } catch (e) {
-      showTurnstileHelp('The security check could not be restarted. Reload the page and try again — or text us and we will take your request directly.');
+      setTurnstileState('error', 'The security check could not be restarted. Reload the page and try again \u2014 or text us and we will take your request directly:');
     }
   }
 }
@@ -1352,14 +1192,12 @@ function setupBookingValidation() {
 
 function setupTurnstileWatchdog() {
   window.setTimeout(function() {
-    if (!turnstileToken && !window.turnstile) {
-      const status = document.getElementById('turnstileStatus');
-      if (status) {
-        status.textContent = 'Verification could not load. Please try again.';
-        status.className = 'turnstile-status error';
-      }
-      showBookingSummary('The anti-spam security check could not load, so your request cannot be sent yet. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-      showTurnstileHelp('The security check did not load. Check your connection and reload the page — or text us and we will take your request directly.');
+    // Fix 37: fires ONLY when the Turnstile API never loaded AND no
+    // widget callback has responded. Once the widget renders or
+    // answers, its own state machine owns the status line and this
+    // watchdog stays silent.
+    if (!turnstileToken && !turnstileResponded && !window.turnstile) {
+      setTurnstileState('error', 'The security check did not load, so your request cannot be sent yet. Check your connection and reload the page \u2014 or text us and we will take your request directly:');
     }
   }, 5000);
 }
@@ -1377,20 +1215,14 @@ async function submitBookingRequest() {
 
   if (honeypot && honeypot.value.trim() !== '') {
     showBookingSummary('We could not submit this request. Please do not fill the hidden Company Website field — or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('If you are seeing this message, your browser may have auto-filled a hidden field. Text us and we will take your request directly.');
     return false;
   }
 
   if (!validateBookingForm()) return false;
 
   if (!turnstileToken) {
-    if (status) {
-      status.textContent = 'Security verification is not ready yet.';
-      status.className = 'turnstile-status error';
-      status.scrollIntoView({ behavior: 'smooth', block: 'center' });
-    }
-    showBookingSummary('The automatic security check below has not finished yet, so your request has not been sent. Give it a moment and press the button again — if the check does not appear, text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('The automatic security check has not finished yet. It runs on its own — no click is needed. Give it a moment and press the button again, or text us and we will take your request directly.');
+    setTurnstileState('error', 'The security check has not finished yet, so your request has not been sent. It runs on its own \u2014 no click is needed. Give it a moment and press the button again, or text us and we will take your request directly:');
+    if (status) status.scrollIntoView({ behavior: 'smooth', block: 'center' });
     if (submit) window.setTimeout(function() { submit.focus({ preventScroll: true }); }, 350);
     return false;
   }
@@ -1414,7 +1246,6 @@ async function submitBookingRequest() {
   } catch (error) {
     console.error('Booking payload error:', error);
     showBookingSummary('Something went wrong while preparing your request, so nothing was sent. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('Your request could not be prepared in this browser. Text us and we will take your request directly.');
     if (status) {
       status.textContent = 'Your request could not be prepared. Please try again or text us.';
       status.className = 'turnstile-status error';
@@ -1449,7 +1280,6 @@ async function submitBookingRequest() {
     }
 
     turnstileToken = '';
-    hideTurnstileHelp();
     hideBookingSummary();
 
     if (form && success) {
@@ -1478,7 +1308,6 @@ async function submitBookingRequest() {
     }
     const detail = error && error.message ? error.message : 'Unable to submit the request.';
     showBookingSummary('Your request could not be sent: ' + detail + ' The automatic security check will run again — please resend, or text us at (239) 672-5543 and we will take your request directly.');
-    showTurnstileHelp('The request was not sent. The automatic security check runs again on its own — press the button to resend, or text us and we will take your request directly.');
     resetTurnstileVerification(detail + ' Please try again.');
     return false;
   }
@@ -1491,7 +1320,6 @@ function resetBookingForm() {
 
   bookingSubmitting = false;
   clearBookingValidation();
-  hideTurnstileHelp();
 
   if (form) {
     form.reset();
