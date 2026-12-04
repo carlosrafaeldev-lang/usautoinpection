@@ -665,3 +665,11 @@ details .a{animation:graftFadeSlide .3s ease}
   .hdr-social svg{width:17px;height:17px}
   .hdr-reviews{order:10}
 }
+
+/* ===== Fix 12 — homepage hero eyebrow as a structured pair =====
+   Service name on top (the standard red eyebrow, tightened bottom margin),
+   location line directly beneath it in the patriotic blue — two stacked
+   lines, never one run-on paragraph. */
+.eyebrow-svc{margin-bottom:.28rem}
+.eyebrow-loc{color:var(--blue);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin:0 0 .95rem}
+.hero .eyebrow-loc{text-align:center}
