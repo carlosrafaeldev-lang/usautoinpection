@@ -2514,7 +2514,7 @@ document.addEventListener(
     document.getElementById('ptTitle').textContent = it.t;
     document.getElementById('ptSub').textContent = it.s;
     toast.classList.add('show');
-    later(function(){ toast.classList.remove('show'); }, 7000);
+    later(function(){ toast.classList.remove('show'); }, 5000);
     if (shows < 4) later(showProofToast, 25000);
   }
   window.showProofToast = showProofToast;
@@ -2567,6 +2567,11 @@ document.addEventListener(
     if (busy()) { setTimeout(tryShow, 6000); return; }
     shown = true;
     prompt.classList.add('show');
+    setTimeout(function(){
+      prompt.classList.remove('show');
+      dismissed = true;
+      try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
+    }, 5000);
   }
   function onScroll(){
     var h = document.documentElement;
