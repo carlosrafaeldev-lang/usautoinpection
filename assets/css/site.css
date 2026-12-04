@@ -673,3 +673,18 @@ details .a{animation:graftFadeSlide .3s ease}
 .eyebrow-svc{margin-bottom:.28rem}
 .eyebrow-loc{color:var(--blue);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin:0 0 .95rem}
 .hero .eyebrow-loc{text-align:center}
+
+/* Fix 18 — booking form validation: required markers, inline errors,
+   summary and Turnstile help. No submit attempt may fail silently. */
+.required-legend{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.required-legend span{color:var(--red);font-weight:700}
+.form-field label.required-label::after{content:" *";color:var(--red);font-weight:700}
+.form-field input.field-invalid,.form-field textarea.field-invalid,.form-field select.field-invalid{border-color:var(--red);background:#FFF7F7;box-shadow:0 0 0 4px rgba(225,29,46,.12)}
+.field-error{color:#B81524;font-size:.88rem;font-weight:500;margin-top:6px}
+.form-summary{background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:.95rem;font-weight:500;padding:12px 14px;margin:14px 0 4px}
+.turnstile-help{background:#FFFBEB;border:1px solid #FDE68A;border-radius:12px;color:#92400E;font-size:.93rem;padding:12px 14px;margin-top:10px}
+.turnstile-help a{color:var(--blue);font-weight:700}
+
+/* Fix 18 — Turnstile error-state prominence (live-test follow-up). */
+.turnstile-status.error{display:block;background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:1rem;font-weight:700;padding:10px 12px}
+.turnstile-help{border:2px solid #F59E0B;font-size:.98rem;padding:14px 16px}
