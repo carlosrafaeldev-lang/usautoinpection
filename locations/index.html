@@ -62,9 +62,29 @@
      conversion labels are PLACEHOLDERS: paste the live IDs here and
      every event on the site starts reporting. See measurement-plan.md -->
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');</script>
-<!-- Google Ads / gtag -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+
 <!-- Cloudflare Turnstile (booking form protection — preserved) -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
@@ -162,6 +182,7 @@
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span>Locations</span></div></nav>
 
 <!-- ================= SERVICE AREA MAP ================= -->
+<main>
 <section class="section" id="map" style="padding-top:54px">
   <div class="wrap">
     <p class="eyebrow">Service Area Map</p>
@@ -328,67 +349,67 @@
     <p class="lede">Each city page covers the local dealer corridors, inspections we have performed there, and the questions buyers in that city ask us most.</p>
     <div class="grid c3" style="margin-top:28px">
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-cape-coral.jpg" alt="2023 Tesla Model X inspected at Kia of Cape Coral" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-cape-coral.jpg" alt="2023 Tesla Model X inspected at Kia of Cape Coral" loading="lazy" width="800" height="600">
         <h3>Cape Coral</h3>
         <p>Dealer row on Del Prado Blvd &amp; Pine Island Rd — plus private sellers across the canal neighborhoods.</p>
         <a class="loc-link" href="/pre-purchase-inspection-cape-coral/">Pre-purchase inspection in Cape Coral →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-fort-myers.jpg" alt="2026 BMW X1 M35i on the lift at Lexus of Fort Myers during its inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-fort-myers.jpg" alt="2026 BMW X1 M35i on the lift at Lexus of Fort Myers during its inspection" loading="lazy" width="600" height="450">
         <h3>Fort Myers</h3>
         <p>The region’s dealer capital — the US-41 &amp; Colonial Blvd corridors and hundreds of independent lots.</p>
         <a class="loc-link" href="/pre-purchase-inspection-fort-myers/">Pre-purchase inspection in Fort Myers →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-naples.jpg" alt="2020 Mercedes-AMG GT 63 S inspected at The Motor Venue in Naples" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-naples.jpg" alt="2020 Mercedes-AMG GT 63 S inspected at The Motor Venue in Naples" loading="lazy" width="800" height="600">
         <h3>Naples</h3>
         <p>High-end and exotic cars on Airport Pulling Rd &amp; Tamiami Trail E.</p>
         <a class="loc-link" href="/pre-purchase-inspection-naples/">Pre-purchase inspection in Naples →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-lehigh-acres.jpg" alt="2016 Bentley Continental GTC during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-lehigh-acres.jpg" alt="2016 Bentley Continental GTC during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Lehigh Acres</h3>
         <p>Private sellers and independent lots on Homestead Rd &amp; Lee Blvd.</p>
         <a class="loc-link" href="/pre-purchase-inspection-lehigh-acres/">Pre-purchase inspection in Lehigh Acres →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-bonita-springs.jpg" alt="2017 Jaguar F-TYPE SVR during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-bonita-springs.jpg" alt="2017 Jaguar F-TYPE SVR during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Bonita Springs</h3>
         <p>Dealers and private sellers along US-41 &amp; Bonita Beach Rd.</p>
         <a class="loc-link" href="/pre-purchase-inspection-bonita-springs/">Pre-purchase inspection in Bonita Springs →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-estero.jpg" alt="2022 Ram 1500 TRX during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-estero.jpg" alt="2022 Ram 1500 TRX during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Estero</h3>
         <p>Cars along the US-41 corridor by Coconut Point, inspected where they sit.</p>
         <a class="loc-link" href="/pre-purchase-inspection-estero/">Pre-purchase inspection in Estero →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-punta-gorda.jpg" alt="2019 Mercedes-Benz SL 550 during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-punta-gorda.jpg" alt="2019 Mercedes-Benz SL 550 during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Punta Gorda</h3>
         <p>Dealers on US-41 and private sellers in Punta Gorda Isles.</p>
         <a class="loc-link" href="/pre-purchase-inspection-punta-gorda/">Pre-purchase inspection in Punta Gorda →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-port-charlotte.jpg" alt="2014 Toyota RAV4 Limited inspected at Jarrett Ford in Port Charlotte" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-port-charlotte.jpg" alt="2014 Toyota RAV4 Limited inspected at Jarrett Ford in Port Charlotte" loading="lazy" width="800" height="600">
         <h3>Port Charlotte</h3>
         <p>The US-41 / Murdock dealer corridor and private sellers across the city.</p>
         <a class="loc-link" href="/pre-purchase-inspection-port-charlotte/">Pre-purchase inspection in Port Charlotte →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-north-fort-myers.jpg" alt="2020 Mercedes-AMG G 63 during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-north-fort-myers.jpg" alt="2020 Mercedes-AMG G 63 during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>North Fort Myers</h3>
         <p>Independent lots and private sellers on US-41 &amp; Bayshore Rd.</p>
         <a class="loc-link" href="/pre-purchase-inspection-north-fort-myers/">Pre-purchase inspection in North Fort Myers →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-sanibel.jpg" alt="2021 Mercedes-Benz S 560 Coupe during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-sanibel.jpg" alt="2021 Mercedes-Benz S 560 Coupe during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Sanibel</h3>
         <p>Private-sale and island cars along Periwinkle Way.</p>
         <a class="loc-link" href="/pre-purchase-inspection-sanibel/">Pre-purchase inspection in Sanibel →</a>
       </div>
       <div class="card loc-card">
-        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-fort-myers-beach.jpg" alt="2023 Tesla Model X during its pre-purchase inspection" loading="lazy">
+        <span class="loc-pin" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span><img class="loc-thumb" src="/assets/img/loc-thumb-fort-myers-beach.jpg" alt="2023 Tesla Model X during its pre-purchase inspection" loading="lazy" width="800" height="600">
         <h3>Fort Myers Beach</h3>
         <p>Island cars along Estero Blvd — inspected in person, where they sit.</p>
         <a class="loc-link" href="/pre-purchase-inspection-fort-myers-beach/">Pre-purchase inspection in Fort Myers Beach →</a>
@@ -404,6 +425,7 @@
   </div>
 </section>
 
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
