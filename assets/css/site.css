@@ -508,24 +508,6 @@ details .a{animation:graftFadeSlide .3s ease}
   details .a{animation:none}
 }
 
-/* ---------- Scroll-triggered booking prompt (global) ----------
-   Slides in once per session when the visitor is engaged
-   (deep scroll or time on page), never while they are typing
-   in the booking form. */
-.book-prompt{position:fixed;right:16px;bottom:16px;z-index:76;width:min(350px,calc(100vw - 32px));
-  background:#fff;border:1px solid var(--line-soft);border-radius:20px;box-shadow:var(--shadow-lg);
-  padding:18px 40px 18px 18px;opacity:0;transform:translateY(16px);pointer-events:none;
-  transition:opacity .45s ease,transform .45s ease}
-.book-prompt.show{opacity:1;transform:none;pointer-events:auto}
-.book-prompt strong{display:block;color:var(--ink);font-size:1rem;font-weight:800;line-height:1.3}
-.book-prompt p{color:var(--muted);font-size:.88rem;margin:5px 0 12px;line-height:1.5}
-.book-prompt .btn{width:100%}
-.book-prompt .bp-close{position:absolute;top:6px;right:8px;background:none;border:none;font-size:1.25rem;
-  line-height:1;color:var(--muted);cursor:pointer;padding:5px}
-.book-prompt .bp-close:hover{color:var(--ink)}
-@media(max-width:959px){.book-prompt{bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px) + 12px)}}
-@media(prefers-reduced-motion:reduce){.book-prompt{transition:none}}
-
 /* ================================================================
    OWNER REVIEW FIXES (Dec 3, 2026) — fixes 1–5 layer.
    1) Reviews become a dedicated Google reviews carousel.
@@ -604,7 +586,6 @@ details .a{animation:graftFadeSlide .3s ease}
 }
 .header-cta{flex:none;white-space:nowrap}
 @media(max-width:1199px) and (min-width:561px){.header-in{gap:10px}.brand img{width:48px;height:48px}}
-
 
 @media(max-width:1199px){.header-in{flex-wrap:wrap}}
 
@@ -953,11 +934,14 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
    Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
    takes Lemon Squad's dark photographic background treatment. The
    photo is the existing real inspection asset
-   assets/img/cover-amg-g63.jpg (2020 Mercedes-AMG G 63, Cape Coral),
+   assets/img/proof-fort-myers-svr-dealer.jpg (2017 Jaguar
+   F-TYPE SVR at Porsche Fort Myers — dealer lettering and the
+   Fort Myers sign in frame, hood open; full-build curation swap,
+   Dec 4, 2026),
    dimmed under a navy overlay; the booking widget remains the
    bright white card and its CTA remains red. Homepage only. */
 .hero.hero-home{color:#fff;background-color:#050a14;
-  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/cover-amg-g63.jpg");
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
 .hero-home .eyebrow-loc{color:#bfdbfe}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
@@ -967,6 +951,28 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
 .hero-home .hero-widget{background:#fff;border-color:rgba(255,255,255,.72);
   box-shadow:0 24px 60px rgba(0,0,0,.42),var(--shadow-search)}
 .hero-home .hero-widget .btn-gold{background:var(--orange-cta);color:#fff}
+/* FULL BUILD (Dec 4, 2026): Fix 32 completion on the dark hero — the rule
+   above (specificity 0-3-0) outranked body.hw-all-done .btn-gold (0-2-1),
+   so the hero widget CTA never joined the green sweep at 4/4. These
+   selectors restore the owner's Fix 32 behavior on the homepage hero. */
+body.hw-all-done .hero-home .hero-widget .btn-gold{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+body.hw-all-done .hero-home .hero-widget .btn-gold:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+/* WIDGET-CTA-GREEN (Dec 4, 2026 — owner's live desktop test, 7:55 PM):
+   the second half of the same defect. At 4/4 the widget CTA gains
+   .hw-ready and its hwReadyPulse animation animates box-shadow in
+   brand red; a running CSS animation overrides EVERY normal
+   declaration for the animated property, so the button kept a red
+   shadow and red halo pulse over its face no matter what the face
+   rules said. The pulse itself is kept (owner: it may continue) —
+   under body.hw-all-done it simply runs green, on every widget page. */
+@keyframes hwReadyPulseGreen{
+  0%{transform:scale(1);box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 0 rgba(21,128,61,.35)}
+  50%{transform:scale(1.025)}
+  70%{box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 12px rgba(21,128,61,0)}
+  100%{transform:scale(1);box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 0 rgba(21,128,61,0)}}
+body.hw-all-done .hero-widget .btn.hw-ready{animation:hwReadyPulseGreen 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){
+  body.hw-all-done .hero-widget .btn.hw-ready{animation:none;box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 4px rgba(21,128,61,.35)}}
 .hw-lead{text-align:center;color:var(--muted);font-size:1rem;margin:18px auto 0}
 .hero-trust{text-align:center;color:var(--muted);font-size:.92rem;line-height:1.5;margin:14px auto 0;max-width:62ch}
 .pre-form-note{text-align:center;margin:28px auto 4px}
@@ -997,7 +1003,6 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
   .hero-home .hero-widget .btn{padding-top:8px;padding-bottom:8px}
   .hero-home .hero-trust{margin-top:10px;font-size:.85rem;line-height:1.45}
 }
-
 
 /* ===== Fixes 40-42 — BOOKING FORM: TRAP, DONE STATES, EASY RULES (owner, Dec 4, 2026) =====
    Fix 40 is markup/JS only (the trap field renamed to the
