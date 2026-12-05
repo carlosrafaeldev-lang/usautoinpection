@@ -121,7 +121,8 @@ h3{font-size:1.12rem;font-weight:600}
 
 /* ---------- Hero (Google-home composition, OUR brand) ---------- */
 .hero{position:relative;background:linear-gradient(180deg,#ffffff 0%,#f8f9fa 100%);color:var(--ink);overflow:hidden}
-.hero-media{display:none}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
 .hero-in{position:relative;z-index:2;padding:52px 0 60px;text-align:center}
 .hero-brand{display:flex;flex-direction:column;align-items:center;margin-bottom:26px}
 .hero-logo{width:92px;height:92px;border-radius:22px;object-fit:cover;background:#fff;box-shadow:var(--shadow-lg)}
@@ -1130,3 +1131,21 @@ section[id]{scroll-margin-top:88px}
   .hero-home .hero-trust{margin-top:18px;line-height:1.5}
   .hero-home .hero-carousel{margin-top:30px}
 }
+
+/* ===== Fix 48 — DARK PHOTO HEROES ON EVERY MAIN PAGE (owner, Dec 5, 2026) =====
+   Every main page hero now carries a real-inspection cover photo as its
+   background — the treatment the homepage has had since Fix 44 (and that
+   the live site had with the AMG G 63 at Kia of Cape Coral): the city's
+   .hero-media photo goes full-bleed under the same navy overlay gradient,
+   content on top in the homepage's proven light palette. Every page's
+   photo is different (see GRAFT.md Fix 48 for the assignment table).
+   Homepage (.hero-home) is untouched — it already has the treatment. */
+.hero:not(.hero-home){background-color:#050a14;color:#fff}
+.hero:not(.hero-home)::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%)}
+.hero:not(.hero-home) .eyebrow{color:#bfdbfe}
+.hero:not(.hero-home) h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
+.hero:not(.hero-home) h1 .gold{color:#fbbf24}
+.hero:not(.hero-home) .sub{color:#fff}
+.hero:not(.hero-home) .hero-note{color:#e8eaed}
+.hero:not(.hero-home) .hero-note strong{color:#fff}
