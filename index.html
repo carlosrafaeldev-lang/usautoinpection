@@ -267,14 +267,11 @@
     function heroVehicleGo(){
       var year = document.getElementById('hwYear'), make = document.getElementById('hwMake'),
           model = document.getElementById('hwModel'), city = document.getElementById('hwCity');
-      var fields = [year, make, model, city];
-      var missing = fields.filter(function(s){ return !s.value; });
-      if (missing.length) {
-        fields.forEach(function(s){ s.classList.toggle('hw-missing', !s.value); });
-        missing[0].focus();
-        return false;
-      }
-      var v = [year.value, make.value, model.value].join(' ').replace(/\s+/g,' ').trim();
+      // Fix 47 — NO-FRICTION CTA (owner, Dec 5, 2026): navigation is
+      // unconditional. Whatever is selected rides along (partial hand-off);
+      // nothing blocks, shakes or focuses a widget field instead of going
+      // to the form. The widget is an accelerator, never a gate.
+      var v = [year.value, make.value, model.value].filter(function(x){ return !!x; }).join(' ').replace(/\s+/g,' ').trim();
       var veh = document.getElementById('vehicle'); if (veh && v) veh.value = v;
       var loc = document.getElementById('location'); if (loc && city.value) loc.value = city.value;
       // Fix 41: pre-filled hand-off values arrive GREEN, not neutral.
@@ -285,39 +282,44 @@
     }
     </script>
     <div class="hero-carousel" id="heroCarousel" role="region" aria-roledescription="carousel" aria-label="High-value cars we have inspected">
-      <figure class="hc-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 6">
-        <img src="assets/img/cover-bentley-gtc.jpg" alt="2016 Bentley Continental GTC convertible inspected in Naples, Florida" fetchpriority="high">
-        <figcaption>Inspected — 2016 Bentley Continental GTC, Naples</figcaption>
-      </figure>
-      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="2 of 6" aria-hidden="true">
-        <img src="assets/img/cover-amg-gt63s.jpg" alt="2020 Mercedes-AMG GT 63 S inspected in Naples, Florida" loading="lazy">
-        <figcaption>Inspected — 2020 Mercedes-AMG GT 63 S, Naples</figcaption>
-      </figure>
-      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="3 of 6" aria-hidden="true">
-        <img src="assets/img/cover-amg-g63.jpg" alt="2020 Mercedes-AMG G 63 inspected in Cape Coral, Florida" loading="lazy">
+      <figure class="hc-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 7">
+        <img src="assets/img/cover-amg-g63.jpg" alt="2020 Mercedes-AMG G 63 inspected in Cape Coral, Florida" fetchpriority="high">
         <figcaption>Inspected — 2020 Mercedes-AMG G 63, Cape Coral</figcaption>
       </figure>
-      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="4 of 6" aria-hidden="true">
-        <img src="assets/img/cover-jaguar-ftype-svr.jpg" alt="2017 Jaguar F-TYPE SVR convertible inspected in Fort Myers, Florida" loading="lazy">
-        <figcaption>Inspected — 2017 Jaguar F-TYPE SVR, Fort Myers</figcaption>
-      </figure>
-      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="5 of 6" aria-hidden="true">
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="2 of 7" aria-hidden="true">
         <img src="assets/img/cover-ram-trx.jpg" alt="2022 Ram 1500 TRX inspected in Cape Coral, Florida" loading="lazy">
         <figcaption>Inspected — 2022 Ram 1500 TRX, Cape Coral</figcaption>
       </figure>
-      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="6 of 6" aria-hidden="true">
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="3 of 7" aria-hidden="true">
+        <img src="assets/img/proof-naples-bentley-rear.jpg" alt="2016 Bentley Continental GTC rear view inside the showroom in Naples, Florida" loading="lazy">
+        <figcaption>Inspected — 2016 Bentley Continental GTC, Naples</figcaption>
+      </figure>
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="4 of 7" aria-hidden="true">
         <img src="assets/img/cover-mercedes-sl550.jpg" alt="2019 Mercedes-Benz SL 550 on a lift during inspection in Fort Myers, Florida" loading="lazy">
         <figcaption>Inspected — 2019 Mercedes-Benz SL 550, Fort Myers</figcaption>
+      </figure>
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="5 of 7" aria-hidden="true">
+        <img src="assets/img/lift-ram-trx.jpg" alt="2022 Ram 1500 TRX underbody on a lift during inspection in Cape Coral, Florida" loading="lazy">
+        <figcaption>Inspected — 2022 Ram 1500 TRX, Cape Coral</figcaption>
+      </figure>
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="6 of 7" aria-hidden="true">
+        <img src="assets/img/lift-lexus-gs350.jpg" alt="2018 Lexus GS 350 F Sport underbody on a lift during inspection in Fort Myers, Florida" loading="lazy">
+        <figcaption>Inspected — 2018 Lexus GS 350 F Sport, Fort Myers</figcaption>
+      </figure>
+      <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="7 of 7" aria-hidden="true">
+        <img src="assets/img/lift-mazda-cx5.jpg" alt="2019 Mazda CX-5 on a lift during inspection in Fort Myers, Florida" loading="lazy">
+        <figcaption>Inspected — 2019 Mazda CX-5, Fort Myers</figcaption>
       </figure>
       <button class="hc-arrow hc-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
       <button class="hc-arrow hc-next" type="button" aria-label="Next photo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
       <div class="hc-dots">
-        <button class="hc-dot is-active" type="button" aria-label="Photo 1: 2016 Bentley Continental GTC" aria-current="true"></button>
-        <button class="hc-dot" type="button" aria-label="Photo 2: 2020 Mercedes-AMG GT 63 S"></button>
-        <button class="hc-dot" type="button" aria-label="Photo 3: 2020 Mercedes-AMG G 63"></button>
-        <button class="hc-dot" type="button" aria-label="Photo 4: 2017 Jaguar F-TYPE SVR"></button>
+        <button class="hc-dot is-active" type="button" aria-label="Photo 1: 2020 Mercedes-AMG G 63" aria-current="true"></button>
+        <button class="hc-dot" type="button" aria-label="Photo 2: 2022 Ram 1500 TRX"></button>
+        <button class="hc-dot" type="button" aria-label="Photo 3: 2016 Bentley Continental GTC"></button>
+        <button class="hc-dot" type="button" aria-label="Photo 4: 2019 Mercedes-Benz SL 550"></button>
         <button class="hc-dot" type="button" aria-label="Photo 5: 2022 Ram 1500 TRX"></button>
-        <button class="hc-dot" type="button" aria-label="Photo 6: 2019 Mercedes-Benz SL 550"></button>
+        <button class="hc-dot" type="button" aria-label="Photo 6: 2018 Lexus GS 350 F Sport"></button>
+        <button class="hc-dot" type="button" aria-label="Photo 7: 2019 Mazda CX-5"></button>
       </div>
     </div>
     <script>
@@ -621,7 +623,7 @@
       <figure><img src="assets/img/strip-f150.jpg" alt="2016 Ford F-150 XLT inspected at CarLink Fort Myers, Florida" loading="lazy"><figcaption>2016 Ford F-150 XLT — inspected in Fort Myers</figcaption></figure>
       <figure><img src="assets/img/strip-tundra-thompson.jpg" alt="2019 Toyota Tundra Limited inspected at Germain Toyota of Naples, Florida" loading="lazy"><figcaption>2019 Toyota Tundra Limited — inspected in Naples</figcaption></figure>
       <figure><img src="assets/img/strip-armada.jpg" alt="2023 Nissan Armada SL inspected at Fred Anderson Toyota of Cape Coral, Florida" loading="lazy"><figcaption>2023 Nissan Armada SL — inspected in Cape Coral</figcaption></figure>
-      <figure><img src="assets/img/strip-gs350.jpg" alt="2018 Lexus GS 350 F Sport inside the Genesis of Fort Myers showroom, Florida" loading="lazy"><figcaption>2018 Lexus GS 350 F Sport — inspected in Fort Myers</figcaption></figure>
+      <figure><img src="assets/img/cover-bentley-gtc.jpg" alt="2016 Bentley Continental GTC inspected at Mercedes-Benz of Naples, Florida" loading="lazy"><figcaption>2016 Bentley Continental GTC — inspected in Naples</figcaption></figure>
       <figure><img src="assets/img/strip-g70.jpg" alt="2019 Genesis G70 inspected at Dixie Buick GMC in Fort Myers, Florida" loading="lazy"><figcaption>2019 Genesis G70 — inspected in Fort Myers</figcaption></figure>
     </div>
     <p style="margin-top:16px;color:var(--muted);font-size:.92rem"><a href="gallery/">See what an inspection covers, car by car</a>.</p>
@@ -660,8 +662,6 @@
     </div>
   </div>
 </section>
-
-
 
 <!-- ================= WHAT YOU GET ================= -->
 <section class="section" id="services">
@@ -740,8 +740,6 @@
     </div>
   </div>
 </section>
-
-
 
 <!-- ================= WHAT'S NOT INCLUDED ================= -->
 <section class="section" id="limitations">
@@ -1431,7 +1429,6 @@ initMicrosoftUet();
 </script>
 <script>
 
-
 function toggleMobileMenu(
   forceState
 ) {
@@ -1481,7 +1478,6 @@ function toggleMobileMenu(
   }
 }
 
-
 // Fix 46: the sticky homepage header rests flat (hairline only);
 // its elevation shadow appears only once the page is scrolled, so
 // the bar never reads as a heavy band over the hero.
@@ -1495,7 +1491,6 @@ function toggleMobileMenu(
   onScroll();
 })();
 
-
 let bookingFormStarted = false;
 
 let turnstileToken = '';
@@ -1503,10 +1498,8 @@ let turnstileResponded = false;
 
 let bookingSubmitting = false;
 
-
 const BOOKING_WORKER_URL =
   'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
-
 
 const BOOKING_REQUIRED_FIELDS = [
   { id: 'name', label: 'Your Name' },
@@ -1535,7 +1528,6 @@ const BOOKING_REQUIRED_FIELDS = [
   { id: 'mileage', label: 'Vehicle Mileage' }
 ];
 
-
 function bookingFieldLabel(field) {
   if (field.id === 'dealer') {
     const label = document.getElementById('dealerLabel');
@@ -1545,7 +1537,6 @@ function bookingFieldLabel(field) {
   return field.label;
 }
 
-
 function showBookingSummary(message) {
   const summary = document.getElementById('bookingFormSummary');
   if (!summary) return;
@@ -1553,14 +1544,12 @@ function showBookingSummary(message) {
   summary.hidden = false;
 }
 
-
 function hideBookingSummary() {
   const summary = document.getElementById('bookingFormSummary');
   if (!summary) return;
   summary.textContent = '';
   summary.hidden = true;
 }
-
 
 function setBookingFieldError(input, message) {
   if (!input) return;
@@ -1573,7 +1562,6 @@ function setBookingFieldError(input, message) {
   }
 }
 
-
 function clearBookingFieldError(input) {
   if (!input) return;
   input.classList.remove('field-invalid');
@@ -1584,7 +1572,6 @@ function clearBookingFieldError(input) {
     error.hidden = true;
   }
 }
-
 
 function refreshBookingSummaryFromErrors() {
   const labels = [];
@@ -1601,7 +1588,6 @@ function refreshBookingSummaryFromErrors() {
   }
   return labels;
 }
-
 
 function validateBookingField(field) {
   const input = document.getElementById(field.id);
@@ -1622,7 +1608,6 @@ function validateBookingField(field) {
   return true;
 }
 
-
 function validateBookingForm() {
   const invalid = [];
   BOOKING_REQUIRED_FIELDS.forEach(function(field) {
@@ -1642,14 +1627,12 @@ function validateBookingForm() {
   return false;
 }
 
-
 function clearBookingValidation() {
   BOOKING_REQUIRED_FIELDS.forEach(function(field) {
     clearBookingFieldError(document.getElementById(field.id));
   });
   hideBookingSummary();
 }
-
 
 function setTurnstileState(state, message) {
   // Fix 37 — ONE status presentation for the security check. Every
@@ -1672,7 +1655,6 @@ function setTurnstileState(state, message) {
   }
 }
 
-
 function onTurnstileSuccess(token) {
   turnstileToken = token || '';
   turnstileResponded = true;
@@ -1680,7 +1662,6 @@ function onTurnstileSuccess(token) {
   setTurnstileState('ok');
   if (submit) submit.disabled = bookingSubmitting;
 }
-
 
 function onTurnstileExpired() {
   turnstileToken = '';
@@ -1690,7 +1671,6 @@ function onTurnstileExpired() {
   if (submit) submit.disabled = bookingSubmitting;
 }
 
-
 function onTurnstileError() {
   turnstileToken = '';
   turnstileResponded = true;
@@ -1698,7 +1678,6 @@ function onTurnstileError() {
   setTurnstileState('error', 'The security check could not load, so your request cannot be sent yet. Check your connection and try again \u2014 or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
 }
-
 
 function resetTurnstileVerification(message) {
   turnstileToken = '';
@@ -1713,7 +1692,6 @@ function resetTurnstileVerification(message) {
     }
   }
 }
-
 
 function setupBookingValidation() {
   BOOKING_REQUIRED_FIELDS.forEach(function(field) {
@@ -1735,7 +1713,6 @@ function setupBookingValidation() {
   setupBookingDoneStates();
 }
 
-
 function bookingFieldIsValid(field) {
   // Fix 41: PURE validity read — the same rules validateBookingField
   // enforces (the BOOKING_REQUIRED_FIELDS config, loosened by
@@ -1747,7 +1724,6 @@ function bookingFieldIsValid(field) {
   if (typeof field.validate === 'function') return !field.validate(value);
   return true;
 }
-
 
 function syncBookingDoneStates() {
   // Fix 41: each required field shows the widget's done state
@@ -1768,7 +1744,6 @@ function syncBookingDoneStates() {
   // green "ready" state never re-lights until the send settles.
   if (submit) submit.classList.toggle('form-ready', !bookingSubmitting && validCount === BOOKING_REQUIRED_FIELDS.length);
 }
-
 
 function setupBookingDoneStates() {
   BOOKING_REQUIRED_FIELDS.forEach(function(field) {
@@ -1791,7 +1766,6 @@ function setupBookingDoneStates() {
   syncBookingDoneStates();
 }
 
-
 function setupTurnstileWatchdog() {
   window.setTimeout(function() {
     // Fix 37: fires ONLY when the Turnstile API never loaded AND no
@@ -1803,7 +1777,6 @@ function setupTurnstileWatchdog() {
     }
   }, 5000);
 }
-
 
 async function submitBookingRequest() {
   const form = document.getElementById('bookingForm');
@@ -1933,7 +1906,6 @@ async function submitBookingRequest() {
   }
 }
 
-
 function resetBookingForm() {
   const form = document.getElementById('bookingForm');
   const success = document.getElementById('bookingSuccess');
@@ -1966,7 +1938,6 @@ function resetBookingForm() {
   trackAction('booking_form_reset', 'engagement');
 }
 
-
 function setupFormStartTracking() {
 
   const form =
@@ -1974,11 +1945,9 @@ function setupFormStartTracking() {
       'bookingForm'
     );
 
-
   if (!form) {
     return;
   }
-
 
   form.addEventListener(
     'input',
@@ -1990,7 +1959,6 @@ function setupFormStartTracking() {
 
         bookingFormStarted =
           true;
-
 
         trackAction(
           'booking_form_start',
@@ -2005,7 +1973,6 @@ function setupFormStartTracking() {
   );
 }
 
-
 function setupScrollDepthTracking() {
 
   const marks =
@@ -2016,10 +1983,8 @@ function setupScrollDepthTracking() {
       90
     ];
 
-
   const sent =
     {};
-
 
   function checkDepth() {
 
@@ -2028,7 +1993,6 @@ function setupScrollDepthTracking() {
       document
         .documentElement
         .scrollTop;
-
 
     const docHeight =
 
@@ -2043,13 +2007,11 @@ function setupScrollDepthTracking() {
 
       window.innerHeight;
 
-
     if (
       docHeight <= 0
     ) {
       return;
     }
-
 
     const percent =
 
@@ -2062,7 +2024,6 @@ function setupScrollDepthTracking() {
         100
       );
 
-
     marks.forEach(
       function(mark) {
 
@@ -2073,7 +2034,6 @@ function setupScrollDepthTracking() {
 
           sent[mark] =
             true;
-
 
           trackAction(
             'scroll_depth_' +
@@ -2091,7 +2051,6 @@ function setupScrollDepthTracking() {
     );
   }
 
-
   window.addEventListener(
     'scroll',
     checkDepth,
@@ -2101,10 +2060,8 @@ function setupScrollDepthTracking() {
     }
   );
 
-
   checkDepth();
 }
-
 
 function setupSectionViewTracking() {
 
@@ -2117,7 +2074,6 @@ function setupSectionViewTracking() {
 
     return;
   }
-
 
   const sectionIds = [
 
@@ -2132,10 +2088,8 @@ function setupSectionViewTracking() {
     'contact'
   ];
 
-
   const viewed =
     {};
-
 
   const observer =
 
@@ -2158,7 +2112,6 @@ function setupSectionViewTracking() {
               ] =
                 true;
 
-
               trackAction(
 
                 'section_view_' +
@@ -2177,7 +2130,6 @@ function setupSectionViewTracking() {
                 }
               );
 
-
               observer.unobserve(
                 entry.target
               );
@@ -2192,7 +2144,6 @@ function setupSectionViewTracking() {
       }
     );
 
-
   sectionIds.forEach(
     function(id) {
 
@@ -2200,7 +2151,6 @@ function setupSectionViewTracking() {
         document.getElementById(
           id
         );
-
 
       if (section) {
 
@@ -2211,7 +2161,6 @@ function setupSectionViewTracking() {
     }
   );
 }
-
 
 function setupGenericClickTracking() {
 
@@ -2224,23 +2173,19 @@ function setupGenericClickTracking() {
           'a'
         );
 
-
       if (!link) {
         return;
       }
-
 
       const href =
         link.getAttribute(
           'href'
         ) || '';
 
-
       const inlineTracking =
         link.getAttribute(
           'onclick'
         ) || '';
-
 
       const hasInlineTracking =
 
@@ -2254,14 +2199,12 @@ function setupGenericClickTracking() {
           'trackBookClick'
         );
 
-
       if (
         hasInlineTracking
       ) {
 
         return;
       }
-
 
       if (
         href === '#contact'
@@ -2360,7 +2303,6 @@ function setupGenericClickTracking() {
   );
 }
 
-
 document.addEventListener(
   'DOMContentLoaded',
   function() {
@@ -2379,14 +2321,12 @@ document.addEventListener(
   }
 );
 
-
 function initScrollAnimations() {
 
   const targets =
     document.querySelectorAll(
       '.section, .card, .process-step, details, .reviews-box, .form-card'
     );
-
 
   targets.forEach(
     function(el) {
@@ -2396,7 +2336,6 @@ function initScrollAnimations() {
       );
     }
   );
-
 
   if (
     !(
@@ -2417,7 +2356,6 @@ function initScrollAnimations() {
     return;
   }
 
-
   const observer =
 
     new IntersectionObserver(
@@ -2437,7 +2375,6 @@ function initScrollAnimations() {
                   'is-visible'
                 );
 
-
               observer.unobserve(
                 entry.target
               );
@@ -2455,7 +2392,6 @@ function initScrollAnimations() {
       }
     );
 
-
   targets.forEach(
     function(el) {
 
@@ -2465,7 +2401,6 @@ function initScrollAnimations() {
     }
   );
 }
-
 
 if (
   document.readyState ===
@@ -2481,7 +2416,6 @@ if (
 
   initScrollAnimations();
 }
-
 
 document.addEventListener(
   'keydown',
@@ -2499,57 +2433,6 @@ document.addEventListener(
   }
 );
 
-
-</script>
-<!-- Scroll-triggered booking prompt (global, graft) -->
-<div class="book-prompt" id="bookPrompt" role="status" aria-live="polite">
-  <button class="bp-close" type="button" aria-label="Dismiss" onclick="dismissBookPrompt(event)">&times;</button>
-  <strong>Still looking at that car?</strong>
-  <p>Send your inspection request now — it takes a minute, and you pay nothing until we confirm everything with you in writing.</p>
-  <a class="btn btn-gold book-attention" id="bookPromptBtn" href="#contact" onclick="trackBookClick('book_prompt')">Book My Inspection</a>
-</div>
-<script>
-(function(){
-  var prompt = document.getElementById('bookPrompt');
-  if (!prompt) return;
-  var btn = document.getElementById('bookPromptBtn');
-  if (!document.getElementById('bookingForm')) btn.setAttribute('href', '/#contact');
-  var shown = false, dismissed = false;
-  try { if (sessionStorage.getItem('bpDismissed') === '1') dismissed = true; } catch(e) {}
-  window.dismissBookPrompt = function(ev){
-    if (ev) ev.stopPropagation();
-    dismissed = true;
-    try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
-    prompt.classList.remove('show');
-  };
-  function busy(){
-    var a = document.activeElement;
-    if (a && a.closest && a.closest('#bookingForm') && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.tagName === 'SELECT')) return true;
-    var t = document.getElementById('proofToast');
-    if (t && t.classList.contains('show')) return true;
-    return false;
-  }
-  function tryShow(){
-    if (shown || dismissed) return;
-    if (busy()) { setTimeout(tryShow, 6000); return; }
-    shown = true;
-    prompt.classList.add('show');
-    setTimeout(function(){
-      prompt.classList.remove('show');
-      dismissed = true;
-      try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
-    }, 5000);
-  }
-  function onScroll(){
-    var h = document.documentElement;
-    var depth = (h.scrollTop + h.clientHeight) / h.scrollHeight;
-    if (depth >= 0.55) { tryShow(); window.removeEventListener('scroll', onScroll); }
-  }
-  if (!dismissed) {
-    window.addEventListener('scroll', onScroll, {passive: true});
-    setTimeout(tryShow, 35000);
-  }
-})();
 </script>
 <script>
 /* Homepage Service Areas map: load-event watchdog (Fix 16). The
