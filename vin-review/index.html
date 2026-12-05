@@ -38,10 +38,14 @@
     .container{width:min(1080px,calc(100% - 32px));margin:auto}
 
     .top{background:var(--navy);color:#fff;border-bottom:1px solid rgba(255,255,255,.12)}
-    .topin{min-height:76px;display:flex;align-items:center;justify-content:space-between;gap:16px}
-    .brand{display:flex;align-items:center;gap:11px;font-weight:900;letter-spacing:-.04em}
-    .brand img{width:42px;height:42px;object-fit:cover;border-radius:11px}
-    .phone{font-weight:800;font-size:.93rem}
+    .topin{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:9px 0}
+    .brand{display:flex;align-items:center;gap:11px}
+    .brand img{width:46px;height:46px;object-fit:cover;border-radius:11px;flex:none}
+    .brand-text{display:flex;flex-direction:column;line-height:1.18}
+    .brand-name{font-weight:900;letter-spacing:-.02em;font-size:1.03rem;color:#fff;white-space:nowrap}
+    .brand-tag{font-weight:600;font-size:.72rem;color:#bfdbfe;letter-spacing:.03em;white-space:nowrap}
+    .subline{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:6px 0 8px;border-top:1px solid rgba(255,255,255,.10)}
+    .phone{font-weight:800;font-size:.93rem;white-space:nowrap}
     .site-link{font-weight:700;font-size:.88rem;color:#bfdbfe}
     .back{color:#cbd5e1;font-size:.9rem;font-weight:700}
     .back:hover{color:#fff}
@@ -126,16 +130,20 @@
       .steps{grid-template-columns:1fr}
       .faqgrid{grid-template-columns:1fr}
       .formcard,.pricebox,.card{padding:23px}
-      .topin{min-height:68px}
       .floating-cta{left:16px;right:16px;bottom:14px;padding:15px}
       body{padding-bottom:78px}
     }
     @media(max-width:760px){
-      .brand span{display:none}
-      .topin{flex-wrap:wrap;row-gap:8px;padding-top:10px;padding-bottom:10px}
-    }
-    @media(max-width:480px){
-      .back{display:none}
+      .topin{gap:10px}
+      .brand{gap:9px}
+      .brand-name{font-size:.92rem}
+      .brand-tag{font-size:.68rem}
+      .site-link{display:none}
+      .soc{gap:5px}
+      .soc a{width:32px;height:32px}
+      .subline{gap:8px}
+      .vr-reviews{font-size:.8rem;padding:5px 10px 5px 8px}
+      .vr-reviews .vr-stars{font-size:.9rem}
     }
 
     .soc{display:flex;align-items:center;gap:7px;flex:none}
@@ -143,6 +151,36 @@
     .soc a:hover{background:rgba(255,255,255,.16)}
     .soc svg{width:17px;height:17px;display:block}
   </style>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "LocalBusiness",
+        "@id": "https://www.usautoinspection.com/#business",
+        "name": "U.S. Auto Inspection",
+        "url": "https://www.usautoinspection.com/",
+        "telephone": "+1-239-672-5543",
+        "areaServed": ["Cape Coral, FL", "Fort Myers, FL"]
+      },
+      {
+        "@type": "Product",
+        "name": "VIN Review",
+        "description": "A vehicle-history review for a used car: the available history information for your VIN, explained in clear, simple language, delivered by email.",
+        "brand": {"@id": "https://www.usautoinspection.com/#business"},
+        "offers": {
+          "@type": "Offer",
+          "url": "https://www.usautoinspection.com/vin-review",
+          "priceCurrency": "USD",
+          "price": "25",
+          "availability": "https://schema.org/InStock",
+          "seller": {"@id": "https://www.usautoinspection.com/#business"}
+        }
+      }
+    ]
+  }
+  </script>
 </head>
 
 <body>
@@ -152,23 +190,27 @@
     <div class="container topin">
       <a class="brand" href="/">
         <img src="/assets/img/logo.jpg" alt="U.S. Auto Inspection">
-        <span>U.S. Auto Inspection</span>
+        <span class="brand-text">
+          <span class="brand-name">U.S. Auto Inspection</span>
+          <span class="brand-tag">Inspect Before You Invest!</span>
+        </span>
       </a>
-      <a class="vr-reviews" href="https://share.google/1oUbB8XQR8v7MXddo" aria-label="Rated 5.0 out of 5 from 187 Google reviews — read them on Google">
-        <img src="/assets/img/google-logo.svg" alt="" width="17" height="17">
-        <span class="vr-stars" aria-hidden="true">★★★★★</span>
-        <span class="vr-score">5.0</span>
-        <span class="vr-count">187 Google reviews</span>
-      </a>
-      <a class="back" href="/">← Full Inspection Services</a>
-      <a class="phone" href="tel:+12396725543">239-672-5543</a>
-      <a class="site-link" href="https://www.usautoinspection.com/">www.usautoinspection.com</a>
       <div class="soc" aria-label="Follow U.S. Auto Inspection on social media">
         <a href="https://www.facebook.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
         <a href="https://www.instagram.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
         <a href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
         <a href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
       </div>
+    </div>
+    <div class="container subline">
+      <a class="phone" href="tel:+12396725543">239-672-5543</a>
+      <a class="site-link" href="https://www.usautoinspection.com/">www.usautoinspection.com</a>
+      <a class="vr-reviews" href="https://share.google/1oUbB8XQR8v7MXddo" aria-label="Rated 5.0 out of 5 from 187 Google reviews — read them on Google">
+        <img src="/assets/img/google-logo.svg" alt="" width="17" height="17">
+        <span class="vr-stars" aria-hidden="true">★★★★★</span>
+        <span class="vr-score">5.0</span>
+        <span class="vr-count">187 Google reviews</span>
+      </a>
     </div>
   </header>
 
@@ -531,7 +573,7 @@
 
 <style>
 .gbar-wrap{position:fixed;left:0;right:0;bottom:0;z-index:9990;background:rgba(255,255,255,.97);border-top:1px solid #e5e7eb;box-shadow:0 -6px 24px rgba(15,23,42,.12);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;font-family:'Inter',system-ui,-apple-system,'Segoe UI',Arial,sans-serif}
-.gbar-wrap a{display:flex;align-items:center;justify-content:center;border-radius:999px;padding:.62rem 0;font-weight:800;font-size:.98rem;text-decoration:none}
+.gbar-wrap a{display:flex;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:.62rem 0;font-weight:800;font-size:.98rem;text-decoration:none}
 .gbar-call{background:#2563eb;color:#fff}
 .gbar-book{background:#e11d2e;color:#fff;position:relative;animation:gbarNudge 4.8s ease-in-out infinite}
 .gbar-text{background:#fff;color:#0f172a;border:1px solid #e5e7eb}
@@ -542,9 +584,9 @@ body{padding-bottom:76px}
 @media(min-width:960px){body{padding-bottom:0}}
 </style>
 <nav class="gbar-wrap" aria-label="Quick actions">
-  <a class="gbar-call" href="tel:+12396725543">Call</a>
-  <a class="gbar-book" href="/#contact">Book Inspection</a>
-  <a class="gbar-text" href="sms:+12396725543?&body=Hi, I would like to book an inspection.">Text</a>
+  <a class="gbar-call" href="tel:+12396725543"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.13.96.36 1.9.7 2.8a2 2 0 0 1-.45 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.45c.9.34 1.84.57 2.8.7A2 2 0 0 1 22 16.9z"/></svg>Call</a>
+  <a class="gbar-book" href="/#contact">Book</a>
+  <a class="gbar-text" href="sms:+12396725543?&body=Hi, I would like to book an inspection."><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
 </nav>
 </body>
 </html>
