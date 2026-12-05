@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Licensed &amp; Insured | U.S. Auto Inspection</title>
-<meta name="description" content="Licensed &amp; insured in Florida: general liability, garage liability and garagekeepers coverage through biBerk. See the coverage limits behind your inspection.">
+<title>Licensed &amp; Insured — Pre-Purchase Inspections in Cape Coral &amp; Fort Myers | U.S. Auto Inspection</title>
+<meta name="description" content="Licensed & insured in Florida: general liability, garage liability and garagekeepers coverage through Berkshire Hathaway Direct (biBerk). Carrier, limits and policy period — and a certificate on request.">
 <link rel="canonical" href="https://www.usautoinspection.com/coverage/">
 <meta name="robots" content="index, follow">
 <meta property="og:type" content="website">
@@ -23,23 +23,48 @@
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css">
 <style>
-  .cov-hero{background:#fff;color:var(--ink);padding:50px 0 44px}
-  .cov-hero h1{color:var(--ink);font-size:clamp(1.9rem,5.4vw,3rem)}
-  .cov-hero .lede{color:var(--muted)}
-  .cov-chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
-  .cov-chips span{border:1px solid var(--line);color:var(--ink);background:#fff;border-radius:999px;padding:9px 16px;font-weight:600;font-size:.9rem}
-  .cov-carrier{background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);padding:24px 26px;display:grid;gap:18px;margin-top:28px}
-  @media(min-width:760px){.cov-carrier{grid-template-columns:1.25fr 1.5fr 1fr}}
-  .cov-carrier .k{font-size:.76rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--blue-dark)}
-  .cov-carrier .v{font-weight:600;color:var(--ink);margin-top:5px;line-height:1.45}
-  .cov-tablewrap{background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);overflow:hidden;margin-top:18px}
-  .cov-table{width:100%;border-collapse:collapse}
-  .cov-table th,.cov-table td{padding:16px 22px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line-soft)}
-  .cov-table tr:last-child th,.cov-table tr:last-child td{border-bottom:none}
-  .cov-table th{font-weight:600;color:var(--ink);width:44%}
-  .cov-table td{color:var(--ink);font-weight:500}
-  .cov-table .note{display:block;font-weight:400;color:var(--muted);font-size:.88rem;margin-top:3px;line-height:1.45}
-  @media(max-width:560px){.cov-table th,.cov-table td{padding:13px 15px;font-size:.93rem}}
+  /* ---- Licensed & Insured — certificate-grade layout (Fix 47 addendum) ---- */
+  .cov-hero{background:linear-gradient(180deg,#f4f7fb 0%,#fff 88%);color:var(--ink);padding:56px 0 8px}
+  .cov-hero h1{color:var(--ink);font-size:clamp(2rem,5.4vw,3.1rem);letter-spacing:-.01em}
+  .cov-hero .lede{color:var(--muted);margin-top:14px}
+  .cov-facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:28px;padding:18px 0 4px;border-top:1px solid var(--line-soft)}
+  .cov-facts div{min-width:0}
+  .cov-facts .k{display:block;font-size:.72rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+  .cov-facts .v{display:block;font-weight:600;color:var(--ink);margin-top:3px;font-size:.98rem}
+  .cov-lead{margin:26px auto 0;max-width:980px}
+  .cov-lead img{display:block;width:100%;height:auto;aspect-ratio:21/9;object-fit:cover;border-radius:24px;box-shadow:var(--shadow-lg)}
+  @media(max-width:560px){.cov-lead img{aspect-ratio:16/10}}
+
+  .cov-cert{background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);overflow:hidden;margin-top:26px}
+  .cov-cert-head{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;justify-content:space-between;background:var(--navy-brand);color:#fff;padding:20px 26px}
+  .cov-cert-head .t{font-weight:700;font-size:1.02rem;letter-spacing:.01em}
+  .cov-cert-head .p{color:var(--band-muted);font-size:.9rem;font-weight:500}
+  .cov-cert-head .p strong{color:#fff;font-weight:700}
+  .cov-rows{margin:0}
+  .cov-row{display:grid;grid-template-columns:1fr auto;gap:4px 24px;align-items:baseline;padding:17px 26px;border-bottom:1px solid var(--line-soft)}
+  .cov-row:last-child{border-bottom:none}
+  .cov-row dt{grid-column:1;grid-row:1;font-weight:600;color:var(--ink);font-size:1rem}
+  .cov-row .d{grid-column:1;grid-row:2;color:var(--muted);font-size:.9rem;line-height:1.45;max-width:52ch}
+  .cov-row dd{grid-column:2;grid-row:1;margin:0;font-weight:700;color:var(--ink);font-size:1.02rem;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+  @media(max-width:560px){
+    .cov-cert-head{padding:17px 19px}
+    .cov-row{padding:14px 19px;grid-template-columns:1fr}
+    .cov-row dd{grid-column:1;grid-row:2;text-align:left;font-size:1rem}
+    .cov-row .d{grid-column:1;grid-row:3}
+  }
+  .cov-note{margin-top:14px;color:var(--muted);font-size:.9rem;max-width:76ch}
+
+  .cov-cards{display:grid;gap:18px;margin-top:26px}
+  @media(min-width:820px){.cov-cards{grid-template-columns:1fr 1fr}}
+  .cov-card{background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);padding:26px 28px}
+  .cov-card h3{font-size:1.22rem;margin-bottom:8px}
+  .cov-card p{color:var(--muted);line-height:1.55}
+  .cov-card ul{list-style:none;margin-top:14px;display:grid;gap:10px}
+  .cov-card li{display:flex;gap:10px;align-items:flex-start;color:#334155;line-height:1.5}
+  .cov-card li svg{flex:none;margin-top:3px}
+  .cov-card li strong{color:var(--ink)}
+
+  .cov-cert-band .lede{max-width:620px;margin-left:auto;margin-right:auto}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Licensed & Insured","url":"https://www.usautoinspection.com/coverage/","description":"U.S. Auto Inspection is operated by MFL Automotive Group LLC and insured with Berkshire Hathaway Direct Insurance Company (biBerk). General liability, garage liability and garagekeepers coverages and limits in force.","isPartOf":{"@type":"WebSite","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"}}
@@ -49,25 +74,16 @@
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<header class="site-header">
+<header class="site-header hp-header">
   <div class="wrap header-in">
     <div class="brand">
-      <a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="46" height="46"></a>
+      <a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="48" height="48"></a>
       <div class="brand-col">
-        <a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><br><span class="b-tag">Inspect Before You Invest!</span></a>
+        <a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><span class="b-tag">Inspect Before You Invest!</span></a>
       </div>
     </div>
-    <div class="header-cta">
-      <a class="btn btn-gold" href="../#contact" onclick="trackBookClick('header')">Book Inspection</a>
-    </div>
-    <div class="hdr-social" aria-label="Follow U.S. Auto Inspection on social media">
-      <a href="https://www.facebook.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
-      <a href="https://www.instagram.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
-      <a href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
-      <a href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
-    </div>
-    <a class="hdr-home" href="/" aria-label="U.S. Auto Inspection — home page"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M10 20v-6h4v6h5v-8h3L12 3 2 12h3v8z"/></svg></a>
-    <button class="menu-btn" aria-label="Open menu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold hp-book" href="../#contact" onclick="trackBookClick('header')">Book My Inspection</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
   </div>
 </header>
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
@@ -86,6 +102,12 @@
   <a class="mm-link" href="../become-an-inspector/" onclick="toggleMobileMenu(false)">Become an Inspector</a>
   <a class="btn btn-gold" href="../#contact" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')">Book My Inspection</a>
   <a class="btn btn-outline" href="tel:+12396725543" onclick="trackAction('phone_click_menu','phone')">Call/Text (239) 672-5543</a>
+  <div class="mm-social" aria-label="Follow U.S. Auto Inspection on social media">
+      <a href="https://www.facebook.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg></a>
+      <a href="https://www.instagram.com/usautoinspection/" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg></a>
+      <a href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg></a>
+      <a href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg></a>
+  </div>
 </div>
 
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span>Licensed &amp; Insured</span></div></nav>
@@ -94,105 +116,114 @@
 <section class="cov-hero">
   <div class="wrap">
     <p class="eyebrow">Licensed &amp; Insured</p>
-    <h1>Licensed &amp; Insured</h1>
-    <p class="lede">U.S. Auto Inspection is operated by <strong>MFL Automotive Group LLC</strong>, a Florida limited liability company — a mobile pre-purchase inspection service based in Cape Coral, serving Cape Coral, Fort Myers and surrounding areas. This page lists the insurance in force behind every inspection, so buyers and dealers can verify who is coming to the car.</p>
-    <div class="cov-chips">
-      <span>MFL Automotive Group LLC — Florida LLC</span>
-      <span>Berkshire Hathaway Direct (biBerk)</span>
-      <span>Garagekeepers coverage</span>
-      <span>Certificate available on request</span>
+    <h1>Licensed &amp; Insured in Florida</h1>
+    <p class="lede">U.S. Auto Inspection is a mobile pre-purchase inspection service operated by <strong>MFL Automotive Group LLC</strong>, a Florida limited liability company based in Cape Coral. We inspect at dealerships and private sellers across Cape Coral, Fort Myers and surrounding areas — and this page shows the insurance in force behind every visit, so you can verify who is coming to the car before we arrive.</p>
+    <div class="cov-facts" role="list" aria-label="Business facts">
+      <div role="listitem">
+        <span class="k">Business</span>
+        <span class="v">MFL Automotive Group LLC — Florida LLC</span>
+      </div>
+      <div role="listitem">
+        <span class="k">Insurance Carrier</span>
+        <span class="v">Berkshire Hathaway Direct (biBerk)</span>
+      </div>
+      <div role="listitem">
+        <span class="k">Coverage In Force</span>
+        <span class="v">November 5, 2026 – November 5, 2027</span>
+      </div>
+      <div role="listitem">
+        <span class="k">Certificate</span>
+        <span class="v">Available on request</span>
+      </div>
     </div>
   </div>
 </section>
+<div class="wrap">
+  <figure class="cov-lead reveal"><img src="../assets/img/gal-sl550-lift-hunter.jpg" alt="A client's car on the lift inside a dealer service department during its inspection" loading="lazy"></figure>
+</div>
 
 <!-- ================= COVERAGE IN FORCE ================= -->
 <section class="section soft">
   <div class="wrap">
-    <p class="eyebrow">Insurance</p>
-    <h2>The Coverage Standing Behind Your Inspection</h2>
-    <p class="lede">The coverages and limits below are in force for the current policy period.</p>
-    <div class="cov-carrier reveal">
-      <div>
-        <p class="k">Insurance Carrier</p>
-        <p class="v">Berkshire Hathaway Direct Insurance Company (biBerk)</p>
+    <p class="eyebrow">Coverage In Force</p>
+    <h2>The Coverage Behind Every Inspection</h2>
+    <p class="lede">One policy, in force for the period shown — the carrier, the coverages and the limits, with nothing you need to dig for.</p>
+    <div class="cov-cert reveal">
+      <div class="cov-cert-head">
+        <span class="t">Berkshire Hathaway Direct Insurance Company (biBerk)</span>
+        <span class="p">Policy period: <strong>November 5, 2026 – November 5, 2027</strong></span>
       </div>
-      <div>
-        <p class="k">Insured Business</p>
-        <p class="v">MFL Automotive Group LLC, operating as U.S. Auto Inspection</p>
-      </div>
-      <div>
-        <p class="k">Policy Period</p>
-        <p class="v">November 5, 2026 – November 5, 2027</p>
-      </div>
+      <dl class="cov-rows">
+        <div class="cov-row">
+          <dt>General Liability</dt>
+          <dd>$500,000 / $1,000,000</dd>
+          <span class="d">Per occurrence / aggregate — covers our work at the vehicle’s location.</span>
+        </div>
+        <div class="cov-row">
+          <dt>Garage Liability</dt>
+          <dd>Included</dd>
+          <span class="d">Included within the general liability limits, for our garage operations.</span>
+        </div>
+        <div class="cov-row">
+          <dt>Garagekeepers</dt>
+          <dd>$120,000</dd>
+          <span class="d">Per occurrence — covers a vehicle while it is in our care, custody and control.</span>
+        </div>
+        <div class="cov-row">
+          <dt>Products &amp; Completed Operations</dt>
+          <dd>$1,000,000</dd>
+          <span class="d">Aggregate — stands behind the work after the inspection is done.</span>
+        </div>
+        <div class="cov-row">
+          <dt>Damage to Premises Rented</dt>
+          <dd>$50,000</dd>
+          <span class="d">For the premises where we work during your inspection.</span>
+        </div>
+        <div class="cov-row">
+          <dt>Medical Payments</dt>
+          <dd>$5,000</dd>
+          <span class="d">Per person.</span>
+        </div>
+      </dl>
     </div>
-    <div class="cov-tablewrap reveal">
-      <table class="cov-table">
-        <tbody>
-          <tr>
-            <th scope="row">General Liability</th>
-            <td>$500,000 per occurrence / $1,000,000 aggregate</td>
-          </tr>
-          <tr>
-            <th scope="row">Garage Liability</th>
-            <td>Included within the general liability limits</td>
-          </tr>
-          <tr>
-            <th scope="row">Garagekeepers<span class="note">Covers vehicles in our care, custody and control while we inspect and handle them.</span></th>
-            <td>$120,000 per occurrence</td>
-          </tr>
-          <tr>
-            <th scope="row">Products &amp; Completed Operations</th>
-            <td>$1,000,000 aggregate</td>
-          </tr>
-          <tr>
-            <th scope="row">Damage to Premises Rented</th>
-            <td>$50,000</td>
-          </tr>
-          <tr>
-            <th scope="row">Medical Payments</th>
-            <td>$5,000 per person</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-    <p style="margin-top:16px;color:var(--muted);font-size:.92rem">This page is a summary of the coverage in force for the period shown, provided so buyers and dealers can verify the business before an inspection. The policy documents govern the coverage.</p>
+    <p class="cov-note">This page summarizes the coverage in force for the period shown so buyers and dealers can verify the business before an inspection. The policy documents govern the coverage.</p>
   </div>
 </section>
 
-<!-- ================= WHAT THIS MEANS FOR YOU ================= -->
+<!-- ================= FOR BUYERS & DEALERS ================= -->
 <section class="section">
   <div class="wrap">
-    <p class="eyebrow">For Buyers</p>
-    <h2>What This Means for You</h2>
-    <p class="lede">When you book an inspection, this is the protection standing behind the work.</p>
-    <ul class="check-list" style="max-width:760px;margin-top:24px">
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg><span><strong>An insured business performs your inspection</strong> — the inspection at the seller’s location is carried out by MFL Automotive Group LLC, with the coverage on this page in force.</span></li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Vehicles handled during the inspection are covered while in our care</strong> — garagekeepers coverage applies to a vehicle while it is in our care, custody and control.</span></li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6"><path d="M20 6L9 17l-5-5"/></svg><span><strong>The seller’s premises are protected too</strong> — general liability coverage is in force while we work at the vehicle’s location.</span></li>
-    </ul>
+    <p class="eyebrow">The Basics</p>
+    <h2>What Buyers and Dealers Need to Know</h2>
+    <div class="cov-cards">
+      <article class="cov-card reveal">
+        <h3>For Buyers</h3>
+        <p>Your inspection is performed by an insured Florida business — not an individual showing up on their own.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>The vehicle is covered while we handle it</strong> — garagekeepers coverage applies while the car is in our care, custody and control.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>We come to the car</strong> — at the dealership or the private seller’s location, with liability coverage in force while we work there.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Verify us before you book</strong> — the carrier, limits and policy period are on this page, and a certificate is available on request.</span></li>
+        </ul>
+      </article>
+      <article class="cov-card reveal">
+        <h3>For Dealers</h3>
+        <p>Before our inspector comes onto your lot, you can confirm exactly who is arriving and what stands behind the visit.</p>
+        <ul>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Garage liability and garagekeepers in force</strong> — for the vehicles we inspect and handle on your premises.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>A named, verifiable carrier</strong> — Berkshire Hathaway Direct Insurance Company, with the current policy period shown above.</span></li>
+          <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#16A34A" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><span><strong>Certificate for your files</strong> — ask and we will send our certificate of insurance for your records.</span></li>
+        </ul>
+      </article>
+    </div>
   </div>
 </section>
 
-<!-- ================= FOR DEALERS ================= -->
-<section class="section soft">
-  <div class="wrap">
-    <p class="eyebrow">For Dealers</p>
-    <h2>For Dealers Hosting an Inspection</h2>
-    <p class="lede" style="max-width:760px">When our inspector is on your premises, the business carries garage liability and garagekeepers coverage for the vehicles we inspect and handle. This page lists the carrier, the coverages and the limits in force, so your team can verify who is coming onto your lot before we arrive.</p>
-    <p style="max-width:760px;margin-top:16px">A certificate of insurance is available on request — contact us through the site and we will send it over.</p>
-    <p style="margin-top:24px;display:flex;gap:12px;flex-wrap:wrap">
-      <a class="btn btn-gold" href="../#contact" onclick="trackAction('coverage_contact_click','coverage')">Contact Us</a>
-      <a class="btn btn-outline" href="tel:+12396725543" onclick="trackAction('phone_click_coverage','phone')">Call/Text (239) 672-5543</a>
-    </p>
-  </div>
-</section>
-
-<!-- ================= CLOSING CTA ================= -->
-<section class="section band-navy">
+<!-- ================= CERTIFICATE + BOOKING ================= -->
+<section class="section band-navy cov-cert-band">
   <div class="wrap center">
-    <p class="eyebrow">Book With Confidence</p>
-    <h2>Book Your Inspection With an Insured Local Business</h2>
-    <p class="lede" style="max-width:640px;margin-left:auto;margin-right:auto">Tell us the vehicle and where it is — we handle the rest, and the coverage on this page stands behind the work.</p>
+    <p class="eyebrow">Certificate of Insurance</p>
+    <h2>Need the Certificate? Just Ask.</h2>
+    <p class="lede">Dealers and buyers can request our certificate of insurance at any time — we will send it over for your records. And when you are ready, booking takes two minutes: tell us the vehicle and where it is, we coordinate everything with the seller first, and you pay only once your inspection is confirmed.</p>
     <p style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
       <a class="btn btn-gold" href="../#contact" onclick="trackBookClick('coverage_page_cta')">Request an Inspection</a>
       <a class="btn btn-outline" href="tel:+12396725543" onclick="trackAction('phone_click_coverage_cta','phone')">Call/Text (239) 672-5543</a>
@@ -258,10 +289,24 @@
   <a class="text" href="sms:+12396725543?&body=Hi, I would like to book an inspection." onclick="trackAction('sms_click_sticky','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
 </nav>
 <script>
+// Fix 46: the sticky homepage header rests flat (hairline only);
+// its elevation shadow appears only once the page is scrolled, so
+// the bar never reads as a heavy band over the hero.
+(function () {
+  var hdr = document.querySelector('.site-header.hp-header');
+  if (!hdr) return;
+  var onScroll = function () {
+    hdr.classList.toggle('is-scrolled', window.scrollY > 8);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
+
 function toggleMobileMenu(force){
   var m=document.getElementById('mobileMenu'); if(!m) return;
   var open = typeof force==='boolean' ? force : !m.classList.contains('open');
   m.classList.toggle('open', open); m.setAttribute('aria-hidden', open?'false':'true');
+  var menuBtn=document.querySelector('.hp-header .menu-btn'); if(menuBtn) menuBtn.setAttribute('aria-expanded', open?'true':'false');
   document.body.style.overflow = open ? 'hidden' : '';
   if (open) m.scrollTop = 0;
 }
@@ -278,56 +323,5 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
 })();
 </script>
 
-
-<!-- Scroll-triggered booking prompt (global, graft) -->
-<div class="book-prompt" id="bookPrompt" role="status" aria-live="polite">
-  <button class="bp-close" type="button" aria-label="Dismiss" onclick="dismissBookPrompt(event)">&times;</button>
-  <strong>Still looking at that car?</strong>
-  <p>Send your inspection request now — it takes a minute, and you pay nothing until we confirm everything with you in writing.</p>
-  <a class="btn btn-gold book-attention" id="bookPromptBtn" href="../#contact" onclick="trackBookClick('book_prompt')">Book My Inspection</a>
-</div>
-<script>
-(function(){
-  var prompt = document.getElementById('bookPrompt');
-  if (!prompt) return;
-  var btn = document.getElementById('bookPromptBtn');
-  if (!document.getElementById('bookingForm')) btn.setAttribute('href', '/#contact');
-  var shown = false, dismissed = false;
-  try { if (sessionStorage.getItem('bpDismissed') === '1') dismissed = true; } catch(e) {}
-  window.dismissBookPrompt = function(ev){
-    if (ev) ev.stopPropagation();
-    dismissed = true;
-    try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
-    prompt.classList.remove('show');
-  };
-  function busy(){
-    var a = document.activeElement;
-    if (a && a.closest && a.closest('#bookingForm') && (a.tagName === 'INPUT' || a.tagName === 'TEXTAREA' || a.tagName === 'SELECT')) return true;
-    var t = document.getElementById('proofToast');
-    if (t && t.classList.contains('show')) return true;
-    return false;
-  }
-  function tryShow(){
-    if (shown || dismissed) return;
-    if (busy()) { setTimeout(tryShow, 6000); return; }
-    shown = true;
-    prompt.classList.add('show');
-    setTimeout(function(){
-      prompt.classList.remove('show');
-      dismissed = true;
-      try { sessionStorage.setItem('bpDismissed', '1'); } catch(e) {}
-    }, 5000);
-  }
-  function onScroll(){
-    var h = document.documentElement;
-    var depth = (h.scrollTop + h.clientHeight) / h.scrollHeight;
-    if (depth >= 0.55) { tryShow(); window.removeEventListener('scroll', onScroll); }
-  }
-  if (!dismissed) {
-    window.addEventListener('scroll', onScroll, {passive: true});
-    setTimeout(tryShow, 35000);
-  }
-})();
-</script>
 </body>
 </html>
