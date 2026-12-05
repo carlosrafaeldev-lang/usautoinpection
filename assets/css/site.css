@@ -1029,3 +1029,99 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
    and the sync restores green only if the form is still fully valid;
    after success + reset the button stays red (fields empty again). */
 #bookingSubmit.form-sending{background:#E11D2E;box-shadow:0 12px 26px rgba(225,29,46,.28)}
+
+/* ===== Fix 46 — HOMEPAGE HEADER REDESIGN + HERO AIR (owner, Dec 4, 2026) =====
+   Owner, reviewing the LIVE homepage on his phone: "Esto no me
+   gusta — todo apretado", then "Tienes vía libre para el diseño
+   del header" and the full professional-craft standard. HOMEPAGE
+   ONLY: every header rule is scoped under .hp-header (the class
+   exists only on the homepage's <header>); the other pages keep
+   their Fix 20/21/26 headers untouched. Composition: ONE dominant
+   brand element (logo mark + wordmark, the slogan demoted to a
+   quiet letterspaced bronze line under the name — set as live
+   text in the site type system, never raster), a clean red Book
+   pill from 720px up (below that the sticky Call/Book/Text bar
+   already keeps booking one tap away, so the phone bar stays
+   uncluttered), and the hamburger — brand + hamburger remain the
+   only navigation, the drawer model is unchanged. Craft applied:
+   professional bar height and padding rhythm (14px mobile /
+   16px desktop vertical, 20px side insets aligned to the page
+   grid), sticky with elevation ONLY once scrolled (.is-scrolled,
+   toggled by the homepage script — at rest the bar is flat with
+   a hairline, and being in-flow sticky it can never cover the
+   hero), >=44px tap targets (48px menu button, ~45px Book pill),
+   safe-area inset on top, focus-visible rings, and anchor
+   targets offset by scroll-margin so jumps never hide a section
+   top under the bar. The closed drawer also leaves the focus
+   order entirely (visibility), not just the visual order.
+   Hero air (the "todo apretado" half): the Fix 44 mobile
+   compaction (hero top padding 2px, 8-10px gaps) is replaced by
+   a generous, consistent rhythm — every gap below is a single
+   margin owned by the following block, nothing touches. The
+   widget's "Step X of 4" tag now floats fully in the field-row
+   gap above its field (26px row gap, ~4px clear above the tag
+   and ~6px below it) instead of straddling the pill, and the signature "Start
+   here" bubble no longer fires on the widget CTA (it floated
+   38px above the button, straight over the Model/City row) —
+   the nudge + ring stay, and the bubble keeps working on the
+   sticky bar's Book, where the space above it is open. */
+.hp-header{box-shadow:none;padding-top:env(safe-area-inset-top,0px);
+  transition:box-shadow .25s ease}
+.hp-header.is-scrolled{box-shadow:0 6px 24px rgba(15,23,42,.13)}
+.hp-header .wrap{width:min(1160px,100% - 40px)}
+.hp-header .header-in{gap:16px;padding:14px 0}
+.hp-header .brand{gap:13px}
+.hp-header .brand img{width:46px;height:46px;border-radius:12px;
+  box-shadow:0 1px 3px rgba(15,23,42,.28),0 0 0 1px rgba(15,23,42,.06)}
+.hp-header .brand-col{gap:0}
+.hp-header .brand-name{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.hp-header .b-name{font-size:1.06rem;font-weight:700;letter-spacing:-.01em;line-height:1.15;white-space:nowrap}
+.hp-header .b-tag{font-size:.68rem;font-weight:600;letter-spacing:.14em;line-height:1.25;color:var(--amber-text);white-space:nowrap}
+.hp-header .hp-book{display:none}
+.hp-header .menu-btn{width:48px;height:48px;margin-left:auto;gap:5px}
+.hp-header .menu-btn i{width:21px}
+.hp-header .menu-btn:focus-visible,.hp-header .hp-book:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(min-width:720px){
+  .hp-header .header-in{padding:16px 0}
+  .hp-header .brand{gap:14px}
+  .hp-header .brand img{width:50px;height:50px;border-radius:13px}
+  .hp-header .b-name{font-size:1.14rem}
+  .hp-header .b-tag{font-size:.7rem}
+  .hp-header .hp-book{display:inline-flex;margin-left:auto;padding:.78rem 1.4rem;font-size:.93rem}
+  .hp-header .menu-btn{margin-left:14px}
+}
+@media(max-width:360px){
+  .hp-header .header-in{gap:12px}
+  .hp-header .brand{gap:10px}
+  .hp-header .brand img{width:42px;height:42px}
+  .hp-header .b-name{font-size:.97rem}
+  .hp-header .b-tag{font-size:.61rem;letter-spacing:.11em}
+  .hp-header .menu-btn{width:46px;height:46px}
+}
+.mobile-menu{visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s}
+.mobile-menu.open{visibility:visible;transition:transform .28s ease}
+section[id]{scroll-margin-top:88px}
+/* Hero rhythm — desktop values; the <=760 block below owns mobile. */
+.hero-home .hero-in{padding:64px 0 72px}
+.hero-home .eyebrow-loc{margin-bottom:16px}
+.hero-home h1{line-height:1.12}
+.hero-home .sub{margin:18px auto 0}
+.hero-home .hw-lead{margin-top:16px}
+.hero-home .hero-widget{margin-top:22px;padding:28px 22px 22px}
+.hero-home .hw-fields{row-gap:26px;margin-bottom:18px}
+.hero-home .hero-trust{margin-top:20px}
+.hero-home .hero-carousel{margin-top:44px}
+.hw-steptag{top:-22px;left:16px;line-height:1.2}
+.hero-widget .book-attention::after{display:none}
+@media(max-width:760px){
+  .hero-home .hero-in{padding:36px 0 52px}
+  .hero-home .eyebrow-loc{margin-bottom:14px}
+  .hero-home h1{font-size:2rem;line-height:1.12}
+  .hero-home .sub{margin:16px auto 0;font-size:.97rem;line-height:1.55}
+  .hero-home .hw-lead{margin-top:14px}
+  .hero-home .hero-widget{margin-top:18px;padding:26px 16px 18px}
+  .hero-home .hw-fields{gap:26px 10px;margin-bottom:16px}
+  .hero-home .hw-fields select{padding-top:12px;padding-bottom:12px}
+  .hero-home .hero-trust{margin-top:18px;line-height:1.5}
+  .hero-home .hero-carousel{margin-top:30px}
+}
