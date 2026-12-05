@@ -26,10 +26,32 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css">
+<link rel="preload" as="image" href="../assets/img/inspection-sl550-lift.jpg" media="(min-width:721px)" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/img/inspection-sl550-lift-m.jpg" media="(max-width:720px)" fetchpriority="high">
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');</script>
-<!-- Google Ads / gtag -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -167,6 +189,9 @@
 .sr-hero .eyebrow{color:#bfdbfe}
 .sr-hero .crumb{color:#cbd5e1}
 .sr-hero .crumb a{color:#93c5fd}
+
+@media(max-width:720px){.sr-hero{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../assets/img/inspection-sl550-lift-m.jpg")}}
+/* Fix 49: right-sized mobile hero variant */
 </style>
 </head>
 <body class="sample-page">
@@ -248,7 +273,7 @@
       <p class="sr-note">Report shared with identifying details masked: client name and contact information removed, VIN shown as SAJ••••••••••6151 — in the photo pages too.</p>
     </div>
     <div class="sr-cover reveal">
-      <img src="../assets/img/sample-svr-front.jpg" alt="The sample report vehicle — 2017 Jaguar F-TYPE SVR Convertible at Porsche Fort Myers" loading="lazy">
+      <img src="../assets/img/sample-svr-front.jpg" alt="The sample report vehicle — 2017 Jaguar F-TYPE SVR Convertible at Porsche Fort Myers" loading="lazy" width="1000" height="750">
       <span class="tag">SAMPLE</span>
     </div>
   </div>
