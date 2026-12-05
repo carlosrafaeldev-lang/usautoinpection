@@ -32,9 +32,29 @@
      conversion labels are PLACEHOLDERS: paste the live IDs here and
      every event on the site starts reporting. See measurement-plan.md -->
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');</script>
-<!-- Google Ads / gtag -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+
 <!-- Cloudflare Turnstile (booking form protection — preserved) -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
@@ -121,9 +141,10 @@
 <nav class="crumbs" aria-label="Breadcrumb"><div class="wrap"><a href="../">Home</a> <span aria-hidden="true">›</span> <span>Pre-Purchase Inspection in Lehigh Acres, FL</span></div></nav>
 
 <!-- ================= HERO ================= -->
+<main>
 <section class="hero">
   <div class="hero-media" aria-hidden="true">
-    <img src="../assets/img/hero-city-lehigh.jpg" alt="" fetchpriority="high">
+    <img src="../assets/img/hero-city-lehigh.jpg" srcset="../assets/img/hero-city-lehigh.jpg 1000w, ../assets/img/hero-city-lehigh-m.jpg 720w" sizes="100vw" alt="" fetchpriority="high" width="1000" height="750">
   </div>
   <div class="wrap hero-in">
     <p class="eyebrow">Mobile Pre-Purchase Inspection · Lehigh Acres, Florida</p>
@@ -307,7 +328,7 @@
       <div class="card"><h3>Measured, Not Guessed</h3><p>Tire tread and brake pads are measured and recorded at all four corners, with the numbers in your report.</p></div>
       <div class="card"><h3>30+ Page Report</h3><p>Section-by-section findings, 60+ photos and a clear Buyer Confidence verdict — in your email in about 2 hours.</p></div>
     </div>
-    <div class="gallery" aria-label="Inspection process photos"><figure><img src="../assets/img/proc-lehigh-engine.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy"><figcaption>Engine bay — documented panel by panel</figcaption></figure><figure><img src="../assets/img/proc-lehigh-frunk.jpg" alt="Front trunk and storage documented during a pre-purchase inspection" loading="lazy"><figcaption>Front trunk & storage — inspected and documented</figcaption></figure><figure><img src="../assets/img/proc-lehigh-interior.jpg" alt="Instrument cluster documented during a pre-purchase inspection" loading="lazy"><figcaption>Interior & electronics — every control tested</figcaption></figure><figure><img src="../assets/img/proc-lehigh-wheel.jpg" alt="Wheel and tire documented during a pre-purchase inspection" loading="lazy"><figcaption>Wheels & tires — documented at all four corners</figcaption></figure></div>
+    <div class="gallery" aria-label="Inspection process photos"><figure><img src="../assets/img/proc-lehigh-engine.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Engine bay — documented panel by panel</figcaption></figure><figure><img src="../assets/img/proc-lehigh-frunk.jpg" alt="Front trunk and storage documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Front trunk & storage — inspected and documented</figcaption></figure><figure><img src="../assets/img/proc-lehigh-interior.jpg" alt="Instrument cluster documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Interior & electronics — every control tested</figcaption></figure><figure><img src="../assets/img/proc-lehigh-wheel.jpg" alt="Wheel and tire documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Wheels & tires — documented at all four corners</figcaption></figure></div>
     <p style="margin-top:16px;color:var(--muted);font-size:.92rem">Photos from inspections performed by U.S. Auto Inspection in Cape Coral, Fort Myers and surrounding areas. <a href="../gallery/">See inspection photos</a> and <a href="../sample-report/">read a full sample report</a>.</p>
   </div>
 </section>
@@ -475,6 +496,7 @@
   </div>
 </section>
 
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
