@@ -101,15 +101,16 @@
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
-<header class="site-header">
+<header class="site-header hp-header">
   <div class="wrap header-in">
     <div class="brand">
-      <a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="46" height="46"></a>
+      <a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="48" height="48"></a>
       <div class="brand-col">
-        <a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><br><span class="b-tag">Inspect Before You Invest!</span></a>
+        <a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><span class="b-tag">Inspect Before You Invest!</span></a>
       </div>
     </div>
-    <button class="menu-btn" aria-label="Open menu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
+    <a class="btn btn-gold hp-book" href="#contact" onclick="trackBookClick('header')">Book My Inspection</a>
+    <button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
   </div>
 </header>
 
@@ -1458,6 +1459,19 @@ function toggleMobileMenu(
     shouldOpen ? 'false' : 'true'
   );
 
+  const menuBtn =
+    document.querySelector(
+      '.site-header .menu-btn'
+    );
+
+  if (menuBtn) {
+
+    menuBtn.setAttribute(
+      'aria-expanded',
+      shouldOpen ? 'true' : 'false'
+    );
+  }
+
   document.body.style.overflow =
     shouldOpen ? 'hidden' : '';
 
@@ -1466,6 +1480,20 @@ function toggleMobileMenu(
     menu.scrollTop = 0;
   }
 }
+
+
+// Fix 46: the sticky homepage header rests flat (hairline only);
+// its elevation shadow appears only once the page is scrolled, so
+// the bar never reads as a heavy band over the hero.
+(function () {
+  var hdr = document.querySelector('.site-header.hp-header');
+  if (!hdr) return;
+  var onScroll = function () {
+    hdr.classList.toggle('is-scrolled', window.scrollY > 8);
+  };
+  window.addEventListener('scroll', onScroll, { passive: true });
+  onScroll();
+})();
 
 
 let bookingFormStarted = false;
