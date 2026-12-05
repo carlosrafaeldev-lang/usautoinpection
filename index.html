@@ -26,6 +26,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="preload" as="image" href="assets/img/proof-fort-myers-svr-dealer.jpg" media="(min-width:721px)" fetchpriority="high">
+<link rel="preload" as="image" href="assets/img/proof-fort-myers-svr-dealer-m.jpg" media="(max-width:720px)" fetchpriority="high">
 <style>
 /* Homepage - page-local styles for the Service Areas map card (same
    rules as /locations/: embed, red-pin coverage fallback, note). */
@@ -45,9 +47,29 @@
      conversion labels are PLACEHOLDERS: paste the live IDs here and
      every event on the site starts reporting. See measurement-plan.md -->
 <!-- Google Tag Manager -->
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');</script>
-<!-- Google Ads / gtag -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+
 <!-- Cloudflare Turnstile (booking form protection — preserved) -->
 <script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
 
@@ -139,6 +161,7 @@
 </div>
 
 <!-- ================= HERO ================= -->
+<main>
 <section class="hero hero-home">
   <div class="wrap hero-in">
     <p class="eyebrow-loc">Serving Cape Coral · Fort Myers and SWFL Florida</p>
@@ -283,31 +306,31 @@
     </script>
     <div class="hero-carousel" id="heroCarousel" role="region" aria-roledescription="carousel" aria-label="High-value cars we have inspected">
       <figure class="hc-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 7">
-        <img src="assets/img/proof-cape-coral-amg-g63.jpg" alt="2020 Mercedes-AMG G 63 inspected in Cape Coral, Florida" fetchpriority="high">
+        <img src="assets/img/proof-cape-coral-amg-g63.jpg" alt="2020 Mercedes-AMG G 63 inspected in Cape Coral, Florida" fetchpriority="high" width="1000" height="750">
         <figcaption>Inspected — 2020 Mercedes-AMG G 63, Cape Coral</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="2 of 7" aria-hidden="true">
-        <img src="assets/img/cover-ram-trx.jpg" alt="2022 Ram 1500 TRX inspected in Cape Coral, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/cover-ram-trx.jpg" alt="2022 Ram 1500 TRX inspected in Cape Coral, Florida">
         <figcaption>Inspected — 2022 Ram 1500 TRX, Cape Coral</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="3 of 7" aria-hidden="true">
-        <img src="assets/img/proof-naples-bentley-rear.jpg" alt="2016 Bentley Continental GTC rear view inside the showroom in Naples, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/proof-naples-bentley-rear.jpg" alt="2016 Bentley Continental GTC rear view inside the showroom in Naples, Florida">
         <figcaption>Inspected — 2016 Bentley Continental GTC, Naples</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="4 of 7" aria-hidden="true">
-        <img src="assets/img/cover-mercedes-sl550.jpg" alt="2019 Mercedes-Benz SL 550 on a lift during inspection in Fort Myers, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/cover-mercedes-sl550.jpg" alt="2019 Mercedes-Benz SL 550 on a lift during inspection in Fort Myers, Florida">
         <figcaption>Inspected — 2019 Mercedes-Benz SL 550, Fort Myers</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="5 of 7" aria-hidden="true">
-        <img src="assets/img/lift-ram-trx.jpg" alt="2022 Ram 1500 TRX underbody on a lift during inspection in Cape Coral, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/lift-ram-trx.jpg" alt="2022 Ram 1500 TRX underbody on a lift during inspection in Cape Coral, Florida">
         <figcaption>Inspected — 2022 Ram 1500 TRX, Cape Coral</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="6 of 7" aria-hidden="true">
-        <img src="assets/img/lift-lexus-gs350.jpg" alt="2018 Lexus GS 350 F Sport underbody on a lift during inspection in Fort Myers, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/lift-lexus-gs350.jpg" alt="2018 Lexus GS 350 F Sport underbody on a lift during inspection in Fort Myers, Florida">
         <figcaption>Inspected — 2018 Lexus GS 350 F Sport, Fort Myers</figcaption>
       </figure>
       <figure class="hc-slide" role="group" aria-roledescription="slide" aria-label="7 of 7" aria-hidden="true">
-        <img src="assets/img/lift-mazda-cx5.jpg" alt="2019 Mazda CX-5 on a lift during inspection in Fort Myers, Florida" loading="lazy">
+        <img src="data:image/gif;base64,R0lGODlhAQABAAAAACH5BAEKAAEALAAAAAABAAEAAAICTAEAOw==" data-src="assets/img/lift-mazda-cx5.jpg" alt="2019 Mazda CX-5 on a lift during inspection in Fort Myers, Florida">
         <figcaption>Inspected — 2019 Mazda CX-5, Fort Myers</figcaption>
       </figure>
       <button class="hc-arrow hc-prev" type="button" aria-label="Previous photo"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
@@ -332,12 +355,18 @@
       var next = root.querySelector('.hc-next');
       var DELAY = 5000, i = 0, timer = null;
       var reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function ensure(n){
+        var img = slides[n].querySelector('img');
+        if (img && img.getAttribute('data-src')){ img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
+      }
+      function ensureAll(){ for (var k = 0; k < slides.length; k++) ensure(k); }
       function show(n){
         slides[i].classList.remove('is-active');
         slides[i].setAttribute('aria-hidden','true');
         dots[i].classList.remove('is-active');
         dots[i].removeAttribute('aria-current');
         i = (n + slides.length) % slides.length;
+        ensure(i);
         slides[i].classList.add('is-active');
         slides[i].removeAttribute('aria-hidden');
         dots[i].classList.add('is-active');
@@ -369,6 +398,11 @@
         tx = null; restart();
       }, {passive:true});
       document.addEventListener('visibilitychange', function(){ document.hidden ? stop() : start(); });
+      if ('IntersectionObserver' in window){
+        var hcio = new IntersectionObserver(function(en){ if (en[0].isIntersecting){ ensureAll(); hcio.disconnect(); } }, {rootMargin:'300px'});
+        hcio.observe(root);
+      }
+      window.addEventListener('load', function(){ setTimeout(ensureAll, 1200); });
       start();
     })();
     </script>
@@ -384,7 +418,7 @@
       <div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:20px">
         <img class="g-logo" src="assets/img/google-logo.svg" alt="Google" width="28" height="28">
         <span style="font-size:1.6rem;font-weight:900;color:var(--navy)">5.0</span>
-        <span class="stars" style="font-size:1.3rem">★★★★★</span>
+        <span class="stars" style="font-size:1.3rem" aria-hidden="true">★★★★★</span>
         <span style="color:var(--muted);font-weight:600">187 reviews on Google</span>
         <a class="btn btn-outline-dark" style="margin-left:auto;padding:.6rem 1.2rem" href="https://share.google/1oUbB8XQR8v7MXddo" onclick="trackAction('reviews_click_section','reviews')">Read Them on Google</a>
       </div>
@@ -460,7 +494,7 @@
         </div>
         <button class="rc-arrow rc-prev" type="button" aria-label="Previous review"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
         <button class="rc-arrow rc-next" type="button" aria-label="Next review"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
-        <div class="rc-dots" role="tablist" aria-label="Choose a review"></div>
+        <div class="rc-dots" aria-label="Choose a review"></div>
       </div>
       <script>
       function toggleReviewText(btn){var p=btn.previousElementSibling;var expanded=p.classList.toggle('is-clamped')===false;btn.textContent=expanded?'Read less':'Read more';btn.setAttribute('aria-expanded',expanded?'true':'false');}
@@ -566,42 +600,42 @@
     </div>
     <div class="findings-grid" aria-label="Problems found during inspections">
       <article class="finding-card">
-        <figure><img src="assets/img/finding-pacifica-leak.jpg" alt="Active oil leak at an oil pan, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Leaks</span></figure>
+        <figure><img src="assets/img/finding-pacifica-leak.jpg" alt="Active oil leak at an oil pan, found during a pre-purchase inspection" loading="lazy" width="900" height="1200"><span class="finding-cat">Leaks</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Active oil leak — found during inspection</p>
           <p class="finding-note">Oil leaking at the oil pan gasket, documented underneath the vehicle. Price the repair into the deal — or walk away — before you sign.</p>
         </div>
       </article>
       <article class="finding-card">
-        <figure><img src="assets/img/finding-edge-ps-leak.jpg" alt="Power steering fluid leaking at a rack and pinion, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Leaks</span></figure>
+        <figure><img src="assets/img/finding-edge-ps-leak.jpg" alt="Power steering fluid leaking at a rack and pinion, found during a pre-purchase inspection" loading="lazy" width="900" height="1200"><span class="finding-cat">Leaks</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Power steering leak — found during inspection</p>
           <p class="finding-note">Power steering fluid leaking at the rack and pinion, reservoir low. Steering leaks never heal — they grow until the rack needs replacement.</p>
         </div>
       </article>
       <article class="finding-card">
-        <figure><img src="assets/img/finding-edge-muffler-rust.jpg" alt="Rear muffler with heavy surface rust, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Rust</span></figure>
+        <figure><img src="assets/img/finding-edge-muffler-rust.jpg" alt="Rear muffler with heavy surface rust, found during a pre-purchase inspection" loading="lazy" width="900" height="675"><span class="finding-cat">Rust</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Rust underneath — rear muffler</p>
           <p class="finding-note">Heavy surface rust across the rear muffler. Underbody rust is read as a map: where it starts tells us where to look next — mounts, lines and hardware.</p>
         </div>
       </article>
       <article class="finding-card">
-        <figure><img src="assets/img/finding-edge-washer-hose.jpg" alt="Windshield washer hose broken and disconnected at the hood hinge, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Broken & Worn</span></figure>
+        <figure><img src="assets/img/finding-edge-washer-hose.jpg" alt="Windshield washer hose broken and disconnected at the hood hinge, found during a pre-purchase inspection" loading="lazy" width="900" height="675"><span class="finding-cat">Broken & Worn</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Broken washer hose — found during inspection</p>
           <p class="finding-note">Broken and disconnected at the hood hinge. Small on its own — and exactly the kind of detail that shows how a car was kept.</p>
         </div>
       </article>
       <article class="finding-card">
-        <figure><img src="assets/img/finding-edge-battery.jpg" alt="Battery tester showing 33 percent state of health, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Battery</span></figure>
+        <figure><img src="assets/img/finding-edge-battery.jpg" alt="Battery tester showing 33 percent state of health, found during a pre-purchase inspection" loading="lazy" width="900" height="1200"><span class="finding-cat">Battery</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Battery tested poor — found during inspection</p>
           <p class="finding-note">The tester read 12.74 volts and 440 CCA, but state of health was just 33% — rated Poor Condition. A battery can start the car today and still be at the end of its life.</p>
         </div>
       </article>
       <article class="finding-card">
-        <figure><img src="assets/img/finding-edge-tire-checking.jpg" alt="Front tire sidewall with weather checking at the bead, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Tires</span></figure>
+        <figure><img src="assets/img/finding-edge-tire-checking.jpg" alt="Front tire sidewall with weather checking at the bead, found during a pre-purchase inspection" loading="lazy" width="900" height="675"><span class="finding-cat">Tires</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Tire sidewall checking — found during inspection</p>
           <p class="finding-note">Weather-checking cracks along the front tire's sidewall at the bead. Aged rubber loses grip and strength long before the tread wears out.</p>
@@ -619,12 +653,12 @@
     <h2>Every Brand. The Same Inspection.</h2>
     <p class="lede">Sports sedans, family SUVs, work trucks and everyday drivers — whatever you are buying, it gets the same complete inspection. A sample of the brands buyers have trusted us with, from inspections we performed in Cape Coral, Fort Myers and surrounding areas.</p>
     <div class="gallery covers" aria-label="Inspections across many brands">
-      <figure><img src="assets/img/strip-cx5.jpg" alt="2019 Mazda CX-5 Sport inspected at CarLink Fort Myers, Florida" loading="lazy"><figcaption>2019 Mazda CX-5 Sport — inspected in Fort Myers</figcaption></figure>
-      <figure><img src="assets/img/strip-f150.jpg" alt="2016 Ford F-150 XLT inspected at CarLink Fort Myers, Florida" loading="lazy"><figcaption>2016 Ford F-150 XLT — inspected in Fort Myers</figcaption></figure>
-      <figure><img src="assets/img/strip-tundra-thompson.jpg" alt="2019 Toyota Tundra Limited inspected at Germain Toyota of Naples, Florida" loading="lazy"><figcaption>2019 Toyota Tundra Limited — inspected in Naples</figcaption></figure>
-      <figure><img src="assets/img/strip-armada.jpg" alt="2023 Nissan Armada SL inspected at Fred Anderson Toyota of Cape Coral, Florida" loading="lazy"><figcaption>2023 Nissan Armada SL — inspected in Cape Coral</figcaption></figure>
-      <figure><img src="assets/img/cover-bentley-gtc.jpg" alt="2016 Bentley Continental GTC inspected at Mercedes-Benz of Naples, Florida" loading="lazy"><figcaption>2016 Bentley Continental GTC — inspected in Naples</figcaption></figure>
-      <figure><img src="assets/img/strip-g70.jpg" alt="2019 Genesis G70 inspected at Dixie Buick GMC in Fort Myers, Florida" loading="lazy"><figcaption>2019 Genesis G70 — inspected in Fort Myers</figcaption></figure>
+      <figure><img src="assets/img/strip-cx5.jpg" alt="2019 Mazda CX-5 Sport inspected at CarLink Fort Myers, Florida" loading="lazy" width="800" height="600"><figcaption>2019 Mazda CX-5 Sport — inspected in Fort Myers</figcaption></figure>
+      <figure><img src="assets/img/strip-f150.jpg" alt="2016 Ford F-150 XLT inspected at CarLink Fort Myers, Florida" loading="lazy" width="800" height="600"><figcaption>2016 Ford F-150 XLT — inspected in Fort Myers</figcaption></figure>
+      <figure><img src="assets/img/strip-tundra-thompson.jpg" alt="2019 Toyota Tundra Limited inspected at Germain Toyota of Naples, Florida" loading="lazy" width="800" height="600"><figcaption>2019 Toyota Tundra Limited — inspected in Naples</figcaption></figure>
+      <figure><img src="assets/img/strip-armada.jpg" alt="2023 Nissan Armada SL inspected at Fred Anderson Toyota of Cape Coral, Florida" loading="lazy" width="800" height="600"><figcaption>2023 Nissan Armada SL — inspected in Cape Coral</figcaption></figure>
+      <figure><img src="assets/img/cover-bentley-gtc.jpg" alt="2016 Bentley Continental GTC inspected at Mercedes-Benz of Naples, Florida" loading="lazy" width="1000" height="750"><figcaption>2016 Bentley Continental GTC — inspected in Naples</figcaption></figure>
+      <figure><img src="assets/img/strip-g70.jpg" alt="2019 Genesis G70 inspected at Dixie Buick GMC in Fort Myers, Florida" loading="lazy" width="800" height="600"><figcaption>2019 Genesis G70 — inspected in Fort Myers</figcaption></figure>
     </div>
     <p style="margin-top:16px;color:var(--muted);font-size:.92rem"><a href="gallery/">See what an inspection covers, car by car</a>.</p>
   </div>
@@ -711,8 +745,8 @@
     <p class="lede">This report comes from an inspection we performed — not a mockup. Read the verdict, flip through every page, and download both PDFs, exactly as the buyer received them. Client details and the VIN are masked for privacy.</p>
     <div class="sample-card" style="margin-top:28px">
       <div class="sample-media">
-        <img src="assets/img/sample-svr-engine.jpg" alt="Sample report photo — Jaguar F-TYPE SVR with its hood open at Porsche Fort Myers" loading="lazy">
-        <img src="assets/img/sample-svr-undercarriage.jpg" alt="Sample report photo — Jaguar F-TYPE SVR undercarriage" loading="lazy">
+        <img src="assets/img/sample-svr-engine.jpg" alt="Sample report photo — Jaguar F-TYPE SVR with its hood open at Porsche Fort Myers" loading="lazy" width="1000" height="750">
+        <img src="assets/img/sample-svr-undercarriage.jpg" alt="Sample report photo — Jaguar F-TYPE SVR undercarriage" loading="lazy" width="1000" height="750">
       </div>
       <div class="sample-body">
         <h3>Sample Report — 2017 Jaguar F-TYPE SVR Convertible</h3>
@@ -908,6 +942,7 @@
 </section>
 
 <!-- ================= FOOTER ================= -->
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
