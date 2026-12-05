@@ -22,6 +22,8 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../assets/css/site.css">
+<link rel="preload" as="image" href="../assets/img/hero-bentley.jpg" media="(min-width:721px)" fetchpriority="high">
+<link rel="preload" as="image" href="../assets/img/hero-bentley-m.jpg" media="(max-width:720px)" fetchpriority="high">
 <style>
   .g-hero{background:#fff;color:var(--ink);padding:56px 0 46px;position:relative;overflow:hidden}
   .g-hero h1{color:var(--ink);font-size:clamp(1.9rem,5.4vw,3rem);max-width:16em}
@@ -65,12 +67,36 @@
 .g-hero h1{color:#fff}
 .g-hero .lede{color:#e8eaed}
 .g-hero .eyebrow{color:#bfdbfe}
+
+@media(max-width:720px){.g-hero{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../assets/img/hero-bentley-m.jpg")}}
+/* Fix 49: right-sized mobile hero variant */
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Pre-Purchase Inspection Photos — Inspections in Cape Coral, Fort Myers and Surrounding Areas","url":"https://www.usautoinspection.com/gallery/","description":"Findings from pre-purchase inspections in Cape Coral, Fort Myers and surrounding areas: leaks, rust, broken and worn parts, tires, brakes and batteries — plus cars of every brand, lift work, scans and measurements. No stock photos.","isPartOf":{"@type":"WebSite","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"}}
 </script>
-<script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');</script>
-<script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -111,6 +137,7 @@
 </div>
 
 <!-- ================= GALLERY HERO ================= -->
+<main>
 <section class="g-hero">
   <div class="wrap">
     <p class="eyebrow">Inspection Gallery</p>
@@ -146,70 +173,70 @@
     <p class="lede">Listings show you the shine. These are the ten findings our buyers were glad to know about before money changed hands — photographed during inspections and documented in each client’s report exactly the way you see them here.</p>
     <div class="findings-grid" style="margin-top:26px">
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-tire-sidewall-cut.jpg" alt="Close-up of a deep cut in a tire sidewall found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Tires</span></figure>
+        <figure><img src="../assets/img/finding-tire-sidewall-cut.jpg" alt="Close-up of a deep cut in a tire sidewall found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Tires</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Cut sidewall — found during inspection</p>
           <p class="finding-note">A deep cut in the front tire’s sidewall. Sidewall damage cannot be repaired safely and can fail without warning — both front tires had to be replaced together as a matched pair.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-leak-oil-pan.jpg" alt="Oil seepage along an engine oil pan rail found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Leaks</span></figure>
+        <figure><img src="../assets/img/finding-leak-oil-pan.jpg" alt="Oil seepage along an engine oil pan rail found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Leaks</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Oil leak at the pan rail — found during inspection</p>
           <p class="finding-note">Wet oil seeping along the oil pan rail, with fresh sealant visible at the seams. The pan had been repaired shortly before the sale — and was already seeping again.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-rust-exhaust-hanger.jpg" alt="Exhaust hanger with heavy rust scaling found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Rust</span></figure>
+        <figure><img src="../assets/img/finding-rust-exhaust-hanger.jpg" alt="Exhaust hanger with heavy rust scaling found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Rust</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Rust underneath — exhaust hanger</p>
           <p class="finding-note">Heavy rust scaling on the exhaust hanger — the heaviest corrosion underneath. Years of northern road salt attack hangers and hardware first; it is the visible clue that sends us to check every bracket and line.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-broken-oil-cap.jpg" alt="Engine oil filler cap cracked across its grip, found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Broken & Worn</span></figure>
+        <figure><img src="../assets/img/finding-broken-oil-cap.jpg" alt="Engine oil filler cap cracked across its grip, found during a pre-purchase inspection" loading="lazy" width="1100" height="1466"><span class="finding-cat">Broken & Worn</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Cracked oil filler cap — documented</p>
           <p class="finding-note">The engine oil filler cap is cracked across its top grip, through the cap body. A cracked cap may not seal as designed and can let dirt and moisture reach the filler neck — a small part you only catch up close.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-brake-rotor-scored.jpg" alt="Brake rotor with a scored friction surface found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Brakes</span></figure>
+        <figure><img src="../assets/img/finding-brake-rotor-scored.jpg" alt="Brake rotor with a scored friction surface found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Brakes</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Scored brake rotor — documented</p>
           <p class="finding-note">The front brake pads measured 3 mm — the end of their service life — with visible scoring on the rotor’s friction surface. New pads against a scored rotor wear fast and make noise, so both are addressed in the same service.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-battery-test.jpg" alt="Battery test result showing 20 percent state of health during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Battery</span></figure>
+        <figure><img src="../assets/img/finding-battery-test.jpg" alt="Battery test result showing 20 percent state of health during a pre-purchase inspection" loading="lazy" width="1035" height="952"><span class="finding-cat">Battery</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Battery tested at 20% health — documented</p>
           <p class="finding-note">The battery tester measured 293 CCA against the battery’s 640 CCA rating — 20% state of health. A battery at this level can fail without much warning, particularly after the vehicle sits.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-tire-tread-gauge.jpg" alt="Tread depth gauge measuring a worn tire during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Tires</span></figure>
+        <figure><img src="../assets/img/finding-tire-tread-gauge.jpg" alt="Tread depth gauge measuring a worn tire during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Tires</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Worn tread — measured, not guessed</p>
           <p class="finding-note">The tread gauge reads about 4/32 in; the inspector measured this tire at 3–4/32. That is the end of a tire’s service life: wet-weather grip drops sharply long before the tread is completely gone.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-leak-oil-pan-closeup.jpg" alt="Close-up of wet oil along an oil pan seam found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Leaks</span></figure>
+        <figure><img src="../assets/img/finding-leak-oil-pan-closeup.jpg" alt="Close-up of wet oil along an oil pan seam found during a pre-purchase inspection" loading="lazy" width="1100" height="1467"><span class="finding-cat">Leaks</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Oil at the seam — the close-up</p>
           <p class="finding-note">The wet oil line at the pan seam, up close. Seepage like this progresses to active dripping and oil loss — and to a repeat repair at the buyer’s expense if nobody documents it first.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-rust-damper-cap.jpg" alt="Surface rust on a suspension damper cap found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Rust</span></figure>
+        <figure><img src="../assets/img/finding-rust-damper-cap.jpg" alt="Surface rust on a suspension damper cap found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Rust</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Rust on a suspension damper cap</p>
           <p class="finding-note">Surface rust on the bottom cap of one suspension damper. Everything else underneath presented clean and dry — a minor item, and exactly the kind of early corrosion a buyer wants documented, not discovered later.</p>
         </div>
       </article>
       <article class="finding-card reveal">
-        <figure><img src="../assets/img/finding-broken-glove-latch.jpg" alt="Broken glove compartment latch mechanism found during a pre-purchase inspection" loading="lazy"><span class="finding-cat">Broken & Worn</span></figure>
+        <figure><img src="../assets/img/finding-broken-glove-latch.jpg" alt="Broken glove compartment latch mechanism found during a pre-purchase inspection" loading="lazy" width="1100" height="825"><span class="finding-cat">Broken & Worn</span></figure>
         <div class="finding-body">
           <p class="finding-cap">Broken glove compartment latch</p>
           <p class="finding-note">The glove compartment’s latch mechanism is broken out of its housing. The compartment could not be opened during the inspection — so its contents could not be verified either.</p>
@@ -231,7 +258,7 @@
       <h3>2018 Lexus GS 350 F Sport</h3>
       <p class="car-meta">Inspected in Fort Myers · Genesis of Fort Myers</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-gs350-main.jpg" alt="Engine bay of the 2018 Lexus GS 350 F Sport inspected at Genesis of Fort Myers, Florida" loading="lazy"><figcaption>Engine bay — 2018 Lexus GS 350 F Sport, Fort Myers</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-gs350-main.jpg" alt="Engine bay of the 2018 Lexus GS 350 F Sport inspected at Genesis of Fort Myers, Florida" loading="lazy" width="1000" height="750"><figcaption>Engine bay — 2018 Lexus GS 350 F Sport, Fort Myers</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -250,7 +277,7 @@
       <h3>2019 Mazda CX-5 Sport</h3>
       <p class="car-meta">Inspected in Fort Myers · CarLink Fort Myers</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-cx5-main.jpg" alt="2019 Mazda CX-5 Sport on a lift during its pre-purchase inspection at CarLink Fort Myers, Florida" loading="lazy"><figcaption>2019 Mazda CX-5 Sport — Fort Myers</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-cx5-main.jpg" alt="2019 Mazda CX-5 Sport on a lift during its pre-purchase inspection at CarLink Fort Myers, Florida" loading="lazy" width="1000" height="750"><figcaption>2019 Mazda CX-5 Sport — Fort Myers</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -268,7 +295,7 @@
       <h3>2019 GMC Yukon XL SLT</h3>
       <p class="car-meta">Inspected in Cape Coral · Wicked Nice Caaaz</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-yukon-main.jpg" alt="2019 GMC Yukon XL SLT inspected at Wicked Nice Caaaz in Cape Coral, Florida" loading="lazy"><figcaption>2019 GMC Yukon XL SLT — Cape Coral</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-yukon-main.jpg" alt="2019 GMC Yukon XL SLT inspected at Wicked Nice Caaaz in Cape Coral, Florida" loading="lazy" width="1000" height="750"><figcaption>2019 GMC Yukon XL SLT — Cape Coral</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -286,7 +313,7 @@
       <h3>2014 Toyota RAV4 Limited</h3>
       <p class="car-meta">Inspected in Port Charlotte · Jarrett Ford</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-rav4-main.jpg" alt="2014 Toyota RAV4 Limited with its hood open under the Jarrett Ford sign in Port Charlotte, Florida, during its pre-purchase inspection" loading="lazy"><figcaption>2014 Toyota RAV4 Limited — Port Charlotte</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-rav4-main.jpg" alt="2014 Toyota RAV4 Limited with its hood open under the Jarrett Ford sign in Port Charlotte, Florida, during its pre-purchase inspection" loading="lazy" width="959" height="1100"><figcaption>2014 Toyota RAV4 Limited — Port Charlotte</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -304,7 +331,7 @@
       <h3>2016 Ford F-150 XLT</h3>
       <p class="car-meta">Inspected in Fort Myers · CarLink Fort Myers</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-f150-main.jpg" alt="2016 Ford F-150 XLT inspected at CarLink Fort Myers, Florida" loading="lazy"><figcaption>2016 Ford F-150 XLT — Fort Myers</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-f150-main.jpg" alt="2016 Ford F-150 XLT inspected at CarLink Fort Myers, Florida" loading="lazy" width="1000" height="750"><figcaption>2016 Ford F-150 XLT — Fort Myers</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -321,7 +348,7 @@
       <h3>2015 Honda Fit EX</h3>
       <p class="car-meta">Inspected in Fort Myers · CarLink Fort Myers</p>
       <div class="car-photos">
-        <figure class="main"><img src="../assets/img/gal-fit-main.jpg" alt="Engine bay of the 2015 Honda Fit EX inspected in Fort Myers, Florida" loading="lazy"><figcaption>2015 Honda Fit EX — Fort Myers</figcaption></figure>
+        <figure class="main"><img src="../assets/img/gal-fit-main.jpg" alt="Engine bay of the 2015 Honda Fit EX inspected in Fort Myers, Florida" loading="lazy" width="1000" height="1334"><figcaption>2015 Honda Fit EX — Fort Myers</figcaption></figure>
       </div>
       <p class="check-title">What we inspected on this car</p>
       <ul class="check-list">
@@ -341,10 +368,10 @@
     <h2>On the Lift</h2>
     <p class="lede">When the dealer provides a lift, the undercarriage gets inspected the way it should be: suspension, steering, leaks, rust and frame — up close, not guessed from the ground.</p>
     <div class="gallery" aria-label="Cars on the lift during inspections">
-      <figure><img src="../assets/img/gal-yukon-lift.jpg" alt="GMC Yukon XL undercarriage documented on a lift during a pre-purchase inspection" loading="lazy"><figcaption>On the lift — GMC Yukon XL</figcaption></figure>
-      <figure><img src="../assets/img/lift-sl550-undercarriage.jpg" alt="Mercedes-Benz SL 550 underbody inspected on a lift in Fort Myers during a pre-purchase inspection" loading="lazy"><figcaption>Undercarriage — Mercedes-Benz SL 550, Fort Myers</figcaption></figure>
-      <figure><img src="../assets/img/gal-cx5-lift.jpg" alt="Mazda CX-5 undercarriage documented during a pre-purchase inspection" loading="lazy"><figcaption>Undercarriage — Mazda CX-5</figcaption></figure>
-      <figure><img src="../assets/img/lift-jaguar-svr.jpg" alt="Jaguar F-TYPE SVR underbody inspected on a lift at Porsche Fort Myers during a pre-purchase inspection" loading="lazy"><figcaption>Undercarriage — Jaguar F-TYPE SVR, Fort Myers</figcaption></figure>
+      <figure><img src="../assets/img/gal-yukon-lift.jpg" alt="GMC Yukon XL undercarriage documented on a lift during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>On the lift — GMC Yukon XL</figcaption></figure>
+      <figure><img src="../assets/img/lift-sl550-undercarriage.jpg" alt="Mercedes-Benz SL 550 underbody inspected on a lift in Fort Myers during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Undercarriage — Mercedes-Benz SL 550, Fort Myers</figcaption></figure>
+      <figure><img src="../assets/img/gal-cx5-lift.jpg" alt="Mazda CX-5 undercarriage documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Undercarriage — Mazda CX-5</figcaption></figure>
+      <figure><img src="../assets/img/lift-jaguar-svr.jpg" alt="Jaguar F-TYPE SVR underbody inspected on a lift at Porsche Fort Myers during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Undercarriage — Jaguar F-TYPE SVR, Fort Myers</figcaption></figure>
     </div>
     <p class="cat-rate"><span class="dot g"></span> Dry and solid <span class="dot a"></span> Wear to watch <span class="dot r"></span> Leak, damage or rust — every undercarriage item is rated with these colors in the report.</p>
   </div>
@@ -357,12 +384,12 @@
     <h2>Engine, Diagnostics &amp; Battery</h2>
     <p class="lede">The engine bay is documented component by component, the diagnostic scanner reads every system the car allows, and the battery is tested — not just “it started fine.”</p>
     <div class="gallery" aria-label="Engine, diagnostic scan and battery inspection photos">
-      <figure><img src="../assets/img/gal-brz-engine.jpg" alt="Engine bay of a Subaru BRZ documented during a pre-purchase inspection" loading="lazy"><figcaption>Engine bay — Subaru BRZ</figcaption></figure>
-      <figure><img src="../assets/img/tool-scanner-autel.jpg" alt="Autel diagnostic scanner connected during a full-system scan" loading="lazy"><figcaption>Diagnostic scan — full-system read</figcaption></figure>
-      <figure><img src="../assets/img/gal-s560-cluster.jpg" alt="Instrument cluster and system screens documented during a pre-purchase inspection" loading="lazy"><figcaption>Diagnostics — cluster and system screens documented</figcaption></figure>
-      <figure><img src="../assets/img/gal-g70-engine.jpg" alt="Engine bay of a Genesis G70 documented during a pre-purchase inspection" loading="lazy"><figcaption>Engine bay — Genesis G70</figcaption></figure>
-      <figure><img src="../assets/img/inspection-toyota-tundra-engine.jpg" alt="Engine bay of a Toyota Tundra during a pre-purchase inspection" loading="lazy"><figcaption>Engine bay — Toyota Tundra</figcaption></figure>
-      <figure><img src="../assets/img/tool-body-documentation.jpg" alt="Body condition documented panel by panel during inspection" loading="lazy"><figcaption>Body condition — documented panel by panel</figcaption></figure>
+      <figure><img src="../assets/img/gal-brz-engine.jpg" alt="Engine bay of a Subaru BRZ documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Engine bay — Subaru BRZ</figcaption></figure>
+      <figure><img src="../assets/img/tool-scanner-autel.jpg" alt="Autel diagnostic scanner connected during a full-system scan" loading="lazy" width="800" height="600"><figcaption>Diagnostic scan — full-system read</figcaption></figure>
+      <figure><img src="../assets/img/gal-s560-cluster.jpg" alt="Instrument cluster and system screens documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Diagnostics — cluster and system screens documented</figcaption></figure>
+      <figure><img src="../assets/img/gal-g70-engine.jpg" alt="Engine bay of a Genesis G70 documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Engine bay — Genesis G70</figcaption></figure>
+      <figure><img src="../assets/img/inspection-toyota-tundra-engine.jpg" alt="Engine bay of a Toyota Tundra during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Engine bay — Toyota Tundra</figcaption></figure>
+      <figure><img src="../assets/img/tool-body-documentation.jpg" alt="Body condition documented panel by panel during inspection" loading="lazy" width="800" height="600"><figcaption>Body condition — documented panel by panel</figcaption></figure>
     </div>
     <p class="cat-rate"><span class="dot g"></span> Systems clean <span class="dot a"></span> Stored history to review <span class="dot r"></span> Active faults — scan results are documented code by code in a separate diagnostic report.</p>
   </div>
@@ -375,12 +402,12 @@
     <h2>Undercarriage, Tires &amp; Brakes</h2>
     <p class="lede">Tires and brakes are measured, not eyeballed: tread depth with a gauge at every corner, pad thickness recorded front and rear, DOT dates read off the sidewall.</p>
     <div class="gallery" aria-label="Undercarriage, tire and brake inspection photos">
-      <figure><img src="../assets/img/gal-f150-under.jpg" alt="Ford F-150 front suspension, CV axle and steering rack documented on the lift during a pre-purchase inspection" loading="lazy"><figcaption>Undercarriage — Ford F-150</figcaption></figure>
-      <figure><img src="../assets/img/gal-gs350-wheel.jpg" alt="Wheel and tire documented on the lift during a pre-purchase inspection" loading="lazy"><figcaption>Wheels & tires — documented on the lift</figcaption></figure>
-      <figure><img src="../assets/img/tool-brake-measurement.jpg" alt="Brake pad measurement taken at the caliper during inspection" loading="lazy"><figcaption>Brake measurement — pad thickness at the caliper</figcaption></figure>
-      <figure><img src="../assets/img/inspection-ford-f150-undercarriage.jpg" alt="Underbody inspection of a Ford F-150" loading="lazy"><figcaption>Underbody — Ford F-150</figcaption></figure>
-      <figure><img src="../assets/img/gal-rav4-under.jpg" alt="Toyota RAV4 rear differential and underbody documented during a pre-purchase inspection" loading="lazy"><figcaption>Undercarriage — Toyota RAV4</figcaption></figure>
-      <figure><img src="../assets/img/tool-brake-rotor.jpg" alt="Brake rotor and caliper documented during a pre-purchase inspection" loading="lazy"><figcaption>Brakes — rotor and caliper documented</figcaption></figure>
+      <figure><img src="../assets/img/gal-f150-under.jpg" alt="Ford F-150 front suspension, CV axle and steering rack documented on the lift during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Undercarriage — Ford F-150</figcaption></figure>
+      <figure><img src="../assets/img/gal-gs350-wheel.jpg" alt="Wheel and tire documented on the lift during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Wheels & tires — documented on the lift</figcaption></figure>
+      <figure><img src="../assets/img/tool-brake-measurement.jpg" alt="Brake pad measurement taken at the caliper during inspection" loading="lazy" width="800" height="600"><figcaption>Brake measurement — pad thickness at the caliper</figcaption></figure>
+      <figure><img src="../assets/img/inspection-ford-f150-undercarriage.jpg" alt="Underbody inspection of a Ford F-150" loading="lazy" width="1000" height="750"><figcaption>Underbody — Ford F-150</figcaption></figure>
+      <figure><img src="../assets/img/gal-rav4-under.jpg" alt="Toyota RAV4 rear differential and underbody documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Undercarriage — Toyota RAV4</figcaption></figure>
+      <figure><img src="../assets/img/tool-brake-rotor.jpg" alt="Brake rotor and caliper documented during a pre-purchase inspection" loading="lazy" width="800" height="600"><figcaption>Brakes — rotor and caliper documented</figcaption></figure>
     </div>
     <p class="cat-rate"><span class="dot g"></span> Measured healthy <span class="dot a"></span> Wear approaching limits <span class="dot r"></span> At or past the limit — measurements appear in the report with the photo that proves them.</p>
   </div>
@@ -400,6 +427,7 @@
   </div>
 </section>
 
+</main>
 <footer class="site-footer">
   <div class="wrap">
     <div class="footer-grid">
