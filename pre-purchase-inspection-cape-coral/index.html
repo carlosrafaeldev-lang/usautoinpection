@@ -1427,6 +1427,18 @@ async function submitBookingRequest() {
       notes: document.getElementById('notes')?.value.trim() || '',
       turnstileToken: turnstileToken
     };
+
+    // Fix 61: deliberate, conditional extension of the payload
+    // contract (supersedes the Fix 60 storage-only note above):
+    // when a Google Ads click id (gclid) was stored at page load,
+    // it rides along as ONE extra key so the booking worker can
+    // carry it into the lead record for the offline Square-sale
+    // import. When no gclid is stored, the payload stays exactly
+    // the 12 keys above — byte-identical to the pre-Fix-61
+    // contract. readStoredGclid() is fully try/catch-guarded, so
+    // blocked storage can never break the submit.
+    const payloadGclid = readStoredGclid();
+    if (payloadGclid) payload.gclid = payloadGclid;
   } catch (error) {
     console.error('Booking payload error:', error);
     showBookingSummary('Something went wrong while preparing your request, so nothing was sent. Please try again — or text us at (239) 672-5543 and we will take your request directly.');
