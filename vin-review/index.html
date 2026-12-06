@@ -30,6 +30,9 @@
   </script>
 
   <style>
+.skip-link{position:absolute;left:16px;top:-100px;z-index:300;background:#101827;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:12px;color:#fff;outline:3px solid #2563eb;outline-offset:2px}
+
     :root{--navy:#0B1220;--blue:#2563EB;--red:#E11D2E;--green:#16A34A;--ink:#0f172a;--slate:#475569;--muted:#64748b;--line:#e2e8f0;--light:#f8fafc}
     *{box-sizing:border-box}
     html{scroll-behavior:smooth}
@@ -93,7 +96,7 @@
     .formcard h2{margin:0 0 6px;font-size:1.7rem;letter-spacing:-.04em}
     .formcard>p{margin:0 0 22px;color:var(--slate)}
     label{font-weight:800;font-size:.92rem;display:block;margin:16px 0 7px}
-    input{width:100%;border:1px solid #cbd5e1;border-radius:12px;padding:14px 15px;color:var(--ink);font:inherit;outline:none}
+    input{width:100%;border:1px solid #80868b;border-radius:12px;padding:14px 15px;color:var(--ink);font:inherit;outline:none}
     input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(37,99,235,.14)}
     .turnstile-wrap{margin:20px 0 14px}
     .payment{margin:20px 0 10px;padding:16px;border:1px solid var(--line);border-radius:13px;min-height:88px;background:#fff}
@@ -184,6 +187,7 @@
 </head>
 
 <body>
+  <a class="skip-link" href="#main">Skip to main content</a>
   <a class="floating-cta" href="#order">Get My $25 Review →</a>
 
   <header class="top">
@@ -214,7 +218,7 @@
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="container">
         <p class="eyebrow">For used-car buyers</p>
