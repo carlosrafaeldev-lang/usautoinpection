@@ -425,8 +425,8 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   --hc-dot-active:var(--orange);
   --hc-caption-shade:rgba(15,23,42,.88);
   margin:38px auto 0;max-width:880px;border-radius:var(--radius);overflow:hidden;position:relative;
-  box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:var(--navy-brand)}
-.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;
+  box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:var(--navy-brand);scroll-margin-top:96px}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:var(--navy-brand);
   transition:opacity .6s ease,visibility 0s linear .6s}
 .hc-slide.is-active{opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
 .hc-slide img{width:100%;height:100%;object-fit:cover;display:block}
@@ -449,7 +449,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   border-radius:50%;background:var(--hc-dot);transition:background .3s ease,transform .3s ease}
 .hc-dot.is-active::after{background:var(--hc-dot-active);transform:scale(1.25)}
 .hc-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
-@media(min-width:720px){.hero-carousel{aspect-ratio:16/8}}
+@media(min-width:720px){.hero-carousel{aspect-ratio:16/8}.hc-slide img{object-fit:contain}}
 @media(max-width:560px){.hc-arrow{width:36px;height:36px}}
 @media (prefers-reduced-motion: reduce){.hc-slide,.hc-dot,.hc-dot::after{transition:none}}
 
