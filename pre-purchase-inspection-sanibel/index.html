@@ -1358,6 +1358,33 @@ function setupTurnstileWatchdog() {
   }, 5000);
 }
 
+// Fix 60: capture the Google Ads click id (gclid) from the
+// landing URL and keep it in localStorage, so the conversion hook
+// inside submitBookingRequest can attach it to the success event
+// for later Ads attribution. Storage only — the value is NEVER
+// added to the booking payload the worker receives.
+function captureGclidFromUrl() {
+  try {
+    const gclid = new URLSearchParams(window.location.search).get('gclid');
+    if (gclid) {
+      window.localStorage.setItem('usai_gclid', JSON.stringify({ value: gclid, ts: Date.now() }));
+    }
+  } catch (e) {}
+}
+
+function readStoredGclid() {
+  try {
+    const raw = window.localStorage.getItem('usai_gclid');
+    if (!raw) return '';
+    const parsed = JSON.parse(raw);
+    return parsed && parsed.value ? String(parsed.value) : '';
+  } catch (e) {
+    return '';
+  }
+}
+
+captureGclidFromUrl();
+
 async function submitBookingRequest() {
   const form = document.getElementById('bookingForm');
   const success = document.getElementById('bookingSuccess');
@@ -1446,6 +1473,22 @@ async function submitBookingRequest() {
 
     turnstileToken = '';
     hideBookingSummary();
+
+    // Fix 60: GTM conversion hook — this point is reached ONLY on
+    // the worker-confirmed success path (validation failures return
+    // above, worker failures throw above), so the dataLayer event
+    // marks a real accepted booking request. Invisible analytics
+    // only: no payload key, copy or flow change. The gclid stored
+    // at page load rides along when one exists.
+    try {
+      window.dataLayer = window.dataLayer || [];
+      const conversionPush = { event: 'inspection_form_submitted' };
+      const storedGclid = readStoredGclid();
+      if (storedGclid) conversionPush.gclid = storedGclid;
+      window.dataLayer.push(conversionPush);
+    } catch (e) {
+      console.error('Booking conversion push error:', e);
+    }
 
     if (form && success) {
       form.style.display = 'none';
