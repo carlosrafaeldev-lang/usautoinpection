@@ -1335,3 +1335,16 @@ includes section: its area paragraphs get gold check marks without any wording c
    object-fit:contain at min-width:720px, which would letterbox the
    blog's 4:3 photos inside the 16:9 frame. */
 #blogCarousel .hc-slide img{object-fit:cover}
+/* ===== Navy-component text inside .content, Dec 7 2026 =====
+   The article's inline <style> sets .content p / .content strong to
+   dark slate. Those rules have the same specificity as the component
+   rules in this file but the inline sheet comes later in the document,
+   so they were winning inside every navy component: the stat numbers
+   rendered navy-on-navy (invisible) and the Short Answer / mid-CTA
+   paragraphs rendered dark on navy. These .content-scoped rules
+   outrank them. */
+.content .stat strong{color:#c9a227}
+.content .short-answer p{color:#fff}
+.content .short-answer a{color:#c9a227}
+.content .blog-cta p{color:#e8eaed}
+.content .blog-cta h2{color:#fff}
