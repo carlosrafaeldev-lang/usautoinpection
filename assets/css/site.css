@@ -1300,6 +1300,8 @@ gold #c9a227 with navy #101827 text, so it gets its own class. .checklist-areas 
 includes section: its area paragraphs get gold check marks without any wording change. */
 .btn-blog-gold{background:#c9a227;color:#101827;border:1px solid #c9a227}
 .btn-blog-gold:hover,.btn-blog-gold:focus-visible{background:#b78f1d;border-color:#b78f1d;color:#101827}
+.content a.btn-blog-gold{color:#101827;text-decoration:none}
+.content a.btn-blog-gold:hover,.content a.btn-blog-gold:focus-visible{background:#b78f1d;border-color:#b78f1d;color:#101827;text-decoration:none}
 .checklist-areas p{position:relative;padding-left:30px;margin:12px 0}
 .checklist-areas p::before{content:"✓";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
 .callout ul{margin:0;padding-left:20px}
