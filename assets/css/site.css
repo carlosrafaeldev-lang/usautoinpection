@@ -1175,3 +1175,122 @@ The sample-report page's .social-row links already contain inline SVG glyphs (Fi
 Fix 51's ::before glyph is only for text-only social links (blog footers, homepage
 footer-social); where a link already carries an <svg>, hide the ::before glyph. */
 footer a:has(>svg)::before,.social-row a::before{display:none}
+/* ===== Blog redesign, Dec 7 2026 — article components + foot-social + shared tinted body =====
+The site's tinted background is #edf1f7 (the .section.soft steel tint). The shared body
+was flat white, so blog pages could never match the main site; the body is now that
+same tint site-wide. Homepage and service pages are unchanged visually: their
+sections are full-width and carry their own white/tinted backgrounds. */
+body{background:#edf1f7}
+/* Blog footers use .foot-social (not .footer-social): same navy circle icon buttons. */
+footer .foot-social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#101827;border:1px solid rgba(201,162,39,.45);color:#fff;text-decoration:none;flex:0 0 auto}
+footer .foot-social a svg{width:20px;height:20px;fill:currentColor;display:block}
+footer .foot-social a:hover,footer .foot-social a:focus-visible{background:#c9a227;border-color:#c9a227;color:#101827;text-decoration:none}
+footer .foot-social a{font-size:0;line-height:0}
+footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
+/* Reading progress bar (gold, 3px, fixed at the very top; width set by inline JS). */
+.blog-progress{position:fixed;top:0;left:0;height:3px;width:0;background:#c9a227;z-index:9999}
+/* Article breadcrumb on the tinted background: navy links, never default blue. */
+.blog-crumbs{padding:14px 0 0;font-size:14px;color:#5b6b82}
+.blog-crumbs a{color:#101827;text-decoration:none;font-weight:600}
+.blog-crumbs a:hover,.blog-crumbs a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+.blog-crumbs span{color:#5b6b82}
+/* Gold uppercase kicker above the article H1. */
+.blog-kicker{color:#c9a227;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:13px;margin:0 0 10px}
+/* Trust row: round logo avatar + byline, thin navy rule below. */
+.blog-trust{display:flex;gap:14px;align-items:center;margin:8px 0 0}
+.blog-trust-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #c9a227;flex:0 0 auto}
+.blog-trust-meta strong{display:block;color:#101827;font-size:15px}
+.blog-trust-meta span{color:#5b6b82;font-size:14px}
+.blog-trust-rule{border:0;border-top:1px solid #101827;margin:18px 0 0;opacity:.25}
+/* Hero figure: 16:9 own photo + teaching caption. */
+.blog-hero-figure{margin:28px 0}
+.blog-hero-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
+.blog-hero-figure figcaption{font-size:14px;color:#5b6b82;margin-top:8px;line-height:1.5}
+/* Short Answer box: navy, white text, gold heading. */
+.short-answer{background:#101827;color:#fff;border-radius:12px;padding:24px;margin:28px 0}
+.short-answer h2{color:#c9a227;text-transform:uppercase;font-size:16px;letter-spacing:.1em;margin:0 0 12px}
+.short-answer p{color:#fff}
+.short-answer ul{margin:12px 0 0;padding-left:20px}
+.short-answer li{margin:8px 0;color:#e8eaed}
+.short-answer li strong{color:#fff}
+.short-answer a{color:#c9a227}
+/* On-this-page TOC: light-grey details box, numbered links. */
+.blog-toc{background:#f1f3f5;border:1px solid #dbe1e8;border-radius:12px;padding:16px 20px;margin:28px 0}
+.blog-toc summary{font-weight:700;color:#101827;cursor:pointer;font-size:16px}
+.blog-toc ol{margin:12px 0 0;padding-left:22px}
+.blog-toc li{margin:6px 0}
+.blog-toc a{color:#101827;text-decoration:none}
+.blog-toc a:hover,.blog-toc a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+/* Checklist: gold check marks instead of numbers. */
+.checklist{list-style:none;padding-left:0}
+.checklist li{position:relative;padding-left:30px;margin:12px 0}
+.checklist li::before{content:"\2713";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
+/* Gold-bordered warning callout. */
+.callout{border:2px solid #c9a227;border-left-width:6px;background:#fffdf5;border-radius:8px;padding:16px 18px;margin:24px 0}
+.callout p{margin:0}
+/* Stat row: three big gold numbers on a navy band. */
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#101827;border-radius:12px;padding:22px;margin:28px 0;text-align:center}
+.stat strong{display:block;color:#c9a227;font-size:34px;line-height:1.1}
+.stat span{color:#e8eaed;font-size:14px}
+@media(max-width:640px){.stat-row{grid-template-columns:1fr;gap:18px}.stat strong{font-size:30px}}
+/* Mid-article / final CTA bands: navy, white headline, gold button with navy text. */
+.blog-cta{background:#101827;color:#fff;border-radius:12px;padding:32px 24px;text-align:center;margin:32px 0}
+.blog-cta h2{color:#fff;font-size:28px;margin:0 0 10px}
+.blog-cta p{color:#e8eaed}
+.blog-cta .btn-gold{display:inline-block;margin-top:6px}
+.blog-final-cta{padding:40px 24px}
+.blog-final-cta h2{font-size:32px}
+.blog-cta-rating{color:#c9a227;font-weight:700;margin-top:14px}
+/* How-we-inspect mini-block (white card on the tint). */
+.how-inspect{background:#fff;border:1px solid #dbe1e8;border-radius:12px;padding:22px;margin:28px 0}
+.how-inspect h2{margin-top:0}
+.how-inspect ul{margin:10px 0;padding-left:20px}
+.how-inspect li{margin:8px 0}
+.how-inspect a{color:#b78f1d}
+/* FAQ accordion. */
+.blog-faq-item{border:1px solid #dbe1e8;border-radius:10px;background:#fff;margin:10px 0}
+.blog-faq-item summary{padding:16px 18px;font-weight:700;color:#101827;cursor:pointer;list-style:none}
+.blog-faq-item summary::-webkit-details-marker{display:none}
+.blog-faq-item p{padding:0 18px 16px;margin:0}
+/* Verdict box: light background, gold edge. */
+.verdict{background:#f8f9fa;border-left:4px solid #c9a227;border-radius:8px;padding:20px;margin:28px 0}
+.verdict p{margin:0}
+/* Author box: round logo avatar. */
+.author-box{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #dbe1e8;border-radius:12px;padding:20px;margin:32px 0}
+.author-box img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #c9a227;flex:0 0 auto}
+.author-box h3{margin:0 0 4px;color:#101827;font-size:18px}
+.author-box p{margin:0;color:#5b6b82;font-size:15px}
+/* Related cards. */
+.related h2{margin:0 0 16px}
+.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.related-card{background:#fff;border:1px solid #dbe1e8;border-radius:12px;overflow:hidden}
+.related-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.related-card h3{font-size:17px;padding:14px 16px 0;margin:0}
+.related-card h3 a{color:#101827;text-decoration:none}
+.related-card h3 a:hover,.related-card h3 a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+.related-card p{padding:8px 16px 16px;margin:0;color:#5b6b82;font-size:14px}
+@media(max-width:720px){.related-grid{grid-template-columns:1fr}}
+/* ===== Blog redesign, Dec 7 2026 — blog index components ===== */
+/* Featured card: larger, two-column on desktop. */
+.post-featured .post-thumb{flex-basis:420px}
+.post-featured h2{font-size:26px}
+.post-featured .post-kicker{color:#b78f1d}
+@media(max-width:720px){.post-featured .post-thumb{flex-basis:auto}}
+/* Category pills: plain labels, except Buying Guides which links to the one guide. */
+.blog-pills{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}
+.blog-pills .pill{display:inline-block;background:#fff;border:1px solid #dbe1e8;border-radius:999px;padding:8px 16px;font-weight:600;color:#101827;font-size:14px}
+.blog-pills a.pill{text-decoration:none}
+.blog-pills a.pill:hover,.blog-pills a.pill:focus-visible{border-color:#c9a227;color:#b78f1d}
+/* Trust strip: navy band with the site's proof points. */
+.blog-trust-strip{background:#101827;color:#fff;padding:18px 0;margin:0}
+.blog-trust-strip .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.blog-trust-strip span{color:#fff;font-weight:600;font-size:15px}
+/* Start-here 3-step path. */
+.start-here{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:24px;margin:28px 0}
+.start-here h2{margin:0}
+.start-here ol{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:16px 0 0}
+.start-here li strong{display:block;color:#c9a227;font-size:22px;margin-bottom:4px}
+.start-here li a{color:#101827;font-weight:700;text-decoration:none}
+.start-here li a:hover,.start-here li a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:720px){.start-here ol{grid-template-columns:1fr}}
