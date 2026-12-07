@@ -1131,3 +1131,29 @@ section[id]{scroll-margin-top:88px}
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
 @media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer-m.jpg")}}
+/* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
+Footer links were rendering as default browser blue/underlined on pages whose
+footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
+styles EVERY footer the same way, turns footer social links into navy circle icon
+buttons, makes headings on navy/dark bands white, and gives blog pages the site's
+steel-tint background (#edf1f7, the .section.soft tint in this file). */
+/* Every footer, classed or plain: navy footer, light-grey links, no blue, no resting underline. */
+footer,.site-footer{background:#050a14;color:#cbd5e1}
+footer a,.site-footer a{color:#cbd5e1;text-decoration:none}
+footer a:hover,footer a:focus-visible,.site-footer a:hover,.site-footer a:focus-visible{color:#c9a227;text-decoration:underline;text-underline-offset:2px}
+footer h3,.site-footer h3{color:#fff}
+footer .footer-bottom,.site-footer .footer-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
+footer .footer-bottom a,.site-footer .footer-bottom a{color:#cbd5e1;text-decoration:none}
+footer .footer-bottom a:hover,footer .footer-bottom a:focus-visible,.site-footer .footer-bottom a:hover,.site-footer .footer-bottom a:focus-visible{color:#c9a227;text-decoration:underline;text-underline-offset:2px}
+/* Footer social links as navy circle icon buttons with white/gold glyphs. */
+footer .footer-social,footer .social,.site-footer .footer-social,.site-footer .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer .footer-social a,footer .social a,.site-footer .footer-social a,.site-footer .social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#101827;border:1px solid rgba(201,162,39,.45);color:#fff;text-decoration:none;flex:0 0 auto}
+footer .footer-social a svg,footer .social a svg,.site-footer .footer-social a svg,.site-footer .social a svg{width:20px;height:20px;fill:currentColor;display:block}
+footer .footer-social a:hover,footer .footer-social a:focus-visible,footer .social a:hover,footer .social a:focus-visible,.site-footer .footer-social a:hover,.site-footer .footer-social a:focus-visible,.site-footer .social a:hover,.site-footer .social a:focus-visible{background:#c9a227;border-color:#c9a227;color:#101827;text-decoration:none}
+/* Headings inside navy/dark bands must be white (site h1/h2 default is navy #101827). */
+.cta h1,.cta h2,.cta h3,.cta h4,.cta-band h1,.cta-band h2,.cta-band h3,.cta-band h4,.page-hero h1,.page-hero h2,.page-hero h3,.hero h1,.hero h2,.dark-band h1,.dark-band h2,.dark-band h3{color:#fff}
+.cta,.cta-band{color:#fff}
+.cta p,.cta-band p{color:#e8eaed}
+[style*="#101827"] h1,[style*="#101827"] h2,[style*="#101827"] h3,[style*="050a14"] h1,[style*="050a14"] h2,[style*="050a14"] h3{color:#fff}
+/* Blog pages: same tinted background as the site's soft sections, not flat white. */
+body:has(.article),body:has(.post-card){background:#edf1f7}
