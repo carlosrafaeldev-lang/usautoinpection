@@ -1294,3 +1294,13 @@ footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
 .start-here li a{color:#101827;font-weight:700;text-decoration:none}
 .start-here li a:hover,.start-here li a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
 @media(max-width:720px){.start-here ol{grid-template-columns:1fr}}
+/* ===== Blog redesign, Dec 7 2026 — gold blog button + checklist areas + callout list =====
+The site's .btn-gold is the red Book button; the blog template's CTA button is genuinely
+gold #c9a227 with navy #101827 text, so it gets its own class. .checklist-areas is the
+includes section: its area paragraphs get gold check marks without any wording change. */
+.btn-blog-gold{background:#c9a227;color:#101827;border:1px solid #c9a227}
+.btn-blog-gold:hover,.btn-blog-gold:focus-visible{background:#b78f1d;border-color:#b78f1d;color:#101827}
+.checklist-areas p{position:relative;padding-left:30px;margin:12px 0}
+.checklist-areas p::before{content:"✓";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
+.callout ul{margin:0;padding-left:20px}
+.callout li{margin:6px 0}
