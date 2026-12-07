@@ -1330,3 +1330,8 @@ includes section: its area paragraphs get gold check marks without any wording c
 @media(min-width:860px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .foot-col:not(.foot-brand) a:not(.btn){display:block;padding:6px 0}
 #blogCarousel{aspect-ratio:16/9;max-width:700px}
+/* Keep the blog carousel photos cropped to fill (object-fit:cover) on
+   every viewport: the homepage carousel switches its slides to
+   object-fit:contain at min-width:720px, which would letterbox the
+   blog's 4:3 photos inside the 16:9 frame. */
+#blogCarousel .hc-slide img{object-fit:cover}
