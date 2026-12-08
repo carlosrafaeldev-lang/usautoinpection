@@ -171,8 +171,8 @@ h3{font-size:1.12rem;font-weight:600}
 .gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .gallery figure{border-radius:24px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
 .gallery img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
-.gallery figcaption{position:absolute;left:0;right:0;bottom:0;padding:20px 12px 10px;color:#fff;font-size:.82rem;font-weight:500;
-  background:linear-gradient(transparent,rgba(15,23,42,.85))}
+.gallery figcaption{position:static;padding:8px 2px 0;color:var(--muted);font-size:.9rem;line-height:1.4;font-weight:500;
+  background:none}
 @media(min-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
 
 /* ---------- Pricing (product cards — VIN/DIY pages) ---------- */
@@ -425,15 +425,15 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   --hc-dot-active:var(--orange);
   --hc-caption-shade:rgba(15,23,42,.88);
   margin:38px auto 0;max-width:880px;border-radius:var(--radius);overflow:hidden;position:relative;
-  box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:var(--navy-brand);scroll-margin-top:96px}
-.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:var(--navy-brand);
+  box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:#fff;scroll-margin-top:96px}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:#fff;
   transition:opacity .6s ease,visibility 0s linear .6s}
 .hc-slide.is-active{opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
-.hc-slide img{width:100%;height:100%;object-fit:cover;display:block}
-.hc-slide figcaption{position:absolute;left:0;right:0;bottom:0;padding:30px 16px 12px;
-  min-height:66px;box-sizing:border-box;
-  color:#fff;font-size:.85rem;font-weight:500;text-align:left;
-  background:linear-gradient(transparent,var(--hc-caption-shade))}
+.hc-slide img{width:100%;height:calc(100% - 38px);object-fit:cover;display:block}
+.hc-slide figcaption{position:static;padding:8px 16px 0;
+  min-height:0;box-sizing:border-box;
+  color:var(--muted);font-size:.85rem;font-weight:500;text-align:left;
+  background:none}
 .hc-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;
   border-radius:50%;border:0;padding:0;background:var(--hc-arrow-bg);color:var(--hc-arrow-fg);
   box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;cursor:pointer}
@@ -906,14 +906,14 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
    Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
    takes Lemon Squad's dark photographic background treatment. The
    photo is the existing real inspection asset
-   assets/img/proof-cape-coral-tundra.jpg (2019 Toyota Tundra
-   in Cape Coral — dealer lettering and the
+   assets/img/proof-fort-myers-svr-dealer.jpg (2017 Jaguar F-TYPE SVR
+   at Porsche Fort Myers — dealer lettering and the
    Fort Myers sign in frame, hood open; full-build curation swap,
    Dec 4, 2026),
    dimmed under a navy overlay; the booking widget remains the
    bright white card and its CTA remains red. Homepage only. */
 .hero.hero-home{color:#fff;background-color:#050a14;
-  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-cape-coral-tundra.jpg");.price-note{font-weight:800}.check{font-weight:700}
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");.price-note{font-weight:800}.check{font-weight:700}
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
 .hero-home .eyebrow-loc{color:#bfdbfe}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
@@ -1130,7 +1130,7 @@ section[id]{scroll-margin-top:88px}
    freeze the Book buttons' color transitions and break the measured
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-cape-coral-tundra.jpg")}}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg")}}
 /* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
 Footer links were rendering as default browser blue/underlined on pages whose
 footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
