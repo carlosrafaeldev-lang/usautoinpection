@@ -2576,8 +2576,8 @@ document.addEventListener(
   var fb = document.getElementById('homeMapFallback');
   if (!frame || !embed || !fb) return;
   var loaded = false;
-  var timer = setTimeout(function () {
-    if (!loaded) { embed.hidden = true; fb.hidden = false; }
+  var timer = setTimeout(function checkMap() {
+    if (!loaded) { var r = frame.getBoundingClientRect(); if (r.top < window.innerHeight + 1000 && r.bottom > -1000) { embed.hidden = true; fb.hidden = false; } else { timer = setTimeout(checkMap, 20000); } }
   }, 20000);
   frame.addEventListener('load', function () {
     loaded = true;
