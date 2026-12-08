@@ -71,7 +71,7 @@ window.dataLayer = window.dataLayer || [];
 </script>
 
 <!-- Cloudflare Turnstile (booking form protection — preserved) -->
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+<script>/* Perf: Turnstile loads only on first lead-form interaction/submit - same widget, sitekey and callbacks; the submit handler already waits/retries until a token exists. */(function(){var d=false;function l(){if(d)return;d=true;var s=document.createElement('script');s.src='https://challenges.cloudflare.com/turnstile/v0/api.js';s.async=true;s.defer=true;document.head.appendChild(s);}function inForm(t){return t&&t.closest&&t.closest('#leadForm');}document.addEventListener('focusin',function(e){if(inForm(e.target))l();},true);document.addEventListener('pointerdown',function(e){if(inForm(e.target))l();},true);document.addEventListener('submit',function(e){if(e.target&&e.target.id==='leadForm')l();},true);})();</script>
 
 <script type="application/ld+json">
 {
@@ -854,7 +854,7 @@ window.dataLayer = window.dataLayer || [];
     </div>
     <div class="map-card">
       <div class="map-embed" id="homeMapEmbed">
-        <iframe id="homeMapFrame" title="U.S. Auto Inspection service area map — Cape Coral, Fort Myers and surrounding areas (11 cities)" src="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <iframe id="homeMapFrame" loading="lazy" title="U.S. Auto Inspection service area map — Cape Coral, Fort Myers and surrounding areas (11 cities)" src="https://www.google.com/maps/d/embed?mid=1H1mv1ckgR1LM-L_1ZS0B6WheEUOg3fc" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       </div>
       <div class="map-fallback" id="homeMapFallback" hidden>
         <span class="map-pin" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span>
