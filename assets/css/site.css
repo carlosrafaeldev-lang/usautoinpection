@@ -906,14 +906,14 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
    Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
    takes Lemon Squad's dark photographic background treatment. The
    photo is the existing real inspection asset
-   assets/img/proof-fort-myers-svr-dealer.jpg (2017 Jaguar
-   F-TYPE SVR at Porsche Fort Myers — dealer lettering and the
+   assets/img/proof-cape-coral-tundra.jpg (2019 Toyota Tundra
+   in Cape Coral — dealer lettering and the
    Fort Myers sign in frame, hood open; full-build curation swap,
    Dec 4, 2026),
    dimmed under a navy overlay; the booking widget remains the
    bright white card and its CTA remains red. Homepage only. */
 .hero.hero-home{color:#fff;background-color:#050a14;
-  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-cape-coral-tundra.jpg");.price-note{font-weight:800}.check{font-weight:700}
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
 .hero-home .eyebrow-loc{color:#bfdbfe}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
@@ -1130,7 +1130,7 @@ section[id]{scroll-margin-top:88px}
    freeze the Book buttons' color transitions and break the measured
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer-m.jpg")}}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-cape-coral-tundra.jpg")}}
 /* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
 Footer links were rendering as default browser blue/underlined on pages whose
 footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
