@@ -291,7 +291,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .sticky-bar a.call:hover{background:#1d4ed8}
 .sticky-bar a.book{background:var(--orange-cta);color:#fff;box-shadow:0 8px 20px rgba(225,29,46,.3)}
 .sticky-bar a.text{background:#fff;color:var(--ink);border:1px solid var(--line-ctl)}
-@media(min-width:960px){.sticky-bar{display:none} body{padding-bottom:0}}
+@media(min-width:960px){.sticky-bar{display:none} body{padding-bottom:0}} .sticky-bar.top-bar{position:static;left:auto;right:auto;bottom:auto;z-index:5;height:auto;padding:8px 10px;box-shadow:none;border-top:0;border-bottom:1px solid var(--line)} .sticky-bar.top-bar a.book{animation:none} .sticky-bar.top-bar a.book::before,.sticky-bar.top-bar a.book::after{display:none} body{padding-bottom:0}}
 
 /* ---------- Footer (navy; shield signs the page) ---------- */
 .site-footer{background:#050a14;color:var(--footer-text);padding:52px 0 34px;font-size:.95rem;border-top:1px solid var(--navy-brand)}
