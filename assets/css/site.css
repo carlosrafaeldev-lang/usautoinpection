@@ -425,11 +425,11 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   --hc-dot-active:var(--orange);
   --hc-caption-shade:rgba(15,23,42,.88);
   margin:38px auto 0;max-width:880px;border-radius:var(--radius);overflow:hidden;position:relative;
-  aspect-ratio:4/3;background:transparent;scroll-margin-top:96px}
+  height:auto;background:transparent;scroll-margin-top:96px}
 .hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:transparent;
   transition:opacity .6s ease,visibility 0s linear .6s}
-.hc-slide.is-active{opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
-.hc-slide img{width:100%;height:calc(100% - 38px);object-fit:cover;display:block}
+.hc-slide.is-active{position:relative;opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
+.hc-slide img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
 .hc-slide figcaption{position:static;padding:8px 16px 0;
   min-height:0;box-sizing:border-box;
   color:var(--muted);font-size:.85rem;font-weight:500;text-align:left;
@@ -451,7 +451,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   border-radius:50%;background:var(--hc-dot);transition:background .3s ease,transform .3s ease}
 .hc-dot.is-active::after{background:var(--hc-dot-active);transform:scale(1.25)}
 .hc-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
-@media(min-width:720px){.hero-carousel{aspect-ratio:16/8}}
+@media(min-width:720px){.hero-carousel .hc-slide img{aspect-ratio:16/8}}
 @media(max-width:560px){.hc-arrow{width:36px;height:36px}}
 @media (prefers-reduced-motion: reduce){.hc-slide,.hc-dot,.hc-dot::after{transition:none}}
 
@@ -1328,11 +1328,11 @@ includes section: its area paragraphs get gold check marks without any wording c
 .foot-grid{display:grid;gap:30px}
 @media(min-width:860px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
 .foot-col:not(.foot-brand) a:not(.btn){display:block;padding:6px 0}
-#blogCarousel{aspect-ratio:16/9;max-width:700px}
+#blogCarousel{max-width:700px}
 /* Keep the blog carousel photos cropped to fill (object-fit:cover) on
    every viewport: the homepage carousel also uses object-fit:cover, so
    the blog's 4:3 photos fill the 16:9 frame with no letterboxing. */
-#blogCarousel .hc-slide img{object-fit:cover}
+#blogCarousel .hc-slide img{aspect-ratio:16/9;object-fit:cover}
 /* ===== Navy-component text inside .content, Dec 7 2026 =====
    The article's inline <style> sets .content p / .content strong to
    dark slate. Those rules have the same specificity as the component
