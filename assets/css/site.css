@@ -16,7 +16,7 @@
              red    #E11D2E  primary CTA (Book), eyebrows,
                     accents, carousel active dot
              red-dk #B81524  CTA hover, small red text (AA)
-             blue   #2563EB  secondary buttons, links, focus
+             blue   #2563EB  secondary buttons, focus
              ink    #0f172a  headings; body slate #475569
              bg     white + light blue-gray #EEF4FF bands
              gold   #FBBF24  review stars / brand signature
@@ -227,10 +227,10 @@ h3{font-size:1.12rem;font-weight:600}
 
 .review-card.featured{grid-column:1/-1}
 .review-text.is-clamped{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
-.review-toggle{margin-top:8px;background:none;border:none;padding:0;font:inherit;font-size:.9rem;font-weight:500;color:var(--blue);cursor:pointer}
-.review-toggle:hover{text-decoration:underline;text-underline-offset:3px}
+.review-toggle{margin-top:8px;background:none;border:none;padding:0;font:inherit;font-size:.9rem;font-weight:500;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.review-toggle:hover{color:#b78f1d;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b78f1d}
 .review-glink{display:flex;width:fit-content;align-items:center;gap:6px;margin-top:12px;
-  color:var(--blue);font-size:.88rem;font-weight:500;text-decoration:none}
+  color:var(--ink);font-size:.88rem;font-weight:500;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
 .review-glink::after{content:"↗";font-size:.8rem}
 .review-glink:hover{text-decoration:underline;text-underline-offset:3px}
 
@@ -407,8 +407,8 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
    neighborhood chips for the 11 location pages, in the Google-style palette. */
 .crumbs{background:#fff;border-bottom:1px solid var(--line);font-size:.88rem;color:var(--muted)}
 .crumbs .wrap{padding-top:10px;padding-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.crumbs a{color:var(--blue);font-weight:600}
-.crumbs a:hover{color:var(--blue-dark)}
+.crumbs a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.crumbs a:hover{color:#b78f1d;text-decoration-color:#b78f1d}
 .area-chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
   font-size:.92rem;font-weight:600;color:var(--ink)}
 
@@ -595,7 +595,7 @@ details .a{animation:graftFadeSlide .3s ease}
   background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;
   text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.08);
   transition:background .18s,color .18s,box-shadow .18s,transform .18s ease}
-.hdr-social a:hover{background:var(--blue-soft);color:var(--blue);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hdr-social a:hover{background:var(--blue-soft);color:var(--ink);box-shadow:var(--shadow);transform:translateY(-1px)}
 .hdr-social a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .hdr-social svg{width:19px;height:19px;display:block}
 @media(max-width:959px){
@@ -613,7 +613,7 @@ details .a{animation:graftFadeSlide .3s ease}
    location line directly beneath it in the patriotic blue — two stacked
    lines, never one run-on paragraph. */
 
-.eyebrow-loc{color:var(--blue);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin:0 0 .95rem}
+.eyebrow-loc{color:var(--ink);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin:0 0 .95rem}
 .hero .eyebrow-loc{text-align:center}
 
 /* Fix 18 — booking form validation: required markers, inline errors,
@@ -738,7 +738,7 @@ details .a{animation:graftFadeSlide .3s ease}
    Contrast measured in tools/verify-fix24.js (WCAG ratios printed). */
 .hero{background:linear-gradient(180deg,#e6edf7 0%,#eef3f9 52%,#f7fafc 100%)}
 .hero .eyebrow-svc{color:#c8102e}
-.hero .eyebrow-loc{color:#1d4ed8}
+.hero .eyebrow-loc{color:#fff}
 .section.soft{background:#edf1f7}
 .trust{background:#e4eaf2}
 #reviews{background:#faf2ef}
@@ -767,7 +767,7 @@ details .a{animation:graftFadeSlide .3s ease}
   background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;
   text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.08);flex:none;margin-left:8px;
   transition:background .18s,color .18s,box-shadow .18s,transform .18s ease}
-.hdr-home:hover{background:var(--blue-soft);color:var(--blue);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hdr-home:hover{background:var(--blue-soft);color:var(--ink);box-shadow:var(--shadow);transform:translateY(-1px)}
 .hdr-home:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .hdr-home svg{width:19px;height:19px;display:block}
 @media(max-width:1199px) and (min-width:960px){
@@ -915,7 +915,7 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
 .hero.hero-home{color:#fff;background-color:#050a14;
   background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");.price-note{font-weight:800}.check{font-weight:700}
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
-.hero-home .eyebrow-loc{color:#bfdbfe}
+.hero-home .eyebrow-loc{color:#fff}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
 .hero-home h1 .gold{color:#fbbf24}
 .hero-home .sub,.hero-home .hw-lead{color:#fff}
@@ -1114,7 +1114,7 @@ section[id]{scroll-margin-top:88px}
 .hero:not(.hero-home){background-color:#050a14;color:#fff}
 .hero:not(.hero-home)::before{content:"";position:absolute;inset:0;z-index:1;
   background:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%)}
-.hero:not(.hero-home) .eyebrow{color:#bfdbfe}
+.hero:not(.hero-home) .eyebrow{color:#fff}
 .hero:not(.hero-home) h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
 .hero:not(.hero-home) h1 .gold{color:#fbbf24}
 .hero:not(.hero-home) .sub{color:#fff}
