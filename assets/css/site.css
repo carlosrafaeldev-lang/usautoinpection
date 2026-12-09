@@ -109,7 +109,7 @@ h3{font-size:1.12rem;font-weight:600}
 .header-cta{display:none;margin-left:26px;align-items:center;gap:14px}
 .menu-btn{margin-left:auto;background:#fff;border:1px solid var(--line-ctl);border-radius:999px;
   width:46px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
-.menu-btn i{display:block;width:20px;height:2px;background:var(--muted)}
+.menu-btn i{display:block;width:20px;height:2px;background:var(--muted)}.home-btn{background:#fff;border:1px solid var(--line-ctl);border-radius:999px;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none;flex:none}.home-btn svg{width:22px;height:22px;display:block}.home-btn:hover{border-color:var(--gold)}.home-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.hp-header .home-btn{width:48px;height:48px}
 .mobile-menu{position:fixed;inset:0;background:#fff;z-index:80;padding:22px;
   display:flex;flex-direction:column;gap:4px;transform:translateY(-102%);transition:transform .28s ease;overflow-y:auto;overscroll-behavior:contain}
 .mobile-menu.open{transform:translateY(0)}
