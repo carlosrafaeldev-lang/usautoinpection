@@ -79,14 +79,14 @@ window.dataLayer = window.dataLayer || [];
   body.sample-page h1{letter-spacing:-.02em}
   body.sample-page h2{letter-spacing:-.02em;font-size:clamp(1.8rem,5vw,2.6rem)}
   .crumb{font-size:.85rem;font-weight:600;color:var(--muted);margin-bottom:14px}
-  .crumb a{color:var(--blue);text-decoration:none}
-  .crumb a:hover{color:var(--blue-dark)}
+  .crumb a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:2px}
+  .crumb a:hover{color:#b78f1d}
   /* hero */
   .sr-hero{position:relative;background:#fff;color:var(--ink);overflow:hidden}
   .sr-hero-in{padding:52px 0 60px;display:grid;gap:34px}
   @media(min-width:980px){.sr-hero-in{grid-template-columns:1.05fr .95fr;align-items:center}}
   .sr-hero h1{color:var(--ink);font-size:clamp(2.1rem,6.2vw,3.4rem);font-weight:700;line-height:1.08;max-width:15ch}
-  .sr-hero h1 .gold{color:var(--blue)}
+  .sr-hero h1 .gold{color:#fbbf24}
   .sr-hero .sub{margin-top:16px;color:var(--muted);font-size:1.08rem;max-width:54ch}
   .sr-veh{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
   .sr-cover{position:relative;border-radius:24px;overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line);transform:rotate(.6deg)}
@@ -130,7 +130,7 @@ window.dataLayer = window.dataLayer || [];
   .viewer-stage img.fading{opacity:.25;transform:scale(.992)}
   .viewer-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:1px solid var(--line);
     background:#fff;color:var(--ink);font-size:1.25rem;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.18s;box-shadow:var(--shadow)}
-  .viewer-nav:hover{background:var(--blue-soft);color:var(--blue);border-color:transparent}
+  .viewer-nav:hover{background:var(--blue-soft);color:var(--ink);border-color:transparent}
   .viewer-nav.prev{left:12px}.viewer-nav.next{right:12px}
   .viewer-progress{height:4px;background:var(--line-soft)}
   .viewer-progress i{display:block;height:100%;background:var(--blue);width:3.4%;transition:width .25s ease}
@@ -140,7 +140,7 @@ window.dataLayer = window.dataLayer || [];
   .viewer-thumbs button span{display:block;text-align:center;font-size:.72rem;font-weight:700;color:var(--muted);margin-top:4px}
   .viewer-thumbs button:hover{opacity:1;transform:translateY(-2px)}
   .viewer-thumbs button.active{border-color:var(--blue);opacity:1}
-  .viewer-thumbs button.active span{color:var(--blue)}
+  .viewer-thumbs button.active span{color:var(--ink)}
   .viewer-actions{display:flex;flex-wrap:wrap;gap:12px;padding:0 20px 22px;background:var(--bg-soft)}
   /* breakdown cards */
   .inside-card{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);transition:transform .22s ease,box-shadow .22s ease;display:flex;flex-direction:column}
@@ -170,7 +170,7 @@ window.dataLayer = window.dataLayer || [];
   .timeline{display:grid;gap:16px;margin-top:34px}
   @media(min-width:900px){.timeline{grid-template-columns:repeat(4,1fr)}}
   .t-step{background:#fff;border:1px solid var(--line);border-radius:24px;padding:24px;position:relative;box-shadow:var(--shadow)}
-  .t-step .t-ic{width:46px;height:46px;border-radius:14px;background:var(--blue-soft);color:var(--blue);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:12px}
+  .t-step .t-ic{width:46px;height:46px;border-radius:14px;background:var(--blue-soft);color:var(--ink);display:flex;align-items:center;justify-content:center;font-weight:900;margin-bottom:12px}
   .t-step.done .t-ic{background:#166534;color:#fff}
   .t-step .t-time{font-size:.78rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue-dark);margin-bottom:4px}
   .t-step.done .t-time{color:#166534}
@@ -186,9 +186,9 @@ window.dataLayer = window.dataLayer || [];
 .sr-hero h1{color:#fff}
 .sr-hero h1 .gold{color:#fbbf24}
 .sr-hero .sub{color:#e8eaed}
-.sr-hero .eyebrow{color:#bfdbfe}
+.sr-hero .eyebrow{color:#fff}
 .sr-hero .crumb{color:#cbd5e1}
-.sr-hero .crumb a{color:#93c5fd}
+.sr-hero .crumb a{color:#fff}
 
 @media(max-width:720px){.sr-hero{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../assets/img/inspection-sl550-lift-m.jpg")}}
 /* Fix 49: right-sized mobile hero variant */
