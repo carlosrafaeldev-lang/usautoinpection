@@ -227,12 +227,12 @@ h3{font-size:1.12rem;font-weight:600}
 
 .review-card.featured{grid-column:1/-1}
 .review-text.is-clamped{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
-.review-toggle{margin-top:8px;background:none;border:none;padding:0;font:inherit;font-size:.9rem;font-weight:500;color:var(--ink);cursor:pointer;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
-.review-toggle:hover{color:#b78f1d;text-decoration:underline;text-underline-offset:3px;text-decoration-color:#b78f1d}
+.review-toggle{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 12px;border:1px solid var(--line-soft);border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;text-decoration:none}.review-toggle::after{content:"▾";font-size:.75rem;line-height:1;transition:transform .2s ease}.review-toggle[aria-expanded="true"]::after{transform:rotate(180deg)}
+.review-toggle:hover{border-color:var(--gold);color:#b78f1d}.review-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .review-glink{display:flex;width:fit-content;align-items:center;gap:6px;margin-top:12px;
-  color:var(--ink);font-size:.88rem;font-weight:500;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+  color:var(--ink);font-size:.88rem;font-weight:500;text-decoration:none}
 .review-glink::after{content:"↗";font-size:.8rem}
-.review-glink:hover{text-decoration:underline;text-underline-offset:3px}
+
 
 /* ---------- FAQ ---------- */
 details{background:#fff;border:1px solid var(--line-soft);border-radius:16px;padding:0 20px;margin-bottom:10px;box-shadow:0 1px 2px rgba(15,23,42,.08)}
