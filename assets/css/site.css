@@ -1372,12 +1372,12 @@ includes section: its area paragraphs get gold check marks without any wording c
 .hdr-social a{flex:none;width:22px;height:22px;border-radius:50%;background:#101827;border:1px solid #c9a227;display:inline-flex;align-items:center;justify-content:center}
 .hdr-social a svg{width:13px;height:13px;display:block}
 .hdr-social a img{width:13px;height:13px;display:block}
-.brand-logo img{width:36px;height:36px}
-.brand .b-name{font-size:.82rem}.brand .b-tag{display:none}
+.brand-logo img{width:30px;height:30px}
+.brand .b-name{font-size:.70rem}.brand .b-tag{font-size:.48rem;letter-spacing:.03em}.brand{gap:5px}.header-in{gap:4px}
 .site-header .home-btn{width:36px;height:36px}
 .site-header .home-btn svg{width:18px;height:18px}
-.menu-btn{width:38px;height:38px}
-.site-header .wrap{padding-left:10px;padding-right:10px}
+.menu-btn{width:38px;height:38px}@media (max-width:560px){.brand-logo img{width:28px;height:28px}.brand .b-name{font-size:.66rem}.brand .b-tag{font-size:.45rem}.site-header .home-btn{width:32px;height:32px}.menu-btn{width:34px;height:34px}.site-header .wrap{padding-left:6px;padding-right:6px}}
+.site-header .wrap{padding-left:8px;padding-right:8px}
 }
 @media (max-width:720px){
 section[id]{scroll-margin-top:118px}
