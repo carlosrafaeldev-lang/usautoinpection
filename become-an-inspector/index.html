@@ -21,7 +21,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../assets/css/site.css?v=20261209d">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261209e">
 <link rel="preload" as="image" href="../assets/img/inspection-ram-trx-undercarriage.jpg" media="(min-width:721px)" fetchpriority="high">
 <link rel="preload" as="image" href="../assets/img/inspection-ram-trx-undercarriage-m.jpg" media="(max-width:720px)" fetchpriority="high">
 <style>
@@ -307,7 +307,7 @@ window.dataLayer = window.dataLayer || [];
 function trackAction(name, type){ window.dataLayer.push({event:'site_action', action:name, action_type:type||''}); }
 function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:src||''}); }
 (function(){
-  var els = document.querySelectorAll('.reveal');
+  document.documentElement.classList.add('js');var els = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('is-visible')}); return; }
   var io = new IntersectionObserver(function(entries){
     entries.forEach(function(en){ if(en.isIntersecting){ en.target.classList.add('is-visible'); io.unobserve(en.target); } });

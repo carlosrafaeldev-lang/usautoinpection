@@ -332,9 +332,9 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .check-list span{color:#334155}
 
 /* ---------- Reveal animation (driven by preserved site JS) ---------- */
-.reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
-.reveal.is-visible{opacity:1;transform:none}
-@media(prefers-reduced-motion:reduce){.reveal{opacity:1;transform:none;transition:none}}
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+html.js .reveal.is-visible{opacity:1;transform:none}.reveal.reveal--left{transform:translateX(-24px)}.reveal.reveal--right{transform:translateX(24px)}.reveal.reveal--zoom{transform:scale(.96)}.reveal-stagger>.reveal:nth-child(2){transition-delay:.08s}.reveal-stagger>.reveal:nth-child(3){transition-delay:.16s}.reveal-stagger>.reveal:nth-child(4){transition-delay:.24s}.reveal-stagger>.reveal:nth-child(5){transition-delay:.32s}.reveal-stagger>.reveal:nth-child(6){transition-delay:.4s}.review-card{transition:transform .25s ease}html.js .review-card:hover{transform:translateY(-3px)}.card{transition:transform .25s ease}html.js .card:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
 
 /* ---------- 2026 photo layer: covers + gallery micro-interactions ---------- */
 .gallery figure{box-shadow:var(--shadow)}

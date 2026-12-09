@@ -11,7 +11,7 @@
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.usautoinspection.com/pricing/">
 <link rel="icon" href="../assets/img/logo.jpg">
-<link rel="stylesheet" href="../assets/css/site.css?v=20261209d">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261209e">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700;900&display=swap" rel="stylesheet">
@@ -64,7 +64,7 @@
 <h2>$280 Flat — Everything Included</h2>
 <p class="price-note">$280 before you sign — versus buying a used car with hidden issues that could cost you thousands of dollars.</p>
 <p class="lede">Our main service: an independent, in-person inspection of the used car you are thinking of buying, carried out at the seller's location in Southwest Florida. You get the full findings in writing, with photos and video, so you can decide with the facts in front of you.</p>
-<div class="card">
+<div class="card reveal">
 <h3>Everything the inspection includes</h3>
 <ul>
 <li>Full visual inspection of the car, inside and out</li>
@@ -97,7 +97,7 @@
 <div class="wrap">
 <p class="eyebrow">Other Service</p>
 <h2>VIN Review — $25</h2>
-<div class="card">
+<div class="card reveal reveal--left">
 <p>Send the VIN and the seller's listing link, and a real reviewer checks the vehicle's history — accident reports, title brands, open recalls, service records, and the listing itself — then emails you a plain-English summary within about 24 hours, with the source link included when a source has one. The review helps you spot red flags early and decide whether the car is worth an in-person inspection.</p>
 <p><a class="btn btn-navy" href="https://www.usautoinspection.com/vin-review/#order">Order VIN Review</a></p>
 </div>
@@ -107,7 +107,7 @@
 <div class="wrap">
 <p class="eyebrow">Other Service</p>
 <h2>DIY Guide — $9.99</h2>
-<div class="card">
+<div class="card reveal reveal--right">
 <p>The DIY Used Car Inspection Guide is a step-by-step guide that walks you through checking a used car yourself, in plain language. It is a digital PDF, delivered by email after payment, so you can take it with you when you go to see a car.</p>
 <p><a class="btn btn-navy" href="https://www.usautoinspection.com/diy-guide/#order">Get the DIY Guide — $9.99</a></p>
 </div>
@@ -117,7 +117,7 @@
 <div class="wrap">
 <p class="eyebrow">Free Tool</p>
 <h2>Used Car Buyer Assistant — Free</h2>
-<div class="card">
+<div class="card reveal reveal--zoom">
 <p>The Used Car Buyer Assistant is a free online tool for used-car buyers. It includes a VIN Decoder, a Recall Check, a Car Cost Calculator, and a 22-Point Inspection Checklist — everything you need to start checking a car before you buy, at no cost.</p>
 <p><a class="btn btn-navy" href="https://app.usautoinspection.com/">Open the Free Buyer Tool</a></p>
 </div>
@@ -363,5 +363,5 @@ function submitBookingRequest(){
 }
 updateDealerLabels();
 </script>
-</body>
+<script>(function(){document.documentElement.classList.add('js');var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e);});})();</script></body>
 </html>
