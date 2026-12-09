@@ -491,7 +491,7 @@ html.js .reveal.is-visible{opacity:1;transform:none}.reveal.reveal--left{transfo
 .btn:hover{transform:translateY(-1px)}
 .btn:active{transform:translateY(0) scale(.99)}
 .card,.process-step,.review-card,.price-card{transition:transform .25s ease,box-shadow .25s ease}
-.card:hover,.process-step:hover,.review-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}
+.card:hover,.process-step:hover,.review-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}.reviews-rating{background:#fff;border:1px solid var(--line-soft);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow)}.review-card::after{content:"”";position:absolute;right:16px;bottom:8px;font-family:Georgia,'Times New Roman',serif;font-size:3.2rem;line-height:1;color:var(--gold);opacity:.22;pointer-events:none}
 details .a{animation:graftFadeSlide .3s ease}
 @keyframes graftFadeSlide{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
 .area-chips a,.area-chips span{transition:border-color .18s,background .18s,color .18s,transform .18s}
