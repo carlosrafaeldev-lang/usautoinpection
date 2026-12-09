@@ -28,7 +28,7 @@
 </div>
 </div>
 <a class="btn btn-gold hp-book" href="#contact" onclick="trackBookClick('header')">Book My Inspection</a>
-<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu(true)"><i></i><i></i><i></i></button>
+<button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
 </div>
 </header>
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
@@ -40,10 +40,15 @@
 <a class="mm-link" href="/#reviews" onclick="toggleMobileMenu(false)">Google Reviews</a>
 <a class="mm-link" href="/#faq" onclick="toggleMobileMenu(false)">FAQ</a>
 <a class="mm-link" href="/gallery/" onclick="toggleMobileMenu(false)">Gallery</a>
+<a class="mm-link" href="/blog/" onclick="toggleMobileMenu(false)">Blog</a> 
 <a class="mm-link" href="/locations/" onclick="toggleMobileMenu(false)">Service Areas</a>
 <a class="mm-link" href="/coverage/" onclick="toggleMobileMenu(false)">Licensed &amp; Insured</a>
 <a class="mm-link" href="https://app.usautoinspection.com/" onclick="toggleMobileMenu(false)">Free Buyer Tools</a>
 <a class="mm-link" href="/become-an-inspector/" onclick="toggleMobileMenu(false)">Become an Inspector</a>
+ <div class="mm-actions">
+  <a class="btn btn-gold" href="#contact" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')">Book My Inspection</a>
+  <a class="btn btn-navy" href="tel:+12396725543" onclick="toggleMobileMenu(false)">Call / Text</a>
+ </div>
 </div>
 <main id="main">
 <section class="section">
@@ -249,16 +254,21 @@
 var BOOKING_WORKER_URL = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
 var turnstileToken = '';
 function trackAction(){}
-function trackBookClick(){}
-function toggleMobileMenu(open){
-  var menu = document.getElementById('mobileMenu');
-  if(!menu) return;
-  menu.setAttribute('aria-hidden', open ? 'false' : 'true');
-  var btn = document.querySelector('.site-header .menu-btn');
-  if(btn) btn.setAttribute('aria-expanded', open ? 'true' : 'false');
-  document.body.style.overflow = open ? 'hidden' : '';
-  if(open) menu.scrollTop = 0;
+
+ function trackBookClick(){}
+ function toggleMobileMenu(open){
+ var menu=document.getElementById('mobileMenu');
+ if(!menu)return;
+ var show=typeof open==='boolean'?open:!menu.classList.contains('open');
+ menu.classList.toggle('open',show);
+ menu.setAttribute('aria-hidden',show?'false':'true');
+ var btn=document.querySelector('.site-header .menu-btn');
+ if(btn)btn.setAttribute('aria-expanded',show?'true':'false');
+ document.body.classList.toggle('menu-open',show);
+ document.body.style.overflow=show?'hidden':'';
+ if(show)menu.scrollTop=0;
 }
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
 function onTurnstileSuccess(token){ turnstileToken = token || ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification complete'; }
 function onTurnstileExpired(){ turnstileToken = ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification expired — please try again'; }
 function onTurnstileError(){ turnstileToken = ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification unavailable — you can still submit your request'; }
