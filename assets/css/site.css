@@ -1355,3 +1355,41 @@ includes section: its area paragraphs get gold check marks without any wording c
 .content .short-answer a{color:#c9a227}
 .content .blog-cta p{color:#e8eaed}
 .content .blog-cta h2{color:#fff}
+
+/* ===== 2026-12-09 follow-up: desktop header trio, mobile header social, top trio removed, FAQ phone hardening, pricing hero ===== */
+.sticky-bar.top-bar{display:none!important}
+.hdr-call,.hdr-text{display:none}
+@media (min-width:721px){
+.site-header .wrap{flex-wrap:nowrap}
+.hdr-call,.hdr-text{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Roboto,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.hdr-call{background:#2563eb;color:#fff}
+.hdr-text{background:#fff;color:#0b1220;border:1px solid #cbd5e1}
+.hdr-social{display:none!important}
+}
+.hdr-social{display:none}
+@media (max-width:720px){
+.hdr-social{display:inline-flex;align-items:center;gap:3px;margin-left:4px}
+.hdr-soc{flex:none;width:22px;height:22px;border-radius:50%;background:#101827;border:1px solid #c9a227;display:inline-flex;align-items:center;justify-content:center}
+.hdr-soc svg{width:13px;height:13px;display:block}
+.hdr-soc img{width:13px;height:13px;display:block}
+.brand-logo img{width:36px;height:36px}
+.brand .b-name{font-size:.82rem}
+.site-header .home-btn{width:36px;height:36px}
+.site-header .home-btn svg{width:18px;height:18px}
+.menu-btn{width:38px;height:38px}
+.site-header .wrap{padding-left:10px;padding-right:10px}
+}
+@media (max-width:720px){
+section[id]{scroll-margin-top:118px}
+.mobile-menu{pointer-events:none}
+.mobile-menu.open{pointer-events:auto}
+.faq details summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.faq details.reveal{opacity:1!important;transform:none!important}
+}
+.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");background-size:cover;background-position:center;color:#fff}
+.pricing-hero .eyebrow{color:#f5c044}
+.pricing-hero h1{color:#fff}
+.pricing-hero .lede{color:#e8eef7}
+.pricing-hero h2{color:#fff}
+.pricing-hero .price-note{color:#f5c044}
+#inspection{padding-top:28px}
