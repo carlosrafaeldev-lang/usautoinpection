@@ -168,10 +168,10 @@ h3{font-size:1.12rem;font-weight:600}
 .process-step p{color:var(--muted);font-size:.96rem;margin-top:6px}
 
 /* ---------- Gallery ---------- */
-.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.gallery figure{border-radius:24px;overflow:hidden;position:relative;box-shadow:var(--shadow)}
-.gallery img{width:100%;height:auto;object-fit:cover;aspect-ratio:4/3}
-.gallery figcaption{position:static;padding:8px 2px 0;color:var(--muted);font-size:.9rem;line-height:1.4;font-weight:500;
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.gallery figure{border-radius:24px;overflow:hidden;position:relative;box-shadow:var(--shadow);height:auto;background:#fff;display:flex;flex-direction:column}
+.gallery img{width:100%;height:auto;object-fit:cover;aspect-ratio:4/3;flex:none}
+.gallery figcaption{position:static;padding:10px 12px 14px;flex:none;color:var(--muted);font-size:.9rem;line-height:1.4;font-weight:500;
   background:none}
 @media(min-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
 
