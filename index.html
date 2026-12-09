@@ -812,7 +812,7 @@ window.dataLayer = window.dataLayer || [];
           <a class="btn btn-outline-dark" href="assets/reports/sample-diagnostic-scan.pdf" download onclick="trackAction('sample_diagnostic_pdf_click','sampleReport')">Diagnostic Scan (PDF)</a>
           <a class="btn btn-gold" href="#contact" onclick="trackBookClick('sample_report')">Get a Report Like This</a>
         </p>
-        <p style="margin-top:14px"><a href="sample-report/" style="font-weight:700;color:var(--navy)" onclick="trackAction('sample_report_page_click','sampleReport')">Flip through the report page by page →</a></p>
+        <p style="margin-top:14px"><a class="btn btn-outline" href="sample-report/" onclick="trackAction('sample_report_page_click','sampleReport')">Flip through the report page by page →</a></p>
       </div>
     </div>
   </div>
@@ -887,7 +887,7 @@ window.dataLayer = window.dataLayer || [];
 </section>
 
 <!-- Fix 44: the request note + sample-report link moved here from the hero — directly above the booking form, where they support it. -->
-<div class="wrap"><p class="hero-note pre-form-note"><strong>Request first, pay when ready.</strong> <a href="sample-report/" onclick="trackAction('sample_report_click_hero','sampleReport')">See a sample report</a></p></div>
+<div class="wrap"><p class="hero-note pre-form-note"><strong>Request first, pay when ready.</strong> <a class="btn btn-outline" href="sample-report/" onclick="trackAction('sample_report_click_hero','sampleReport')">See a sample report</a></p></div>
 
 <!-- ================= BOOKING FORM ================= -->
 <section class="section soft" id="contact">
