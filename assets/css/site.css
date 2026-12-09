@@ -425,8 +425,8 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   --hc-dot-active:var(--orange);
   --hc-caption-shade:rgba(15,23,42,.88);
   margin:38px auto 0;max-width:880px;border-radius:var(--radius);overflow:hidden;position:relative;
-  box-shadow:var(--shadow-lg);aspect-ratio:4/3;background:#fff;scroll-margin-top:96px}
-.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:#fff;
+  aspect-ratio:4/3;background:transparent;scroll-margin-top:96px}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:transparent;
   transition:opacity .6s ease,visibility 0s linear .6s}
 .hc-slide.is-active{opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
 .hc-slide img{width:100%;height:calc(100% - 38px);object-fit:cover;display:block}
@@ -434,6 +434,8 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   min-height:0;box-sizing:border-box;
   color:var(--muted);font-size:.85rem;font-weight:500;text-align:left;
   background:none}
+  /* Dark-hero caption: muted-on-dark tone. */
+  .hero-home .hc-slide figcaption{color:var(--band-muted)}
 .hc-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;
   border-radius:50%;border:0;padding:0;background:var(--hc-arrow-bg);color:var(--hc-arrow-fg);
   box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;cursor:pointer}
@@ -449,7 +451,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   border-radius:50%;background:var(--hc-dot);transition:background .3s ease,transform .3s ease}
 .hc-dot.is-active::after{background:var(--hc-dot-active);transform:scale(1.25)}
 .hc-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
-@media(min-width:720px){.hero-carousel{aspect-ratio:16/8}.hc-slide img{object-fit:contain}}
+@media(min-width:720px){.hero-carousel{aspect-ratio:16/8}}
 @media(max-width:560px){.hc-arrow{width:36px;height:36px}}
 @media (prefers-reduced-motion: reduce){.hc-slide,.hc-dot,.hc-dot::after{transition:none}}
 
@@ -1328,9 +1330,8 @@ includes section: its area paragraphs get gold check marks without any wording c
 .foot-col:not(.foot-brand) a:not(.btn){display:block;padding:6px 0}
 #blogCarousel{aspect-ratio:16/9;max-width:700px}
 /* Keep the blog carousel photos cropped to fill (object-fit:cover) on
-   every viewport: the homepage carousel switches its slides to
-   object-fit:contain at min-width:720px, which would letterbox the
-   blog's 4:3 photos inside the 16:9 frame. */
+   every viewport: the homepage carousel also uses object-fit:cover, so
+   the blog's 4:3 photos fill the 16:9 frame with no letterboxing. */
 #blogCarousel .hc-slide img{object-fit:cover}
 /* ===== Navy-component text inside .content, Dec 7 2026 =====
    The article's inline <style> sets .content p / .content strong to
