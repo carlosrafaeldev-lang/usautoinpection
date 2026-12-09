@@ -344,7 +344,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 
 /* ---------- Hero vehicle widget — the Google-style search box ---------- */
 .hero-widget{margin:26px auto 0;background:#fff;border:1px solid var(--line-soft);border-radius:24px;
-  padding:18px;box-shadow:var(--shadow-search);max-width:880px;text-align:left}
+  padding:18px;box-shadow:var(--shadow-search);max-width:880px;text-align:left}/* Hero trust card: Google rating badge in the homepage hero (replaces the old text trust line). White card, same 24px radius and soft shadow family as .hero-widget. */.hero-trust-card{display:inline-flex;align-items:center;gap:7px;margin:10px 0 0;padding:5px 12px;background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);color:var(--ink);font-size:.82rem;font-weight:700;line-height:1;text-decoration:none;white-space:nowrap}.hero-trust-card img{width:16px;height:16px;display:block;flex:none}.hero-trust-card .hero-trust-stars{color:var(--yellow);font-size:.75rem;letter-spacing:.08em}.hero-trust-card:hover{border-color:var(--line);box-shadow:var(--shadow-lg)}.hero-trust-card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
 .hw-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
 .hw-fields input{width:100%;padding:13px 14px;border-radius:999px;border:1px solid var(--line-ctl);background:#fff;color:var(--ink);font:inherit;font-size:.95rem}
 .hw-fields input::placeholder{color:var(--faint)}
