@@ -326,7 +326,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .area-chips a{border:1px solid var(--line-ctl);background:#fff;border-radius:999px;padding:.45rem .95rem;
   text-decoration:none;font-weight:500;font-size:.9rem;color:var(--ink)}
 .area-chips a:hover{border-color:var(--orange);color:var(--orange-dark);background:var(--orange-soft)}
-.check-list{list-style:none;display:grid;gap:10px;margin-top:14px}
+.check-list{list-style:none;display:grid;gap:10px;margin-top:14px}#inspection .card>ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){#inspection .card>ul{grid-template-columns:1fr 1fr}}#inspection .card>ul>li{position:relative;padding:16px 16px 16px 50px;background:#f8fafc;border:1px solid var(--line-soft);border-radius:16px;box-shadow:var(--shadow);color:#334155}#inspection .card>ul>li::before{content:"✓";position:absolute;left:14px;top:14px;width:24px;height:24px;border-radius:50%;background:#16a34a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;line-height:1}#inspection .card>ul>li strong{color:var(--navy)}#inspection .card>ul:last-of-type>li::before{content:"$";background:#2563eb}#services .card h3::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#16a34a;color:#fff;font-size:12px;font-weight:900;margin-right:10px;vertical-align:3px}
 .check-list li{display:flex;gap:10px;align-items:flex-start}
 .check-list svg{flex:none;margin-top:4px;stroke:var(--green)}
 .check-list span{color:#334155}
