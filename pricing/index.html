@@ -254,7 +254,9 @@
 var BOOKING_WORKER_URL = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
 var turnstileToken = '';
 function trackAction(){}
-function toggleMobileMenu(open){
+
+ function trackBookClick(){}
+ function toggleMobileMenu(open){
  var menu=document.getElementById('mobileMenu');
  if(!menu)return;
  var show=typeof open==='boolean'?open:!menu.classList.contains('open');
