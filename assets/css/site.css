@@ -57,7 +57,7 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 img{max-width:100%;display:block}
-a{color:var(--blue)}
+/* Base links: site ink with a gold underline - never browser blue. Plain element selector, so .btn, menu, footer, crumbs, chips and all other classed links keep their own styling. Hover matches the in-content links already styled on the site (.blog-toc a, .related-card h3 a). */ a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:2px} a:hover,a:focus-visible{color:#b78f1d;text-decoration-color:#b78f1d} a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
 .skip-link{position:absolute;left:16px;top:-100px;z-index:300;background:var(--navy);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;text-decoration:none;transition:top .15s ease}
 .skip-link:focus{top:12px;color:#fff;outline:3px solid var(--blue);outline-offset:2px}
 .wrap{width:min(1160px,100% - 40px);margin-inline:auto}
