@@ -583,7 +583,7 @@ details .a{animation:graftFadeSlide .3s ease}
 .header-cta{flex:none;white-space:nowrap}
 @media(max-width:1199px) and (min-width:561px){.header-in{gap:10px}.brand img{width:48px;height:48px}}
 
-@media(max-width:1199px){.header-in{flex-wrap:wrap}}
+@media(max-width:1199px){.header-in{flex-wrap:nowrap}}
 
 /* ---------- Header social icons (owner directive, Dec 3 2026) ----------
    Facebook / Instagram / YouTube / TikTok icon links in the header brand
@@ -1076,6 +1076,15 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
   .hp-header .b-name{font-size:.97rem}
   .hp-header .b-tag{font-size:.61rem;letter-spacing:.11em}
   .hp-header .menu-btn{width:46px;height:46px}
+}
+@media(max-width:560px){
+.hp-header .header-in{gap:6px}
+.hp-header .brand{gap:6px}
+.hp-header .brand img{width:32px;height:32px}
+.hp-header .b-name{font-size:.86rem}
+.hp-header .b-tag{font-size:.5rem;letter-spacing:.05em}
+.hp-header .home-btn{width:44px;height:44px}
+.hp-header .menu-btn{width:44px;height:44px}
 }
 .mobile-menu{visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s}
 .mobile-menu.open{visibility:visible;transition:transform .28s ease}
