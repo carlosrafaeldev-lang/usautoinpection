@@ -413,10 +413,10 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
   font-size:.92rem;font-weight:600;color:var(--ink)}
 
 /* ---------- Hero carousel (Dec 3, 2026) ----------
-   The hero photo card is now a carousel of the High-Value Cars
+   The hero carousel shows the High-Value Cars
    cover photos. Component colors live in the --hc-* variables
    below so the site-wide color pass can retune the carousel
-   from this one block; everything else reuses system variables. */
+   from this one block; everything else reuses system variables. The carousel has no card or frame: photos fill the area edge to edge and captions sit on the section background. */
 .hero-carousel{
   --hc-arrow-bg:var(--bg);
   --hc-arrow-fg:var(--orange-dark);
