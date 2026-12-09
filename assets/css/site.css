@@ -1369,11 +1369,11 @@ includes section: its area paragraphs get gold check marks without any wording c
 .hdr-social{display:none}
 @media (max-width:720px){
 .hdr-social{display:inline-flex;align-items:center;gap:3px;margin-left:4px}
-.hdr-soc{flex:none;width:22px;height:22px;border-radius:50%;background:#101827;border:1px solid #c9a227;display:inline-flex;align-items:center;justify-content:center}
-.hdr-soc svg{width:13px;height:13px;display:block}
-.hdr-soc img{width:13px;height:13px;display:block}
+.hdr-social a{flex:none;width:22px;height:22px;border-radius:50%;background:#101827;border:1px solid #c9a227;display:inline-flex;align-items:center;justify-content:center}
+.hdr-social a svg{width:13px;height:13px;display:block}
+.hdr-social a img{width:13px;height:13px;display:block}
 .brand-logo img{width:36px;height:36px}
-.brand .b-name{font-size:.82rem}
+.brand .b-name{font-size:.82rem}.brand .b-tag{display:none}
 .site-header .home-btn{width:36px;height:36px}
 .site-header .home-btn svg{width:18px;height:18px}
 .menu-btn{width:38px;height:38px}
