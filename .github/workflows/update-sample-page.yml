@@ -48,9 +48,9 @@ jobs:
           print('scan gold button replaced', n)
           reps = [
             ("<title>Sample Pre-Purchase Inspection Report — 29-Page Report &amp; Scan | U.S. Auto Inspection</title>", "<title>Sample Pre-Purchase Inspection Report — 49-Page Report &amp; Scan | U.S. Auto Inspection</title>"),
-            ("flip through all 29 pages, the diagnostic scan and the Buyer Confidence verdict from an actual inspection we performed.", "flip through all 49 pages, the diagnostic scan and the Buyer Confidence verdict from an actual inspection we performed."),
-            ("A 29-page inspection report + full diagnostic scan from an inspection we performed. Verdict, snapshot and a clear next step.", "A 49-page inspection report + full diagnostic scan from an inspection we performed. Verdict, snapshot and a clear next step."),
-            ("Flip through a 29-page pre-purchase inspection report and its diagnostic scan — what every buyer receives about 2 hours after the inspection.", "Flip through a 49-page pre-purchase inspection report and its diagnostic scan — what every buyer receives about 2 hours after the inspection."),
+            ("See a pre-purchase inspection report before you book: flip through all 29 pages, the diagnostic scan and the Buyer Confidence verdict from an actual inspection.", "See a pre-purchase inspection report before you book: flip through all 49 pages, the diagnostic scan and the Buyer Confidence verdict from an actual inspection."),
+            ("A 29-page inspection report + full diagnostic scan from an inspection we performed. Verdict, snapshot, photos and attention items — flip through every page before you book.", "A 49-page inspection report + full diagnostic scan from an inspection we performed. Verdict, snapshot, photos and attention items — flip through every page before you book."),
+            ("Flip through a 29-page pre-purchase inspection report and its diagnostic scan — what every buyer receives in about 2 hours.", "Flip through a 49-page pre-purchase inspection report and its diagnostic scan — what every buyer receives in about 2 hours."),
             ("the same 29-page report, diagnostic scan and photo documentation every buyer receives by email about 2 hours after the inspection.", "the same 49-page report, diagnostic scan and photo documentation every buyer receives by email about 2 hours after the inspection."),
             ("2017 Jaguar F-TYPE SVR Convertible</span>", "2021 Toyota Venza Limited</span>"),
             ("Porsche Fort Myers</span>", "AutoNation Toyota Fort Myers</span>"),
