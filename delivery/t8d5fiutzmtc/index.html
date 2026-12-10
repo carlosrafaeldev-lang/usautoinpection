@@ -5,6 +5,13 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
 <title>2021 Toyota Venza Limited — Interactive Inspection Tour</title>
+<meta property="og:type" content="website">
+<meta property="og:title" content="2021 Toyota Venza Limited — Interactive Inspection Tour">
+<meta property="og:description" content="Your pre-purchase inspection in one place: documents first, then the full tour of your 2021 Toyota Venza Limited — every photo, finding and system, area by area.">
+<meta property="og:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/venza-base.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2021 Toyota Venza Limited — Interactive Inspection Tour">
+<meta name="twitter:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/venza-base.png">
 <meta name="theme-color" content="#101827">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -36,7 +43,18 @@
   #side{flex:0 0 auto;display:flex;flex-direction:column}
   #main{flex:1 1 auto;display:flex;flex-direction:column;min-height:0;min-width:0;
         padding-bottom:calc(var(--barh) + var(--sab))}
-  #vwrap{flex:1 1 auto;display:flex;flex-direction:column;min-height:0}
+  #vwrap{flex:1 1 auto;display:flex;flex-direction:column;min-height:0;
+         overflow-y:auto;overscroll-behavior:contain;scrollbar-width:none;
+         /* final gap inside the scroll area; the fixed app bar itself is cleared
+            by #main's padding-bottom (bar height + safe-area inset) below the
+            in-flow footer, so the last element always stops well above it */
+         padding-bottom:calc(var(--sab) + 28px)}
+  #vwrap::-webkit-scrollbar{display:none}
+  /* stage views: an equal growing space above the group (this ::before) and
+     below it (the .spacer) centers photo + caption + controls vertically when
+     the group is shorter than the stage area; when it is taller, both spaces
+     shrink to their minimum and the column simply scrolls from the top */
+  body.stageview #vwrap::before{content:"";flex:1 1 auto;min-height:6px}
   #vwrap.vin{animation:vin .22s ease both}
   @keyframes vin{from{opacity:.2;transform:translateX(12px)}to{opacity:1;transform:translateX(0)}}
   header{background:var(--navy);color:#fff;border-bottom:3px solid var(--gold);flex:0 0 auto;
@@ -132,8 +150,8 @@
   .rail.fl.fr{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%);
            mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%)}
   /* ------- info panel (data cards under the stage) ------- */
-  #panel{flex:0 1 auto;display:none;padding:2px calc(12px + var(--sar)) 18px calc(12px + var(--sal));
-         overflow-y:auto;max-height:46vh;overscroll-behavior:contain}
+  #panel{flex:0 0 auto;display:none;padding:2px calc(12px + var(--sar)) 18px calc(12px + var(--sal));
+         overflow:visible;max-height:none !important}
   #panel.show{display:block}
   .dcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:640px;margin:0 auto 9px}
   .dcard-hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
@@ -263,11 +281,12 @@
     #appnav .tab[data-view="documents"].on{background:var(--gold);box-shadow:none}
     #navfade{display:none}
     #main{padding-bottom:0}
+    #vwrap{padding-bottom:28px}
     .hint{padding-top:12px;font-size:13px}
     #stage{margin:12px 18px 0;border-radius:14px;max-height:66vh}
     #framelabel{font-size:14px;padding-top:10px}
     .chips{padding-left:18px;padding-right:18px}
-    #panel{max-height:76vh !important;padding:6px 18px 24px}
+    #panel{padding:6px 18px 24px}
     .dcard,.codecard,.note,.ptitle,.fluids{max-width:780px}
     #panel.show[data-view="documents"]{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start;
             max-width:1080px;margin:0 auto;width:100%}
@@ -428,6 +447,15 @@ function chipRow(el, items, activeIdx, cls, onclick){
 function applyT(){ wrap.style.transform=`translate(${tx}px,${ty}px) scale(${scale})`; }
 function resetZoom(){ scale=1; tx=0; ty=0; applyT(); }
 function hideSpin(){ spinImgs.forEach(im=>im.style.display='none'); spotEls.forEach(e=>e.remove()); spotEls=[]; }
+function stepFrame(d){ stopAuto(); frame=(frame+d+SPIN.length)%SPIN.length; showFrame(); }
+function spinChips(){
+  chipsEl.innerHTML=''; chipsEl.classList.add('show');
+  const mk=(txt,fn)=>{ const c=document.createElement('button'); c.className='chip alt'; c.textContent=txt;
+    c.addEventListener('click',fn); chipsEl.appendChild(c); };
+  mk('‹ Prev', ()=>stepFrame(-1));
+  mk('Next ›', ()=>stepFrame(1));
+  requestAnimationFrame(refreshRails);
+}
 function showFrame(){
   spinImgs.forEach((im,i)=>im.style.display = i===frame?'block':'none');
   altImg.style.display='none';
@@ -505,7 +533,7 @@ function galChips(){
 }
 function openGal(i){
   if(i<0||i>=GAL_FLAT.length) return;
-  galIdx=i; setCompact(true); const p=GAL_FLAT[i];
+  galIdx=i; setCompact(true); setStageView(true); const p=GAL_FLAT[i];
   panelEl.innerHTML=''; panelEl.classList.remove('show');
   stage.style.display='block'; labelEl.style.display='block';
   resetZoom();
@@ -513,17 +541,17 @@ function openGal(i){
   galChips();
 }
 function closeGal(){
-  galIdx=-1; setCompact(false); resetZoom(); hideSpin(); altImg.style.display='none';
+  galIdx=-1; setCompact(false); setStageView(false); resetZoom(); hideSpin(); altImg.style.display='none';
   stage.style.display='none'; dotsEl.style.display='none';
   labelEl.style.display='block';
   labelEl.textContent='All Photos — '+GAL_FLAT.length+' photos · tap any photo to view it full size';
   chipRow(chipsEl,null); chipRow(chips2El,null);
   renderPanel();
-  requestAnimationFrame(()=>{ panelEl.scrollTop=0; });
+  requestAnimationFrame(()=>{ panelEl.scrollTop=0; vwrap.scrollTop=0; });
 }
 /* ------- scan: original Autel pages, opened full size over the summary ------- */
 function openScanPage(n){
-  scanPage=n; setCompact(true); resetZoom();
+  scanPage=n; setCompact(true); setStageView(true); resetZoom();
   panelEl.innerHTML=''; panelEl.classList.remove('show'); panelEl.style.maxHeight='';
   stage.style.display='block'; labelEl.style.display='block'; dotsEl.style.display='none';
   const p=PHOTOVIEWS.scan.photos[n-1];
@@ -621,9 +649,11 @@ function renderPanel(){
 /* ------- view switching ------- */
 const PHOTO_HINT="Drag to look around · Pinch to zoom";
 function setCompact(b){ document.body.classList.toggle('compact', !!b); }
+function setStageView(b){ document.body.classList.toggle('stageview', !!b); }
 function setView(v){
   view=v; altIdx=0; detail="wheel"; galIdx=-1; scanPage=0; resetZoom(); stopAuto();
   setCompact(!(v==="documents"||v==="photos"||v==="scan")); // photo views collapse the header so stage + rails + card fit
+  setStageView(["exterior","interior","tires","engine","under","trunk"].includes(v));
   document.querySelectorAll('.tab').forEach(t=>t.classList.toggle('on',t.dataset.view===v));
   panelEl.dataset.view=v;
   vwrap.classList.remove('vin'); void vwrap.offsetWidth; vwrap.classList.add('vin'); // app-like instant switch
@@ -639,7 +669,7 @@ function setView(v){
                      : v==="tires" ? "Pick a corner · Pinch to zoom into the real photo"
                      : isScan ? "Every system, in full — the original report is at the bottom"
                      : PHOTO_HINT;
-  if(v==="exterior"){ chipRow(chipsEl,null); chipRow(chips2El,null); showFrame(); startAuto(); }
+  if(v==="exterior"){ spinChips(); chipRow(chips2El,null); showFrame(); startAuto(); }
   else if(v==="tires"){ showTire(); }
   else if(isScan){ chipRow(chipsEl,null); chipRow(chips2El,null); hideSpin(); altImg.style.display='none'; }
   else if(isDoc){ chipRow(chipsEl,null); chipRow(chips2El,null); hideSpin(); altImg.style.display='none'; }
@@ -648,7 +678,7 @@ function setView(v){
   else { showAlt(); }
   renderPanel();
   if(v==="tires") renderTireCard();
-  requestAnimationFrame(()=>{ panelEl.scrollTop=0; // a view always opens at its top (headings first)
+  requestAnimationFrame(()=>{ panelEl.scrollTop=0; vwrap.scrollTop=0; // a view always opens at its top (headings first)
     refreshRails();
     if(window.matchMedia('(max-width:1023px)').matches)
       centerInRail(navEl, navEl.querySelector('.tab.on'), true); });
@@ -734,7 +764,7 @@ if(q.has('view')){ const v=q.get('view');
   if(q.has('photo') && view==="photos"){ const i=GAL_FLAT.findIndex(x=>x.n===+q.get('photo')); if(i>=0) openGal(i); }
 } else setView('documents');
 if(q.has('open')) openSheet(+q.get('open'));
-window.__test={ spinTo(i){ stopAuto(); frame=i; showFrame(); }, openSheet, setView, openScanPage, doInstall,
+window.__test={ spinTo(i){ stopAuto(); frame=i; showFrame(); }, stepFrame, openSheet, setView, openScanPage, doInstall,
   selectCorner(id){ const i=CORNERS.findIndex(c=>c.id===id); if(i>=0){ cornerIdx=i; detail="wheel"; showTire(); } },
   selectDetail(d){ detail=d; showTire(); },
   selectPhoto(v,i){ if(v==="scan"){ if(view!=="scan") setView("scan"); openScanPage(i+1); return; }
