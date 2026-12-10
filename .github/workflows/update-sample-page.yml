@@ -1,0 +1,175 @@
+name: Update sample page to new 49-page report (one-off)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update sample-report page text and links
+        run: |
+          python3 - <<'PYEOF'
+          import re, sys
+          p = 'sample-report/index.html'
+          s = open(p, encoding='utf-8').read()
+          DRIVE = 'https://drive.google.com/drive/folders/1zbAAhX83RNBtr3oqRcs6zdvhRqOAMBeA'
+          gold_old = '<a class="btn btn-gold" href="../assets/reports/sample-inspection-report.pdf" download>Download the Full Report (PDF)</a>'
+          gold_new = '<a class="btn btn-gold" href="' + DRIVE + '" target="_blank" rel="noopener">Open the Full Report in Google Drive</a>'
+          navy_old = '<a class="btn btn-navy" href="../assets/reports/sample-inspection-report.pdf" download>Download This Report (PDF)</a>'
+          navy_new = '<a class="btn btn-navy" href="' + DRIVE + '" target="_blank" rel="noopener">Open the Full Report in Google Drive</a>'
+          reps = [
+            ("<title>Sample Pre-Purchase Inspection Report — 29-Page Report &amp; Scan | U.S. Auto Inspection</title>", "<title>Sample Pre-Purchase Inspection Report — 49-Page Report | U.S. Auto Inspection</title>"),
+            ("flip through all 29 pages, the diagnostic scan and the Buyer Confidence verdict from an actual inspection.", "flip through all 49 pages, including the diagnostic scan and the Buyer Confidence verdict, from an actual inspection."),
+            ("A 29-page inspection report + full diagnostic scan from an inspection we performed. Verdict, snapshot, photos and attention items — flip through every page before you book.", "A 49-page inspection report with the full diagnostic scan included, from an inspection we performed. Verdict, snapshot, photos and attention items — flip through every page before you book."),
+            ("Flip through a 29-page pre-purchase inspection report and its diagnostic scan — what every buyer receives in about 2 hours.", "Flip through a 49-page pre-purchase inspection report — diagnostic scan included — what every buyer receives in about 2 hours."),
+            ("the same 29-page report, diagnostic scan and photo documentation every buyer receives by email about 2 hours after the inspection.", "the same 49-page report, with the diagnostic scan and 111 photos, every buyer receives by email about 2 hours after the inspection."),
+            ("2017 Jaguar F-TYPE SVR Convertible", "2021 Toyota Venza Limited"),
+            ("Porsche Fort Myers", "AutoNation Toyota Fort Myers"),
+            ("24,634 miles", "65,945 miles"),
+            ("29 pages · 100+ photos", "49 pages · 111 photos"),
+            ("Overall condition: Very Good", "Overall condition: Good"),
+            ("Exterior, interior, engine bay, undercarriage", "Engine, hybrid, interior, undercarriage"),
+            ("Tires &amp; brakes — new tires, 10 mm pads", "Tires &amp; brakes — new tires, 8 mm pads"),
+            ("Diagnostic scan — 3 intermittent codes", "Diagnostic scan — 1 active code, 2 stored"),
+            ("Attention items — codes + full detail", "Attention items — battery test + full detail"),
+            (gold_old, gold_new),
+            ('<a class="btn btn-outline-light" href="../assets/reports/sample-diagnostic-scan.pdf" download>Diagnostic Scan (PDF)</a>', '<a class="btn btn-outline-light" href="../assets/reports/sample-summary.pdf" download>1-Page Summary (PDF)</a>'),
+            ("VIN shown as SAJ••••••••••6151", "VIN shown masked as JTEAAAAH4M…"),
+            ('<img src="../assets/img/sample-svr-front.jpg" alt="The sample report vehicle — 2017 Jaguar F-TYPE SVR Convertible at Porsche Fort Myers" loading="lazy" width="1000" height="750">', '<img src="pages/page-01.jpg" alt="The sample report cover — 2021 Toyota Venza Limited, inspected at AutoNation Toyota Fort Myers" loading="lazy" width="1020" height="1320">'),
+            ("All 29 pages, exactly as delivered. Use the arrows, tap a thumbnail, or swipe — then download the PDF if you want it on your phone.", "All 49 pages, exactly as delivered. Use the arrows, tap a thumbnail, or swipe — then open the full report in Google Drive if you want it on your phone."),
+            ("Sample Inspection Report — 2017 Jaguar F-TYPE SVR", "Sample Inspection Report — 2021 Toyota Venza Limited"),
+            ("Page 1 of 29", "Page 1 of 49"),
+            (navy_old, navy_new),
+            ("sections of this Jaguar report, with the status each one carried.", "sections of this Venza report, with the status each one carried."),
+            ('src="pages/page-02.jpg" alt="Executive Buyer Summary — page 2 of the sample report"', 'src="pages/page-07.jpg" alt="Executive Buyer Summary — page 7 of the sample report"'),
+            ("twelve systems graded green, yellow or red", "eleven areas graded green, yellow or red"),
+            ("This car: 10 green · 2 yellow · 0 red", "This car: 9 green · 2 yellow · 0 red"),
+            ('src="pages/page-05.jpg" alt="Condition Snapshot — page 5 of the sample report"', 'src="pages/page-11.jpg" alt="Condition Snapshot — page 11 of the sample report"'),
+            ('src="pages/page-06.jpg" alt="Items Requiring Attention — page 6 of the sample report"', 'src="pages/page-13.jpg" alt="Items Requiring Attention — page 13 of the sample report"'),
+            ('src="pages/page-07.jpg" alt="Dealer / Seller Action Checklist — page 7 of the sample report"', 'src="pages/page-12.jpg" alt="Dealer / Seller Action Checklist — page 12 of the sample report"'),
+            ("Clean history · 22 service records", "16 service records · rear-end collision, no frame damage"),
+            ('src="pages/page-08.jpg" alt="Vehicle History Summary — page 8 of the sample report"', 'src="pages/page-17.jpg" alt="Vehicle History Summary — page 17 of the sample report"'),
+            ('src="pages/page-04.jpg" alt="Scope &amp; Vehicle Identity — page 4 of the sample report"', 'src="pages/page-10.jpg" alt="Scope &amp; Vehicle Identity — page 10 of the sample report"'),
+            ("with the full scan attached as its own PDF (next section).", "with the full scan in Section 16 (next section)."),
+            ("38 systems · 3 intermittent codes", "46 systems · 3 codes"),
+            ('src="pages/page-26.jpg" alt="Diagnostic Scan Documentation — page 26 of the sample report"', 'src="pages/page-41.jpg" alt="Diagnostic Scan Documentation — page 41 of the sample report"'),
+            ("Road test — excellent", "Road test — good"),
+            ('src="pages/page-28.jpg" alt="Road Test &amp; Buyer Considerations — page 28 of the sample report"', 'src="pages/page-44.jpg" alt="Road Test &amp; Buyer Considerations — page 44 of the sample report"'),
+            ("Very Good · Confidence: High", "Good · Confidence: High"),
+            ('src="pages/page-29.jpg" alt="Final Recommendation &amp; Gauge — page 29 of the sample report"', 'src="pages/page-46.jpg" alt="Final Recommendation &amp; Gauge — page 46 of the sample report"'),
+            ("Every inspection includes a full-system diagnostic scan — and you receive the complete scan output as its own PDF, not a summary.", "Every inspection includes a full-system diagnostic scan. In this sample the scan is Section 16 of the report (pages 41–43) — every code in plain words, with the systems that came back clean."),
+            ("The scanner interrogates every electronic module in the car — <b>38 systems on this Jaguar</b> — and reports each one the same way:", "The scanner interrogates every electronic module in the car — <b>46 systems on this Venza</b> — and reports each one the same way:"),
+            ('<span>Transmission (TCM)</span><span class="code ok">0 codes — clear</span>', '<span>Hybrid control · High-voltage battery</span><span class="code ok">0 codes — clear</span>'),
+            ('<span>ABS · Airbags · Drivetrain · Convertible top</span><span class="code ok">0 codes — clear</span>', '<span>Airbags (SRS) · Brakes / EPB · TPMS</span><span class="code ok">0 codes — clear</span>'),
+            ('<span>Gateway module</span><span class="code warn">1 stored code</span>', '<span>Tilt &amp; telescopic steering</span><span class="code warn">1 active code</span>'),
+            ('<span>Connect &amp; View module</span><span class="code warn">1 stored code</span>', '<span>Driver seat switch</span><span class="code warn">1 stored code</span>'),
+            ('<span>HVAC control</span><span class="code warn">1 stored code</span>', '<span>Navigation system</span><span class="code warn">1 stored code</span>'),
+            ('<a class="btn btn-download" href="../assets/reports/sample-diagnostic-scan.pdf" download>Download the Full Scan (PDF · 3 pages)</a>', '<a class="btn btn-download" href="#viewer" onclick="if(window.reportViewer&&reportViewer.go){reportViewer.go(41);}">See the scan in the report — pages 41–43</a>'),
+            ("Findings are assembled into the 29-page format you just flipped through — verdict, snapshot, attention items, recommendation.", "Findings are assembled into the 49-page format you just flipped through — verdict, snapshot, attention items, recommendation."),
+            ("One email: the report PDF, the diagnostic scan PDF and the full photo set — ready to forward to the dealer or your lender.", "One email: the report PDF — the diagnostic scan is inside it — and the full photo set, ready to forward to the dealer or your lender."),
+            ('alt="Sample report — page 1 of 29"', 'alt="Sample report — page 1 of 49"'),
+            ("total:29,", "total:49,"),
+          ]
+          for old, new in reps:
+              n = s.count(old)
+              if n != 1:
+                  print('FAIL count', n, 'for:', old[:100])
+                  sys.exit(1)
+              s = s.replace(old, new)
+          print('replacements applied:', len(reps))
+          old_callout = "\n".join([
+            '      <div class="code-callout">',
+            '        <h3>What yellow looked like on this car</h3>',
+            '        <p>Three stored codes, all intermittent, with no warning lights and every function working:</p>',
+            '        <ul>',
+            "          <li><b>U0064-87</b> — a missed message on the vehicle's data network (gateway module)</li>",
+            '          <li><b>U0001-82</b> — a momentary communication signal count mismatch</li>',
+            '          <li><b>B1413-77</b> — an HVAC vent motor that once did not reach its commanded position</li>',
+            '        </ul>',
+            "        <p>The report's recommendation: the dealer verifies and resolves the three codes and provides a clean re-scan in writing before delivery. That is yellow doing its job — not a problem today, and not something you should inherit undocumented.</p>",
+            '      </div>',
+          ])
+          new_callout = "\n".join([
+            '      <div class="code-callout">',
+            '        <h3>What to look at on this car</h3>',
+            '        <p>Three codes in total — one active, two stored — with no warning lights and every function working:</p>',
+            '        <ul>',
+            '          <li><b>B2620A2</b> — low voltage recorded in the steering-column computer (active). The 12-volt auxiliary battery is likely the original 2020 battery — ask the dealer to test it and give you the printed test result before purchase. The hybrid battery is a different battery and is fine.</li>',
+            '          <li><b>B1522</b> — a past interruption in the driver-seat video signal line (stored history)</li>',
+            '          <li><b>B15DB</b> — the telematics transceiver was disconnected at some point (stored history)</li>',
+            '        </ul>',
+            "        <p>The report's recommendation: the dealer tests the 12-volt battery and provides the printed test result before purchase. That is the one item in this report that needs action before you buy.</p>",
+            '      </div>',
+          ])
+          if s.count(old_callout) != 1:
+              print('FAIL code-callout block count', s.count(old_callout)); sys.exit(1)
+          s = s.replace(old_callout, new_callout)
+          print('code-callout replaced')
+          pat = re.compile(r'    <div class="scan-viewer">.*?Back to the Report ↑</a>\n    </div>', re.S)
+          m = pat.search(s)
+          if not m:
+              print('FAIL scan viewer block not found'); sys.exit(1)
+          panel = "\n".join([
+            '    <div class="scan-viewer">',
+            '      <div class="scan-top"><span>Diagnostic Scan — Section 16 of the report</span><span>Pages 41–43</span></div>',
+            '      <div class="scan-summary">',
+            '        <p><b>46 systems scanned.</b> No codes in the engine, hybrid control, high-voltage battery, airbag, braking or tire-pressure systems.</p>',
+            '        <ul>',
+            '          <li><b>B2620A2</b> — active · low voltage (12-volt battery)</li>',
+            '          <li><b>B1522</b> — stored · driver-seat video line</li>',
+            '          <li><b>B15DB</b> — stored · telematics disconnected</li>',
+            '        </ul>',
+            '        <a class="btn btn-download" href="#viewer" onclick="if(window.reportViewer&&reportViewer.go){reportViewer.go(41);}">Open page 41 in the report</a>',
+            '        <a class="back-link" href="#viewer">Back to the Report ↑</a>',
+            '      </div>',
+            '    </div>',
+          ])
+          s = pat.sub(lambda _: panel, s, count=1)
+          print('scan viewer replaced with static panel')
+          js_old = "\n".join([
+            "  var scanViewer = makeViewer({",
+            "    img:'scanImg',",
+            "    label:'scanCounter',",
+            "    bar:'.scan-bar i',",
+            "    prev:'scanPrev',",
+            "    next:'scanNext',",
+            '    total:3,',
+            "    dir:'pages/scan-',",
+            "    prefix:'scan-',",
+            '    pad:false',
+            '  });',
+          ])
+          if s.count(js_old) != 1:
+              print('FAIL scanViewer JS count', s.count(js_old)); sys.exit(1)
+          s = s.replace(js_old, '')
+          print('scanViewer JS removed')
+          open(p, 'w', encoding='utf-8').write(s)
+          bad = ['Jaguar', 'F-TYPE', 'Porsche Fort Myers', '24,634', 'SAJ', '29-page', '29 pages', 'U0064', 'U0001', 'B1413', 'sample-diagnostic-scan', 'scan-1.jpg', 'scan-2.jpg', 'scan-3.jpg', 'sample-svr-front', '38 systems', '3 intermittent', 'Very Good', 'Convertible top', 'Gateway module', 'HVAC control', '10 mm pads', '100+ photos', '3 pages', '22 service records', 'Clean history']
+          for b in bad:
+              if b in s:
+                  print('FAIL leftover:', b); sys.exit(1)
+          print('OK: no old-sample leftovers in', p)
+          for line in s.splitlines():
+              if '29' in line:
+                  print('WARN still contains 29:', line.strip()[:160])
+          PYEOF
+      - name: Remove old scan images and hero photo
+        run: |
+          set -euo pipefail
+          git rm -q sample-report/pages/scan-1.jpg sample-report/pages/scan-2.jpg sample-report/pages/scan-3.jpg assets/img/sample-svr-front.jpg
+          git status --short
+      - name: Commit page update
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add sample-report/index.html
+          git status --short
+          git diff --cached --stat
+          git commit -m "Replace sample report with new 49-page unified design (2021 Toyota Venza Limited)" || echo "nothing to commit"
+          git push
