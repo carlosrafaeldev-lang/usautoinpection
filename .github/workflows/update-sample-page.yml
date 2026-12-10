@@ -60,6 +60,7 @@ jobs:
             ("Exterior, interior, engine bay, undercarriage", "Engine, hybrid, interior, undercarriage"),
             ("Tires &amp; brakes — new tires, 10&nbsp;mm pads", "Tires &amp; brakes — new tires, 8&nbsp;mm pads"),
             ("Diagnostic scan — 3 intermittent codes", "Diagnostic scan — 3 codes, 1 active"),
+            ("38 systems · 3 intermittent codes", "46 systems · 3 codes, 1 active"),
             ("Attention items — codes + full detail", "Attention items — battery + full detail"),
             ("Report shared with identifying details masked: client name and contact information removed, VIN shown as SAJ••••••••••6151 — in the photo pages too.", "Report shared with identifying details masked: client name and contact information removed, VIN masked — in the photo pages too."),
             ('<img src="../assets/img/sample-svr-front.jpg" alt="The sample report vehicle — 2017 Jaguar F-TYPE SVR Convertible at Porsche Fort Myers" loading="lazy" width="1000" height="750">', '<img src="pages/page-01.jpg" alt="Cover of the 2021 Toyota Venza Limited sample report" loading="lazy" width="1020" height="1320">'),
