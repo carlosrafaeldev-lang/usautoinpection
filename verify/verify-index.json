@@ -1,0 +1,10 @@
+{
+ "reports": {
+  "US-AI-2026-1207-004009": {
+   "vehicle": "2021 Toyota Venza Limited",
+   "date": "December 7, 2026",
+   "overall": "GOOD",
+   "confidence": "HIGH"
+  }
+ }
+}
