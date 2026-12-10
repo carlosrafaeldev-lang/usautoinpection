@@ -787,13 +787,13 @@ window.dataLayer = window.dataLayer || [];
     <h2>See Exactly What Lands in Your Inbox</h2>
     <p class="lede">This is a real inspection report — not a mockup. Read the verdict, flip through every page, and download both PDFs exactly as the buyer received them. Client details and the VIN are masked for privacy.</p>
     <div class="sample-card" style="margin-top:28px">
-      <div class="sample-media">
-        <img src="assets/img/sample-svr-engine.jpg" alt="Sample report photo — Jaguar F-TYPE SVR with its hood open at Porsche Fort Myers" loading="lazy" width="1000" height="750">
-        <img src="assets/img/sample-svr-undercarriage.jpg" alt="Sample report photo — Jaguar F-TYPE SVR undercarriage" loading="lazy" width="1000" height="750">
+      <div class="sample-media" style="grid-template-columns:1fr">
+        <img src="sample-report/pages/page-01.jpg" alt="Sample report cover — 2021 Toyota Venza Limited" loading="lazy" width="1020" height="1320" style="aspect-ratio:16/9;object-fit:cover;object-position:top center">
+        
       </div>
       <div class="sample-body">
-        <h3>Sample Report — 2017 Jaguar F-TYPE SVR Convertible</h3>
-        <p style="color:var(--muted);font-size:.92rem;margin-top:4px">Inspected at Porsche Fort Myers · 24,634 miles · 29-page report + 3-page diagnostic scan</p>
+        <h3>Sample Report — 2021 Toyota Venza Limited</h3>
+        <p style="color:var(--muted);font-size:.92rem;margin-top:4px">Inspected at AutoNation Toyota Fort Myers · 65,945 miles · 49 pages · 111 photos</p>
         <div class="verdict">
           <div class="gauge" aria-hidden="true"><b>HIGH</b></div>
           <div><div class="v-label">Buyer Confidence</div><div class="v-value">High</div><div style="color:var(--muted);font-size:.9rem">Overall condition: Very Good</div></div>
@@ -808,8 +808,8 @@ window.dataLayer = window.dataLayer || [];
         </div>
         <p style="color:var(--muted);font-size:.95rem;margin-top:10px">Every report also lists its attention items with their own photos — this one flagged three intermittent diagnostic codes for the dealer to verify. When a car is the wrong purchase, the verdict says so plainly. That honesty is the product.</p>
         <p style="margin-top:16px;display:flex;flex-wrap:wrap;gap:12px">
-          <a class="btn btn-navy" href="assets/reports/sample-inspection-report.pdf" download onclick="trackAction('sample_report_pdf_download','sampleReport')">Download the Full Report (PDF)</a>
-          <a class="btn btn-outline-dark" href="assets/reports/sample-diagnostic-scan.pdf" download onclick="trackAction('sample_diagnostic_pdf_click','sampleReport')">Diagnostic Scan (PDF)</a>
+          <a class="btn btn-navy" href="https://drive.google.com/drive/folders/1zbAAhX83RNBtr3oqRcs6zdvhRqOAMBeA" target="_blank" rel="noopener" onclick="trackAction('sample_report_pdf_download','sampleReport')">Download the Full Report (PDF)</a>
+          <a class="btn btn-outline-dark" href="https://drive.google.com/drive/folders/1zbAAhX83RNBtr3oqRcs6zdvhRqOAMBeA" target="_blank" rel="noopener" onclick="trackAction('sample_diagnostic_pdf_click','sampleReport')">Diagnostic Scan (PDF)</a>
           <a class="btn btn-gold" href="#contact" onclick="trackBookClick('sample_report')">Get a Report Like This</a>
         </p>
         <p style="margin-top:14px"><a class="btn btn-outline" href="sample-report/" onclick="trackAction('sample_report_page_click','sampleReport')">Flip through the report page&nbsp;by&nbsp;page&nbsp;→</a></p>
