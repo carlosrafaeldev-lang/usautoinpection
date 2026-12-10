@@ -77,9 +77,11 @@ jobs:
           ]
           for old, new in reps:
               n = s.count(old)
-              if n != 1:
-                  print('FAIL count', n, 'for:', old[:100])
+              if n == 0:
+                  print('FAIL count 0 for:', old[:100])
                   sys.exit(1)
+              if n != 1:
+                  print('NOTE count', n, 'for:', old[:80])
               s = s.replace(old, new)
           print('replacements applied:', len(reps))
           old_callout = "\n".join([
