@@ -8,10 +8,14 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="2021 Toyota Venza Limited">
 <meta property="og:description" content="Pre-purchase inspection of the 2021 Toyota Venza Limited: documents, photos, findings and scan results.">
-<meta property="og:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/venza-base.png">
+<meta property="og:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/share.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="2021 Toyota Venza Limited">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="2021 Toyota Venza Limited">
-<meta name="twitter:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/venza-base.png">
+<meta name="twitter:image" content="https://www.usautoinspection.com/delivery/t8d5fiutzmtc/assets/share.jpg">
 <meta name="theme-color" content="#101827">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -190,18 +194,11 @@
   .doc .dm{color:var(--mut);font-size:var(--t12);margin-top:2px}
   .doc .btn{flex:0 0 auto;background:var(--navy);color:#fff;font-weight:700;font-size:var(--t14);text-decoration:none;
             padding:12px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--navy);white-space:nowrap}
-  /* ------- install card (end of Documents) ------- */
-  .instcard{background:var(--navy);border:1.5px solid var(--gold);border-radius:14px;padding:14px 16px;
-            max-width:640px;margin:2px auto 10px;color:#fff}
-  .instcard .it{font-weight:700;font-size:var(--t16);letter-spacing:.3px}
-  .instcard .it span{color:var(--gold)}
-  .instcard .ix{color:#c7d0dd;font-size:var(--t14);line-height:1.45;margin-top:4px}
-  .instcard .instgo{margin-top:11px;background:#fff;color:var(--navy);border:1.5px solid #fff;
-            font-family:inherit;font-weight:700;font-size:var(--t14);padding:12px 20px;min-height:48px;border-radius:999px;cursor:pointer}
-  .instcard .insthow{display:none;margin-top:11px;background:var(--navy2);border:1px solid var(--gold-d);
-            border-radius:10px;padding:10px 12px;font-size:var(--t14);line-height:1.5;color:#fff}
-  .instcard .insthow.show{display:block}
-  .instcard .insthow b{color:var(--gold)}
+  /* ------- install instructions (header pill fallback, shown on demand) ------- */
+  .insthow{display:none;background:var(--navy2);border:1px solid var(--gold-d);border-radius:10px;
+           padding:10px 12px;font-size:var(--t14);line-height:1.5;color:#fff;max-width:640px;margin:10px auto}
+  .insthow.show{display:block}
+  .insthow b{color:var(--gold)}
   /* ------- documents action row: negotiation + share, first screen ------- */
   .actrow{display:flex;gap:10px;max-width:640px;margin:10px auto 4px}
   .actbtn{flex:1 1 0;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;
@@ -250,12 +247,8 @@
   .neg-sum{display:block;text-align:center;background:var(--gold);color:var(--navy);font-weight:700;
            font-size:var(--t16);text-decoration:none;padding:16px 18px;min-height:56px;border-radius:999px;
            border:1.5px solid var(--gold-d);margin-top:20px}
-  .neg-share{display:block;width:100%;background:var(--navy);color:#fff;font-family:inherit;font-weight:700;
-             font-size:var(--t16);padding:16px 18px;min-height:56px;border-radius:999px;border:1.5px solid var(--navy);
-             cursor:pointer;margin-top:10px}
-  .neg-back2{display:block;width:100%;background:transparent;color:var(--navy);font-family:inherit;font-weight:700;
-             font-size:var(--t16);padding:14px 18px;min-height:52px;border-radius:999px;border:1.5px solid var(--line);
-             cursor:pointer;margin-top:10px}
+  .neg-audio{margin-top:16px}
+  .neg-audio .audiocard{margin:0;max-width:none}
   /* ------- verdict explanation sheet (same pattern as the finding sheet) ------- */
   #vsheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
          border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35);transform:translateY(105%);
@@ -301,15 +294,6 @@
   .urg.soon{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}
   .urg.watch{background:var(--graybg);color:var(--mut);border:1px solid var(--line)}
   .urgrow{margin-top:8px}
-  /* ------- report verification card (Documents) ------- */
-  .verifycard{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);
-       border-left:5px solid var(--navy);border-radius:14px;padding:12px 16px;max-width:640px;margin:0 auto 10px}
-  .verifycard .inf{flex:1;min-width:0}
-  .verifycard .vt{font-size:var(--t12);font-weight:700;color:var(--mut);letter-spacing:1.2px}
-  .verifycard .rno{font-family:'USAI Display',Arial,Helvetica,sans-serif;font-size:var(--t20);color:var(--navy);margin-top:2px;white-space:nowrap}
-  @media (max-width:480px){.verifycard{flex-direction:column;align-items:stretch}.verifycard .btn{text-align:center}}
-  .verifycard .btn{flex:0 0 auto;background:var(--navy);color:#fff;font-weight:700;font-size:var(--t14);text-decoration:none;
-            padding:12px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--navy);white-space:nowrap}
   /* ------- dealer claims card (Documents, only when the job carries claims) ------- */
   .claimcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:10px 14px;max-width:640px;margin:0 auto 10px}
   .claimcard .gt{font-weight:700;color:var(--navy);font-size:15px;letter-spacing:.4px}
@@ -334,12 +318,6 @@
   .videocard .vt{color:#fff;font-weight:700;font-size:var(--t14);padding:10px 16px 2px;letter-spacing:.4px}
   .videocard .vx{color:#c7d0dd;font-size:var(--t12);line-height:1.45;padding:0 16px 10px}
   .videocard video{width:100%;display:block;aspect-ratio:16/9;background:#000}
-  /* ------- family view: the simplified share screen (negotiation overlay design) ------- */
-  #fam{position:fixed;inset:0;z-index:95;background:var(--cream);transform:translateY(103%);
-       transition:transform .3s ease;display:flex;flex-direction:column;visibility:hidden}
-  #fam.open{transform:translateY(0);visibility:visible}
-  .fam-audio{margin-top:16px}
-  .fam-audio .audiocard{margin:0;max-width:none}
   /* ------- all-photos gallery ------- */
   .gal-t{max-width:640px;margin:12px auto 7px;color:var(--navy);font-weight:700;font-size:var(--t14);letter-spacing:.4px}
   .gal-t span{color:var(--gold-d);font-size:var(--t12);letter-spacing:1.4px;display:block;margin-bottom:1px}
@@ -418,7 +396,7 @@
   #appnav .tab{text-decoration:none}
   /* hero — the whole story on the first screen, in a deliberately smaller
      format than the rest of the page: compact type and spacing up top, only
-     the buttons that explain (verdict chips) or act (seller / share / family) */
+     the buttons that explain (verdict chips) or act (seller / share) */
   #hero{max-width:760px;margin:0 auto;padding:10px calc(14px + var(--sar)) 2px calc(14px + var(--sal))}
   #hero .h-yr{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:2px}
   #hero h1{font-size:var(--t20);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}
@@ -446,10 +424,8 @@
     .sec[data-id="documents"] .secbody{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
     .sec[data-id="documents"] .doc,
     .sec[data-id="documents"] .audiocard{margin:0;max-width:none}
-    .sec[data-id="documents"] .verifycard,
     .sec[data-id="documents"] .claimcard,
-    .sec[data-id="documents"] .guidecard,
-    .sec[data-id="documents"] .instcard{grid-column:1/-1;max-width:none;margin:0}
+    .sec[data-id="documents"] .guidecard{grid-column:1/-1;max-width:none;margin:0}
   }
 </style>
 </head>
@@ -482,6 +458,7 @@
     </nav>
   </aside>
   <main id="main">
+    <div id="insthow" class="insthow" role="note"></div>
     
     <section id="hero">
       <div class="h-yr">2021 · TOYOTA</div>
@@ -494,9 +471,8 @@
         <button class="vchip" id="attChip" type="button" title="See the items that need attention"><span data-i="attentionC">ATTENTION ITEMS</span> <span class="st amber">3</span><span class="go" aria-hidden="true">›</span></button>
       </div>
       <div class="actrow">
-        <button class="actbtn gold" id="negOpen" type="button" data-i="showSeller">Show this to the seller</button>
+        <button class="actbtn gold" id="negOpen" type="button" data-i="showSeller">For the seller</button>
         <button class="actbtn" id="shareBtn" type="button" data-i="shareBtn">Share this inspection</button>
-        <button class="actbtn" id="famOpen" type="button" data-i="forFamily">For family</button>
       </div>
     </section>
     
@@ -515,19 +491,12 @@
   <div class="bd" id="vs-body"></div>
   <button class="gotit" id="vs-gotit" type="button" data-i="gotIt">Got it</button>
 </div>
-<div id="neg" role="dialog" aria-modal="true" aria-label="Negotiation view — show this to the seller">
+<div id="neg" role="dialog" aria-modal="true" aria-label="For the seller — the simple summary">
   <div class="neg-top">
     <button class="neg-back" id="negBack" type="button" data-i="back">‹ Back</button>
-    <div class="neg-tt" data-i="negTitle">SHOW THIS TO THE SELLER</div>
+    <div class="neg-tt" data-i="negTitle">FOR THE SELLER</div>
   </div>
   <div class="neg-body" id="negBody"></div>
-</div>
-<div id="fam" role="dialog" aria-modal="true" aria-label="Family view — the simple summary">
-  <div class="neg-top">
-    <button class="neg-back" id="famBack" type="button" data-i="back">‹ Back</button>
-    <div class="neg-tt" data-i="famTitle">FOR FAMILY — THE SIMPLE VERSION</div>
-  </div>
-  <div class="neg-body" id="famBody"></div>
 </div>
 <div id="toast" role="status"></div>
 
@@ -581,16 +550,14 @@ en: {
   hintScan:'',
   hintDrag:'Drag to look around · Pinch to zoom',
   findingTag:'INSPECTION FINDING — CLOSE-UP PHOTO', findingW:'Finding ', photoOfW:'Photo of finding ',
-  gotIt:'Got it', back:'‹ Back', negTitle:'SHOW THIS TO THE SELLER', famTitle:'FOR FAMILY',
-  showSeller:'Show this to the seller', shareBtn:'Share this inspection', forFamily:'For family',
+  gotIt:'Got it', back:'‹ Back', negTitle:'FOR THE SELLER',
+  showSeller:'For the seller', shareBtn:'Share this inspection',
   secOpen:'See section ›', backFull:'‹ Full inspection',
-  viewBtn:'View', reportNo:'REPORT NO.', verifyThis:'Verify this report',
+  viewBtn:'View',
   claimsTitle:'What the listing said — checked on site', confirmed:'CONFIRMED', notMatch:'DOES NOT MATCH',
   audioTitle:'Listen to the summary',
   audioText:'About a minute — the verdict and the main points.',
-  instT1:'INSTALL THIS', instT2:'INSPECTION',
-  instText:'Your report, photos and findings, one tap from your home screen.',
-  instGo:'Install', installBtn:'Install',
+  installBtn:'Install',
   instHowIOS:'On your iPhone: tap the <b>Share</b> icon, then <b>Add to Home Screen</b>. Your inspection will sit on your home screen and open full-screen.',
   instHowAndroid:'In your browser menu, choose <b>Install app</b> (or <b>Add to Home Screen</b>). Your inspection will sit on your home screen and open full-screen.',
   nextTitle:'What to do next',
@@ -616,8 +583,7 @@ en: {
   allPhotosBack:'‹ All photos', prevW:'‹ Prev', nextW:'Next ›',
   negAttPre:'ITEMS THAT NEED ATTENTION — ', negAtt:'ITEMS THAT NEED ATTENTION',
   negNone:'No items need attention — every area we checked passed on the day.',
-  negSummary:'Open the 1-page summary', negBackFull:'‹ Back to the full inspection',
-  famFull:'See the full inspection',
+  negSummary:'Open the 1-page summary',
   vsOverallPre:'OVERALL CONDITION — ', vsConfPre:'BUYER CONFIDENCE — ',
   shareTitlePre:'My Inspection — ', shareTextPre:'My pre-purchase inspection — ',
   shareTextMid:' · Overall ', shareTextMid2:' · Buyer confidence ',
@@ -648,16 +614,14 @@ es: {
   hintScan:'',
   hintDrag:'Arrastre para mirar alrededor · Pellizque para acercar',
   findingTag:'HALLAZGO DE LA INSPECCIÓN — FOTO DE CERCA', findingW:'Hallazgo ', photoOfW:'Foto del hallazgo ',
-  gotIt:'Entendido', back:'‹ Atrás', negTitle:'MUÉSTRELE ESTO AL VENDEDOR', famTitle:'PARA LA FAMILIA',
-  showSeller:'Muéstrele esto al vendedor', shareBtn:'Compartir esta inspección', forFamily:'Para la familia',
+  gotIt:'Entendido', back:'‹ Atrás', negTitle:'PARA EL VENDEDOR',
+  showSeller:'Para el vendedor', shareBtn:'Compartir esta inspección',
   secOpen:'Ver sección ›', backFull:'‹ Inspección completa',
-  viewBtn:'Ver', reportNo:'INFORME N.º', verifyThis:'Verificar este informe',
+  viewBtn:'Ver',
   claimsTitle:'Lo que decía el anuncio — verificado en el sitio', confirmed:'CONFIRMADO', notMatch:'NO COINCIDE',
   audioTitle:'Escuche el resumen',
   audioText:'Aproximadamente un minuto — el veredicto y los puntos principales.',
-  instT1:'INSTALE ESTA', instT2:'INSPECCIÓN',
-  instText:'Su informe, fotos y hallazgos, a un toque desde su pantalla de inicio.',
-  instGo:'Instalar', installBtn:'Instalar',
+  installBtn:'Instalar',
   instHowIOS:'En su iPhone: toque el icono <b>Compartir</b> y luego <b>Agregar a pantalla de inicio</b>. Su inspección quedará en su pantalla de inicio y se abrirá a pantalla completa.',
   instHowAndroid:'En el menú de su navegador, elija <b>Instalar app</b> (o <b>Agregar a pantalla de inicio</b>). Su inspección quedará en su pantalla de inicio y se abrirá a pantalla completa.',
   nextTitle:'Qué hacer ahora',
@@ -683,8 +647,7 @@ es: {
   allPhotosBack:'‹ Todas las fotos', prevW:'‹ Anterior', nextW:'Siguiente ›',
   negAttPre:'PUNTOS QUE REQUIEREN ATENCIÓN — ', negAtt:'PUNTOS QUE REQUIEREN ATENCIÓN',
   negNone:'Ningún punto requiere atención — cada área que revisamos pasó ese día.',
-  negSummary:'Abrir el resumen de 1 página', negBackFull:'‹ Volver a la inspección completa',
-  famFull:'Ver la inspección completa',
+  negSummary:'Abrir el resumen de 1 página',
   vsOverallPre:'ESTADO GENERAL — ', vsConfPre:'CONFIANZA DEL COMPRADOR — ',
   shareTitlePre:'Mi inspección — ', shareTextPre:'Mi inspección pre-compra — ',
   shareTextMid:' · Estado ', shareTextMid2:' · Confianza del comprador ',
@@ -749,7 +712,7 @@ function setLang(l){
   LANG = l;
   try{ localStorage.setItem('usai-lang', l); }catch(e){}
   applyLangData(); applyChrome();
-  negBuilt = false; famBuilt = false;
+  negBuilt = false;
   rebuildPage();
 }
 const fsBtn = document.getElementById('fsBtn'), langBtn = document.getElementById('langBtn');
@@ -1101,11 +1064,6 @@ function buildDocuments(bodyEl){
       +'</div>'
       +'<a class="btn" href="'+d.u+'" target="_blank" rel="noopener">'+t('viewBtn')+'</a></div>';
   });
-  if(L_JOB.reportNumber){
-    h+='<div class="verifycard"><div class="inf"><div class="vt">'+t('reportNo')+'</div>'
-      +'<div class="rno">'+L_JOB.reportNumber+'</div></div>'
-      +'<a class="btn" href="https://www.usautoinspection.com/verify/?r='+encodeURIComponent(L_JOB.reportNumber)+'" target="_blank" rel="noopener">'+t('verifyThis')+'</a></div>';
-  }
   if(L_JOB.audioSummary){
     h+='<div class="audiocard"><div class="at">'+t('audioTitle')+'</div>'
       +'<div class="ax">'+t('audioText')+'</div>'
@@ -1127,19 +1085,8 @@ function buildDocuments(bodyEl){
     h+='<div class="guidecard"><div class="gt">'+t('signTitle')+'</div>'
       +guideSteps([t('sign1'), t('sign2'), t('sign3'), t('sign4')], L_JOB.vinPhoto)+'</div>';
   }
-  if(!isStandalone()){
-    const how = uaIOS ? t('instHowIOS') : t('instHowAndroid');
-    h+='<div class="instcard" id="instcard"><div class="it">'+t('instT1')+' <span>'+t('instT2')+'</span></div>'
-      +'<div class="ix">'+t('instText')+'</div>'
-      +'<button class="instgo" id="instgo">'+t('instGo')+'</button>'
-      +'<div class="insthow" id="insthow">'+how+'</div></div>';
-  }
   bodyEl.innerHTML=h;
-  const g=bodyEl.querySelector('#instgo'); if(g) g.addEventListener('click', doInstall);
   refreshInstall();
-  if(location.hash==='#install'){
-    setTimeout(()=>{ const hw=bodyEl.querySelector('#insthow'); if(hw){ hw.classList.add('show'); hw.scrollIntoView({block:'center'}); } }, 400);
-  }
 }
 function buildEnginePanel(s){
   s.panelEl.innerHTML=(L_JOB.engineVideo
@@ -1229,6 +1176,8 @@ function buildPage(){
   for(const k in STAGES){ STAGES[k].stopTimer(); delete STAGES[k]; }
   const defs = PAGE_KIND==='main' ? SECTION_DEFS : SECTION_DEFS.filter(d=>d.id===PAGE_KIND);
   defs.forEach(buildSection);
+  const hw=document.getElementById('insthow');
+  if(hw) hw.innerHTML = uaIOS ? t('instHowIOS') : t('instHowAndroid');
   document.querySelectorAll('.tab').forEach(a=>a.classList.toggle('on', a.dataset.page===PAGE_KIND));
   refreshRails();
 }
@@ -1255,14 +1204,13 @@ window.addEventListener('appinstalled', ()=>{ deferredPrompt=null; refreshInstal
 function refreshInstall(){
   const sa=isStandalone();
   instBtn.hidden = sa || (!deferredPrompt && !uaIOS);
-  const card=document.getElementById('instcard'); if(card) card.style.display = sa ? 'none' : '';
+  const hw=document.getElementById('insthow'); if(hw && sa) hw.classList.remove('show');
 }
 async function doInstall(){
   if(deferredPrompt){ const p=deferredPrompt; deferredPrompt=null; p.prompt();
     try{ await p.userChoice; }catch(e){} refreshInstall(); return; }
   const hw=document.getElementById('insthow');
   if(hw){ hw.classList.add('show'); hw.scrollIntoView({block:'center', behavior:'smooth'}); return; }
-  location.href='documents.html#install'; // the instructions live with the documents
 }
 instBtn.addEventListener('click', doInstall);
 
@@ -1287,9 +1235,8 @@ function showToast(msg){
   if(toastTimer) clearTimeout(toastTimer);
   toastTimer=setTimeout(()=>toastEl.classList.remove('on'), 2800);
 }
-async function doShare(family){
-  const url = family ? location.href.split('#')[0].split('/').slice(0,-1).join('/')+'/index.html#family'
-                     : location.href.split('#')[0];
+async function doShare(){
+  const url = location.href.split('#')[0];
   const data={ title:t('shareTitlePre')+L_JOB.vehicle.fullName,
     text:t('shareTextPre')+L_JOB.vehicle.fullName+t('shareTextMid')+vw(L_JOB.verdict.overall)+t('shareTextMid2')+vw(L_JOB.verdict.confidence),
     url };
@@ -1309,9 +1256,10 @@ async function doShare(family){
   showToast(ok ? t('toastCopied') : t('toastFail'));
 }
 
-/* ================= NEGOTIATION MODE (main page) =================
-   One clean screen for the dealer floor: verdict big, the attention items
-   with their photos, and the 1-page summary — nothing else to tap by mistake. */
+/* ================= FOR THE SELLER (main page) =================
+   One clean screen for the dealer floor — the simple summary: vehicle,
+   place and date, the verdict card big, the spoken summary, the numbered
+   attention items with their photos, and the 1-page summary. One Back. */
 const negEl=document.getElementById('neg'), negBody=document.getElementById('negBody');
 let negBuilt=false;
 function buildNeg(){
@@ -1319,10 +1267,12 @@ function buildNeg(){
   const keys = Object.keys(L_FINDINGS).sort((a,b)=>+a-+b);
   let h='<div class="neg-in"><h2>'+L_JOB.vehicle.fullName+'</h2>'
     +'<div class="neg-loc">'+t('inspectedAtShort')+' '+L_JOB.dealer+' · '+L_JOB.date+'</div>'
-    +'<div class="neg-verd">'
-    +'<div class="neg-vrow"><span class="k">'+t('overallC')+'</span><span class="st '+(L_JOB.verdict.overall.toUpperCase()==='GOOD'?'good':'amber')+'">'+vw(L_JOB.verdict.overall)+'</span></div>'
-    +'<div class="neg-vrow"><span class="k">'+t('confidenceC')+'</span><span>'+gaugeSVG(L_JOB.verdict.confidence)+'</span><span class="st '+(L_JOB.verdict.confidence.toUpperCase()==='HIGH'?'good':'amber')+'">'+vw(L_JOB.verdict.confidence)+'</span></div>'
-    +'</div>';
+    +verdictCardHTML();
+  if(L_JOB.audioSummary){
+    h+='<div class="neg-audio"><div class="audiocard"><div class="at">'+t('audioTitle')+'</div>'
+      +'<div class="ax">'+t('audioText')+'</div>'
+      +'<audio controls preload="metadata" src="assets/'+L_JOB.audioSummary+'"></audio></div></div>';
+  }
   if(keys.length){
     h+='<div class="neg-sec">'+t('negAttPre')+keys.length+'</div>';
     keys.forEach(n=>{
@@ -1337,16 +1287,9 @@ function buildNeg(){
     h+='<div class="neg-sec">'+t('negAtt')+'</div>'
       +'<div class="neg-none">'+t('negNone')+'</div>';
   }
-  if(L_JOB.vinPhoto){
-    h+='<div class="guidecard" style="margin-top:20px;max-width:none"><div class="gt">'+t('signTitle')+'</div>'
-      +guideSteps([t('sign1'), t('sign2'), t('sign3'), t('sign4')])+'</div>';
-  }
   if(sumDoc) h+='<a class="neg-sum" href="'+sumDoc.u+'" target="_blank" rel="noopener">'+t('negSummary')+'</a>';
-  h+='<button class="neg-share" id="negShare" type="button">'+t('shareBtn')+'</button>'
-    +'<button class="neg-back2" id="negBack2" type="button">'+t('negBackFull')+'</button></div>';
+  h+='</div>';
   negBody.innerHTML=h; negBuilt=true;
-  document.getElementById('negShare').addEventListener('click', ()=>doShare(false));
-  document.getElementById('negBack2').addEventListener('click', closeNeg);
 }
 function openNeg(){
   if(!negBuilt) buildNeg();
@@ -1357,59 +1300,15 @@ function openNeg(){
 function closeNeg(){ negEl.classList.remove('open'); }
 document.getElementById('negBack').addEventListener('click', closeNeg);
 
-/* ================= FAMILY VIEW (main page) =================
-   The simple version, for the people the buyer shares the decision with:
-   vehicle + verdict, the spoken summary, the attention items and the
-   1-page summary — nothing else to learn. */
-const famEl=document.getElementById('fam'), famBody=document.getElementById('famBody');
-let famBuilt=false;
-function attItemsHTML(){
-  const keys = Object.keys(L_FINDINGS).sort((a,b)=>+a-+b);
-  if(!keys.length) return '<div class="neg-sec">'+t('negAtt')+'</div>'
-    +'<div class="neg-none">'+t('negNone')+'</div>';
-  let h='<div class="neg-sec">'+t('negAttPre')+keys.length+'</div>';
-  keys.forEach(n=>{
-    const f=L_FINDINGS[n];
-    const ttl=f.title.replace(/^(Finding|Hallazgo)\s+\d+\s+—\s+/,'');
-    h+='<div class="neg-item"><div class="nh"><div class="neg-num">'+n+'</div><div class="nt">'+ttl+'</div></div>'
-      +'<img src="assets/'+f.img+'" alt="'+t('photoOfW')+n+' — '+ttl+'">'
-      +'<div class="nc">'+f.cap+'</div>'
-      +(f.urgency?'<div class="urgrow">'+urgChip(f.urgency)+'</div>':'')+'</div>';
-  });
-  return h;
-}
+/* ================= VERDICT CARD (seller view) =================
+   The two ratings, big, with the confidence gauge — the same card the
+   simple summary is built around. */
 function verdictCardHTML(){
   return '<div class="neg-verd">'
     +'<div class="neg-vrow"><span class="k">'+t('overallC')+'</span><span class="st '+(L_JOB.verdict.overall.toUpperCase()==='GOOD'?'good':'amber')+'">'+vw(L_JOB.verdict.overall)+'</span></div>'
     +'<div class="neg-vrow"><span class="k">'+t('confidenceC')+'</span><span>'+gaugeSVG(L_JOB.verdict.confidence)+'</span><span class="st '+(L_JOB.verdict.confidence.toUpperCase()==='HIGH'?'good':'amber')+'">'+vw(L_JOB.verdict.confidence)+'</span></div>'
     +'</div>';
 }
-function buildFam(){
-  const sumDoc = L_DOCS.find(d=>/summary|resumen/i.test(d.t)) || L_DOCS[1];
-  let h='<div class="neg-in"><h2>'+L_JOB.vehicle.fullName+'</h2>'
-    +'<div class="neg-loc">'+t('inspectedAtShort')+' '+L_JOB.dealer+' · '+L_JOB.date+'</div>'
-    +verdictCardHTML();
-  if(L_JOB.audioSummary){
-    h+='<div class="fam-audio"><div class="audiocard"><div class="at">'+t('audioTitle')+'</div>'
-      +'<div class="ax">'+t('audioText')+'</div>'
-      +'<audio controls preload="metadata" src="assets/'+L_JOB.audioSummary+'"></audio></div></div>';
-  }
-  h+=attItemsHTML();
-  if(sumDoc) h+='<a class="neg-sum" href="'+sumDoc.u+'" target="_blank" rel="noopener">'+t('negSummary')+'</a>';
-  h+='<button class="neg-share" id="famShare" type="button">'+t('shareBtn')+'</button>'
-    +'<button class="neg-back2" id="famFull" type="button">'+t('famFull')+'</button></div>';
-  famBody.innerHTML=h; famBuilt=true;
-  document.getElementById('famShare').addEventListener('click', ()=>doShare(true));
-  document.getElementById('famFull').addEventListener('click', ()=>{ closeFam(); window.scrollTo({top:0, behavior:'smooth'}); });
-}
-function openFam(){
-  if(!famBuilt) buildFam();
-  famBody.scrollTop=0;
-  famEl.classList.add('open');
-}
-function closeFam(){ famEl.classList.remove('open'); }
-document.getElementById('famBack').addEventListener('click', closeFam);
-
 /* ================= VERDICT SHEETS (hero chips, main page) =================
    The two ratings are buttons: each opens a brief sheet — why THIS car
    earned that mark, in plain words, from the job data. */
@@ -1442,9 +1341,7 @@ if(attChip) attChip.addEventListener('click',()=>{
 const negOpenBtn=document.getElementById('negOpen');
 if(negOpenBtn) negOpenBtn.addEventListener('click', openNeg);
 const shareBtn=document.getElementById('shareBtn');
-if(shareBtn) shareBtn.addEventListener('click', ()=>doShare(false));
-const famOpenBtn=document.getElementById('famOpen');
-if(famOpenBtn) famOpenBtn.addEventListener('click', openFam);
+if(shareBtn) shareBtn.addEventListener('click', ()=>doShare());
 
 /* ================= KEYBOARD (desktop) ================= */
 function stageInView(){
@@ -1460,7 +1357,6 @@ function stageInView(){
 document.addEventListener('keydown', e=>{
   if(e.metaKey||e.ctrlKey||e.altKey) return;
   if(negEl.classList.contains('open')){ if(e.key==='Escape') closeNeg(); return; }
-  if(famEl.classList.contains('open')){ if(e.key==='Escape') closeFam(); return; }
   if(vsheet.classList.contains('open')){ if(e.key==='Escape') closeVerdict(); return; }
   if(sheet.classList.contains('open')){ if(e.key==='Escape') closeSheet(); return; }
   if(e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
@@ -1485,7 +1381,6 @@ requestAnimationFrame(()=>{ const on=navEl.querySelector('.tab.on');
   if(on && window.matchMedia('(max-width:1023px)').matches) centerInRail(navEl, on, false); });
 const q=new URLSearchParams(location.search);
 if(q.has('open')) openSheet(+q.get('open'));
-if(location.hash==='#family' && PAGE_KIND==='main') openFam();
 
 /* ================= TEST HOOKS ================= */
 window.__test={ pageKind: PAGE_KIND,
@@ -1503,8 +1398,7 @@ window.__test={ pageKind: PAGE_KIND,
   spinTo(i){ const s=STAGES.exterior; if(s){ s.stopAuto(); s.frame=i; s.showFrame(); } },
   stepFrame(d){ const s=STAGES.exterior; if(s) s.stepFrame(d); },
   openSheet, openNeg, closeNeg, negOpen(){ return negEl.classList.contains('open'); },
-  openFam, closeFam, famOpen(){ return famEl.classList.contains('open'); },
-  share: ()=>doShare(false), shareFamily: ()=>doShare(true), shareOutcome(){ return lastShareOutcome; },
+  share: ()=>doShare(), shareOutcome(){ return lastShareOutcome; },
   openVerdict, verdictOpen(){ return vsheet.classList.contains('open'); },
   setLang, lang(){ return LANG; },
   textBig(){ return document.body.classList.contains('bigtext'); },
@@ -1522,7 +1416,7 @@ window.__test={ pageKind: PAGE_KIND,
   galBack(){ const s=STAGES.photos; if(s) s.closeGal(); },
   scrollToSection(id){ const el=document.getElementById('sec-'+id); if(el) el.scrollIntoView(); },
   install(){ return { standalone:isStandalone(), ios:uaIOS, hasPrompt:!!deferredPrompt,
-    btnHidden:instBtn.hidden, cardPresent:!!document.getElementById('instcard') }; },
+    btnHidden:instBtn.hidden, howPresent:!!document.getElementById('insthow') }; },
   railInfo(sel){ const el=document.querySelector(sel); if(!el) return null;
     const kids=[...el.children];
     return { scrollWidth:el.scrollWidth, clientWidth:el.clientWidth, scrollHeight:el.scrollHeight,
