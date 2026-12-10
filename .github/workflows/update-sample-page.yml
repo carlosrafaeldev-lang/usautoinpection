@@ -138,26 +138,26 @@ jobs:
               print('FAIL code callout not found'); sys.exit(1)
           s = s.replace(old_callout, new_callout)
           print('code callout replaced')
-          pat = re.compile(r'        <div class="scan-viewer reveal">.*?Back to the Report ↑</a>\n          </div>\n        </div>', re.S)
+          pat = re.compile(r'      <div class="scan-viewer reveal">.*?Back to the Report ↑</a>\n        </div>\n      </div>', re.S)
           if not pat.search(s):
               print('FAIL scan viewer block not found'); sys.exit(1)
           panel = "\n".join([
-            '        <div class="scan-viewer reveal">',
-            '          <div class="viewer-bar">',
-            '            <span class="vt">Diagnostic Scan — Section 16 of the report</span>',
-            '            <span class="vp">Pages 41–43</span>',
-            '          </div>',
-            '          <div class="scan-summary" style="text-align:left">',
-            '            <p><b>46 systems scanned.</b> No codes in the engine, hybrid control, high-voltage battery, airbag, braking or tire-pressure systems.</p>',
-            '            <ul>',
-            '              <li><b>B2620A2</b> — active · low voltage (12-volt battery)</li>',
-            '              <li><b>B1522</b> — stored · driver-seat video line</li>',
-            '              <li><b>B15DB</b> — stored · telematics disconnected</li>',
-            '            </ul>',
-            '            <a class="btn btn-gold" href="#viewer" onclick="if(window.reportViewer&&reportViewer.go){reportViewer.go(41);}">Open page 41 in the report</a>',
-            '            <a class="btn btn-outline-dark" href="#viewer">Back to the Report ↑</a>',
-            '          </div>',
+            '      <div class="scan-viewer reveal">',
+            '        <div class="viewer-bar">',
+            '          <span class="vt">Diagnostic Scan — Section 16 of the report</span>',
+            '          <span class="vp">Pages 41–43</span>',
             '        </div>',
+            '        <div class="scan-summary" style="text-align:left">',
+            '          <p><b>46 systems scanned.</b> No codes in the engine, hybrid control, high-voltage battery, airbag, braking or tire-pressure systems.</p>',
+            '          <ul>',
+            '            <li><b>B2620A2</b> — active · low voltage (12-volt battery)</li>',
+            '            <li><b>B1522</b> — stored · driver-seat video line</li>',
+            '            <li><b>B15DB</b> — stored · telematics disconnected</li>',
+            '          </ul>',
+            '          <a class="btn btn-gold" href="#viewer" onclick="if(window.reportViewer&&reportViewer.go){reportViewer.go(41);}">Open page 41 in the report</a>',
+            '          <a class="btn btn-outline-dark" href="#viewer">Back to the Report ↑</a>',
+            '        </div>',
+            '      </div>',
           ])
           s = pat.sub(panel, s, count=1)
           print('scan viewer replaced by summary panel')
