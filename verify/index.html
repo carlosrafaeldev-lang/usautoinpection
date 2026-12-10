@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Verify an Inspection Report — U.S. Auto Inspection</title>
+<meta name="description" content="Check that a U.S. Auto Inspection pre-purchase inspection report is genuine: enter the report number printed on the report cover.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Verify an Inspection Report — U.S. Auto Inspection">
+<meta property="og:description" content="Enter the report number from the report cover to confirm the vehicle, inspection date and verdict on record.">
+<meta name="theme-color" content="#101827">
+<style>
+  :root{
+    --navy:#101827; --gold:#c9a227; --gold-d:#77590e;
+    --cream:#fbf9f4; --cream2:#f4f1ea; --line:#ddd5c2; --ink:#1c2733; --mut:#45536b;
+    --green:#1e7d46; --greenbg:#e7f4ec; --amber:#b07d10; --amberbg:#fdf3d7;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:Arial,Helvetica,sans-serif;background:var(--cream);color:var(--ink);
+       min-height:100vh;display:flex;flex-direction:column}
+  header{background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);color:#fff;
+         border-bottom:3px solid var(--gold);padding:18px 20px}
+  header .brand{font-weight:700;font-size:19px;letter-spacing:.4px}
+  header .brand span{color:var(--gold)}
+  header .sub{font-size:11px;letter-spacing:1.8px;color:#aeb9c9;margin-top:2px}
+  main{flex:1 1 auto;width:100%;max-width:640px;margin:0 auto;padding:28px 18px 40px}
+  h1{font-size:28px;color:var(--navy);line-height:1.15;letter-spacing:.2px}
+  .lede{color:var(--mut);font-size:16px;line-height:1.55;margin-top:10px}
+  form{margin-top:24px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+  label{display:block;font-size:12px;font-weight:700;color:var(--mut);letter-spacing:1.2px}
+  .row{display:flex;gap:10px;margin-top:8px;flex-wrap:wrap}
+  input{flex:1 1 220px;font-family:inherit;font-size:17px;color:var(--navy);
+        border:1.5px solid var(--line);border-radius:10px;padding:13px 14px;min-height:52px;
+        text-transform:uppercase;letter-spacing:.4px;background:var(--cream)}
+  input:focus{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold-d)}
+  button{flex:0 0 auto;background:var(--gold);color:var(--navy);border:1.5px solid var(--gold-d);
+         font-family:inherit;font-weight:700;font-size:16px;padding:13px 24px;min-height:52px;
+         border-radius:999px;cursor:pointer}
+  button:active{filter:brightness(.94)}
+  .hintline{color:var(--mut);font-size:13px;line-height:1.5;margin-top:12px}
+  #result{margin-top:18px}
+  .card{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);
+        border-radius:14px;padding:16px 18px}
+  .card .ok{font-size:12px;font-weight:700;color:var(--green);letter-spacing:1.2px}
+  .card h2{font-size:22px;color:var(--navy);margin-top:6px;line-height:1.2}
+  .drow{display:flex;justify-content:space-between;align-items:center;gap:12px;
+        padding:9px 0;border-bottom:1px dashed var(--line);font-size:15px}
+  .drow:last-child{border-bottom:none}
+  .drow .k{color:var(--mut);font-weight:700;letter-spacing:.4px;font-size:13px}
+  .st{display:inline-block;padding:5px 14px;border-radius:999px;font-size:14px;font-weight:700;letter-spacing:.8px}
+  .st.good{background:var(--greenbg);color:var(--green)}
+  .st.amber{background:var(--amberbg);color:var(--amber)}
+  .fine{color:var(--mut);font-size:13px;line-height:1.55;margin-top:12px}
+  .err{background:#fff;border:1px solid var(--line);border-left:5px solid var(--amber);
+       border-radius:14px;padding:16px 18px;font-size:15.5px;line-height:1.55}
+  .err b{color:var(--navy)}
+  footer{background:var(--navy);color:#c7d0dd;padding:16px 20px;font-size:13px;line-height:1.6}
+  footer b{color:#fff}
+  footer .g{color:var(--gold)}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">U.S. AUTO <span>INSPECTION</span></div>
+  <div class="sub">PRE-PURCHASE INSPECTION</div>
+</header>
+<main>
+  <h1>Verify an inspection report</h1>
+  <p class="lede">Every report we issue carries a report number on its cover. Enter it
+  below and we will confirm the vehicle, the inspection date and the verdict on
+  record — so a buyer, a seller or a dealer can check that a report is genuine.</p>
+
+  <form id="vform" autocomplete="off">
+    <label for="rno">REPORT NUMBER</label>
+    <div class="row">
+      <input id="rno" name="r" type="text" inputmode="text" autocapitalize="characters"
+             spellcheck="false" placeholder="US-AI-2026-1207-004009" aria-describedby="res">
+      <button type="submit">Verify</button>
+    </div>
+    <p class="hintline">The number is printed on the report cover, next to the seal —
+    for example <b>US-AI-2026-1207-004009</b>.</p>
+  </form>
+
+  <div id="result" aria-live="polite"></div>
+</main>
+<footer>
+  <b>U.S. Auto Inspection</b> <span class="g">·</span> 239-672-5543 <span class="g">·</span> www.usautoinspection.com<br>
+  Mobile pre-purchase inspections in Cape Coral / Fort Myers and surrounding areas.
+</footer>
+
+<script>
+"use strict";
+const form = document.getElementById('vform');
+const input = document.getElementById('rno');
+const out = document.getElementById('result');
+let INDEX = null;
+
+function chipClass(word){
+  const w = String(word || '').toUpperCase();
+  return (w === 'GOOD' || w === 'HIGH' || w === 'EXCELLENT') ? 'good' : 'amber';
+}
+function norm(v){ return String(v || '').trim().toUpperCase().replace(/\s+/g, ''); }
+
+async function loadIndex(){
+  if(INDEX) return INDEX;
+  const r = await fetch('verify-index.json', {cache: 'no-cache'});
+  if(!r.ok) throw new Error('index unavailable');
+  INDEX = await r.json();
+  return INDEX;
+}
+
+async function verify(num){
+  const n = norm(num);
+  if(!n){ out.innerHTML = ''; return; }
+  out.innerHTML = '<div class="err">Checking…</div>';
+  let rec = null;
+  try{
+    const idx = await loadIndex();
+    rec = (idx.reports || {})[n] || null;
+  }catch(e){ /* fall through to the not-found message */ }
+  if(!rec){
+    out.innerHTML = '<div class="err"><b>We could not find that report number.</b><br>'
+      + 'Check the number on the report cover and try again. If the number is correct and '
+      + 'still does not verify, the report may not be genuine.</div>';
+    return;
+  }
+  out.innerHTML = '<div class="card"><div class="ok">✓ GENUINE REPORT — ON RECORD</div>'
+    + '<h2>' + rec.vehicle + '</h2>'
+    + '<div class="drow"><span class="k">INSPECTED</span><span>' + rec.date + '</span></div>'
+    + '<div class="drow"><span class="k">OVERALL CONDITION</span><span class="st ' + chipClass(rec.overall) + '">' + rec.overall + '</span></div>'
+    + '<div class="drow"><span class="k">BUYER CONFIDENCE</span><span class="st ' + chipClass(rec.confidence) + '">' + rec.confidence + '</span></div>'
+    + '</div>'
+    + '<p class="fine">This confirms the report number, vehicle, date and verdict in our records. '
+    + 'It does not certify the vehicle itself — the full report carries the findings behind this verdict.</p>';
+}
+
+form.addEventListener('submit', e => { e.preventDefault(); verify(input.value); });
+
+const q = new URLSearchParams(location.search).get('r');
+if(q){ input.value = q; verify(q); }
+</script>
+</body>
+</html>
