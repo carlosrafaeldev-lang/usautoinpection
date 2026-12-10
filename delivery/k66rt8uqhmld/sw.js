@@ -45,3 +45,5 @@ self.addEventListener('fetch', e => {
     })
   );
 });
+
+/* delivery k66rt8uqhmld — published 2026-12-10 */
