@@ -1,7 +1,7 @@
 {
   "name": "My Inspection — 2021 Toyota Venza Limited",
   "short_name": "My Inspection",
-  "description": "Your pre-purchase inspection from U.S. Auto Inspection — documents, photos and findings in one place.",
+  "description": "Your pre-purchase inspection: documents, photos, findings and scan results.",
   "start_url": "../index.html",
   "scope": "../",
   "display": "standalone",
