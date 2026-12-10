@@ -812,7 +812,7 @@ function stageList(id){
   }
   return [];
 }
-function capHTML(p){ return '<b>'+t('photoW2')+' '+String(p.n).padStart(3,'0')+'</b> — '+p.cap; }
+function capHTML(p){ return p.cap; }
 function sectionTitle(sec){ const sc=(L_SECTIONS||[]).find(x=>x.sec===sec); return sc ? sc.title : ''; }
 function summaryCard(key){
   const txt = (typeof L_SUM!=='undefined' && L_SUM) ? L_SUM[key] : null;
@@ -926,7 +926,7 @@ function createStage(shell, opts){
     if(c.spare && s.detail==='wheel') capText = L_JOB.tires.spareCap;
     s.img.src='assets/'+f; s.img.style.display='block';
     s.resetZoom();
-    s.capEl.innerHTML = (gp ? '<b>'+t('photoW2')+' '+String(gp.n).padStart(3,'0')+'</b> — ' : '') + c.name + ' — ' + capText;
+    s.capEl.innerHTML = c.name + ' — ' + capText;
     chipRow(s.chipsEl, L_CORNERS.map(x=>x.name), s.cornerIdx, '', i=>{ s.cornerIdx=i; s.detail='wheel'; s.showTire(); });
     const keys=Object.keys(c.photos);
     chipRow(s.chips2El, keys.map(k=>t('det_'+k)), keys.indexOf(s.detail), 'alt',
