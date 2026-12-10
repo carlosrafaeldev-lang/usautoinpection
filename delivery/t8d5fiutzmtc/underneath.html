@@ -69,8 +69,6 @@
            font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
   .instbtn:active{background:rgba(201,162,39,.18)}
   .instbtn[hidden]{display:none}
-  .sechint{text-align:center;color:var(--gold-d);font-size:var(--t14);font-weight:700;letter-spacing:.3px;
-        padding:6px calc(10px + var(--sar)) 2px calc(10px + var(--sal))}
   /* ------- verdict chips: part of the one compact title block (no separate
      welcome card — its prose repeated the title line and explained the
      interface; a first-time client needs the verdict, not a paragraph) ------- */
@@ -117,9 +115,6 @@
               padding:8px calc(14px + var(--sar)) 8px calc(14px + var(--sal));
               font-size:var(--t14);color:#fff;font-weight:700;background:rgba(13,20,32,.85);
               -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-  .framedots{flex:0 0 auto;display:flex;gap:5px;justify-content:center;padding:3px 0 8px}
-  .framedots i{width:7px;height:7px;border-radius:50%;background:#cfc7ae;display:block}
-  .framedots i.on{background:var(--gold)}
   /* ------- view-chip rails: ONE row, horizontally scrollable, never wrap ------- */
   .chips{flex:0 0 auto;display:none;gap:8px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;
          padding:2px calc(12px + var(--sar)) 10px calc(12px + var(--sal));
@@ -250,16 +245,16 @@
   .neg-audio{margin-top:16px}
   .neg-audio .audiocard{margin:0;max-width:none}
   /* ------- verdict explanation sheet (same pattern as the finding sheet) ------- */
-  #vsheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
+  #vsheet,#asheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
          border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35);transform:translateY(105%);
          transition:transform .28s ease;z-index:85;max-height:82vh;display:flex;flex-direction:column;
          padding:0 var(--sar) var(--sab) var(--sal)}
-  #vsheet.open{transform:translateY(0)}
-  #vsheet .hd{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
-  #vsheet h2{font-size:var(--t16);color:var(--navy);flex:1;line-height:1.25}
-  #vsheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;
+  #vsheet.open,#asheet.open{transform:translateY(0)}
+  #vsheet .hd,#asheet .hd{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
+  #vsheet h2,#asheet h2{font-size:var(--t16);color:var(--navy);flex:1;line-height:1.25}
+  #vsheet .x,#asheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;
             font-size:var(--t16);cursor:pointer;color:var(--navy);font-family:inherit}
-  #vsheet .bd{padding:6px 18px 4px;overflow-y:auto}
+  #vsheet .bd,#asheet .bd{padding:6px 18px 4px;overflow-y:auto}
   #vsheet .bd p{font-size:var(--t16);line-height:1.55;color:var(--ink)}
   .vbul{list-style:none}
   .vbul li{font-size:var(--t16);line-height:1.5;color:var(--ink);padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed var(--line)}
@@ -318,18 +313,6 @@
   .videocard .vt{color:#fff;font-weight:700;font-size:var(--t14);padding:10px 16px 2px;letter-spacing:.4px}
   .videocard .vx{color:#c7d0dd;font-size:var(--t12);line-height:1.45;padding:0 16px 10px}
   .videocard video{width:100%;display:block;aspect-ratio:16/9;background:#000}
-  /* ------- all-photos gallery ------- */
-  .gal-t{max-width:640px;margin:12px auto 7px;color:var(--navy);font-weight:700;font-size:var(--t14);letter-spacing:.4px}
-  .gal-t span{color:var(--gold-d);font-size:var(--t12);letter-spacing:1.4px;display:block;margin-bottom:1px}
-  .gal{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;max-width:640px;margin:0 auto}
-  .gth{background:#fff;border:1px solid var(--line);border-radius:10px;padding:0;overflow:hidden;cursor:pointer;
-       font-family:inherit;text-align:left;display:flex;flex-direction:column}
-  .gth img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;background:#0d1420}
-  .gth .gn{font-weight:700;color:var(--gold-d);font-size:var(--t12);letter-spacing:1px;padding:5px 7px 0}
-  .gth .gc{color:var(--ink);font-size:var(--t12);line-height:1.4;padding:1px 7px 7px;display:block;overflow:visible}
-  .gal-empty{max-width:640px;margin:0 auto 4px;background:#fff;border:1px dashed var(--line);border-radius:12px;
-             padding:11px 14px;color:var(--mut);font-size:var(--t14);line-height:1.5;text-align:left}
-  .gal-empty b{color:var(--navy)}
   /* bottom sheet — slides like an app sheet; bottom padding clears the gesture bar / home indicator */
   #sheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
          border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35);transform:translateY(105%);
@@ -350,8 +333,7 @@
   /* ------- phone: full-bleed — the client's screen is filled edge to edge ------- */
   @media (max-width:560px){
     header{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}
-    .sechint{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
-    .stagebox{margin:0}
+      .stagebox{margin:0}
     .stage{border-left:none;border-right:none;border-radius:0}
     .framelabel{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
     .chips{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
@@ -379,10 +361,28 @@
     .framelabel{padding:8px 18px}
     .chips{padding-left:18px;padding-right:18px}
     .dcard,.codecard,.note,.fluids{max-width:780px}
-    .gal{grid-template-columns:repeat(5,1fr);max-width:1080px}
-    .gal-t{max-width:1080px}
   }
 
+
+  /* ------- photo stage v2: caption below, arrows-only navigation ------- */
+  .stagecap{max-width:760px;margin:9px auto 0;padding:0 16px;font-size:var(--t14);line-height:1.5;color:var(--ink);text-align:center}
+  .stagecap b{color:var(--gold-d)}
+  .stagenav{display:flex;align-items:center;justify-content:center;gap:16px;padding:9px 0 3px}
+  .stagenav.off{display:none}
+  .navbtn{font-family:inherit;font-weight:700;font-size:var(--t14);cursor:pointer;min-height:44px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--gold-d);background:var(--gold);color:var(--navy)}
+  .navbtn:active{filter:brightness(.94)}
+  .navbtn.dim{opacity:.32;background:var(--cream2);border-color:var(--line);color:var(--mut)}
+  .posctr{font-weight:700;color:var(--mut);font-size:var(--t14);min-width:56px;text-align:center}
+  .backrow{display:flex;justify-content:center;padding:8px 0 0}
+  .sumcard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 14px;max-width:640px;margin:12px auto 9px}
+  .sumcard .sum-t{font-weight:700;color:var(--navy);font-size:var(--t12);letter-spacing:1.2px;margin-bottom:4px}
+  .sumcard .sum-x{color:var(--ink);font-size:var(--t14);line-height:1.55}
+  .asitem{display:flex;gap:11px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:9px;cursor:pointer;font-family:inherit}
+  .asitem .neg-num{width:32px;height:32px;font-size:var(--t14)}
+  .asitem .at-t{font-weight:700;color:var(--navy);font-size:var(--t14);line-height:1.3}
+  .asitem .at-s{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:.6px;margin-top:2px}
+  .asitem img{flex:0 0 auto;width:64px;height:48px;object-fit:cover;border-radius:8px;background:#0d1420}
+  @media (min-width:1024px){ .sumcard{max-width:780px} }
   /* ------- landing flow: hero + stacked sections, the document scrolls ------- */
   html{scroll-behavior:smooth}
   #flow{padding-bottom:8px}
@@ -454,7 +454,6 @@
       <a class="tab" data-page="under" href="underneath.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5.8 11.2 7.2 8.4A2 2 0 0 1 9 7.3h6a2 2 0 0 1 1.8 1.1l1.4 2.8"/><circle cx="8" cy="12.6" r="1.2"/><circle cx="16" cy="12.6" r="1.2"/><path d="M3.5 13.8h17"/><path d="M6.5 13.8v6.8M17.5 13.8v6.8"/><path d="M4 20.6h5M15 20.6h5"/></svg><span class="nl-s" data-i="nav_under_s"></span><span class="nl-f" data-i="nav_under_f"></span></a>
       <a class="tab" data-page="trunk" href="trunk.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3.5 17.5v-2c0-.8.5-1.4 1.2-1.7l2-.6 1.8-2.4c.7-1 1.8-1.5 3-1.5h2.6"/><path d="M14.1 9.3 19.6 4.7l1.5 1.6-5.3 4.4"/><path d="M14.8 10.4l2.5 3.3"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="16.9" cy="17.5" r="1.7"/><path d="M2.7 17.5h2.6M8.7 17.5h6.5M18.6 17.5h2.7"/></svg><span class="nl-s" data-i="nav_trunk_s"></span><span class="nl-f" data-i="nav_trunk_f"></span></a>
       <a class="tab" data-page="scan" href="scan.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="8.6" y="3" width="7" height="12.5" rx="1.8"/><rect x="10.4" y="5.4" width="3.2" height="3" rx="0.6"/><circle cx="12" cy="11.8" r="0.9"/><path d="M12 15.5v1.4c0 1.5-2.3 1.6-2.3 3.1"/><path d="M8.4 19.9h2.6l-.4 1.7H8.8z"/></svg><span class="nl-s" data-i="nav_scan_s"></span><span class="nl-f" data-i="nav_scan_f"></span></a>
-      <a class="tab" data-page="photos" href="photos.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9.3 4.3h9.2a1.3 1.3 0 0 1 1.3 1.3v9.2"/><rect x="4.2" y="8" width="12.6" height="11.7" rx="1.5"/><circle cx="8" cy="12" r="1.2"/><path d="M5 18.6l3.4-3.4 2.3 2.3 2.1-2.1 3 3"/></svg><span class="nl-s" data-i="nav_photos_s"></span><span class="nl-f" data-i="nav_photos_f"></span></a>
     </nav>
   </aside>
   <main id="main">
@@ -482,27 +481,30 @@
   </div>
   <div class="neg-body" id="negBody"></div>
 </div>
+<div id="asheet" role="dialog" aria-modal="true" aria-labelledby="as-title">
+  <div class="hd"><h2 id="as-title"></h2><button class="x" id="as-close" aria-label="Close">✕</button></div>
+  <div class="bd" id="as-body"></div>
+</div>
 <div id="toast" role="status"></div>
 
 <script>
 "use strict";
 const PAGE_KIND = 'under';
 /* ================= DATA — every image is a real photo from this inspection ================= */
-const JOB = {"client": {"firstName": "Sample"}, "vehicle": {"fullName": "2021 Toyota Venza Limited", "yearMakeLine": "2021 · TOYOTA", "modelTrimLine": "Venza Limited"}, "dealer": "AutoNation Toyota Fort Myers", "date": "December 7, 2026", "verdict": {"overall": "GOOD", "confidence": "HIGH", "attentionItems": 3}, "tires": {"spec": "Toyo A25 · P225/55R19 99V", "dotLine": "DOT 2326 — week 23 of 2026", "pad": "8 mm", "rotor": "Smooth — like new", "note": "All four tires are the same set — fitted new in October 2026, with even wear at every corner. Brake pads measure 8 mm at all four corners.", "spareCap": "Spare tire close-up — temporary spare in its well, floor sound", "spare": {"chip": "IN PLACE", "rows": [["Type", "Temporary spare"], ["Location", "Cargo well, under the floor"], ["Jack & tools", "Present, in place"], ["Condition", "Well floor sound, spare in good condition"]]}}, "fluids": [{"go": "098.jpg", "name": "Engine oil", "status": "Level correct · clean", "hint": "Dipstick & filler neck"}, {"go": "096.jpg", "name": "Coolant", "status": "Pink · at FULL line", "hint": "Reservoir"}, {"go": "091.jpg", "name": "Brake fluid", "status": "At level", "hint": "Reservoir"}], "underNote": "<b>Ground-level review.<\/b> The dealer provided no lift, so the underbody was reviewed from ground level. Panels complete and in place · CV boots intact · steering rack boot intact · exhaust complete · rear drive unit dry · no leaks and no frame damage observed.", "scan": {"cleanChip": "43 OF 46 CLEAN", "totalSystems": 46, "codesSummary": "3 — explained below", "noCodesIn": "Engine · Hybrid · HV battery · SRS · Brakes/EPB · TPMS", "odometer": "65,945 mi — matches the dashboard"}, "audioSummary": "summary-audio.mp3", "reportNumber": "US-AI-2026-1207-004009", "vinPhoto": "020.jpg", "verdictExplain": {"overall": ["Strong where it counts — engine, hybrid system, brakes and tires all checked out in great shape.", "The full computer scan came back clean in every running and safety system.", "Held back only by the paint: scratches and scuffs on the outside. All cosmetic — they are the 3 attention items."], "confidence": ["Everything agrees — the car’s condition, its history and the computer scan all tell the same story.", "One owner, serviced on schedule, and the scan’s odometer reading matches the dashboard: 65,945 miles.", "The rear-end tap in its history left no damage — and we found no sign of hidden repair work."]}};
+const JOB = {"client": {"firstName": "Sample"}, "vehicle": {"fullName": "2021 Toyota Venza Limited", "yearMakeLine": "2021 · TOYOTA", "modelTrimLine": "Venza Limited"}, "dealer": "AutoNation Toyota Fort Myers", "date": "December 7, 2026", "verdict": {"overall": "GOOD", "confidence": "HIGH", "attentionItems": 3}, "tires": {"spec": "Toyo A25 · P225/55R19 99V", "dotLine": "2326 — week 23 of 2026", "pad": "8 mm", "rotor": "Smooth — like new", "note": "All four tires are the same set — fitted new in October 2026, with even wear at every corner. Brake pads measure 8 mm at all four corners.", "spareCap": "Spare tire close-up — temporary spare in its well, floor sound", "spare": {"chip": "IN PLACE", "rows": [["Type", "Temporary spare"], ["Location", "Cargo well, under the floor"], ["Jack & tools", "Present, in place"], ["Condition", "Well floor sound, spare in good condition"]]}}, "fluids": [{"go": "098.jpg", "name": "Engine oil", "status": "Level correct · clean", "hint": "Dipstick & filler neck"}, {"go": "096.jpg", "name": "Coolant", "status": "Pink · at FULL line", "hint": "Reservoir"}, {"go": "091.jpg", "name": "Brake fluid", "status": "At level", "hint": "Reservoir"}], "underNote": "<b>Ground-level review.<\/b> The dealer provided no lift, so the underbody was reviewed from ground level. Panels complete and in place · CV boots intact · steering rack boot intact · exhaust complete · rear drive unit dry · no leaks and no frame damage observed.", "scan": {"cleanChip": "43 OF 46 CLEAN", "totalSystems": 46, "codesSummary": "3 — explained below", "noCodesIn": "Engine · Hybrid · HV battery · SRS · Brakes/EPB · TPMS", "odometer": "65,945 mi — matches the dashboard"}, "audioSummary": "summary-audio.mp3", "reportNumber": "US-AI-2026-1207-004009", "vinPhoto": "020.jpg", "verdictExplain": {"overall": ["Strong where it counts — engine, hybrid system, brakes and tires all checked out in great shape.", "The full computer scan came back clean in every running and safety system.", "Held back only by the paint: scratches and scuffs on the outside. All cosmetic — they are the 3 attention items."], "confidence": ["Everything agrees — the car’s condition, its history and the computer scan all tell the same story.", "One owner, serviced on schedule, and the scan’s odometer reading matches the dashboard: 65,945 miles.", "The rear-end tap in its history left no damage — and we found no sign of hidden repair work."]}};
 const SPIN = [{"f": "040.jpg", "label": "Front view — grille, bumper, and headlights"}, {"f": "039.jpg", "label": "Front three-quarter view — passenger side"}, {"f": "038.jpg", "label": "Passenger side profile — panels aligned"}, {"f": "037.jpg", "label": "Rear three-quarter view — passenger side"}, {"f": "036.jpg", "label": "Rear view — liftgate and bumper aligned"}, {"f": "035.jpg", "label": "Rear three-quarter view — driver side"}, {"f": "034.jpg", "label": "Driver side profile — panels aligned"}, {"f": "033.jpg", "label": "Front three-quarter view — driver side"}, {"f": "080.jpg", "label": "Front three-quarter view — hood open"}];
 const FINDINGS = {"1": {"img": "041.jpg", "title": "Finding 1 — Front fender scratches", "cap": "Scratches on the front fender beside the headlight. (Inspection photo 041)", "urgency": "watch"}, "2": {"img": "042.jpg", "title": "Finding 2 — Side panel scratches", "cap": "Long superficial scratches along a side panel. (Inspection photo 042)", "urgency": "watch"}, "3": {"img": "054.jpg", "title": "Finding 3 — Rear bumper sensor scuffs", "cap": "White scuff marks around a rear parking sensor. (Inspection photo 054)", "urgency": "watch"}};
 const SPOTS = {"0": [{"n": 1, "x": 84, "y": 55}], "1": [{"n": 1, "x": 88, "y": 50}], "3": [{"n": 3, "x": 88, "y": 60}], "4": [{"n": 3, "x": 61, "y": 64}], "5": [{"n": 3, "x": 13, "y": 60}], "6": [{"n": 2, "x": 50, "y": 59}], "7": [{"n": 1, "x": 13, "y": 50}], "8": [{"n": 1, "x": 88, "y": 52}]};
-const PHOTOVIEWS = {"interior": {"photos": [{"f": "056.jpg", "t": "Front cabin", "label": "Front cabin from the passenger side — dashboard and seats"}, {"f": "027.jpg", "t": "Dashboard & cluster", "label": "Cluster with the engine running — no warning lights"}, {"f": "067.jpg", "t": "Rear seats", "label": "Rear seats — leather in good condition"}, {"f": "069.jpg", "t": "Rear armrest", "label": "Rear seats with the center armrest down"}, {"f": "065.jpg", "t": "Panoramic roof", "label": "Panoramic roof panel"}, {"f": "070.jpg", "t": "Front seats", "label": "Front seats from the rear door"}, {"f": "073.jpg", "t": "Passenger seat", "label": "Front cabin — passenger seat and center console"}]}, "engine": {"photos": [{"f": "090.jpg", "t": "Overall view", "label": "Engine bay — overall view, clean and dry"}, {"f": "095.jpg", "t": "Engine front", "label": "Engine front — hoses and covers in place"}, {"f": "093.jpg", "t": "Intake — driver side", "label": "Intake and control components — driver side of the bay"}, {"f": "094.jpg", "t": "Air intake & MAF", "label": "Air intake and mass air flow sensor"}, {"f": "101.jpg", "t": "Valve cover", "label": "Valve cover and ignition coils"}, {"f": "102.jpg", "t": "Exhaust manifold", "label": "Exhaust manifold heat shield and oxygen sensor"}, {"f": "103.jpg", "t": "ABS & brake lines", "label": "ABS actuator and brake lines — intact"}, {"f": "092.jpg", "t": "HV inverter", "label": "High-voltage inverter and orange cabling — intact"}, {"f": "098.jpg", "t": "Oil dipstick", "label": "Engine oil dipstick — level correct"}, {"f": "099.jpg", "t": "Oil filler", "label": "Oil filler neck — clean oil, no sludge"}, {"f": "096.jpg", "t": "Coolant reservoir", "label": "Coolant reservoir — pink coolant at the FULL line"}, {"f": "091.jpg", "t": "Brake fluid", "label": "Brake fluid reservoir — at level"}]}, "under": {"photos": [{"f": "110.jpg", "t": "Front panel", "label": "Front underbody panel — complete and in place"}, {"f": "111.jpg", "t": "Engine underside", "label": "Front underbody — engine underside covered and dry"}, {"f": "115.jpg", "t": "Mid panel", "label": "Underbody panel — mid section, complete"}, {"f": "125.jpg", "t": "Rear panel", "label": "Rear underbody panel — complete and in place"}, {"f": "108.jpg", "t": "Radiator", "label": "Cooling fan and radiator — from below"}, {"f": "106.jpg", "t": "Hoses & pump", "label": "Coolant hoses and hybrid pump area — dry"}, {"f": "109.jpg", "t": "Front brake & CV", "label": "Front brake, CV boot, and ball joint — boot intact"}, {"f": "112.jpg", "t": "Front CV axle", "label": "Front CV axle and suspension — second side"}, {"f": "113.jpg", "t": "Tie rod", "label": "Front tie rod end and steering components"}, {"f": "114.jpg", "t": "Rack boot", "label": "Steering rack boot and transaxle case — dry"}, {"f": "133.jpg", "t": "Strut mount", "label": "Strut mount — factory hardware with paint marks intact"}, {"f": "138.jpg", "t": "Strut mount 2", "label": "Strut mount — second side, factory hardware intact"}, {"f": "118.jpg", "t": "Rear brake", "label": "Rear brake caliper, coil spring, and CV boot — intact"}, {"f": "121.jpg", "t": "Rear spring", "label": "Rear coil spring, shock, and caliper — second side"}, {"f": "116.jpg", "t": "Fuel tank", "label": "Fuel tank with straps and underbody panel"}, {"f": "117.jpg", "t": "Rear subframe", "label": "Rear subframe — good condition, no damage observed"}, {"f": "120.jpg", "t": "Rear underbody", "label": "Rear underbody — subframe and exhaust from behind"}, {"f": "119.jpg", "t": "Exhaust", "label": "Muffler and exhaust — complete"}, {"f": "123.jpg", "t": "Rear drive unit", "label": "Rear drive unit (AWD) — dry, no leaks"}, {"f": "122.jpg", "t": "HV connector", "label": "High-voltage connector at the rear drive unit — intact"}]}, "trunk": {"photos": [{"f": "045.jpg", "t": "Cargo area", "label": "Cargo area with the liftgate open"}, {"f": "047.jpg", "t": "Mats & cover", "label": "Cargo area — mats and cargo cover in place"}, {"f": "049.jpg", "t": "Cover extended", "label": "Cargo area — cover extended"}, {"f": "048.jpg", "t": "Spare, jack & tools", "label": "Spare tire, jack, and tools under the cargo floor"}, {"f": "156.jpg", "t": "Spare close-up", "label": "Spare tire close-up — temporary spare in its well"}]}, "scan": {"photos": [{"f": "scanp1.png", "t": "Scan report — page 1", "label": "Autel scan report — page 1 of 3: systems 1 to 20"}, {"f": "scanp2.png", "t": "Scan report — page 2", "label": "Autel scan report — page 2 of 3: systems 21 to 46"}, {"f": "scanp3.png", "t": "Scan report — page 3", "label": "Autel scan report — page 3 of 3: code detail"}]}};
-const DETAIL_LBL = {"wheel": "Wheel & tire", "dot": "DOT code", "gauge": "Tread gauge", "rotor": "Brake rotor", "tools": "Jack & tools"};
-const DETAIL_CAP = {"wheel": "Wheel and tire — Toyo P225/55R19", "dot": "DOT date code 2326 — week 23 of 2026", "gauge": "Tread depth gauge — measured on site", "tools": "Spare tire, jack, and tools under the cargo floor", "rotor": "Brake rotor — documented in the report"};
+const PHOTOVIEWS = {"scan": {"photos": [{"f": "scanp1.png", "t": "Scan report — page 1", "label": "Autel scan report — page 1 of 3: systems 1 to 20"}, {"f": "scanp2.png", "t": "Scan report — page 2", "label": "Autel scan report — page 2 of 3: systems 21 to 46"}, {"f": "scanp3.png", "t": "Scan report — page 3", "label": "Autel scan report — page 3 of 3: code detail"}]}};
+const SUMMARIES = {"exterior": "The body panels were aligned with even panel gaps, and the lights worked. The only marks found were the scratches and scuffs in the three attention items — all on the outside of the car.", "interior": "The leather seats were in good condition, and the cabin equipment shown in the photos worked — the backup camera and 360-degree view, the air conditioning and the seat climate controls. One cluster message about EV mode and the hybrid battery is shown in the photos above.", "engine": "The engine bay was clean and dry, with hoses, covers and cabling intact. The engine oil was at the correct level and clean, the coolant was at the FULL line, and the brake fluid was at level.", "under": "The underbody was reviewed from ground level, because the dealer provided no lift. The panels were complete and in place, the boots were intact, and no leaks and no frame damage were observed.", "tires": "All four tires are the same set — fitted new in October 2026, with even wear at every corner. Brake pads measure 8 mm at all four corners, and the spare tire, jack and tools are in place.", "scan": "43 of the 46 systems came back clean, with no codes in the engine, hybrid system, high-voltage battery or safety systems. The three codes found are explained in the cards above: one active code points to a low 12-volt battery at some point, and the other two are stored and not active.", "road": "On the road test, the all-wheel-drive display was active and all driver-assistance systems showed active. At the end of the inspection, the cluster showed no warning lights."};
 const CORNERS = [{"id": "FL", "name": "Front Left", "tread": "10/32″", "photos": {"wheel": "127.jpg", "dot": "128.jpg", "gauge": "129.jpg", "rotor": "137.jpg"}}, {"id": "FR", "name": "Front Right", "tread": "10/32″", "photos": {"wheel": "139.jpg", "dot": "140.jpg", "gauge": "141.jpg", "rotor": "142.jpg"}}, {"id": "LR", "name": "Rear Left", "tread": "9/32″", "photos": {"wheel": "130.jpg", "dot": "131.jpg", "gauge": "132.jpg"}}, {"id": "RR", "name": "Rear Right", "tread": "9/32″", "photos": {"wheel": "134.jpg", "dot": "135.jpg", "gauge": "136.jpg"}}, {"id": "SP", "name": "Spare", "spare": true, "photos": {"wheel": "156.jpg", "tools": "048.jpg"}}];
 const CODES = [{"code": "B2620A2", "sys": "STEERING COLUMN", "st": "ACTIVE", "cls": "amber", "ttl": "Low voltage recorded in the steering-column computer", "txt": "In plain words: at some point the vehicle's 12-volt battery ran low, and this computer recorded it. This code is the active one of the three. The service history shows no 12V battery replacement — the battery is likely the original 2020 one. Our recommendation: have the dealer test the 12V battery and give you the printed test result. The hybrid battery is a different battery — it is fine, with no codes."}, {"code": "B1522", "sys": "DRIVER SEAT", "st": "STORED", "cls": "gray", "ttl": "A past interruption in a seat-switch video signal line", "txt": "In plain words: a communication glitch recorded in the past and stored. It is not active, and the seat controls and cameras work — the 360° and reverse cameras were tested during the inspection."}, {"code": "B15DB", "sys": "NAVIGATION", "st": "STORED", "cls": "gray", "ttl": "The telematics (connected-services) unit was disconnected at some point", "txt": "In plain words: another stored, inactive code — the kind left behind when a unit is unplugged during service or a subscription lapses. The navigation system works; it was active during the inspection."}];
 const SYSTEMS = [["Engine", 0], ["Hybrid control", 0], ["HV battery", 0], ["SRS airbag", 0], ["Combination meter", 0], ["Brake/EPB", 0], ["Tire pressure monitor", 0], ["Main body", 0], ["Driver door motor", 0], ["Sliding roof", 0], ["D-SEAT SW", 1, "B1522", "gray"], ["Driver seat", 0], ["Right rear door motor", 0], ["Left rear door motor", 0], ["Passenger door motor", 0], ["Back door", 0], ["Rain and/or humidity sensor", 0], ["Air conditioner", 0], ["Telematics", 0], ["Power distribution box", 0], ["Acoustic vehicle alerting system", 0], ["Blind spot monitor (BSM) A", 0], ["Blind spot monitor (BSM) B", 0], ["Front radar sensor", 0], ["Navigation system", 1, "B15DB", "gray"], ["Power source control", 0], ["Smart key", 0], ["Front recognition camera (Front lighting control)", 0], ["Motor generator", 0], ["Clearance warning", 0], ["Digital rear-view mirror", 0], ["Road sign assist", 0], ["Head-Up display", 0], ["Rear motor generator", 0], ["Tilt&Telescopic", 1, "B2620A2", "amber"], ["Radar cruise 1", 0], ["Radar cruise 2", 0], ["Master switch", 0], ["Brake booster", 0], ["EMPS", 0], ["Front recognition camera", 0], ["Lane control", 0], ["Circumference monitoring camera control module", 0], ["Steering angle sensor (SAS)", 0], ["Central gateway", 0], ["Pre-Collision system (PCS)", 0]];
 const DOCS = [{"t": "Inspection Report", "d": "The full pre-purchase inspection report", "m": "PDF · 49 pages · Sample copy — name & VIN masked", "u": "https://drive.google.com/file/d/1LQAu0uS67THMam_5S5CG9BhM9h_mG5xJ/view?usp=drivesdk"}, {"t": "1-Page Summary", "d": "One-page overview of the inspection", "m": "PDF · 1 page · Sample copy — name & VIN masked", "u": "https://drive.google.com/file/d/1idOgUGFECbDav4tNHCJrlOJ4zACJIlJ1/view?usp=drivesdk"}, {"t": "Diagnostic Report", "d": "Autel full-system scan report", "m": "PDF · 3 pages · Sample copy — VIN masked", "u": "https://drive.google.com/file/d/1wPaHs9TftZso51ze3M-Gbg4XhJDSXc0U/view?usp=drivesdk"}, {"t": "Vehicle History", "d": "CARFAX vehicle history report", "m": "PDF · 9 pages · Sample copy — VIN masked", "u": "https://drive.google.com/file/d/1TYDiuHUlxbky5xy-UJ0VYywQuRLVpM0m/view?usp=drivesdk", "m2": "16 service records · most recent at 65,852 mi"}];
-const GALLERY = [{"sec": 1, "title": "The Vehicle", "photos": [{"f": "080.jpg", "n": 80, "cap": "2021 Toyota Venza Limited at AutoNation Toyota Fort Myers - front three-quarter view, hood open"}]}, {"sec": 4, "title": "Vehicle Listing Verification", "photos": [{"f": "020.jpg", "n": 20, "cap": "Windshield VIN plate - JTEAAAAH4MJ••••••"}, {"f": "022.jpg", "n": 22, "cap": "Dealer certified vehicle document in the window - 2021 Toyota Venza Limited"}, {"f": "023.jpg", "n": 23, "cap": "Door-jamb label - VIN JTEAAAAH4MJ••••••, built 08/2020 in Japan"}, {"f": "032.jpg", "n": 32, "cap": "Key fobs - two fobs are with the vehicle"}]}, {"sec": 9, "title": "Items Requiring Attention", "photos": [{"f": "041.jpg", "n": 41, "cap": "Scratches on the front fender beside the headlight"}, {"f": "042.jpg", "n": 42, "cap": "Long superficial scratches along a side panel"}, {"f": "054.jpg", "n": 54, "cap": "White scuff marks around a rear parking sensor"}]}, {"sec": 11, "title": "Exterior & Body", "photos": [{"f": "033.jpg", "n": 33, "cap": "Front three-quarter view - driver side"}, {"f": "034.jpg", "n": 34, "cap": "Driver side profile - panels aligned"}, {"f": "035.jpg", "n": 35, "cap": "Rear three-quarter view - driver side"}, {"f": "036.jpg", "n": 36, "cap": "Rear view - liftgate and bumper aligned"}, {"f": "037.jpg", "n": 37, "cap": "Rear three-quarter view - passenger side"}, {"f": "038.jpg", "n": 38, "cap": "Passenger side profile - panels aligned"}, {"f": "039.jpg", "n": 39, "cap": "Front three-quarter view - passenger side"}, {"f": "040.jpg", "n": 40, "cap": "Front view - grille, bumper, and headlights"}, {"f": "043.jpg", "n": 43, "cap": "Panel gap close-up - hood and fender, even gap"}, {"f": "044.jpg", "n": 44, "cap": "Panel gap close-up - fender and door, even gap"}, {"f": "050.jpg", "n": 50, "cap": "VIN sticker on the liftgate - JTEAAAAH4MJ••••••"}, {"f": "051.jpg", "n": 51, "cap": "Rear bumper close-up - backup camera and sensor area"}, {"f": "052.jpg", "n": 52, "cap": "Rear bumper and reflector - driver side"}, {"f": "053.jpg", "n": 53, "cap": "Rear bumper and reflector - passenger side"}, {"f": "152.jpg", "n": 152, "cap": "Headlight lit - driver side LED daytime running light"}, {"f": "153.jpg", "n": 153, "cap": "Headlight lit - passenger side"}, {"f": "154.jpg", "n": 154, "cap": "Rear light bar lit - full width, driver side"}, {"f": "155.jpg", "n": 155, "cap": "Rear light bar lit - full width, passenger side"}]}, {"sec": 12, "title": "Interior / Cabin / Electronics", "photos": [{"f": "045.jpg", "n": 45, "cap": "Cargo area with the liftgate open"}, {"f": "047.jpg", "n": 47, "cap": "Cargo area - mats and cargo cover in place"}, {"f": "048.jpg", "n": 48, "cap": "Spare tire, jack, and tools under the cargo floor"}, {"f": "049.jpg", "n": 49, "cap": "Cargo area - cover extended"}, {"f": "055.jpg", "n": 55, "cap": "Driver door panel - Java-Black trim, seat memory controls"}, {"f": "056.jpg", "n": 56, "cap": "Front cabin from the passenger side - dashboard and seats"}, {"f": "058.jpg", "n": 58, "cap": "Backup camera and 360-degree view - working"}, {"f": "060.jpg", "n": 60, "cap": "Climate control at LO on both zones - air conditioning working"}, {"f": "062.jpg", "n": 62, "cap": "Seat climate screen and navigation map"}, {"f": "063.jpg", "n": 63, "cap": "SiriusXM audio screen and navigation"}, {"f": "064.jpg", "n": 64, "cap": "Energy monitor - hybrid battery charge healthy"}, {"f": "065.jpg", "n": 65, "cap": "Panoramic roof panel"}, {"f": "066.jpg", "n": 66, "cap": "Rear door panel - Java-Black trim"}, {"f": "067.jpg", "n": 67, "cap": "Rear seats - leather in good condition"}, {"f": "068.jpg", "n": 68, "cap": "Rear air vents and USB ports"}, {"f": "069.jpg", "n": 69, "cap": "Rear seats with center armrest"}, {"f": "070.jpg", "n": 70, "cap": "Front seats from the rear door"}, {"f": "071.jpg", "n": 71, "cap": "Rear door panel - passenger side"}, {"f": "072.jpg", "n": 72, "cap": "Front passenger door panel"}, {"f": "073.jpg", "n": 73, "cap": "Front cabin - passenger seat and center console"}, {"f": "074.jpg", "n": 74, "cap": "Driver seat - leather in good condition"}, {"f": "075.jpg", "n": 75, "cap": "Glovebox - owner's manual set in its case"}, {"f": "076.jpg", "n": 76, "cap": "Center console - cupholder tray"}, {"f": "077.jpg", "n": 77, "cap": "Heated and ventilated seat controls - lit and working"}, {"f": "078.jpg", "n": 78, "cap": "Center console storage"}, {"f": "079.jpg", "n": 79, "cap": "Front USB ports and wireless charging pad"}, {"f": "081.jpg", "n": 81, "cap": "Cluster message - \"EV Mode Unavailable - Hybrid Battery Low\" (see the note above)"}, {"f": "156.jpg", "n": 156, "cap": "Spare tire close-up - temporary spare in its well, floor sound"}]}, {"sec": 13, "title": "Engine Bay & Fluids", "photos": [{"f": "090.jpg", "n": 90, "cap": "Engine bay - overall view, clean and dry"}, {"f": "091.jpg", "n": 91, "cap": "Brake fluid reservoir - at level"}, {"f": "092.jpg", "n": 92, "cap": "High-voltage inverter and orange cabling - intact"}, {"f": "093.jpg", "n": 93, "cap": "Intake and control components - driver side of the bay"}, {"f": "094.jpg", "n": 94, "cap": "Air intake and mass air flow sensor"}, {"f": "095.jpg", "n": 95, "cap": "Engine front - hoses and covers in place"}, {"f": "096.jpg", "n": 96, "cap": "Coolant reservoir - pink coolant at the FULL line"}, {"f": "097.jpg", "n": 97, "cap": "Coolant reservoir close-up"}, {"f": "098.jpg", "n": 98, "cap": "Engine oil dipstick - level correct"}, {"f": "099.jpg", "n": 99, "cap": "Oil filler neck - clean oil, no sludge"}, {"f": "100.jpg", "n": 100, "cap": "Oil filler cap - clean underside"}, {"f": "101.jpg", "n": 101, "cap": "Valve cover and ignition coils"}, {"f": "102.jpg", "n": 102, "cap": "Exhaust manifold heat shield and oxygen sensor"}, {"f": "103.jpg", "n": 103, "cap": "ABS actuator and brake lines - intact"}, {"f": "104.jpg", "n": 104, "cap": "Front strut tower - factory sealant, unmarked hardware"}, {"f": "105.jpg", "n": 105, "cap": "Front strut tower - opposite side, factory sealant intact"}]}, {"sec": 14, "title": "Tires / Wheels / Brakes", "photos": [{"f": "127.jpg", "n": 127, "cap": "Wheel and tire - first corner, Toyo P225/55R19"}, {"f": "128.jpg", "n": 128, "cap": "DOT date code - week 23 of 2026"}, {"f": "129.jpg", "n": 129, "cap": "Tread depth gauge - approximately 10/32 in"}, {"f": "130.jpg", "n": 130, "cap": "Wheel and tire - second corner"}, {"f": "131.jpg", "n": 131, "cap": "DOT date code - week 23 of 2026, second corner"}, {"f": "132.jpg", "n": 132, "cap": "Tread depth gauge - approximately 9/32 in"}, {"f": "134.jpg", "n": 134, "cap": "Wheel and tire - third corner"}, {"f": "135.jpg", "n": 135, "cap": "DOT date code - week 23 of 2026, third corner"}, {"f": "136.jpg", "n": 136, "cap": "Tread depth gauge - approximately 9/32 in"}, {"f": "137.jpg", "n": 137, "cap": "Brake rotor - new rotor, light surface rust from sitting"}, {"f": "139.jpg", "n": 139, "cap": "Wheel and tire - fourth corner"}, {"f": "140.jpg", "n": 140, "cap": "DOT date code - week 23 of 2026, fourth corner"}, {"f": "141.jpg", "n": 141, "cap": "Tread depth gauge - approximately 9/32 in to 10/32 in"}, {"f": "142.jpg", "n": 142, "cap": "Brake rotor - second corner, grooved wear pattern visible on a new rotor surface"}]}, {"sec": 15, "title": "Undercarriage / Suspension / Steering", "photos": [{"f": "106.jpg", "n": 106, "cap": "Coolant hoses and hybrid pump area - dry"}, {"f": "108.jpg", "n": 108, "cap": "Cooling fan and radiator - from below"}, {"f": "109.jpg", "n": 109, "cap": "Front brake, CV boot, and ball joint - first side, boot intact"}, {"f": "110.jpg", "n": 110, "cap": "Front underbody panel - complete and in place"}, {"f": "111.jpg", "n": 111, "cap": "Front underbody - engine underside covered and dry"}, {"f": "112.jpg", "n": 112, "cap": "Front CV axle and suspension - second side"}, {"f": "113.jpg", "n": 113, "cap": "Front tie rod end and steering components"}, {"f": "114.jpg", "n": 114, "cap": "Steering rack boot and transaxle case - dry"}, {"f": "115.jpg", "n": 115, "cap": "Underbody panel - mid section, complete"}, {"f": "116.jpg", "n": 116, "cap": "Fuel tank with straps and underbody panel"}, {"f": "117.jpg", "n": 117, "cap": "Rear subframe - good condition, no damage observed"}, {"f": "118.jpg", "n": 118, "cap": "Rear brake caliper, coil spring, and CV boot - intact"}, {"f": "119.jpg", "n": 119, "cap": "Muffler and exhaust - complete"}, {"f": "120.jpg", "n": 120, "cap": "Rear underbody - subframe and exhaust from behind"}, {"f": "121.jpg", "n": 121, "cap": "Rear coil spring, shock, and caliper - second side"}, {"f": "122.jpg", "n": 122, "cap": "High-voltage connector at the rear drive unit - intact"}, {"f": "123.jpg", "n": 123, "cap": "Rear drive unit (AWD) - dry, no leaks"}, {"f": "125.jpg", "n": 125, "cap": "Rear underbody panel - complete and in place"}, {"f": "133.jpg", "n": 133, "cap": "Strut mount - factory hardware with paint marks intact"}, {"f": "138.jpg", "n": 138, "cap": "Strut mount - second side, factory hardware intact"}]}, {"sec": 16, "title": "Diagnostic Scan", "photos": [{"f": "027.jpg", "n": 27, "cap": "Cluster with the engine running - no warning lights"}]}, {"sec": 17, "title": "Road Test & Drivability", "photos": [{"f": "028.jpg", "n": 28, "cap": "Road test - cluster during the drive, SPORT mode, approximately 41 mph"}, {"f": "029.jpg", "n": 29, "cap": "Road test - all-wheel-drive display active"}, {"f": "030.jpg", "n": 30, "cap": "Safety system status - all driver assistance systems active"}, {"f": "082.jpg", "n": 82, "cap": "Cluster at the end of the inspection - no warning lights"}]}];
+const GALLERY = [{"sec": 1, "title": "The Vehicle", "photos": [{"f": "080.jpg", "n": 80, "cap": "2021 Toyota Venza Limited at AutoNation Toyota Fort Myers - front three-quarter view, hood open"}]}, {"sec": 4, "title": "Vehicle Listing Verification", "photos": [{"f": "020.jpg", "n": 20, "cap": "Windshield VIN plate - JTEAAAAH4MJ••••••"}, {"f": "022.jpg", "n": 22, "cap": "Dealer certified vehicle document in the window - 2021 Toyota Venza Limited"}, {"f": "023.jpg", "n": 23, "cap": "Door-jamb label - VIN JTEAAAAH4MJ••••••, built 08/2020 in Japan"}, {"f": "032.jpg", "n": 32, "cap": "Key fobs - two fobs are with the vehicle"}]}, {"sec": 9, "title": "Items Requiring Attention", "photos": [{"f": "041.jpg", "n": 41, "cap": "Scratches on the front fender beside the headlight"}, {"f": "042.jpg", "n": 42, "cap": "Long superficial scratches along a side panel"}, {"f": "054.jpg", "n": 54, "cap": "White scuff marks around a rear parking sensor"}]}, {"sec": 11, "title": "Exterior & Body", "photos": [{"f": "033.jpg", "n": 33, "cap": "Front three-quarter view - driver side"}, {"f": "034.jpg", "n": 34, "cap": "Driver side profile - panels aligned"}, {"f": "035.jpg", "n": 35, "cap": "Rear three-quarter view - driver side"}, {"f": "036.jpg", "n": 36, "cap": "Rear view - liftgate and bumper aligned"}, {"f": "037.jpg", "n": 37, "cap": "Rear three-quarter view - passenger side"}, {"f": "038.jpg", "n": 38, "cap": "Passenger side profile - panels aligned"}, {"f": "039.jpg", "n": 39, "cap": "Front three-quarter view - passenger side"}, {"f": "040.jpg", "n": 40, "cap": "Front view - grille, bumper, and headlights"}, {"f": "043.jpg", "n": 43, "cap": "Panel gap close-up - hood and fender, even gap"}, {"f": "044.jpg", "n": 44, "cap": "Panel gap close-up - fender and door, even gap"}, {"f": "050.jpg", "n": 50, "cap": "VIN sticker on the liftgate - JTEAAAAH4MJ••••••"}, {"f": "051.jpg", "n": 51, "cap": "Rear bumper close-up - backup camera and sensor area"}, {"f": "052.jpg", "n": 52, "cap": "Rear bumper and reflector - driver side"}, {"f": "053.jpg", "n": 53, "cap": "Rear bumper and reflector - passenger side"}, {"f": "152.jpg", "n": 152, "cap": "Headlight lit - driver side LED daytime running light"}, {"f": "153.jpg", "n": 153, "cap": "Headlight lit - passenger side"}, {"f": "154.jpg", "n": 154, "cap": "Rear light bar lit - full width, driver side"}, {"f": "155.jpg", "n": 155, "cap": "Rear light bar lit - full width, passenger side"}]}, {"sec": 12, "title": "Interior / Cabin / Electronics", "photos": [{"f": "045.jpg", "n": 45, "cap": "Cargo area with the liftgate open"}, {"f": "047.jpg", "n": 47, "cap": "Cargo area - mats and cargo cover in place"}, {"f": "048.jpg", "n": 48, "cap": "Spare tire, jack, and tools under the cargo floor"}, {"f": "049.jpg", "n": 49, "cap": "Cargo area - cover extended"}, {"f": "055.jpg", "n": 55, "cap": "Driver door panel - Java-Black trim, seat memory controls"}, {"f": "056.jpg", "n": 56, "cap": "Front cabin from the passenger side - dashboard and seats"}, {"f": "058.jpg", "n": 58, "cap": "Backup camera and 360-degree view - working"}, {"f": "060.jpg", "n": 60, "cap": "Climate control at LO on both zones - air conditioning working"}, {"f": "062.jpg", "n": 62, "cap": "Seat climate screen and navigation map"}, {"f": "063.jpg", "n": 63, "cap": "SiriusXM audio screen and navigation"}, {"f": "064.jpg", "n": 64, "cap": "Energy monitor - hybrid battery charge healthy"}, {"f": "065.jpg", "n": 65, "cap": "Panoramic roof panel"}, {"f": "066.jpg", "n": 66, "cap": "Rear door panel - Java-Black trim"}, {"f": "067.jpg", "n": 67, "cap": "Rear seats - leather in good condition"}, {"f": "068.jpg", "n": 68, "cap": "Rear air vents and USB ports"}, {"f": "069.jpg", "n": 69, "cap": "Rear seats with center armrest"}, {"f": "070.jpg", "n": 70, "cap": "Front seats from the rear door"}, {"f": "071.jpg", "n": 71, "cap": "Rear door panel - passenger side"}, {"f": "072.jpg", "n": 72, "cap": "Front passenger door panel"}, {"f": "073.jpg", "n": 73, "cap": "Front cabin - passenger seat and center console"}, {"f": "074.jpg", "n": 74, "cap": "Driver seat - leather in good condition"}, {"f": "075.jpg", "n": 75, "cap": "Glovebox - owner's manual set in its case"}, {"f": "076.jpg", "n": 76, "cap": "Center console - cupholder tray"}, {"f": "077.jpg", "n": 77, "cap": "Heated and ventilated seat controls - lit and working"}, {"f": "078.jpg", "n": 78, "cap": "Center console storage"}, {"f": "079.jpg", "n": 79, "cap": "Front USB ports and wireless charging pad"}, {"f": "081.jpg", "n": 81, "cap": "Cluster message - \"EV Mode Unavailable - Hybrid Battery Low\" (see the note above)"}, {"f": "156.jpg", "n": 156, "cap": "Spare tire close-up - temporary spare in its well, floor sound"}]}, {"sec": 13, "title": "Engine Bay & Fluids", "photos": [{"f": "090.jpg", "n": 90, "cap": "Engine bay - overall view, clean and dry"}, {"f": "091.jpg", "n": 91, "cap": "Brake fluid reservoir - at level"}, {"f": "092.jpg", "n": 92, "cap": "High-voltage inverter and orange cabling - intact"}, {"f": "093.jpg", "n": 93, "cap": "Intake and control components - driver side of the bay"}, {"f": "094.jpg", "n": 94, "cap": "Air intake and mass air flow sensor"}, {"f": "095.jpg", "n": 95, "cap": "Engine front - hoses and covers in place"}, {"f": "096.jpg", "n": 96, "cap": "Coolant reservoir - pink coolant at the FULL line"}, {"f": "097.jpg", "n": 97, "cap": "Coolant reservoir close-up"}, {"f": "098.jpg", "n": 98, "cap": "Engine oil dipstick - level correct"}, {"f": "099.jpg", "n": 99, "cap": "Oil filler neck - clean oil, no sludge"}, {"f": "100.jpg", "n": 100, "cap": "Oil filler cap - clean underside"}, {"f": "101.jpg", "n": 101, "cap": "Valve cover and ignition coils"}, {"f": "102.jpg", "n": 102, "cap": "Exhaust manifold heat shield and oxygen sensor"}, {"f": "103.jpg", "n": 103, "cap": "Anti-lock brake (ABS) actuator and brake lines - intact"}, {"f": "104.jpg", "n": 104, "cap": "Front strut tower - factory sealant, unmarked hardware"}, {"f": "105.jpg", "n": 105, "cap": "Front strut tower - opposite side, factory sealant intact"}]}, {"sec": 14, "title": "Tires / Wheels / Brakes", "photos": [{"f": "127.jpg", "n": 127, "cap": "Wheel and tire - first corner, Toyo P225/55R19"}, {"f": "128.jpg", "n": 128, "cap": "Tire date code - week 23 of 2026"}, {"f": "129.jpg", "n": 129, "cap": "Tread depth gauge - approximately 10/32 in"}, {"f": "130.jpg", "n": 130, "cap": "Wheel and tire - second corner"}, {"f": "131.jpg", "n": 131, "cap": "Tire date code - week 23 of 2026, second corner"}, {"f": "132.jpg", "n": 132, "cap": "Tread depth gauge - approximately 9/32 in"}, {"f": "134.jpg", "n": 134, "cap": "Wheel and tire - third corner"}, {"f": "135.jpg", "n": 135, "cap": "Tire date code - week 23 of 2026, third corner"}, {"f": "136.jpg", "n": 136, "cap": "Tread depth gauge - approximately 9/32 in"}, {"f": "137.jpg", "n": 137, "cap": "Brake rotor - new rotor, light surface rust from sitting"}, {"f": "139.jpg", "n": 139, "cap": "Wheel and tire - fourth corner"}, {"f": "140.jpg", "n": 140, "cap": "Tire date code - week 23 of 2026, fourth corner"}, {"f": "141.jpg", "n": 141, "cap": "Tread depth gauge - approximately 9/32 in to 10/32 in"}, {"f": "142.jpg", "n": 142, "cap": "Brake rotor - second corner, grooved wear pattern visible on a new rotor surface"}]}, {"sec": 15, "title": "Undercarriage / Suspension / Steering", "photos": [{"f": "106.jpg", "n": 106, "cap": "Coolant hoses and hybrid pump area - dry"}, {"f": "108.jpg", "n": 108, "cap": "Cooling fan and radiator - from below"}, {"f": "109.jpg", "n": 109, "cap": "Front brake, CV boot, and ball joint - first side, boot intact"}, {"f": "110.jpg", "n": 110, "cap": "Front underbody panel - complete and in place"}, {"f": "111.jpg", "n": 111, "cap": "Front underbody - engine underside covered and dry"}, {"f": "112.jpg", "n": 112, "cap": "Front CV axle and suspension - second side"}, {"f": "113.jpg", "n": 113, "cap": "Front tie rod end and steering components"}, {"f": "114.jpg", "n": 114, "cap": "Steering rack boot and transaxle case - dry"}, {"f": "115.jpg", "n": 115, "cap": "Underbody panel - mid section, complete"}, {"f": "116.jpg", "n": 116, "cap": "Fuel tank with straps and underbody panel"}, {"f": "117.jpg", "n": 117, "cap": "Rear subframe - good condition, no damage observed"}, {"f": "118.jpg", "n": 118, "cap": "Rear brake caliper, coil spring, and CV boot - intact"}, {"f": "119.jpg", "n": 119, "cap": "Muffler and exhaust - complete"}, {"f": "120.jpg", "n": 120, "cap": "Rear underbody - subframe and exhaust from behind"}, {"f": "121.jpg", "n": 121, "cap": "Rear coil spring, shock, and caliper - second side"}, {"f": "122.jpg", "n": 122, "cap": "High-voltage connector at the rear drive unit - intact"}, {"f": "123.jpg", "n": 123, "cap": "Rear drive unit, all-wheel drive - dry, no leaks"}, {"f": "125.jpg", "n": 125, "cap": "Rear underbody panel - complete and in place"}, {"f": "133.jpg", "n": 133, "cap": "Strut mount - factory hardware with paint marks intact"}, {"f": "138.jpg", "n": 138, "cap": "Strut mount - second side, factory hardware intact"}]}, {"sec": 16, "title": "Diagnostic Scan", "photos": [{"f": "027.jpg", "n": 27, "cap": "Cluster with the engine running - no warning lights"}]}, {"sec": 17, "title": "Road Test & Drivability", "photos": [{"f": "028.jpg", "n": 28, "cap": "Road test - cluster during the drive, SPORT mode, approximately 41 mph"}, {"f": "029.jpg", "n": 29, "cap": "Road test - all-wheel-drive display active"}, {"f": "030.jpg", "n": 30, "cap": "Safety system status - all driver assistance systems active"}, {"f": "082.jpg", "n": 82, "cap": "Cluster at the end of the inspection - no warning lights"}]}];
 const SECTIONS = [{"sec": 1, "title": "The Vehicle"}, {"sec": 2, "title": "Executive Buyer Summary", "note": "The one-minute read — see the <b>1-Page Summary<\/b> in Documents."}, {"sec": 3, "title": "Vehicle / Client / Inspection Information", "note": "Vehicle, client and inspection details — see the <b>full report<\/b> in Documents."}, {"sec": 4, "title": "Vehicle Listing Verification"}, {"sec": 5, "title": "Scope of Inspection", "note": "What this inspection covers — see the <b>full report<\/b> in Documents."}, {"sec": 6, "title": "Condition Snapshot", "note": "Condition at a glance, system by system — see the <b>full report<\/b> in Documents."}, {"sec": 7, "title": "Dealer / Seller Action Checklist", "note": "What to ask the seller to complete or confirm — see the <b>full report<\/b> in Documents."}, {"sec": 8, "title": "Positive Findings", "note": "The strongest points in this vehicle's favor — see the <b>full report<\/b> in Documents."}, {"sec": 9, "title": "Items Requiring Attention"}, {"sec": 10, "title": "CARFAX / Vehicle History Summary", "note": "Vehicle history — see the <b>History document<\/b> in Documents."}, {"sec": 11, "title": "Exterior & Body"}, {"sec": 12, "title": "Interior / Cabin / Electronics"}, {"sec": 13, "title": "Engine Bay & Fluids"}, {"sec": 14, "title": "Tires / Wheels / Brakes"}, {"sec": 15, "title": "Undercarriage / Suspension / Steering"}, {"sec": 16, "title": "Diagnostic Scan"}, {"sec": 17, "title": "Road Test & Drivability"}, {"sec": 18, "title": "Main Buyer Considerations & Negotiation Points", "note": "The points that matter most before purchase — see the <b>full report<\/b> in Documents."}, {"sec": 19, "title": "Final Recommendation", "note": "The bottom-line recommendation — see the <b>full report<\/b> in Documents."}, {"sec": 20, "title": "Full Photo Album Link", "note": "Every photo at full resolution — see the <b>album link<\/b> in the full report, in Documents."}, {"sec": 21, "title": "Limitations / Disclaimer", "note": "The scope and limitations of this inspection — see the <b>full report<\/b> in Documents."}];
 const CLAIMS = [{"claim": "2021 Toyota Venza Limited — year, make, model and trim as listed", "status": "confirmed", "note": "Verified on the car — built 08/2020 in Japan."}, {"claim": "Celestial Black exterior with Java-Black leather interior, as listed", "status": "confirmed", "note": "Exterior and interior verified on site, as listed."}, {"claim": "Toyota Certified vehicle, as listed", "status": "confirmed", "note": "The Toyota Certified Gold “Passed” sticker and the certified vehicle document are on the car.", "photo": "022.jpg"}];
-const ESJOB = {"date": "7 de diciembre de 2026", "scan": {"cleanChip": "43 DE 46 SIN CÓDIGOS", "codesSummary": "3 — explicados abajo", "noCodesIn": "Motor · Híbrido · Batería HV · SRS · Frenos/EPB · TPMS", "odometer": "65,945 mi — coincide con el tablero"}, "docs": [{"t": "Informe de inspección", "d": "El informe completo de la inspección pre-compra", "m": "PDF · 49 páginas · Copia de muestra — nombre y VIN ocultos"}, {"t": "Resumen de 1 página", "d": "Resumen de una página de la inspección", "m": "PDF · 1 página · Copia de muestra — nombre y VIN ocultos"}, {"t": "Informe de diagnóstico", "d": "Informe de escaneo completo Autel", "m": "PDF · 3 páginas · Copia de muestra — VIN oculto"}, {"t": "Historial del vehículo", "d": "Informe de historial vehicular CARFAX", "m": "PDF · 9 páginas · Copia de muestra — VIN oculto", "m2": "16 registros de servicio · el más reciente a las 65,852 mi"}], "findings": {"1": {"title": "Hallazgo 1 — Rayaduras en el guardabarros delantero", "cap": "Rayaduras en el guardabarros delantero junto al faro. (Foto de inspección 041)"}, "2": {"title": "Hallazgo 2 — Rayaduras en el panel lateral", "cap": "Rayaduras superficiales largas a lo largo de un panel lateral. (Foto de inspección 042)"}, "3": {"title": "Hallazgo 3 — Marcas en el sensor del parachoques trasero", "cap": "Marcas blancas de roce alrededor de un sensor de estacionamiento trasero. (Foto de inspección 054)"}}, "verdictExplain": {"overall": ["Fuerte donde importa — el motor, el sistema híbrido, los frenos y las llantas salieron en excelente estado.", "El escaneo completo de la computadora salió sin códigos en todos los sistemas de marcha y seguridad.", "Lo único que lo frenó fue la pintura: rayaduras y roces por fuera. Todo cosmético — son los 3 puntos de atención."], "confidence": ["Todo coincide — el estado del auto, su historial y el escaneo cuentan la misma historia.", "Un solo dueño, servicios al día, y la lectura de millaje del escaneo coincide con el tablero: 65,945 millas.", "El golpe trasero en su historial no dejó daño — y no encontramos señales de reparaciones ocultas."]}, "spin": [{"label": "Vista frontal — parrilla, parachoques y faros"}, {"label": "Vista tres cuartos frontal — lado del pasajero"}, {"label": "Perfil del lado del pasajero — paneles alineados"}, {"label": "Vista tres cuartos trasera — lado del pasajero"}, {"label": "Vista trasera — portón y parachoques alineados"}, {"label": "Vista tres cuartos trasera — lado del conductor"}, {"label": "Perfil del lado del conductor — paneles alineados"}, {"label": "Vista tres cuartos frontal — lado del conductor"}, {"label": "Vista tres cuartos frontal — capó abierto"}], "photoViews": {"interior": [{"t": "Cabina delantera", "label": "Cabina delantera desde el lado del pasajero — tablero y asientos"}, {"t": "Tablero e instrumentos", "label": "Panel de instrumentos con el motor encendido — sin luces de advertencia"}, {"t": "Asientos traseros", "label": "Asientos traseros — cuero en buen estado"}, {"t": "Apoyabrazos trasero", "label": "Asientos traseros con el apoyabrazos central bajado"}, {"t": "Techo panorámico", "label": "Panel del techo panorámico"}, {"t": "Asientos delanteros", "label": "Asientos delanteros desde la puerta trasera"}, {"t": "Asiento del pasajero", "label": "Cabina delantera — asiento del pasajero y consola central"}], "engine": [{"t": "Vista general", "label": "Compartimiento del motor — vista general, limpio y seco"}, {"t": "Frente del motor", "label": "Frente del motor — mangueras y tapas en su lugar"}, {"t": "Admisión — lado del conductor", "label": "Componentes de admisión y control — lado del conductor"}, {"t": "Admisión de aire y MAF", "label": "Admisión de aire y sensor de flujo de aire (MAF)"}, {"t": "Tapa de válvulas", "label": "Tapa de válvulas y bobinas de encendido"}, {"t": "Múltiple de escape", "label": "Protector térmico del múltiple de escape y sensor de oxígeno"}, {"t": "ABS y líneas de freno", "label": "Actuador ABS y líneas de freno — intactos"}, {"t": "Inversor HV", "label": "Inversor de alto voltaje y cables naranjas — intactos"}, {"t": "Varilla de aceite", "label": "Varilla de aceite del motor — nivel correcto"}, {"t": "Tapa de llenado de aceite", "label": "Cuello de llenado de aceite — aceite limpio, sin residuos"}, {"t": "Depósito de refrigerante", "label": "Depósito de refrigerante — líquido rosado en la línea FULL"}, {"t": "Líquido de frenos", "label": "Depósito de líquido de frenos — en su nivel"}], "under": [{"t": "Panel frontal", "label": "Panel inferior delantero — completo y en su lugar"}, {"t": "Parte baja del motor", "label": "Parte baja delantera — parte inferior del motor cubierta y seca"}, {"t": "Panel central", "label": "Panel inferior — sección central, completo"}, {"t": "Panel trasero", "label": "Panel inferior trasero — completo y en su lugar"}, {"t": "Radiador", "label": "Ventilador y radiador — vistos desde abajo"}, {"t": "Mangueras y bomba", "label": "Mangueras de refrigerante y zona de la bomba híbrida — secos"}, {"t": "Freno delantero y CV", "label": "Freno delantero, funda CV y rótula — funda intacta"}, {"t": "Eje CV delantero", "label": "Eje CV delantero y suspensión — segundo lado"}, {"t": "Terminal de dirección", "label": "Terminal de dirección delantero y componentes de la dirección"}, {"t": "Funda de la cremallera", "label": "Funda de la cremallera de dirección y caja del transeje — secos"}, {"t": "Soporte del amortiguador", "label": "Soporte del amortiguador — tornillería de fábrica con marcas de pintura intactas"}, {"t": "Soporte del amortiguador 2", "label": "Soporte del amortiguador — segundo lado, tornillería de fábrica intacta"}, {"t": "Freno trasero", "label": "Caliper de freno trasero, resorte y funda CV — intactos"}, {"t": "Resorte trasero", "label": "Resorte trasero, amortiguador y caliper — segundo lado"}, {"t": "Tanque de combustible", "label": "Tanque de combustible con sus correas y el panel inferior"}, {"t": "Subchasis trasero", "label": "Subchasis trasero — buen estado, sin daño observado"}, {"t": "Parte baja trasera", "label": "Parte baja trasera — subchasis y escape desde atrás"}, {"t": "Escape", "label": "Silenciador y escape — completos"}, {"t": "Unidad de tracción trasera", "label": "Unidad de tracción trasera (AWD) — seca, sin fugas"}, {"t": "Conector HV", "label": "Conector de alto voltaje en la unidad trasera — intacto"}], "trunk": [{"t": "Área de carga", "label": "Área de carga con el portón abierto"}, {"t": "Tapetes y cubierta", "label": "Área de carga — tapetes y cubierta en su lugar"}, {"t": "Cubierta extendida", "label": "Área de carga — cubierta extendida"}, {"t": "Repuesto, gato y herramientas", "label": "Llanta de repuesto, gato y herramientas bajo el piso de carga"}, {"t": "Repuesto de cerca", "label": "Llanta de repuesto de cerca — repuesto temporal en su hueco"}], "scan": [{"t": "Informe de escaneo — página 1", "label": "Informe de escaneo Autel — página 1 de 3: sistemas 1 al 20"}, {"t": "Informe de escaneo — página 2", "label": "Informe de escaneo Autel — página 2 de 3: sistemas 21 al 46"}, {"t": "Informe de escaneo — página 3", "label": "Informe de escaneo Autel — página 3 de 3: detalle de códigos"}]}, "corners": [{"name": "Delantera izquierda"}, {"name": "Delantera derecha"}, {"name": "Trasera izquierda"}, {"name": "Trasera derecha"}, {"name": "Repuesto"}], "detailLabels": {"wheel": "Rueda y llanta", "dot": "Código DOT", "gauge": "Medidor de profundidad", "rotor": "Disco de freno", "tools": "Gato y herramientas"}, "detailCaps": {"wheel": "Rueda y llanta — Toyo P225/55R19", "dot": "Código de fecha DOT 2326 — semana 23 de 2026", "gauge": "Medidor de profundidad — medido en el sitio", "tools": "Llanta de repuesto, gato y herramientas bajo el piso de carga", "rotor": "Disco de freno — documentado en el informe"}, "tires": {"spec": "Toyo A25 · P225/55R19 99V", "dotLine": "DOT 2326 — semana 23 de 2026", "note": "Las cuatro llantas son el mismo juego — instaladas nuevas en octubre de 2026, con desgaste parejo en cada esquina. Las pastillas de freno miden 8 mm en las cuatro esquinas.", "spareCap": "Llanta de repuesto de cerca — repuesto temporal en su hueco, piso firme", "spare": {"chip": "EN SU LUGAR", "rows": [["Tipo", "Repuesto temporal"], ["Ubicación", "Hueco de carga, bajo el piso"], ["Gato y herramientas", "Presentes, en su lugar"], ["Estado", "Piso del hueco firme, repuesto en buen estado"]]}}, "fluids": [{"name": "Aceite del motor", "status": "Nivel correcto · limpio", "hint": "Varilla y cuello de llenado"}, {"name": "Refrigerante", "status": "Rosado · en la línea FULL", "hint": "Depósito"}, {"name": "Líquido de frenos", "status": "En su nivel", "hint": "Depósito"}], "underNote": "<b>Revisión a nivel del suelo.<\/b> El concesionario no proporcionó elevador, así que la parte baja se revisó desde el nivel del suelo. Paneles completos y en su lugar · fundas CV intactas · funda de la cremallera intacta · escape completo · unidad de tracción trasera seca · sin fugas y sin daño al chasis observado.", "codes": [{"ttl": "Bajo voltaje registrado en la computadora de la columna de dirección", "txt": "En palabras simples: en algún momento la batería de 12 voltios del vehículo bajó de carga y esta computadora lo registró. Este es el código activo de los tres. El historial de servicio no muestra reemplazo de la batería de 12V — probablemente es la batería original de 2020. Nuestra recomendación: pida al concesionario que pruebe la batería de 12V y le entregue el resultado impreso. La batería híbrida es otra batería — está bien, sin códigos."}, {"ttl": "Una interrupción pasada en una línea de señal de video del interruptor del asiento", "txt": "En palabras simples: una falla de comunicación registrada en el pasado y almacenada. No está activa, y los controles del asiento y las cámaras funcionan — las cámaras de 360° y de reversa se probaron durante la inspección."}, {"ttl": "La unidad de telemática (servicios conectados) fue desconectada en algún momento", "txt": "En palabras simples: otro código almacenado e inactivo — del tipo que queda cuando una unidad se desconecta durante un servicio o vence una suscripción. El sistema de navegación funciona; estuvo activo durante la inspección."}], "sections": [{"title": "El vehículo"}, {"title": "Resumen ejecutivo para el comprador", "note": "La lectura de un minuto — vea el <b>Resumen de 1 página<\/b> en Documentos."}, {"title": "Información del vehículo / cliente / inspección", "note": "Datos del vehículo, el cliente y la inspección — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Verificación del anuncio del vehículo"}, {"title": "Alcance de la inspección", "note": "Lo que cubre esta inspección — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Foto del estado general", "note": "El estado de un vistazo, sistema por sistema — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Lista de acciones para el concesionario / vendedor", "note": "Lo que debe pedir al vendedor que complete o confirme — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Hallazgos positivos", "note": "Los puntos más fuertes a favor de este vehículo — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Puntos que requieren atención"}, {"title": "CARFAX / Resumen del historial del vehículo", "note": "Historial del vehículo — vea el <b>documento de historial<\/b> en Documentos."}, {"title": "Exterior y carrocería"}, {"title": "Interior / Cabina / Electrónica"}, {"title": "Compartimiento del motor y fluidos"}, {"title": "Llantas / Ruedas / Frenos"}, {"title": "Parte baja / Suspensión / Dirección"}, {"title": "Escaneo de diagnóstico"}, {"title": "Prueba de manejo y conducción"}, {"title": "Consideraciones principales del comprador y puntos de negociación", "note": "Los puntos que más importan antes de comprar — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Recomendación final", "note": "La recomendación final — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Enlace al álbum completo de fotos", "note": "Cada foto en resolución completa — vea el <b>enlace al álbum<\/b> en el informe completo, en Documentos."}, {"title": "Limitaciones / Descargo", "note": "El alcance y las limitaciones de esta inspección — vea el <b>informe completo<\/b> en Documentos."}], "gallery": [{"title": "El vehículo", "caps": ["2021 Toyota Venza Limited en AutoNation Toyota Fort Myers - vista tres cuartos frontal, capó abierto"]}, {"title": "Verificación del anuncio del vehículo", "caps": ["Placa del VIN en el parabrisas - JTEAAAAH4MJ••••••", "Documento de vehículo certificado del concesionario en la ventana - 2021 Toyota Venza Limited", "Etiqueta del marco de la puerta - VIN JTEAAAAH4MJ••••••, fabricado 08/2020 en Japón", "Controles de llave - dos controles están con el vehículo"]}, {"title": "Puntos que requieren atención", "caps": ["Rayaduras en el guardabarros delantero junto al faro", "Rayaduras superficiales largas a lo largo de un panel lateral", "Marcas blancas de roce alrededor de un sensor de estacionamiento trasero"]}, {"title": "Exterior y carrocería", "caps": ["Vista tres cuartos frontal - lado del conductor", "Perfil del lado del conductor - paneles alineados", "Vista tres cuartos trasera - lado del conductor", "Vista trasera - portón y parachoques alineados", "Vista tres cuartos trasera - lado del pasajero", "Perfil del lado del pasajero - paneles alineados", "Vista tres cuartos frontal - lado del pasajero", "Vista frontal - parrilla, parachoques y faros", "Detalle de la unión de paneles - capó y guardabarros, espacio parejo", "Detalle de la unión de paneles - guardabarros y puerta, espacio parejo", "Etiqueta VIN en el portón - JTEAAAAH4MJ••••••", "Detalle del parachoques trasero - cámara de reversa y zona del sensor", "Parachoques trasero y reflector - lado del conductor", "Parachoques trasero y reflector - lado del pasajero", "Faro encendido - luz diurna LED del lado del conductor", "Faro encendido - lado del pasajero", "Barra de luz trasera encendida - ancho completo, lado del conductor", "Barra de luz trasera encendida - ancho completo, lado del pasajero"]}, {"title": "Interior / Cabina / Electrónica", "caps": ["Área de carga con el portón abierto", "Área de carga - tapetes y cubierta en su lugar", "Llanta de repuesto, gato y herramientas bajo el piso de carga", "Área de carga - cubierta extendida", "Panel de la puerta del conductor - acabado Java-Black, controles de memoria del asiento", "Cabina delantera desde el lado del pasajero - tablero y asientos", "Cámara de reversa y vista de 360 grados - funcionando", "Control de clima en LO en ambas zonas - aire acondicionado funcionando", "Pantalla de clima de los asientos y mapa de navegación", "Pantalla de audio SiriusXM y navegación", "Monitor de energía - carga de la batería híbrida saludable", "Panel del techo panorámico", "Panel de la puerta trasera - acabado Java-Black", "Asientos traseros - cuero en buen estado", "Salidas de aire traseras y puertos USB", "Asientos traseros con apoyabrazos central", "Asientos delanteros desde la puerta trasera", "Panel de la puerta trasera - lado del pasajero", "Panel de la puerta delantera del pasajero", "Cabina delantera - asiento del pasajero y consola central", "Asiento del conductor - cuero en buen estado", "Guantera - juego de manuales del propietario en su estuche", "Consola central - bandeja portavasos", "Controles de asientos con calefacción y ventilación - encendidos y funcionando", "Compartimento de la consola central", "Puertos USB delanteros y base de carga inalámbrica", "Mensaje del panel - \"Modo EV no disponible - batería híbrida baja\" (vea la nota arriba)", "Llanta de repuesto de cerca - repuesto temporal en su hueco, piso firme"]}, {"title": "Compartimiento del motor y fluidos", "caps": ["Compartimiento del motor - vista general, limpio y seco", "Depósito de líquido de frenos - en su nivel", "Inversor de alto voltaje y cables naranjas - intactos", "Componentes de admisión y control - lado del conductor", "Admisión de aire y sensor de flujo de aire", "Frente del motor - mangueras y tapas en su lugar", "Depósito de refrigerante - líquido rosado en la línea FULL", "Depósito de refrigerante de cerca", "Varilla de aceite del motor - nivel correcto", "Cuello de llenado de aceite - aceite limpio, sin residuos", "Tapa de llenado de aceite - parte inferior limpia", "Tapa de válvulas y bobinas de encendido", "Protector térmico del múltiple de escape y sensor de oxígeno", "Actuador ABS y líneas de freno - intactos", "Torre del amortiguador delantero - sellador de fábrica, tornillería sin marcas", "Torre del amortiguador delantero - lado opuesto, sellador de fábrica intacto"]}, {"title": "Llantas / Ruedas / Frenos", "caps": ["Rueda y llanta - primera esquina, Toyo P225/55R19", "Código de fecha DOT - semana 23 de 2026", "Medidor de profundidad - aproximadamente 10/32 in", "Rueda y llanta - segunda esquina", "Código de fecha DOT - semana 23 de 2026, segunda esquina", "Medidor de profundidad - aproximadamente 9/32 in", "Rueda y llanta - tercera esquina", "Código de fecha DOT - semana 23 de 2026, tercera esquina", "Medidor de profundidad - aproximadamente 9/32 in", "Disco de freno - disco nuevo, óxido superficial leve por estar detenido", "Rueda y llanta - cuarta esquina", "Código de fecha DOT - semana 23 de 2026, cuarta esquina", "Medidor de profundidad - aproximadamente de 9/32 in a 10/32 in", "Disco de freno - segunda esquina, patrón de desgaste con ranuras visible en una superficie de disco nuevo"]}, {"title": "Parte baja / Suspensión / Dirección", "caps": ["Mangueras de refrigerante y zona de la bomba híbrida - secos", "Ventilador y radiador - desde abajo", "Freno delantero, funda CV y rótula - primer lado, funda intacta", "Panel inferior delantero - completo y en su lugar", "Parte baja delantera - parte inferior del motor cubierta y seca", "Eje CV delantero y suspensión - segundo lado", "Terminal de dirección delantero y componentes de la dirección", "Funda de la cremallera de dirección y caja del transeje - secos", "Panel inferior - sección central, completo", "Tanque de combustible con correas y panel inferior", "Subchasis trasero - buen estado, sin daño observado", "Caliper de freno trasero, resorte y funda CV - intactos", "Silenciador y escape - completos", "Parte baja trasera - subchasis y escape desde atrás", "Resorte trasero, amortiguador y caliper - segundo lado", "Conector de alto voltaje en la unidad de tracción trasera - intacto", "Unidad de tracción trasera (AWD) - seca, sin fugas", "Panel inferior trasero - completo y en su lugar", "Soporte del amortiguador - tornillería de fábrica con marcas de pintura intactas", "Soporte del amortiguador - segundo lado, tornillería de fábrica intacta"]}, {"title": "Escaneo de diagnóstico", "caps": ["Panel de instrumentos con el motor encendido - sin luces de advertencia"]}, {"title": "Prueba de manejo y conducción", "caps": ["Prueba de manejo - panel durante la conducción, modo SPORT, aproximadamente 41 mph", "Prueba de manejo - pantalla de tracción en las cuatro ruedas activa", "Estado de los sistemas de seguridad - todos los sistemas de asistencia activos", "Panel al final de la inspección - sin luces de advertencia"]}], "dealerClaims": [{"claim": "2021 Toyota Venza Limited — año, marca, modelo y versión como se anunciaron", "note": "Verificado en el auto — fabricado 08/2020 en Japón."}, {"claim": "Exterior Celestial Black con interior de cuero Java-Black, como se anunció", "note": "Exterior e interior verificados en el sitio, como se anunciaron."}, {"claim": "Vehículo Toyota Certified, como se anunció", "note": "La calcomanía Toyota Certified Gold “Passed” y el documento de vehículo certificado están en el auto."}]};
+const ESJOB = {"date": "7 de diciembre de 2026", "scan": {"cleanChip": "43 DE 46 SIN CÓDIGOS", "codesSummary": "3 — explicados abajo", "noCodesIn": "Motor · Híbrido · Batería HV · SRS · Frenos/EPB · TPMS", "odometer": "65,945 mi — coincide con el tablero"}, "docs": [{"t": "Informe de inspección", "d": "El informe completo de la inspección pre-compra", "m": "PDF · 49 páginas · Copia de muestra — nombre y VIN ocultos"}, {"t": "Resumen de 1 página", "d": "Resumen de una página de la inspección", "m": "PDF · 1 página · Copia de muestra — nombre y VIN ocultos"}, {"t": "Informe de diagnóstico", "d": "Informe de escaneo completo Autel", "m": "PDF · 3 páginas · Copia de muestra — VIN oculto"}, {"t": "Historial del vehículo", "d": "Informe de historial vehicular CARFAX", "m": "PDF · 9 páginas · Copia de muestra — VIN oculto", "m2": "16 registros de servicio · el más reciente a las 65,852 mi"}], "findings": {"1": {"title": "Hallazgo 1 — Rayaduras en el guardabarros delantero", "cap": "Rayaduras en el guardabarros delantero junto al faro. (Foto de inspección 041)"}, "2": {"title": "Hallazgo 2 — Rayaduras en el panel lateral", "cap": "Rayaduras superficiales largas a lo largo de un panel lateral. (Foto de inspección 042)"}, "3": {"title": "Hallazgo 3 — Marcas en el sensor del parachoques trasero", "cap": "Marcas blancas de roce alrededor de un sensor de estacionamiento trasero. (Foto de inspección 054)"}}, "verdictExplain": {"overall": ["Fuerte donde importa — el motor, el sistema híbrido, los frenos y las llantas salieron en excelente estado.", "El escaneo completo de la computadora salió sin códigos en todos los sistemas de marcha y seguridad.", "Lo único que lo frenó fue la pintura: rayaduras y roces por fuera. Todo cosmético — son los 3 puntos de atención."], "confidence": ["Todo coincide — el estado del auto, su historial y el escaneo cuentan la misma historia.", "Un solo dueño, servicios al día, y la lectura de millaje del escaneo coincide con el tablero: 65,945 millas.", "El golpe trasero en su historial no dejó daño — y no encontramos señales de reparaciones ocultas."]}, "spin": [{"label": "Vista frontal — parrilla, parachoques y faros"}, {"label": "Vista tres cuartos frontal — lado del pasajero"}, {"label": "Perfil del lado del pasajero — paneles alineados"}, {"label": "Vista tres cuartos trasera — lado del pasajero"}, {"label": "Vista trasera — portón y parachoques alineados"}, {"label": "Vista tres cuartos trasera — lado del conductor"}, {"label": "Perfil del lado del conductor — paneles alineados"}, {"label": "Vista tres cuartos frontal — lado del conductor"}, {"label": "Vista tres cuartos frontal — capó abierto"}], "photoViews": {"scan": [{"t": "Informe de escaneo — página 1", "label": "Informe de escaneo Autel — página 1 de 3: sistemas 1 al 20"}, {"t": "Informe de escaneo — página 2", "label": "Informe de escaneo Autel — página 2 de 3: sistemas 21 al 46"}, {"t": "Informe de escaneo — página 3", "label": "Informe de escaneo Autel — página 3 de 3: detalle de códigos"}]}, "corners": [{"name": "Delantera izquierda"}, {"name": "Delantera derecha"}, {"name": "Trasera izquierda"}, {"name": "Trasera derecha"}, {"name": "Repuesto"}], "tires": {"spec": "Toyo A25 · P225/55R19 99V", "dotLine": "2326 — semana 23 de 2026", "note": "Las cuatro llantas son el mismo juego — instaladas nuevas en octubre de 2026, con desgaste parejo en cada esquina. Las pastillas de freno miden 8 mm en las cuatro esquinas.", "spareCap": "Llanta de repuesto de cerca — repuesto temporal en su hueco, piso firme", "spare": {"chip": "EN SU LUGAR", "rows": [["Tipo", "Repuesto temporal"], ["Ubicación", "Hueco de carga, bajo el piso"], ["Gato y herramientas", "Presentes, en su lugar"], ["Estado", "Piso del hueco firme, repuesto en buen estado"]]}}, "fluids": [{"name": "Aceite del motor", "status": "Nivel correcto · limpio", "hint": "Varilla y cuello de llenado"}, {"name": "Refrigerante", "status": "Rosado · en la línea FULL", "hint": "Depósito"}, {"name": "Líquido de frenos", "status": "En su nivel", "hint": "Depósito"}], "underNote": "<b>Revisión a nivel del suelo.<\/b> El concesionario no proporcionó elevador, así que la parte baja se revisó desde el nivel del suelo. Paneles completos y en su lugar · fundas CV intactas · funda de la cremallera intacta · escape completo · unidad de tracción trasera seca · sin fugas y sin daño al chasis observado.", "codes": [{"ttl": "Bajo voltaje registrado en la computadora de la columna de dirección", "txt": "En palabras simples: en algún momento la batería de 12 voltios del vehículo bajó de carga y esta computadora lo registró. Este es el código activo de los tres. El historial de servicio no muestra reemplazo de la batería de 12V — probablemente es la batería original de 2020. Nuestra recomendación: pida al concesionario que pruebe la batería de 12V y le entregue el resultado impreso. La batería híbrida es otra batería — está bien, sin códigos."}, {"ttl": "Una interrupción pasada en una línea de señal de video del interruptor del asiento", "txt": "En palabras simples: una falla de comunicación registrada en el pasado y almacenada. No está activa, y los controles del asiento y las cámaras funcionan — las cámaras de 360° y de reversa se probaron durante la inspección."}, {"ttl": "La unidad de telemática (servicios conectados) fue desconectada en algún momento", "txt": "En palabras simples: otro código almacenado e inactivo — del tipo que queda cuando una unidad se desconecta durante un servicio o vence una suscripción. El sistema de navegación funciona; estuvo activo durante la inspección."}], "sections": [{"title": "El vehículo"}, {"title": "Resumen ejecutivo para el comprador", "note": "La lectura de un minuto — vea el <b>Resumen de 1 página<\/b> en Documentos."}, {"title": "Información del vehículo / cliente / inspección", "note": "Datos del vehículo, el cliente y la inspección — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Verificación del anuncio del vehículo"}, {"title": "Alcance de la inspección", "note": "Lo que cubre esta inspección — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Foto del estado general", "note": "El estado de un vistazo, sistema por sistema — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Lista de acciones para el concesionario / vendedor", "note": "Lo que debe pedir al vendedor que complete o confirme — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Hallazgos positivos", "note": "Los puntos más fuertes a favor de este vehículo — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Puntos que requieren atención"}, {"title": "CARFAX / Resumen del historial del vehículo", "note": "Historial del vehículo — vea el <b>documento de historial<\/b> en Documentos."}, {"title": "Exterior y carrocería"}, {"title": "Interior / Cabina / Electrónica"}, {"title": "Compartimiento del motor y fluidos"}, {"title": "Llantas / Ruedas / Frenos"}, {"title": "Parte baja / Suspensión / Dirección"}, {"title": "Escaneo de diagnóstico"}, {"title": "Prueba de manejo y conducción"}, {"title": "Consideraciones principales del comprador y puntos de negociación", "note": "Los puntos que más importan antes de comprar — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Recomendación final", "note": "La recomendación final — vea el <b>informe completo<\/b> en Documentos."}, {"title": "Enlace al álbum completo de fotos", "note": "Cada foto en resolución completa — vea el <b>enlace al álbum<\/b> en el informe completo, en Documentos."}, {"title": "Limitaciones / Descargo", "note": "El alcance y las limitaciones de esta inspección — vea el <b>informe completo<\/b> en Documentos."}], "gallery": [{"title": "El vehículo", "caps": ["2021 Toyota Venza Limited en AutoNation Toyota Fort Myers - vista tres cuartos frontal, capó abierto"]}, {"title": "Verificación del anuncio del vehículo", "caps": ["Placa del VIN en el parabrisas - JTEAAAAH4MJ••••••", "Documento de vehículo certificado del concesionario en la ventana - 2021 Toyota Venza Limited", "Etiqueta del marco de la puerta - VIN JTEAAAAH4MJ••••••, fabricado 08/2020 en Japón", "Controles de llave - dos controles están con el vehículo"]}, {"title": "Puntos que requieren atención", "caps": ["Rayaduras en el guardabarros delantero junto al faro", "Rayaduras superficiales largas a lo largo de un panel lateral", "Marcas blancas de roce alrededor de un sensor de estacionamiento trasero"]}, {"title": "Exterior y carrocería", "caps": ["Vista tres cuartos frontal - lado del conductor", "Perfil del lado del conductor - paneles alineados", "Vista tres cuartos trasera - lado del conductor", "Vista trasera - portón y parachoques alineados", "Vista tres cuartos trasera - lado del pasajero", "Perfil del lado del pasajero - paneles alineados", "Vista tres cuartos frontal - lado del pasajero", "Vista frontal - parrilla, parachoques y faros", "Detalle de la unión de paneles - capó y guardabarros, espacio parejo", "Detalle de la unión de paneles - guardabarros y puerta, espacio parejo", "Etiqueta VIN en el portón - JTEAAAAH4MJ••••••", "Detalle del parachoques trasero - cámara de reversa y zona del sensor", "Parachoques trasero y reflector - lado del conductor", "Parachoques trasero y reflector - lado del pasajero", "Faro encendido - luz diurna LED del lado del conductor", "Faro encendido - lado del pasajero", "Barra de luz trasera encendida - ancho completo, lado del conductor", "Barra de luz trasera encendida - ancho completo, lado del pasajero"]}, {"title": "Interior / Cabina / Electrónica", "caps": ["Área de carga con el portón abierto", "Área de carga - tapetes y cubierta en su lugar", "Llanta de repuesto, gato y herramientas bajo el piso de carga", "Área de carga - cubierta extendida", "Panel de la puerta del conductor - acabado Java-Black, controles de memoria del asiento", "Cabina delantera desde el lado del pasajero - tablero y asientos", "Cámara de reversa y vista de 360 grados - funcionando", "Control de clima en LO en ambas zonas - aire acondicionado funcionando", "Pantalla de clima de los asientos y mapa de navegación", "Pantalla de audio SiriusXM y navegación", "Monitor de energía - carga de la batería híbrida saludable", "Panel del techo panorámico", "Panel de la puerta trasera - acabado Java-Black", "Asientos traseros - cuero en buen estado", "Salidas de aire traseras y puertos USB", "Asientos traseros con apoyabrazos central", "Asientos delanteros desde la puerta trasera", "Panel de la puerta trasera - lado del pasajero", "Panel de la puerta delantera del pasajero", "Cabina delantera - asiento del pasajero y consola central", "Asiento del conductor - cuero en buen estado", "Guantera - juego de manuales del propietario en su estuche", "Consola central - bandeja portavasos", "Controles de asientos con calefacción y ventilación - encendidos y funcionando", "Compartimento de la consola central", "Puertos USB delanteros y base de carga inalámbrica", "Mensaje del panel - \"Modo EV no disponible - batería híbrida baja\" (vea la nota arriba)", "Llanta de repuesto de cerca - repuesto temporal en su hueco, piso firme"]}, {"title": "Compartimiento del motor y fluidos", "caps": ["Compartimiento del motor - vista general, limpio y seco", "Depósito de líquido de frenos - en su nivel", "Inversor de alto voltaje y cables naranjas - intactos", "Componentes de admisión y control - lado del conductor", "Admisión de aire y sensor de flujo de aire", "Frente del motor - mangueras y tapas en su lugar", "Depósito de refrigerante - líquido rosado en la línea FULL", "Depósito de refrigerante de cerca", "Varilla de aceite del motor - nivel correcto", "Cuello de llenado de aceite - aceite limpio, sin residuos", "Tapa de llenado de aceite - parte inferior limpia", "Tapa de válvulas y bobinas de encendido", "Protector térmico del múltiple de escape y sensor de oxígeno", "Actuador del freno antibloqueo (ABS) y líneas de freno - intactos", "Torre del amortiguador delantero - sellador de fábrica, tornillería sin marcas", "Torre del amortiguador delantero - lado opuesto, sellador de fábrica intacto"]}, {"title": "Llantas / Ruedas / Frenos", "caps": ["Rueda y llanta - primera esquina, Toyo P225/55R19", "Código de fecha de la llanta - semana 23 de 2026", "Medidor de profundidad - aproximadamente 10/32 in", "Rueda y llanta - segunda esquina", "Código de fecha de la llanta - semana 23 de 2026, segunda esquina", "Medidor de profundidad - aproximadamente 9/32 in", "Rueda y llanta - tercera esquina", "Código de fecha de la llanta - semana 23 de 2026, tercera esquina", "Medidor de profundidad - aproximadamente 9/32 in", "Disco de freno - disco nuevo, óxido superficial leve por estar detenido", "Rueda y llanta - cuarta esquina", "Código de fecha de la llanta - semana 23 de 2026, cuarta esquina", "Medidor de profundidad - aproximadamente de 9/32 in a 10/32 in", "Disco de freno - segunda esquina, patrón de desgaste con ranuras visible en una superficie de disco nuevo"]}, {"title": "Parte baja / Suspensión / Dirección", "caps": ["Mangueras de refrigerante y zona de la bomba híbrida - secos", "Ventilador y radiador - desde abajo", "Freno delantero, funda CV y rótula - primer lado, funda intacta", "Panel inferior delantero - completo y en su lugar", "Parte baja delantera - parte inferior del motor cubierta y seca", "Eje CV delantero y suspensión - segundo lado", "Terminal de dirección delantero y componentes de la dirección", "Funda de la cremallera de dirección y caja del transeje - secos", "Panel inferior - sección central, completo", "Tanque de combustible con correas y panel inferior", "Subchasis trasero - buen estado, sin daño observado", "Caliper de freno trasero, resorte y funda CV - intactos", "Silenciador y escape - completos", "Parte baja trasera - subchasis y escape desde atrás", "Resorte trasero, amortiguador y caliper - segundo lado", "Conector de alto voltaje en la unidad de tracción trasera - intacto", "Unidad de tracción trasera, tracción en las cuatro ruedas - seca, sin fugas", "Panel inferior trasero - completo y en su lugar", "Soporte del amortiguador - tornillería de fábrica con marcas de pintura intactas", "Soporte del amortiguador - segundo lado, tornillería de fábrica intacta"]}, {"title": "Escaneo de diagnóstico", "caps": ["Panel de instrumentos con el motor encendido - sin luces de advertencia"]}, {"title": "Prueba de manejo y conducción", "caps": ["Prueba de manejo - panel durante la conducción, modo SPORT, aproximadamente 41 mph", "Prueba de manejo - pantalla de tracción en las cuatro ruedas activa", "Estado de los sistemas de seguridad - todos los sistemas de asistencia activos", "Panel al final de la inspección - sin luces de advertencia"]}], "dealerClaims": [{"claim": "2021 Toyota Venza Limited — año, marca, modelo y versión como se anunciaron", "note": "Verificado en el auto — fabricado 08/2020 en Japón."}, {"claim": "Exterior Celestial Black con interior de cuero Java-Black, como se anunció", "note": "Exterior e interior verificados en el sitio, como se anunciaron."}, {"claim": "Vehículo Toyota Certified, como se anunció", "note": "La calcomanía Toyota Certified Gold “Passed” y el documento de vehículo certificado están en el auto."}], "summaries": {"exterior": "Los paneles de la carrocería estaban alineados, con espacios parejos entre paneles, y las luces funcionaban. Las únicas marcas encontradas fueron las rayaduras y roces de los tres puntos de atención — todos por fuera del auto.", "interior": "Los asientos de cuero estaban en buen estado, y el equipo de la cabina mostrado en las fotos funcionaba — la cámara de reversa y la vista de 360 grados, el aire acondicionado y los controles de clima de los asientos. Un mensaje del panel sobre el modo EV y la batería híbrida se muestra en las fotos de arriba.", "engine": "El compartimiento del motor estaba limpio y seco, con mangueras, tapas y cables intactos. El aceite del motor estaba en el nivel correcto y limpio, el refrigerante estaba en la línea FULL y el líquido de frenos estaba en su nivel.", "under": "La parte baja se revisó desde el nivel del suelo, porque el concesionario no proporcionó elevador. Los paneles estaban completos y en su lugar, las fundas estaban intactas, y no se observaron fugas ni daño al chasis.", "tires": "Las cuatro llantas son el mismo juego — instaladas nuevas en octubre de 2026, con desgaste parejo en cada esquina. Las pastillas de freno miden 8 mm en las cuatro esquinas, y la llanta de repuesto, el gato y las herramientas están en su lugar.", "scan": "43 de los 46 sistemas salieron sin códigos, sin códigos en el motor, el sistema híbrido, la batería de alto voltaje ni los sistemas de seguridad. Los tres códigos encontrados se explican en las tarjetas de arriba: un código activo apunta a una batería de 12 voltios baja en algún momento, y los otros dos están almacenados y no activos.", "road": "En la prueba de manejo, la pantalla de tracción en las cuatro ruedas estaba activa y todos los sistemas de asistencia al conductor se mostraron activos. Al final de la inspección, el panel no mostraba luces de advertencia."}};
 const DOC_ICON = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M7 3h7l4 4v14H7z" stroke="#c9a227" stroke-width="1.8" fill="rgba(201,162,39,.12)"/><path d="M14 3v4h4" stroke="#c9a227" stroke-width="1.8"/><path d="M9.5 12h5M9.5 15.5h5" stroke="#fff" stroke-width="1.6"/></svg>';
 let GAL_FLAT = []; // rebuilt by rebuildFlat() whenever the language data is applied
 
@@ -522,17 +524,10 @@ en: {
   nav_documents_s:'Documents', nav_documents_f:'Documents',
   nav_exterior_s:'Exterior', nav_exterior_f:'Exterior 360°',
   nav_interior_s:'Interior', nav_interior_f:'Interior',
-  nav_tires_s:'Tires', nav_tires_f:'Tires & Brakes',
+  nav_tires_s:'Tires & Brakes', nav_tires_f:'Tires & Brakes',
   nav_engine_s:'Engine', nav_engine_f:'Engine',
   nav_under_s:'Underneath', nav_under_f:'Underneath the Car',
   nav_trunk_s:'Trunk', nav_trunk_f:'Trunk',
-  nav_scan_s:'Scan', nav_scan_f:'Computer Scan',
-  nav_photos_s:'Photos', nav_photos_f:'All Photos',
-  hintExterior:'Drag to spin · Pinch to zoom · Tap a numbered marker',
-  hintPhotos:'Tap a photo to view full size',
-  hintTires:'Pick a corner · Pinch to zoom',
-  hintScan:'',
-  hintDrag:'Drag to look around · Pinch to zoom',
   findingTag:'INSPECTION FINDING — CLOSE-UP PHOTO', findingW:'Finding ', photoOfW:'Photo of finding ',
   gotIt:'Got it', back:'‹ Back', negTitle:'FOR THE SELLER',
   showSeller:'For the seller', shareBtn:'Share this inspection',
@@ -553,18 +548,17 @@ en: {
   sign2:'The name and VIN on the title match the car.',
   sign3:'The mileage on the sales contract matches the dashboard reading.',
   sign4:'Keep this report with your purchase papers.',
-  fluidsTitle:'FLUIDS — CHECKED ON SITE · TAP TO VIEW',
+  fluidsTitle:'FLUIDS — CHECKED ON SITE',
   tireT:'Tire', tireBuilt:'Built', tireTread:'Tread depth', tirePad:'Brake pad', tireRotor:'Rotor', spareT:'SPARE TIRE',
   scanCardT:'FULL-SYSTEM SCAN', scanSystems:'Systems scanned', scanCodes:'Codes recorded',
   scanNoCodes:'No codes in', scanOdo:'Odometer at scan',
   scanAllPre:'ALL ', scanAllPost:' SYSTEMS — AS SCANNED', readInFull:'READ IN FULL',
   scanOrigT:'ORIGINAL SCAN REPORT',
-  scanOrigX:'The original Autel pages, exactly as printed. Tap a page to view it full size.',
+  scanOrigX:'The original Autel pages, exactly as printed.',
   pageW:'Page', scanSummaryBack:'‹ Scan summary', codeW:'CODE',
-  galTitlePre:'ALL PHOTOS — ', galTitlePost:'',
-  sectionW:'SECTION', photoW:'PHOTO', photoW2:'Photo',
-  galEmptyDefault:'No photos in this section — its content is in the <b>full report</b>, in Documents.',
-  allPhotosBack:'‹ All photos', prevW:'‹ Prev', nextW:'Next ›',
+  photoW2:'Photo', prevW:'‹ Prev', nextW:'Next ›',
+  summaryT:'SUMMARY', attSheetT:'ATTENTION ITEMS', viewOrig:'View the original scan report',
+  det_wheel:'Wheel & tire', det_dot:'Tire date code', det_gauge:'Tread gauge', det_rotor:'Brake rotor', det_tools:'Jack & tools',
   negAttPre:'ITEMS THAT NEED ATTENTION — ', negAtt:'ITEMS THAT NEED ATTENTION',
   negNone:'No items need attention — every area we checked passed on the day.',
   negSummary:'Open the 1-page summary',
@@ -586,17 +580,10 @@ es: {
   nav_documents_s:'Documentos', nav_documents_f:'Documentos',
   nav_exterior_s:'Exterior', nav_exterior_f:'Exterior 360°',
   nav_interior_s:'Interior', nav_interior_f:'Interior',
-  nav_tires_s:'Llantas', nav_tires_f:'Llantas y frenos',
+  nav_tires_s:'Llantas y frenos', nav_tires_f:'Llantas y frenos',
   nav_engine_s:'Motor', nav_engine_f:'Motor',
   nav_under_s:'Parte baja', nav_under_f:'Parte baja del auto',
   nav_trunk_s:'Maletero', nav_trunk_f:'Maletero',
-  nav_scan_s:'Escaneo', nav_scan_f:'Escaneo de la computadora',
-  nav_photos_s:'Fotos', nav_photos_f:'Todas las fotos',
-  hintExterior:'Arrastre para girar · Pellizque para acercar · Toque un marcador numerado',
-  hintPhotos:'Toque una foto para verla en grande',
-  hintTires:'Elija una esquina · Pellizque para acercar',
-  hintScan:'',
-  hintDrag:'Arrastre para mirar alrededor · Pellizque para acercar',
   findingTag:'HALLAZGO DE LA INSPECCIÓN — FOTO DE CERCA', findingW:'Hallazgo ', photoOfW:'Foto del hallazgo ',
   gotIt:'Entendido', back:'‹ Atrás', negTitle:'PARA EL VENDEDOR',
   showSeller:'Para el vendedor', shareBtn:'Compartir esta inspección',
@@ -617,18 +604,17 @@ es: {
   sign2:'El nombre y el VIN en el título coinciden con el auto.',
   sign3:'El millaje en el contrato de venta coincide con la lectura del tablero.',
   sign4:'Guarde este informe con los documentos de su compra.',
-  fluidsTitle:'FLUIDOS — REVISADOS EN EL SITIO · TOQUE PARA VER',
+  fluidsTitle:'FLUIDOS — REVISADOS EN EL SITIO',
   tireT:'Llanta', tireBuilt:'Fabricación', tireTread:'Profundidad de la banda', tirePad:'Pastilla de freno', tireRotor:'Disco', spareT:'LLANTA DE REPUESTO',
   scanCardT:'ESCANEO COMPLETO DE SISTEMAS', scanSystems:'Sistemas escaneados', scanCodes:'Códigos registrados',
   scanNoCodes:'Sin códigos en', scanOdo:'Millaje al escanear',
   scanAllPre:'LOS ', scanAllPost:' SISTEMAS — TAL COMO SE ESCANEARON', readInFull:'LEÍDO COMPLETO',
   scanOrigT:'INFORME DE ESCANEO ORIGINAL',
-  scanOrigX:'Las páginas originales de Autel, tal como se imprimieron. Toque una página para verla en grande.',
+  scanOrigX:'Las páginas originales de Autel, tal como se imprimieron.',
   pageW:'Página', scanSummaryBack:'‹ Resumen del escaneo', codeW:'CÓDIGO',
-  galTitlePre:'TODAS LAS FOTOS — ', galTitlePost:'',
-  sectionW:'SECCIÓN', photoW:'FOTO', photoW2:'Foto',
-  galEmptyDefault:'Sin fotos en esta sección — su contenido está en el <b>informe completo</b>, en Documentos.',
-  allPhotosBack:'‹ Todas las fotos', prevW:'‹ Anterior', nextW:'Siguiente ›',
+  photoW2:'Foto', prevW:'‹ Anterior', nextW:'Siguiente ›',
+  summaryT:'RESUMEN', attSheetT:'PUNTOS DE ATENCIÓN', viewOrig:'Ver el informe de escaneo original',
+  det_wheel:'Rueda y llanta', det_dot:'Fecha de la llanta', det_gauge:'Medidor de profundidad', det_rotor:'Disco de freno', det_tools:'Gato y herramientas',
   negAttPre:'PUNTOS QUE REQUIEREN ATENCIÓN — ', negAtt:'PUNTOS QUE REQUIEREN ATENCIÓN',
   negNone:'Ningún punto requiere atención — cada área que revisamos pasó ese día.',
   negSummary:'Abrir el resumen de 1 página',
@@ -651,8 +637,9 @@ try{
 }catch(e){}
 function t(k){ return (STRINGS[LANG] && STRINGS[LANG][k]) || STRINGS.en[k] || k; }
 function vw(w){ return LANG === 'es' ? (VERD_ES[String(w).toUpperCase()] || w) : w; }
+let L_SUM = {};
 let L_JOB = JOB, L_DOCS = DOCS, L_FINDINGS = FINDINGS, L_SPIN = SPIN, L_PV = PHOTOVIEWS,
-    L_CORNERS = CORNERS, L_DL = DETAIL_LBL, L_DC = DETAIL_CAP, L_CODES = CODES,
+    L_CORNERS = CORNERS, L_CODES = CODES,
     L_GALLERY = GALLERY, L_SECTIONS = SECTIONS, L_CLAIMS = CLAIMS;
 function rebuildFlat(){ GAL_FLAT = L_GALLERY.flatMap(g=>g.photos.map(p=>({...p, sec:g.sec, secTitle:g.title}))); }
 function applyLangData(){
@@ -669,7 +656,7 @@ function applyLangData(){
     L_SPIN = SPIN.map((sp,i)=>({...sp, ...((E.spin || [])[i] || {})}));
     L_PV = {}; Object.keys(PHOTOVIEWS).forEach(v=>{ L_PV[v] = {photos: PHOTOVIEWS[v].photos.map((ph,i)=>({...ph, ...(((E.photoViews || {})[v] || [])[i] || {})}))}; });
     L_CORNERS = CORNERS.map((c,i)=>({...c, ...((E.corners || [])[i] || {})}));
-    L_DL = E.detailLabels || DETAIL_LBL; L_DC = E.detailCaps || DETAIL_CAP;
+    L_SUM = E.summaries || SUMMARIES || {};
     L_CODES = CODES.map((c,i)=>({...c, ...((E.codes || [])[i] || {})}));
     L_GALLERY = GALLERY.map((g,i)=>{ const eg = (E.gallery || [])[i] || {};
       return {...g, title: eg.title || g.title,
@@ -678,7 +665,7 @@ function applyLangData(){
     L_CLAIMS = (CLAIMS || []).map((c,i)=>({...c, ...((E.dealerClaims || [])[i] || {})}));
   } else {
     L_JOB = JOB; L_DOCS = DOCS; L_FINDINGS = FINDINGS; L_SPIN = SPIN; L_PV = PHOTOVIEWS;
-    L_CORNERS = CORNERS; L_DL = DETAIL_LBL; L_DC = DETAIL_CAP; L_CODES = CODES;
+    L_CORNERS = CORNERS; L_CODES = CODES; L_SUM = SUMMARIES || {};
     L_GALLERY = GALLERY; L_SECTIONS = SECTIONS; L_CLAIMS = CLAIMS;
   }
   rebuildFlat();
@@ -745,14 +732,13 @@ const STAGES = {};
 
 const SECTION_DEFS = [
   { id:'documents', labelKey:'nav_documents_f', file:'documents.html' },
-  { id:'exterior',  labelKey:'nav_exterior_f',  file:'exterior.html',  stage:'spin' },
-  { id:'interior',  labelKey:'nav_interior_f',  file:'interior.html',  stage:'alt' },
-  { id:'tires',     labelKey:'nav_tires_f',     file:'tires-brakes.html', stage:'tires' },
-  { id:'engine',    labelKey:'nav_engine_f',    file:'engine.html',    stage:'alt', panel:'engine' },
-  { id:'under',     labelKey:'nav_under_f',     file:'underneath.html', stage:'alt', panel:'under' },
-  { id:'trunk',     labelKey:'nav_trunk_f',     file:'trunk.html',     stage:'alt' },
-  { id:'scan',      labelKey:'nav_scan_f',      file:'scan.html',      stage:'scan' },
-  { id:'photos',    labelKey:'nav_photos_f',    file:'photos.html',    stage:'gallery' },
+  { id:'exterior',  labelKey:'nav_exterior_f',  file:'exterior.html' },
+  { id:'interior',  labelKey:'nav_interior_f',  file:'interior.html' },
+  { id:'tires',     labelKey:'nav_tires_f',     file:'tires-brakes.html' },
+  { id:'engine',    labelKey:'nav_engine_f',    file:'engine.html' },
+  { id:'under',     labelKey:'nav_under_f',     file:'underneath.html' },
+  { id:'trunk',     labelKey:'nav_trunk_f',     file:'trunk.html' },
+  { id:'scan',      labelKey:'nav_scan_f',      file:'scan.html' },
 ];
 
 /* ================= SCROLL RAILS — fade hints + active-chip centering ================= */
@@ -797,33 +783,75 @@ if(headerEl && 'ResizeObserver' in window) new ResizeObserver(()=>syncHdr()).obs
 window.addEventListener('resize', ()=>{
   syncHdr();
   requestAnimationFrame(refreshRails);
-  for(const id in STAGES){ const s=STAGES[id]; s.applyT(); if(s.kind==='spin') s.renderSpots(); }
+  for(const id in STAGES){ const s=STAGES[id]; s.applyT(); if(s.mode==='spin') s.renderSpots(); }
 });
 
-/* ================= STAGE — one fitted-photo stage per photo section =================
-   Every photo rests as a TRUE contain-fit: the stage image box sits 10px
-   inside the stage and the whole photo is fitted in it, centered on both
-   axes — never cropped, never larger than the stage. Zoom/pan clamp against
-   that fitted content box: on any axis where the zoomed photo still fits
-   the stage it stays exactly centered; on a larger axis it pans only until
-   its edge reaches the stage edge. Returning to 1x restores the exact fit. */
-const STAGE_PAD=10; // matches the 10px inset on .wrap img
-function makeStage(sec, def){
-  const s = { id:def.id, kind:def.stage, def, sec,
-    frame:0, altIdx:0, cornerIdx:0, detail:'wheel', galIdx:-1, scanPage:0,
-    scale:1, tx:0, ty:0, auto:true, timer:null, spots:[], spinImgs:[] };
-  s.stagebox = sec.querySelector('.stagebox');
-  s.stageEl  = sec.querySelector('.stage');
-  s.wrap     = sec.querySelector('.wrap');
-  s.labelEl  = sec.querySelector('.framelabel');
-  s.dotsEl   = sec.querySelector('.framedots');
-  s.hintEl   = sec.querySelector('.sechint');
-  s.chipsEl  = sec.querySelector('.chips1');
-  s.chips2El = sec.querySelector('.chips2');
-  s.panelEl  = sec.querySelector('.secpanel');
+/* ================= PER-SECTION PHOTO LISTS — from the report gallery =======
+   Every photo lives in exactly ONE section stage (the 360° spin re-presents
+   exterior files by design; the Documents listing stage's two card photos
+   are functional illustrations inside the same section). Captions and
+   numbers are the report's own, from the gallery groups. */
+const TRUNK_FILES = ['045.jpg','047.jpg','049.jpg','048.jpg','156.jpg'];
+function galPhotos(secNums){
+  const out=[];
+  (L_GALLERY||[]).forEach(g=>{ if(secNums.includes(g.sec)) g.photos.forEach(p=>out.push(p)); });
+  return out;
+}
+function photoByFile(f){ return GAL_FLAT.find(p=>p.f===f) || null; }
+function stageList(id){
+  switch(id){
+    case 'documents4': return galPhotos([4]);
+    case 'exterior':   return galPhotos([1,9,11]);
+    case 'interior':   return galPhotos([12]).filter(p=>!TRUNK_FILES.includes(p.f));
+    case 'trunk':      return TRUNK_FILES.map(photoByFile).filter(Boolean);
+    case 'engine':     return galPhotos([13]);
+    case 'under':      return galPhotos([15]);
+    case 'tiresPhotos':return galPhotos([14]);
+    case 'scan16':     return galPhotos([16]);
+    case 'road':       return galPhotos([17]);
+  }
+  return [];
+}
+function capHTML(p){ return '<b>'+t('photoW2')+' '+String(p.n).padStart(3,'0')+'</b> — '+p.cap; }
+function sectionTitle(sec){ const sc=(L_SECTIONS||[]).find(x=>x.sec===sec); return sc ? sc.title : ''; }
+function summaryCard(key){
+  const txt = (typeof L_SUM!=='undefined' && L_SUM) ? L_SUM[key] : null;
+  if(!txt) return '';
+  return '<div class="sumcard"><div class="sum-t">'+t('summaryT')+'</div><div class="sum-x">'+txt+'</div></div>';
+}
 
-  /* fitted-photo geometry */
-  s.currentImg = () => (s.altImg && s.altImg.style.display!=='none') ? s.altImg : s.spinImgs[s.frame];
+/* ================= STAGE — fitted photo, caption below, arrows only =======
+   Every photo rests as a TRUE contain-fit: the whole photo visible and
+   centered, never cropped or larger than the stage. Zoom/pan clamp against
+   that fitted box; returning to 1x restores the exact fit. Navigation is
+   ONLY the visible Prev / Next buttons + the plain position counter;
+   prev/next clamp at the ends and the dead arrow dims. */
+const STAGE_PAD=10;
+function stageShellHTML(mode){
+  return '<div class="stagebox'+(mode==='pages'?' off':'')+'"><div class="stage"><div class="wrap"></div></div>'
+    + '<div class="stagecap"></div>'
+    + '<div class="stagenav'+(mode==='tires'?' off':'')+'"><button class="navbtn prev" type="button">'+t('prevW')+'</button>'
+    + '<span class="posctr"></span><button class="navbtn next" type="button">'+t('nextW')+'</button></div>'
+    + (mode==='tires' ? '<div class="chips rail chips1"></div><div class="chips rail chips2"></div>' : '')
+    + (mode==='pages' ? '<div class="backrow"><button class="navbtn scanback" type="button">'+t('scanSummaryBack')+'</button></div>' : '')
+    + '</div>';
+}
+function createStage(shell, opts){
+  const s = { id:opts.id, mode:opts.mode, shell,
+    idx:0, cornerIdx:0, detail:'wheel', scale:1, tx:0, ty:0, spots:[], spinImgs:[] };
+  s.stagebox = shell;
+  s.stageEl  = shell.querySelector('.stage');
+  s.wrap     = shell.querySelector('.wrap');
+  s.capEl    = shell.querySelector('.stagecap');
+  s.posEl    = shell.querySelector('.posctr');
+  s.prevBtn  = shell.querySelector('.navbtn.prev');
+  s.nextBtn  = shell.querySelector('.navbtn.next');
+  s.chipsEl  = shell.querySelector('.chips1');
+  s.chips2El = shell.querySelector('.chips2');
+  s.list = opts.mode==='spin' ? null : (opts.list || []);
+  if(opts.mode==='pages') s.list = (L_PV.scan ? L_PV.scan.photos : []);
+
+  s.currentImg = () => s.mode==='spin' ? s.spinImgs[s.idx] : s.img;
   s.contentBox = () => {
     const sw=s.stageEl.clientWidth, sh=s.stageEl.clientHeight, img=s.currentImg();
     if(!img || !img.naturalWidth || !sw || !sh) return {w:sw,h:sh,px:0,py:0,sw,sh};
@@ -841,20 +869,27 @@ function makeStage(sec, def){
     s.tx=s.clampAxis(s.tx,b.px,b.w,b.sw); s.ty=s.clampAxis(s.ty,b.py,b.h,b.sh);
     s.wrap.style.transform=`translate(${s.tx}px,${s.ty}px) scale(${s.scale})`; };
   s.resetZoom = () => { s.scale=1; s.tx=0; s.ty=0; s.applyT(); };
-  s.hideSpin = () => { s.spinImgs.forEach(im=>im.style.display='none'); s.spots.forEach(e=>e.remove()); s.spots=[]; };
-  s.showPhoto = (f, label) => {
-    s.hideSpin(); s.altImg.src="assets/"+f; s.altImg.style.display='block';
-    s.altImg.style.objectFit='contain';
-    s.resetZoom();
-    s.labelEl.textContent=label; s.renderDots();
+  s.count = () => s.mode==='spin' ? L_SPIN.length : s.list.length;
+  s.setNav = () => {
+    if(!s.posEl) return;
+    s.posEl.textContent = (s.idx+1)+' / '+s.count();
+    if(s.prevBtn) s.prevBtn.classList.toggle('dim', s.idx<=0);
+    if(s.nextBtn) s.nextBtn.classList.toggle('dim', s.idx>=s.count()-1);
   };
+  s.step = d => {
+    const n=s.count(); if(!n) return;
+    s.idx=Math.max(0, Math.min(n-1, s.idx+d));
+    s.show();
+  };
+  if(s.prevBtn) s.prevBtn.addEventListener('click', ()=>s.step(-1));
+  if(s.nextBtn) s.nextBtn.addEventListener('click', ()=>s.step(1));
 
-  /* exterior spin */
+  /* spin */
   s.renderSpots = () => {
     s.spots.forEach(e=>e.remove()); s.spots=[];
-    if(s.kind!=='spin') return;
+    if(s.mode!=='spin') return;
     const b=s.contentBox();
-    (SPOTS[s.frame]||[]).forEach(sp=>{
+    (SPOTS[s.idx]||[]).forEach(sp=>{
       const el=document.createElement('button'); el.className='spot'; el.textContent=sp.n;
       el.style.left=(b.px + sp.x/100*b.w)+'px'; el.style.top=(b.py + sp.y/100*b.h)+'px';
       el.setAttribute('aria-label', t('findingW')+sp.n);
@@ -863,130 +898,84 @@ function makeStage(sec, def){
       s.wrap.appendChild(el); s.spots.push(el);
     });
   };
-  s.renderDots = () => {
-    s.dotsEl.innerHTML='';
-    if(s.kind!=='spin'){ s.dotsEl.style.display='none'; return; }
-    s.dotsEl.style.display='flex';
-    L_SPIN.forEach((_,i)=>{ const d=document.createElement('i'); if(i===s.frame)d.className='on'; s.dotsEl.appendChild(d); });
-  };
-  s.showFrame = () => {
-    s.spinImgs.forEach((im,i)=>im.style.display = i===s.frame?'block':'none');
-    if(s.altImg) s.altImg.style.display='none';
-    s.labelEl.textContent=L_SPIN[s.frame].label;
-    s.renderSpots(); s.renderDots();
-  };
-  s.stepFrame = d => { s.stopAuto(); s.frame=(s.frame+d+L_SPIN.length)%L_SPIN.length; s.showFrame(); };
-  s.spinChips = () => {
-    s.chipsEl.innerHTML=''; s.chipsEl.classList.add('show');
-    const mk=(txt,fn)=>{ const c=document.createElement('button'); c.className='chip alt'; c.textContent=txt;
-      c.addEventListener('click',fn); s.chipsEl.appendChild(c); };
-    mk(t('prevW'), ()=>s.stepFrame(-1));
-    mk(t('nextW'), ()=>s.stepFrame(1));
-    requestAnimationFrame(refreshRails);
-  };
-  s.startAuto = () => { if(s.timer || !s.auto || s.kind!=='spin') return;
-    s.timer=setInterval(()=>{ if(!s.auto) return; s.frame=(s.frame+1)%L_SPIN.length; s.showFrame(); },1400); };
-  s.stopTimer = () => { if(s.timer){ clearInterval(s.timer); s.timer=null; } };
-  s.stopAuto = () => { s.auto=false; s.stopTimer(); };
 
-  /* generic photo lists (interior / engine / under / trunk) */
-  s.showAlt = () => {
-    const v=L_PV[s.id], p=v.photos[s.altIdx];
-    s.showPhoto(p.f, p.label);
-    chipRow(s.chipsEl, v.photos.map(x=>x.t), s.altIdx, '', i=>{ s.altIdx=i; s.showAlt(); });
-    chipRow(s.chips2El, null);
-  };
-
-  /* tires & brakes */
+  /* tires & brakes — corner buttons stay exactly as built */
   s.corner = () => L_CORNERS[s.cornerIdx];
-  s.showTire = () => {
-    const c=s.corner();
-    if(!c.photos[s.detail]) s.detail="wheel";
-    const f=c.photos[s.detail];
-    const cap = c.spare ? (s.detail==="wheel" ? L_JOB.tires.spareCap : L_DC[s.detail]) : L_DC[s.detail];
-    s.showPhoto(f, c.name+" — "+cap);
-    chipRow(s.chipsEl, L_CORNERS.map(x=>x.name), s.cornerIdx, '', i=>{ s.cornerIdx=i; s.detail="wheel"; s.showTire(); });
-    const keys=Object.keys(c.photos);
-    chipRow(s.chips2El, keys.map(k=>L_DL[k]), keys.indexOf(s.detail), 'alt',
-            i=>{ s.detail=keys[i]; s.showTire(); });
-    s.renderTireCard();
-  };
   s.renderTireCard = () => {
+    const panel = s.panelEl; if(!panel) return;
     const c=s.corner();
     if(c.spare){
-      s.panelEl.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+t('spareT')+'</span><span class="st good">'+L_JOB.tires.spare.chip+'</span></div>'
+      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+t('spareT')+'</span><span class="st good">'+L_JOB.tires.spare.chip+'</span></div>'
         + L_JOB.tires.spare.rows.map(r=>'<div class="drow"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+'</span></div>').join('')
-        + '</div>';
+        + '</div>' + summaryCard('tires');
     } else {
-      s.panelEl.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>'
+      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireT')+'</span><span class="v">'+L_JOB.tires.spec+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+L_JOB.tires.dotLine+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireTread')+'</span><span class="v big">'+c.tread+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tirePad')+'</span><span class="v big">'+(c.pad||L_JOB.tires.pad)+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireRotor')+'</span><span class="v">'+(c.rotor||L_JOB.tires.rotor)+'</span></div></div>'
-        +'<div class="note">'+L_JOB.tires.note+'</div>';
+        + summaryCard('tires');
+    }
+  };
+  s.showTire = () => {
+    const c=s.corner();
+    if(!c.photos[s.detail]) s.detail='wheel';
+    const f=c.photos[s.detail], gp=photoByFile(f);
+    let capText = gp ? gp.cap : '';
+    if(c.spare && s.detail==='wheel') capText = L_JOB.tires.spareCap;
+    s.img.src='assets/'+f; s.img.style.display='block';
+    s.resetZoom();
+    s.capEl.innerHTML = (gp ? '<b>'+t('photoW2')+' '+String(gp.n).padStart(3,'0')+'</b> — ' : '') + c.name + ' — ' + capText;
+    chipRow(s.chipsEl, L_CORNERS.map(x=>x.name), s.cornerIdx, '', i=>{ s.cornerIdx=i; s.detail='wheel'; s.showTire(); });
+    const keys=Object.keys(c.photos);
+    chipRow(s.chips2El, keys.map(k=>t('det_'+k)), keys.indexOf(s.detail), 'alt',
+            i=>{ s.detail=keys[i]; s.showTire(); });
+    s.renderTireCard();
+  };
+
+  s.show = () => {
+    if(s.mode==='spin'){
+      s.spinImgs.forEach((im,i)=>im.style.display = i===s.idx?'block':'none');
+      s.resetZoom();
+      s.capEl.textContent = L_SPIN[s.idx].label;
+      s.renderSpots(); s.setNav();
+    } else if(s.mode==='tires'){
+      s.showTire();
+    } else {
+      const p=s.list[s.idx]; if(!p) return;
+      s.img.src='assets/'+p.f; s.img.style.display='block';
+      s.resetZoom();
+      s.capEl.innerHTML = s.mode==='pages' ? p.label : capHTML(p);
+      s.setNav();
     }
   };
 
-  /* scan: original Autel pages, opened full size over the summary */
-  s.openScanPage = n => {
-    s.scanPage=n; s.resetZoom();
-    s.stagebox.classList.remove('off');
-    const p=L_PV.scan.photos[n-1];
-    s.showPhoto(p.f, p.label);
-    s.chipsEl.innerHTML=''; s.chipsEl.classList.add('show');
-    const back=document.createElement('button'); back.className='chip alt'; back.textContent=t('scanSummaryBack');
-    back.addEventListener('click',()=>s.closeScanPage()); s.chipsEl.appendChild(back);
-    chipRow(s.chips2El, [1,2,3].map(i=>t('pageW')+' '+i), n-1, '', i=>s.openScanPage(i+1));
-    requestAnimationFrame(refreshRails);
-  };
-  s.closeScanPage = () => { s.scanPage=0; s.stagebox.classList.add('off');
-    chipRow(s.chipsEl,null); chipRow(s.chips2El,null); s.resetZoom(); };
+  /* scan originals pages open/close */
+  s.openPages = () => { s.stagebox.classList.remove('off'); s.show();
+    setTimeout(()=>s.stagebox.scrollIntoView({behavior:'smooth', block:'start'}), 30); };
+  s.closePages = () => { s.stagebox.classList.add('off'); s.resetZoom(); };
+  const backBtn = shell.querySelector('.scanback');
+  if(backBtn) backBtn.addEventListener('click', ()=>{ s.closePages();
+    const sec=shell.closest('.sec'); if(sec) sec.scrollIntoView({behavior:'smooth', block:'start'}); });
 
-  /* all photos: grid below, one photo full size in the section's own stage */
-  s.openGal = i => {
-    if(i<0||i>=GAL_FLAT.length) return;
-    s.galIdx=i; const p=GAL_FLAT[i];
-    s.stagebox.classList.remove('off');
-    s.resetZoom();
-    s.showPhoto(p.f, t('photoW2')+' '+String(p.n).padStart(3,'0')+' — '+p.cap);
-    s.chipsEl.innerHTML=''; s.chipsEl.classList.add('show');
-    const mk=(txt,fn,dis)=>{ const c=document.createElement('button'); c.className='chip alt'; c.textContent=txt;
-      if(dis){ c.style.opacity='.4'; } else c.addEventListener('click',fn); s.chipsEl.appendChild(c); };
-    mk(t('allPhotosBack'), ()=>s.closeGal(), false);
-    mk(t('prevW'), ()=>s.openGal(s.galIdx-1), s.galIdx<=0);
-    mk(t('nextW'), ()=>s.openGal(s.galIdx+1), s.galIdx>=GAL_FLAT.length-1);
-    chipRow(s.chips2El, null);
-    requestAnimationFrame(refreshRails);
-    setTimeout(()=>s.stagebox.scrollIntoView({behavior:'smooth', block:'start'}), 30);
-  };
-  s.closeGal = () => { s.galIdx=-1; s.stagebox.classList.add('off');
-    chipRow(s.chipsEl,null); chipRow(s.chips2El,null); s.resetZoom(); };
-
-  /* gestures — drag to spin (exterior) or pan (when zoomed), wheel + pinch zoom */
-  let pDown=false, startX=0, startY=0, startTx=0, startTy=0, acc=0, pinchD=0;
-  const THRESH=26;
+  /* gestures — pan only when zoomed; wheel + pinch zoom; double-tap resets */
+  let pDown=false, startX=0, startY=0, startTx=0, startTy=0, pinchD=0;
   s.stageEl.addEventListener('pointerdown',e=>{
-    s.stopAuto(); pDown=true; startX=e.clientX; startY=e.clientY; startTx=s.tx; startTy=s.ty; acc=0;
+    pDown=true; startX=e.clientX; startY=e.clientY; startTx=s.tx; startTy=s.ty;
     s.stageEl.setPointerCapture(e.pointerId);
   });
   s.stageEl.addEventListener('pointermove',e=>{
-    if(!pDown) return;
-    const dx=e.clientX-startX, dy=e.clientY-startY;
-    if(s.scale>1.02){ s.tx=startTx+dx; s.ty=startTy+dy; s.applyT(); return; }
-    if(s.kind==='spin'){
-      acc=dx;
-      while(acc> THRESH){ s.frame=(s.frame-1+L_SPIN.length)%L_SPIN.length; acc-=THRESH; startX+=THRESH; s.showFrame(); }
-      while(acc<-THRESH){ s.frame=(s.frame+1)%L_SPIN.length;               acc+=THRESH; startX-=THRESH; s.showFrame(); }
-    } else { s.tx=startTx+dx; s.ty=startTy+dy; if(s.scale<=1.02){ s.tx=0; s.ty=0; } s.applyT(); }
+    if(!pDown || s.scale<=1.02) return;
+    s.tx=startTx+(e.clientX-startX); s.ty=startTy+(e.clientY-startY); s.applyT();
   });
   ['pointerup','pointercancel'].forEach(ev=>s.stageEl.addEventListener(ev,()=>{ pDown=false; }));
-  s.stageEl.addEventListener('wheel',e=>{ e.preventDefault(); s.stopAuto();
+  s.stageEl.addEventListener('wheel',e=>{ e.preventDefault();
     const r=s.stageEl.getBoundingClientRect(), cx=e.clientX-r.left, cy=e.clientY-r.top;
     const ns=Math.min(4,Math.max(1, s.scale*(e.deltaY<0?1.12:0.89)));
     s.tx=cx-(cx-s.tx)*(ns/s.scale); s.ty=cy-(cy-s.ty)*(ns/s.scale); s.scale=ns; s.applyT();
   },{passive:false});
-  s.stageEl.addEventListener('touchmove',e=>{ if(e.touches.length===2){ e.preventDefault(); s.stopAuto();
+  s.stageEl.addEventListener('touchmove',e=>{ if(e.touches.length===2){ e.preventDefault();
     const d=Math.hypot(e.touches[0].clientX-e.touches[1].clientX, e.touches[0].clientY-e.touches[1].clientY);
     if(pinchD){ const ns=Math.min(4,Math.max(1, s.scale*d/pinchD));
       const r=s.stageEl.getBoundingClientRect();
@@ -996,47 +985,24 @@ function makeStage(sec, def){
   s.stageEl.addEventListener('touchend',()=>{ pinchD=0; });
   s.stageEl.addEventListener('dblclick',()=>{ s.resetZoom(); });
 
-  /* build the stage contents for this kind */
-  if(s.kind==='spin'){
+  if(s.mode==='spin'){
     s.spinImgs = L_SPIN.map((sp,i)=>{
-      const im=document.createElement('img'); im.src="assets/"+sp.f; im.alt=sp.label;
+      const im=document.createElement('img'); im.src='assets/'+sp.f; im.alt=sp.label;
       im.style.display = i===0 ? 'block':'none'; im.draggable=false; s.wrap.appendChild(im); return im;
     });
     s.spinImgs.forEach(im=>im.addEventListener('load',()=>s.renderSpots()));
+  } else {
+    s.img=document.createElement('img'); s.img.alt=''; s.img.draggable=false;
+    s.img.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+    s.wrap.appendChild(s.img);
+    s.img.addEventListener('load',()=>s.applyT());
   }
-  s.altImg=document.createElement('img'); s.altImg.alt=""; s.altImg.style.display='none'; s.altImg.draggable=false;
-  s.altImg.src='data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7'; // transparent placeholder until a photo is shown
-  s.wrap.appendChild(s.altImg);
-  s.altImg.addEventListener('load',()=>s.applyT());
-
-  const hintTxt = s.kind==='spin' ? t('hintExterior')
-    : s.kind==='tires' ? t('hintTires')
-    : s.kind==='gallery' ? t('hintPhotos')
-    : s.kind==='scan' ? t('hintScan')
-    : t('hintDrag');
-  if(hintTxt) s.hintEl.textContent = hintTxt; else s.hintEl.style.display='none';
-
-  if(s.kind==='spin'){
-    s.stagebox.classList.remove('off');
-    s.spinChips(); chipRow(s.chips2El,null); s.showFrame();
-    const io=new IntersectionObserver(es=>{ es.forEach(en=>{ if(en.isIntersecting) s.startAuto(); else s.stopTimer(); }); },{threshold:.3});
-    io.observe(s.stagebox);
-  } else if(s.kind==='alt'){
-    s.stagebox.classList.remove('off');
-    s.showAlt();
-    if(def.panel==='engine') buildEnginePanel(s);
-    if(def.panel==='under'){ s.panelEl.innerHTML='<div class="note">'+L_JOB.underNote+'</div>'; }
-  } else if(s.kind==='tires'){
-    s.stagebox.classList.remove('off');
-    s.showTire();
-  } else if(s.kind==='scan'){
-    buildScanPanel(s);
-  } else if(s.kind==='gallery'){
-    buildGallery(s);
-  }
-  railify(s.chipsEl); railify(s.chips2El);
+  s.show();
+  if(s.chipsEl) railify(s.chipsEl);
+  if(s.chips2El) railify(s.chips2El);
   return s;
 }
+
 
 /* ================= SECTION PANELS ================= */
 function buildDocuments(bodyEl){
@@ -1078,14 +1044,14 @@ function buildEnginePanel(s){
       +'<video controls preload="metadata" playsinline src="assets/'+L_JOB.engineVideo+'"></video></div>' : '')
     +'<div class="ptitle">'+t('fluidsTitle')+'</div><div class="fluids">'
     + L_JOB.fluids.map(f=>'<button class="fcard" data-go="'+f.go+'"><div class="fn">'+f.name+'</div><div class="fs">'+f.status+'</div><div class="fh">'+f.hint+'</div></button>').join('')
-    + '</div>';
-  s.panelEl.querySelectorAll('.fcard').forEach(b=>b.addEventListener('click',()=>{
-    const idx=L_PV.engine.photos.findIndex(p=>p.f===b.dataset.go);
-    if(idx>=0){ s.altIdx=idx; s.showAlt(); s.stagebox.scrollIntoView({behavior:'smooth', block:'start'}); }
+    + '</div>' + summaryCard('engine');
+  s.panelEl.querySelectorAll('.fcard').forEach(btn=>btn.addEventListener('click',()=>{
+    const idx=s.list.findIndex(p=>p.f===btn.dataset.go);
+    if(idx>=0){ s.idx=idx; s.show(); s.stagebox.scrollIntoView({behavior:'smooth', block:'start'}); }
   }));
   s.panelEl.querySelectorAll('.fluids').forEach(el=>railify(el));
 }
-function buildScanPanel(s){
+function buildScanPanel(panelEl){
   let h='<div class="dcard"><div class="dcard-hd"><span class="t">'+t('scanCardT')+'</span><span class="st good">'+L_JOB.scan.cleanChip+'</span></div>'
     +'<div class="drow"><span class="k">'+t('scanSystems')+'</span><span class="v">'+L_JOB.scan.totalSystems+'</span></div>'
     +'<div class="drow"><span class="k">'+t('scanCodes')+'</span><span class="v">'+L_JOB.scan.codesSummary+'</span></div>'
@@ -1103,61 +1069,78 @@ function buildScanPanel(s){
   h+='</div>';
   h+='<div class="dcard"><div class="dcard-hd"><span class="t">'+t('scanOrigT')+'</span></div>'
     +'<div style="color:var(--mut);font-size:var(--t14);line-height:1.45">'+t('scanOrigX')+'</div>'
-    +'<div class="origbtns"><button class="pgbtn" data-pg="1">'+t('pageW')+' 1</button><button class="pgbtn" data-pg="2">'+t('pageW')+' 2</button><button class="pgbtn" data-pg="3">'+t('pageW')+' 3</button></div></div>';
-  s.panelEl.innerHTML=h;
-  s.panelEl.querySelectorAll('.pgbtn').forEach(b=>b.addEventListener('click',()=>s.openScanPage(+b.dataset.pg)));
-}
-function buildGallery(s){
-  let h='<div class="ptitle">'+t('galTitlePre')+GAL_FLAT.length+t('galTitlePost')+'</div>';
-  // The index lists EVERY report section in order — numbering stays keyed to
-  // the PDF. A section with no photos keeps its header plus a slim placeholder
-  // card that points to where its content lives, so the sequence never jumps.
-  const order = (typeof L_SECTIONS!=='undefined' && L_SECTIONS && L_SECTIONS.length)
-    ? L_SECTIONS : L_GALLERY.map(g=>({sec:g.sec, title:g.title}));
-  const groupHtml = g=>{
-    let x='<div class="gal">';
-    g.photos.forEach(p=>{
-      const i=GAL_FLAT.findIndex(y=>y.n===p.n);
-      x+='<button class="gth" data-i="'+i+'"><img loading="lazy" src="assets/'+p.f+'" alt="'+t('photoW2')+' '+p.n+' — '+p.cap.replace(/"/g,'&quot;')+'">'
-        +'<span class="gn">'+t('photoW')+' '+String(p.n).padStart(3,'0')+'</span><span class="gc">'+p.cap+'</span></button>';
-    });
-    return x+'</div>';
-  };
-  const listed=new Set();
-  order.forEach(sc=>{
-    const g=L_GALLERY.find(x=>x.sec===sc.sec);
-    if(g) listed.add(g.sec);
-    h+='<div class="gal-t"><span>'+t('sectionW')+' '+String(sc.sec).padStart(2,'0')+'</span>'+(g?g.title:sc.title)+'</div>';
-    if(g && g.photos.length) h+=groupHtml(g);
-    else h+='<div class="gal-empty">'+(sc.note||t('galEmptyDefault'))+'</div>';
-  });
-  L_GALLERY.filter(g=>!listed.has(g.sec)).sort((a,b)=>a.sec-b.sec).forEach(g=>{
-    h+='<div class="gal-t"><span>'+t('sectionW')+' '+String(g.sec).padStart(2,'0')+'</span>'+g.title+'</div>'+groupHtml(g);
-  });
-  s.panelEl.innerHTML=h;
-  s.panelEl.querySelectorAll('.gth').forEach(b=>b.addEventListener('click',()=>s.openGal(+b.dataset.i)));
+    +'<div class="origbtns"><button class="pgbtn" id="scanViewBtn" type="button">'+t('viewOrig')+'</button></div></div>';
+  panelEl.innerHTML=h;
+  const vb=panelEl.querySelector('#scanViewBtn');
+  if(vb) vb.addEventListener('click',()=>{ const st=STAGES.scanPages; if(st) st.openPages(); });
 }
 
 /* ================= PAGE BUILD ================= */
-function stageShellHTML(){
-  return '<div class="stagebox off"><div class="stage"><div class="wrap"></div></div><div class="framelabel"></div></div>'
-    + '<div class="framedots"></div><div class="sechint"></div>'
-    + '<div class="chips rail chips1"></div><div class="chips rail chips2"></div>'
-    + '<div class="secbody secpanel"></div>';
+function subHeadHTML(secNum){
+  return '<div class="ptitle" style="margin-top:14px">'+sectionTitle(secNum)+'</div>';
 }
 function buildSection(def){
   const sec=document.createElement('section');
   sec.className='sec'; sec.id='sec-'+def.id; sec.dataset.id=def.id;
   const link = PAGE_KIND==='main' ? '<a class="sec-link" href="'+def.file+'">'+t('secOpen')+'</a>' : '';
-  sec.innerHTML = '<div class="sec-head"><span class="st-t">'+t(def.labelKey)+'</span>'+link+'</div>'
-    + (def.stage ? stageShellHTML() : '<div class="secbody secpanel"></div>');
+  sec.innerHTML = '<div class="sec-head"><span class="st-t">'+t(def.labelKey)+'</span>'+link+'</div>';
+  const body=document.createElement('div');
+  body.className='secbody'; sec.appendChild(body);
   flowEl.appendChild(sec);
-  if(def.stage) STAGES[def.id]=makeStage(sec, def);
-  else buildDocuments(sec.querySelector('.secbody'));
+  const addStage=(mode, stageId, list)=>{
+    const holder=document.createElement('div');
+    holder.innerHTML=stageShellHTML(mode);
+    sec.appendChild(holder.firstChild);
+    const st=createStage(sec.lastChild, {id:stageId, mode, list});
+    STAGES[stageId]=st; return st;
+  };
+  const addSubStage=(secNum, stageId)=>{
+    const hd=document.createElement('div'); hd.innerHTML=subHeadHTML(secNum); sec.appendChild(hd.firstChild);
+    return addStage('list', stageId, stageList(stageId));
+  };
+  const addSummary=(key)=>{
+    const html=summaryCard(key); if(!html) return;
+    const d=document.createElement('div'); d.className='secbody'; d.innerHTML=html; sec.appendChild(d);
+  };
+  if(def.id==='documents'){
+    buildDocuments(body);
+    addSubStage(4, 'documents4');
+  } else if(def.id==='exterior'){
+    addStage('spin', 'spin');
+    addStage('list', 'exterior', stageList('exterior'));
+    addSummary('exterior');
+  } else if(def.id==='interior'){
+    addStage('list', 'interior', stageList('interior'));
+    addSummary('interior');
+  } else if(def.id==='tires'){
+    const st=addStage('tires', 'tires');
+    const panel=document.createElement('div'); panel.className='secbody secpanel';
+    sec.appendChild(panel); st.panelEl=panel; st.renderTireCard();
+  } else if(def.id==='engine'){
+    const st=addStage('list', 'engine', stageList('engine'));
+    const panel=document.createElement('div'); panel.className='secbody secpanel';
+    sec.appendChild(panel); st.panelEl=panel; buildEnginePanel(st);
+  } else if(def.id==='under'){
+    addStage('list', 'under', stageList('under'));
+    const panel=document.createElement('div'); panel.className='secbody secpanel';
+    panel.innerHTML='<div class="note">'+L_JOB.underNote+'</div>';
+    sec.appendChild(panel);
+    addSummary('under');
+  } else if(def.id==='trunk'){
+    addStage('list', 'trunk', stageList('trunk'));
+  } else if(def.id==='scan'){
+    const panel=document.createElement('div'); panel.className='secbody secpanel';
+    sec.appendChild(panel); buildScanPanel(panel);
+    addStage('pages', 'scanPages');
+    addSubStage(16, 'scan16');
+    addSubStage(17, 'road');
+    addSummary('road');
+    addSummary('scan');
+  }
 }
 function buildPage(){
   flowEl.innerHTML='';
-  for(const k in STAGES){ STAGES[k].stopTimer(); delete STAGES[k]; }
+  for(const k in STAGES) delete STAGES[k];
   const defs = PAGE_KIND==='main' ? SECTION_DEFS : SECTION_DEFS.filter(d=>d.id===PAGE_KIND);
   defs.forEach(buildSection);
   const hw=document.getElementById('insthow');
@@ -1168,16 +1151,52 @@ function buildPage(){
 function rebuildPage(){
   const keep={};
   for(const id in STAGES){ const s=STAGES[id];
-    keep[id]={frame:s.frame, altIdx:s.altIdx, cornerIdx:s.cornerIdx, detail:s.detail, scanPage:s.scanPage, galIdx:s.galIdx}; }
+    keep[id]={idx:s.idx, cornerIdx:s.cornerIdx, detail:s.detail,
+              open: s.mode==='pages' ? !s.stagebox.classList.contains('off') : false}; }
   buildPage();
   for(const id in keep){ const s=STAGES[id]; if(!s) continue; const k=keep[id];
-    if(s.kind==='spin'){ s.stopAuto(); s.frame=k.frame; s.showFrame(); }
-    else if(s.kind==='alt'){ s.altIdx=k.altIdx; s.showAlt(); }
-    else if(s.kind==='tires'){ s.cornerIdx=k.cornerIdx; s.detail=k.detail; s.showTire(); }
-    else if(s.kind==='scan' && k.scanPage>0){ s.openScanPage(k.scanPage); }
-    else if(s.kind==='gallery' && k.galIdx>=0){ s.openGal(k.galIdx); }
+    if(s.mode==='tires'){ s.cornerIdx=k.cornerIdx; s.detail=k.detail; s.showTire(); }
+    else { s.idx=Math.min(k.idx, Math.max(0, s.count()-1)); s.show(); }
+    if(s.mode==='pages' && k.open) s.openPages();
   }
 }
+
+/* ================= ATTENTION SHEET =================
+   The ATTENTION ITEMS chip opens this compact sheet: each item with the
+   section it belongs to (derived from the section stage that carries its
+   photo). Tapping an item goes to that section's page, finding open. */
+const asheet=document.getElementById('asheet'), asBody=document.getElementById('as-body');
+function findingSection(img){
+  const map=[['exterior','nav_exterior_f','exterior.html', stageList('exterior')],
+             ['interior','nav_interior_f','interior.html', stageList('interior')],
+             ['trunk','nav_trunk_f','trunk.html', stageList('trunk')],
+             ['engine','nav_engine_f','engine.html', stageList('engine')],
+             ['under','nav_under_f','underneath.html', stageList('under')],
+             ['tires','nav_tires_f','tires-brakes.html', stageList('tiresPhotos')],
+             ['scan16','nav_scan_f','scan.html', stageList('scan16')],
+             ['road','nav_scan_f','scan.html', stageList('road')],
+             ['documents4','nav_documents_f','documents.html', stageList('documents4')]];
+  for(const [id,lk,file,list] of map){ if(list.some(p=>p.f===img)) return {label:t(lk), file}; }
+  return {label:t('nav_exterior_f'), file:'exterior.html'};
+}
+function openAtt(){
+  document.getElementById('as-title').textContent=t('attSheetT')+' — '+JOB.verdict.attentionItems;
+  const keys=Object.keys(L_FINDINGS).sort((a,b)=>+a-+b);
+  asBody.innerHTML = keys.map(n=>{
+    const f=L_FINDINGS[n], secOf=findingSection(f.img);
+    const ttl=f.title.replace(/^(Finding|Hallazgo)\s+\d+\s+—\s+/,'');
+    return '<button class="asitem" data-file="'+secOf.file+'" data-n="'+n+'"><span class="neg-num">'+n+'</span>'
+      +'<span style="flex:1;min-width:0"><span class="at-t">'+ttl+'</span><span class="at-s" style="display:block">'+secOf.label+'</span></span>'
+      +'<img src="assets/'+f.img+'" alt=""></button>';
+  }).join('');
+  asBody.querySelectorAll('.asitem').forEach(b=>b.addEventListener('click',()=>{
+    location.href=b.dataset.file+'?open='+b.dataset.n;
+  }));
+  asheet.classList.add('open'); scrim.classList.add('on');
+}
+function closeAtt(){ asheet.classList.remove('open'); if(!sheet.classList.contains('open') && !vsheet.classList.contains('open')) scrim.classList.remove('on'); }
+document.getElementById('as-close').addEventListener('click', closeAtt);
+
 
 /* ================= INSTALL ================= */
 const uaIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform==='MacIntel' && navigator.maxTouchPoints>1);
@@ -1209,7 +1228,7 @@ function openSheet(n){ const fd=L_FINDINGS[n];
   sheet.classList.add('open'); scrim.classList.add('on'); }
 function closeSheet(){ sheet.classList.remove('open'); scrim.classList.remove('on'); }
 document.getElementById('sh-close').addEventListener('click',closeSheet);
-scrim.addEventListener('click',()=>{ closeSheet(); if(typeof closeVerdict==='function') closeVerdict(); });
+scrim.addEventListener('click',()=>{ closeSheet(); if(typeof closeVerdict==='function') closeVerdict(); if(typeof closeAtt==='function') closeAtt(); });
 
 /* ================= SHARE ================= */
 const toastEl=document.getElementById('toast');
@@ -1312,15 +1331,9 @@ if(ovChip) ovChip.addEventListener('click', ()=>openVerdict('overall'));
 if(cfChip) cfChip.addEventListener('click', ()=>openVerdict('confidence'));
 document.getElementById('vs-close').addEventListener('click', closeVerdict);
 document.getElementById('vs-gotit').addEventListener('click', closeVerdict);
-/* the ATTENTION chip is the one-tap path from the verdict to the items
-   themselves — it scrolls the main page to the attention section of All Photos */
+/* the ATTENTION chip opens the compact attention sheet (see PAGE BUILD) */
 const attChip=document.getElementById('attChip');
-if(attChip) attChip.addEventListener('click',()=>{
-  const sec=document.getElementById('sec-photos'); if(!sec) return;
-  sec.scrollIntoView({behavior:'smooth'});
-  setTimeout(()=>{ const h=[...sec.querySelectorAll('.gal-t')].find(e=>/attention|atención/i.test(e.textContent));
-    if(h) h.scrollIntoView({block:'start', behavior:'smooth'}); },700);
-});
+if(attChip) attChip.addEventListener('click', openAtt);
 /* hero action row (main page only — the elements exist only there) */
 const negOpenBtn=document.getElementById('negOpen');
 if(negOpenBtn) negOpenBtn.addEventListener('click', openNeg);
@@ -1342,17 +1355,14 @@ document.addEventListener('keydown', e=>{
   if(e.metaKey||e.ctrlKey||e.altKey) return;
   if(negEl.classList.contains('open')){ if(e.key==='Escape') closeNeg(); return; }
   if(vsheet.classList.contains('open')){ if(e.key==='Escape') closeVerdict(); return; }
+  if(asheet.classList.contains('open')){ if(e.key==='Escape') closeAtt(); return; }
   if(sheet.classList.contains('open')){ if(e.key==='Escape') closeSheet(); return; }
   if(e.key!=='ArrowLeft' && e.key!=='ArrowRight') return;
-  const s=stageInView(); if(!s) return;
+  const st=stageInView(); if(!st) return;
   const d = e.key==='ArrowRight' ? 1 : -1;
-  if(s.kind==='spin'){ s.stopAuto(); s.frame=(s.frame+d+L_SPIN.length)%L_SPIN.length; s.showFrame(); }
-  else if(s.kind==='tires'){ const keys=Object.keys(s.corner().photos);
-    s.detail=keys[Math.max(0,Math.min(keys.length-1, keys.indexOf(s.detail)+d))]; s.showTire(); }
-  else if(s.kind==='scan'){ if(s.scanPage>0) s.openScanPage(Math.max(1,Math.min(3, s.scanPage+d))); }
-  else if(s.kind==='gallery'){ if(s.galIdx>=0) s.openGal(s.galIdx+d); }
-  else if(s.kind==='alt'){ const n=L_PV[s.id].photos.length;
-    s.altIdx=Math.max(0,Math.min(n-1, s.altIdx+d)); s.showAlt(); }
+  if(st.mode==='tires'){ const keys=Object.keys(st.corner().photos);
+    st.detail=keys[Math.max(0,Math.min(keys.length-1, keys.indexOf(st.detail)+d))]; st.showTire(); }
+  else st.step(d);
 });
 
 /* ================= INIT — language + text size before first render ================= */
@@ -1369,19 +1379,26 @@ if(q.has('open')) openSheet(+q.get('open'));
 /* ================= TEST HOOKS ================= */
 window.__test={ pageKind: PAGE_KIND,
   stageState(id){ const s=STAGES[id]; if(!s) return null;
-    return { frame:s.frame, altIdx:s.altIdx, galIdx:s.galIdx, scanPage:s.scanPage,
-      corner: s.kind==='tires' ? L_CORNERS[s.cornerIdx].id : null, detail: s.detail,
+    return { idx:s.idx, count: s.count ? s.count() : 0,
+      mode:s.mode, cornerIdx:s.cornerIdx, detail:s.detail,
+      corner: s.mode==='tires' ? L_CORNERS[s.cornerIdx].id : null,
+      caption: s.capEl ? s.capEl.textContent : '',
+      pos: s.posEl ? s.posEl.textContent : '',
+      prevDim: s.prevBtn ? s.prevBtn.classList.contains('dim') : null,
+      nextDim: s.nextBtn ? s.nextBtn.classList.contains('dim') : null,
+      open: s.stagebox ? !s.stagebox.classList.contains('off') : false,
       visibleImg: s.wrap ? [...s.wrap.querySelectorAll('img')].filter(i=>i.style.display!=='none').map(i=>i.getAttribute('src')) : [],
-      spots: s.spots.length,
-      sysRows: s.panelEl.querySelectorAll('.sysrow').length,
-      sysCoded: s.panelEl.querySelectorAll('.sysrow.coded').length,
-      sysTotal: SYSTEMS.length,
-      galThumbs: s.panelEl.querySelectorAll('.gth').length,
-      galCount: GAL_FLAT.length }; },
+      spots: s.spots.length }; },
+  stageIds(){ return Object.keys(STAGES); },
+  counts(){ const o={}; for(const id in STAGES) o[id]=STAGES[id].count();
+    o.tiresPhotos=stageList('tiresPhotos').length; o.totalUnique=GAL_FLAT.length; return o; },
+  step(id,d){ const s=STAGES[id]; if(s) s.step(d); },
+  setIdx(id,i){ const s=STAGES[id]; if(s){ s.idx=Math.max(0,Math.min(s.count()-1,i)); s.show(); } },
+  spinTo(i){ const s=STAGES.spin; if(s){ s.idx=i; s.show(); } },
+  stepFrame(d){ const s=STAGES.spin; if(s) s.step(d); },
   sections(){ return [...document.querySelectorAll('.sec')].map(e=>e.dataset.id); },
-  spinTo(i){ const s=STAGES.exterior; if(s){ s.stopAuto(); s.frame=i; s.showFrame(); } },
-  stepFrame(d){ const s=STAGES.exterior; if(s) s.stepFrame(d); },
-  openSheet, openNeg, closeNeg, negOpen(){ return negEl.classList.contains('open'); },
+  openSheet, openAtt, attOpen(){ return asheet.classList.contains('open'); },
+  openNeg, closeNeg, negOpen(){ return negEl.classList.contains('open'); },
   share: ()=>doShare(), shareOutcome(){ return lastShareOutcome; },
   openVerdict, verdictOpen(){ return vsheet.classList.contains('open'); },
   setLang, lang(){ return LANG; },
@@ -1391,13 +1408,12 @@ window.__test={ pageKind: PAGE_KIND,
   reportNumber(){ return L_JOB.reportNumber || null; },
   swRegistered(){ return !!window.__swRegistered; },
   selectCorner(id){ const s=STAGES.tires; if(s){ const i=L_CORNERS.findIndex(c=>c.id===id);
-    if(i>=0){ s.cornerIdx=i; s.detail="wheel"; s.showTire(); } } },
+    if(i>=0){ s.cornerIdx=i; s.detail='wheel'; s.showTire(); } } },
   selectDetail(d){ const s=STAGES.tires; if(s){ s.detail=d; s.showTire(); } },
-  selectPhoto(v,i){ const s=STAGES[v]; if(!s) return;
-    if(v==="scan"){ s.openScanPage(i+1); return; } s.altIdx=i; s.showAlt(); },
-  openScanPage(n){ const s=STAGES.scan; if(s) s.openScanPage(n); },
-  openPhoto(n){ const s=STAGES.photos; if(s){ const i=GAL_FLAT.findIndex(x=>x.n===n); if(i>=0) s.openGal(i); } },
-  galBack(){ const s=STAGES.photos; if(s) s.closeGal(); },
+  openScanPages(){ const s=STAGES.scanPages; if(s) s.openPages(); },
+  closeScanPages(){ const s=STAGES.scanPages; if(s) s.closePages(); },
+  sysInfo(){ return { rows: document.querySelectorAll('#sec-scan .sysrow').length,
+    coded: document.querySelectorAll('#sec-scan .sysrow.coded').length, total: SYSTEMS.length }; },
   scrollToSection(id){ const el=document.getElementById('sec-'+id); if(el) el.scrollIntoView(); },
   install(){ return { standalone:isStandalone(), ios:uaIOS, hasPrompt:!!deferredPrompt,
     btnHidden:instBtn.hidden, howPresent:!!document.getElementById('insthow') }; },
