@@ -1,0 +1,36 @@
+{
+ "slug": "t8d5fiutzmtc",
+ "appUrl": "https://www.usautoinspection.com/delivery/t8d5fiutzmtc/",
+ "reportNumber": "US-AI-2026-1207-004009",
+ "publicPath": "/delivery/t8d5fiutzmtc/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/t8d5fiutzmtc/",
+ "vehicle": "2021 Toyota Venza Limited",
+ "clientFirstName": "Sample",
+ "dealer": "AutoNation Toyota Fort Myers",
+ "date": "December 7, 2026",
+ "assetsCopied": 114,
+ "audioFile": "summary-audio.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html"
+ ],
+ "galleryPhotos": 109,
+ "systemsListed": 46,
+ "documents": 4
+}
