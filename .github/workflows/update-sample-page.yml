@@ -62,7 +62,7 @@ jobs:
             ("Diagnostic scan — 3 intermittent codes", "Diagnostic scan — 3 codes, 1 active"),
             ("Attention items — codes + full detail", "Attention items — battery + full detail"),
             ("Report shared with identifying details masked: client name and contact information removed, VIN shown as SAJ••••••••••6151 — in the photo pages too.", "Report shared with identifying details masked: client name and contact information removed, VIN masked — in the photo pages too."),
-            ('<img src="../assets/img/sample-svr-front.jpg" alt="Front view of the 2017 Jaguar F-TYPE SVR Convertible sample" loading="lazy">', '<img src="pages/page-01.jpg" alt="Cover of the 2021 Toyota Venza Limited sample report" loading="lazy">'),
+            ('<img src="../assets/img/sample-svr-front.jpg" alt="The sample report vehicle — 2017 Jaguar F-TYPE SVR Convertible at Porsche Fort Myers" loading="lazy" width="1000" height="750">', '<img src="pages/page-01.jpg" alt="Cover of the 2021 Toyota Venza Limited sample report" loading="lazy" width="1020" height="1320">'),
             ("Sample Inspection Report — 2017 Jaguar F-TYPE SVR", "Sample Inspection Report — 2021 Toyota Venza Limited"),
             ("All 29 pages, exactly as delivered — flip through the complete report, front to back, then download it below.", "All 49 pages, exactly as delivered — flip through the complete report, front to back, then open the full report or the 1-page summary below."),
             ("Page 1 of 29", "Page 1 of 49"),
