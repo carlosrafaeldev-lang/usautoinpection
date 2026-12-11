@@ -97,6 +97,8 @@ window.dataLayer = window.dataLayer || [];
   ]
 }
 </script>
+<style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
+.hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.74) 0%,rgba(5,10,20,.60) 44%,rgba(5,10,20,.82) 100%)}</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -322,12 +324,12 @@ window.dataLayer = window.dataLayer || [];
     <p class="lede">Every Sanibel inspection is performed in person, at the vehicle — never from photos, never from a listing. This is the process, with photos from our inspections in Cape Coral, Fort Myers and surrounding areas.</p>
     <div class="grid c4" style="margin:28px 0 30px">
       <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Full Diagnostic Scan</h3><p>Every accessible system is scanned and the full scan report is included — active, pending and stored codes documented.</p></div>
-      <div class="card"><h3>Underbody, Documented</h3><p>Inspected on a lift when the seller provides one; otherwise at ground level — and the report states exactly which.</p></div>
-      <div class="card"><h3>Measured, Not Guessed</h3><p>Tire tread and brake pads are measured and recorded at all four corners, with the numbers in your report.</p></div>
+      <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Underbody, Documented</h3><p>Inspected on a lift when the seller provides one; otherwise at ground level — and the report states exactly which.</p></div>
+      <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>Measured, Not Guessed</h3><p>Tire tread and brake pads are measured and recorded at all four corners, with the numbers in your report.</p></div>
       <div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg></div><h3>30+ Page Report</h3><p>Section-by-section findings, 100+ photos and a clear Buyer Confidence verdict — in your email in about 2 hours.</p></div>
     </div>
-    <div class="gallery" aria-label="Inspection process photos"><figure><img src="../assets/img/inspection-bmw-x1-engine.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>Engine bay — documented panel by panel</figcaption></figure><figure><img src="../assets/img/proc-sanibel-interior.jpg" alt="Interior and cabin documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Interior & electronics — every control tested</figcaption></figure><figure><img src="../assets/img/proc-sanibel-detail.jpg" alt="Tail light and exterior details documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Lighting & exterior details — checked and documented</figcaption></figure><figure><img src="../assets/img/proc-sanibel-engine2.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy" width="640" height="480"><figcaption>Engine bay — components and fluids checked</figcaption></figure></div>
-    <p style="margin-top:16px;color:var(--muted);font-size:.92rem">Photos from inspections performed by U.S. Auto Inspection in Cape Coral, Fort Myers and surrounding areas. <a href="../gallery/">See inspection photos</a> and <a href="../sample-report/">read a full sample report</a>.</p>
+    <div class="gallery" aria-label="Inspection process photos"><figure><a href="../gallery/"><img src="../assets/img/inspection-bmw-x1-engine.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy" width="1000" height="750"></a><figcaption>Engine bay — documented panel by panel</figcaption></figure><figure><a href="../gallery/"><img src="../assets/img/proc-sanibel-interior.jpg" alt="Interior and cabin documented during a pre-purchase inspection" loading="lazy" width="640" height="480"></a><figcaption>Interior & electronics — every control tested</figcaption></figure><figure><a href="../gallery/"><img src="../assets/img/proc-sanibel-detail.jpg" alt="Tail light and exterior details documented during a pre-purchase inspection" loading="lazy" width="640" height="480"></a><figcaption>Lighting & exterior details — checked and documented</figcaption></figure><figure><a href="../gallery/"><img src="../assets/img/proc-sanibel-engine2.jpg" alt="Engine bay documented during a pre-purchase inspection" loading="lazy" width="640" height="480"></a><figcaption>Engine bay — components and fluids checked</figcaption></figure></div>
+    <p style="margin-top:16px;color:var(--muted);font-size:.92rem">Photos from inspections performed by U.S. Auto Inspection in Cape Coral, Fort Myers and surrounding areas.</p><p style="margin-top:12px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-outline" href="../gallery/">See inspection photos</a><a class="btn btn-outline" href="../sample-report/">Read a sample report</a></p>
   </div>
 </section>
 
@@ -2100,6 +2102,17 @@ function sellerTypeValue() {
   if (form) form.addEventListener('reset', function () { setTimeout(syncSellerType, 0); });
   syncSellerType();
 })();
+</script>
+<script>
+/* FAQ accordion fix: native <details> toggling is unreliable on some mobile browsers
+   (flex-styled <summary>); bind an explicit tap toggle so every question expands/collapses. */
+document.querySelectorAll('details > summary').forEach(function(sum){
+  sum.addEventListener('click', function(e){
+    e.preventDefault();
+    var d = sum.parentNode;
+    d.open = !d.open;
+  });
+});
 </script>
 </body>
 </html>
