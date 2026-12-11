@@ -97,6 +97,8 @@ window.dataLayer = window.dataLayer || [];
   ]
 }
 </script>
+<style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
+.hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.74) 0%,rgba(5,10,20,.60) 44%,rgba(5,10,20,.82) 100%)}</style>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
@@ -320,8 +322,8 @@ window.dataLayer = window.dataLayer || [];
     <p class="eyebrow">Inspected in Port Charlotte</p>
     <h2>Inspections Buyers Booked in Port Charlotte</h2>
     <p class="lede">Not stock photos and not promises — documented inspections, performed in person in Port Charlotte, with the same process your car will get.</p>
-    <div class="grid c3" style="margin:28px 0 30px"><div class="card"><h3>2014 Toyota RAV4 Limited</h3><p style="color:var(--muted);font-size:.9rem;margin-bottom:8px">Inspected at Jarrett Ford of Charlotte County, Port Charlotte</p><ul class="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full diagnostic scan performed, with the scan report</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Undercarriage photographed and documented</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Engine bay, interior and electronics documented section by section</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>35-page report with 64 photos, delivered the same day</span></li></ul></div></div>
-    <div class="gallery" aria-label="Inspection photos from Port Charlotte"><figure><img src="../assets/img/proof-port-charlotte-rav4.jpg" alt="2014 Toyota RAV4 Limited at Jarrett Ford in Port Charlotte — the dealership building and Ford sign behind the vehicle — during its pre-purchase inspection" loading="lazy" width="1000" height="750"><figcaption>2014 Toyota RAV4 Limited — Inspected at Jarrett Ford, Port Charlotte</figcaption></figure></div>
+    <div class="grid c3" style="margin:28px 0 30px"><div class="card"><a href="https://www.facebook.com/usautoinspection/posts/pfbid0KbMPHp82Las6QV8xHkWendwmJS87Et4gq74kcgbkQP94E69DGVfPuwzB9qkCe7skl" target="_blank" rel="noopener" style="display:block;margin:-26px -26px 16px;border-radius:24px 24px 0 0;overflow:hidden"><img src="../assets/img/proof-port-charlotte-rav4.jpg" alt="2014 Toyota RAV4 Limited at Jarrett Ford of Charlotte County, Port Charlotte during its pre-purchase inspection" loading="lazy" style="display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover"></a><h3>2014 Toyota RAV4 Limited</h3><p style="color:var(--muted);font-size:.9rem;margin-bottom:8px">Inspected at Jarrett Ford of Charlotte County, Port Charlotte</p><ul class="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full diagnostic scan performed, with the scan report</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Undercarriage photographed and documented</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Engine bay, interior and electronics documented section by section</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>35-page report with 64 photos, delivered the same day</span></li></ul></div></div>
+    <div class="gallery" aria-label="Inspection photos from Port Charlotte"><figure><a href="https://www.facebook.com/usautoinspection/posts/pfbid0KbMPHp82Las6QV8xHkWendwmJS87Et4gq74kcgbkQP94E69DGVfPuwzB9qkCe7skl" target="_blank" rel="noopener"><img src="../assets/img/proof-port-charlotte-rav4.jpg" alt="2014 Toyota RAV4 Limited at Jarrett Ford in Port Charlotte — the dealership building and Ford sign behind the vehicle — during its pre-purchase inspection" loading="lazy" width="1000" height="750"></a><figcaption>2014 Toyota RAV4 Limited — Inspected at Jarrett Ford, Port Charlotte</figcaption></figure></div>
     <p style="margin-top:16px;color:var(--muted);font-size:.92rem">Every inspection ends the same way: the full report in the buyer's email in about 2 hours. </p><p style="margin-top:12px"><a class="btn btn-outline" href="../gallery/">See what we inspected on each car</a></p>
   </div>
 </section>
@@ -2095,6 +2097,17 @@ function sellerTypeValue() {
   if (form) form.addEventListener('reset', function () { setTimeout(syncSellerType, 0); });
   syncSellerType();
 })();
+</script>
+<script>
+/* FAQ accordion fix: native <details> toggling is unreliable on some mobile browsers
+   (flex-styled <summary>); bind an explicit tap toggle so every question expands/collapses. */
+document.querySelectorAll('details > summary').forEach(function(sum){
+  sum.addEventListener('click', function(e){
+    e.preventDefault();
+    var d = sum.parentNode;
+    d.open = !d.open;
+  });
+});
 </script>
 </body>
 </html>
