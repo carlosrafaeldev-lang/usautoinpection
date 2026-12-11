@@ -871,6 +871,13 @@ window.addEventListener('resize', ()=>{
    are functional illustrations inside the same section). Captions and
    numbers are the report's own, from the gallery groups. */
 const TRUNK_FILES = ['045.jpg','047.jpg','049.jpg','048.jpg','156.jpg'];
+/* A job whose gallery carries its own "Trunk" group uses that group for the
+   trunk stage (the pilot-era TRUNK_FILES carve-out above only applies when
+   the trunk photos live inside the Interior group). The titled group's files
+   are excluded from the exterior/interior stages so every photo stays in
+   exactly ONE stage even when the group shares a report section number. */
+const TRUNK_GROUP = (typeof L_GALLERY !== 'undefined' ? L_GALLERY : []).find(g => /trunk/i.test(g.title || ''));
+const TRUNK_GROUP_FILES = TRUNK_GROUP ? TRUNK_GROUP.photos.map(p => p.f) : [];
 function galPhotos(secNums){
   const out=[];
   (L_GALLERY||[]).forEach(g=>{ if(secNums.includes(g.sec)) g.photos.forEach(p=>out.push(p)); });
@@ -880,9 +887,9 @@ function photoByFile(f){ return GAL_FLAT.find(p=>p.f===f) || null; }
 function stageList(id){
   switch(id){
     case 'documents4': return galPhotos([4]);
-    case 'exterior':   return galPhotos([1,9,11]);
-    case 'interior':   return galPhotos([12]).filter(p=>!TRUNK_FILES.includes(p.f));
-    case 'trunk':      return TRUNK_FILES.map(photoByFile).filter(Boolean);
+    case 'exterior':   return galPhotos([1,9,11]).filter(p=>!TRUNK_GROUP_FILES.includes(p.f));
+    case 'interior':   return galPhotos([12]).filter(p=>!TRUNK_FILES.includes(p.f) && !TRUNK_GROUP_FILES.includes(p.f));
+    case 'trunk':      return TRUNK_GROUP ? TRUNK_GROUP.photos.slice() : TRUNK_FILES.map(photoByFile).filter(Boolean);
     case 'engine':     return galPhotos([13]);
     case 'under':      return galPhotos([15]);
     case 'tiresPhotos':return galPhotos([14]);
@@ -1231,7 +1238,8 @@ function buildSection(def){
     addSubStage(16, 'scan16');
     addSummary('scan');
   } else if(def.id==='road'){
-    addStage('list', 'road', stageList('road'));
+    const rl=stageList('road');
+    if(rl.length) addStage('list', 'road', rl);
     addSummary('road');
   } else if(def.extra){
     const ex=(typeof EXTRASECTIONS !== 'undefined' ? EXTRASECTIONS : []).find(x => x.id === def.id);
