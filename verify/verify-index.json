@@ -5,6 +5,12 @@
    "date": "December 7, 2026",
    "overall": "GOOD",
    "confidence": "HIGH"
+  },
+  "US-AI-2026-1211-010876": {
+   "vehicle": "2025 Audi S5 Prestige Sportback",
+   "date": "December 11, 2026",
+   "overall": "GOOD",
+   "confidence": "MODERATE TO HIGH"
   }
  }
 }
