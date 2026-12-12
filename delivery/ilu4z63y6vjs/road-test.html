@@ -82,12 +82,12 @@
   /* compact verdict strip — replaces the full welcome card in photo views (phone only),
      so the stage, both chip rails and the data card always fit above the app bar */
   /* ------- app navigation: fixed bottom app bar (phone) / left sidebar (desktop) ------- */
-  #appnav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:2px;overflow-x:hidden;
+  #appnav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:2px;overflow-x:auto;
           background:rgba(13,19,32,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
           border-top:2.5px solid var(--gold);scrollbar-width:none;-webkit-overflow-scrolling:touch;
           padding:6px calc(6px + var(--sar)) calc(6px + var(--sab)) calc(6px + var(--sal))}
   #appnav::-webkit-scrollbar{display:none}
-  #appnav .tab{flex:1 1 0;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+  #appnav .tab{flex:0 0 auto;min-width:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
        min-width:58px;min-height:54px;padding:6px 6px 5px;border:none;background:transparent;color:#9fb0c3;
        font-family:inherit;font-weight:700;font-size:var(--t12);letter-spacing:.2px;cursor:pointer;border-radius:12px;white-space:nowrap}
   #appnav .tab svg{width:23px;height:23px;flex:0 0 auto}
