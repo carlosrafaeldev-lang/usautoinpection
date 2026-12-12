@@ -1,0 +1,48 @@
+{
+ "systemVersion": "6.3.1",
+ "buildId": "BLD-ec1fb87e9f5c9d33",
+ "jobId": "fakheruddin-mustafa-cx5",
+ "manifestRootHash": "e3932525213224296b2a5983d621afdc9de38ceb8f12d5f5dd73d407b08aeabb",
+ "capabilities": [
+  "has_ice"
+ ],
+ "promptHash": "ff1be6b9bbff6679207d11f0e1594f330690ab578d9a6c5527b20e45a4aa35b9",
+ "aiModel": "Muse Wonder",
+ "vehicleType": "ice",
+ "slug": "ilu4z63y6vjs",
+ "appUrl": "https://www.usautoinspection.com/delivery/ilu4z63y6vjs/",
+ "reportNumber": "US-AI-2026-1212-751051",
+ "publicPath": "/delivery/ilu4z63y6vjs/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/ilu4z63y6vjs/",
+ "vehicle": "2020 Mazda CX-5 Grand Touring",
+ "clientFirstName": "Fakheruddin",
+ "dealer": "Enterprise Exchange LLC \u00b7 Port Charlotte, FL",
+ "date": "December 12, 2026",
+ "assetsCopied": 136,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html",
+  "videos.html"
+ ],
+ "clientConcerns": 0,
+ "galleryPhotos": 126,
+ "systemsListed": 20,
+ "documents": 4
+}
