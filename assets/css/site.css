@@ -1271,7 +1271,7 @@ footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
 .related h2{margin:0 0 16px}
 .related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .related-card{background:#fff;border:1px solid #dbe1e8;border-radius:12px;overflow:hidden}
-.related-card img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block}
+.related-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .related-card h3{font-size:17px;padding:14px 16px 0;margin:0}
 .related-card h3 a{color:#101827;text-decoration:none}
 .related-card h3 a:hover,.related-card h3 a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
@@ -1320,6 +1320,14 @@ includes section: its area paragraphs get gold check marks without any wording c
 .post-featured{display:flex;gap:24px;align-items:flex-start}
 .post-featured .post-thumb{flex:0 0 420px;max-width:100%}
 .post-featured .post-thumb img{width:100%;height:auto;display:block;border-radius:10px}
+/* ===== Blog card image format fix, Dec 12 2026 =====
+   A card thumb whose img carries width/height attributes but whose CSS sets no
+   height or aspect-ratio renders at the attribute height while max-width squeezes
+   the width — on the blog index a 1200x900 engine photo showed as a stretched
+   277x900 tower, and related-card thumbs rendered 450px tall instead of their
+   declared 16/9. Pin every post-card thumb to the featured card's 16/9 cover
+   format (the height:auto on .related-card img above does the same there). */
+.post-card .post-thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:10px}
 .post-kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b78f1d;font-weight:700;margin:0 0 8px}
 .start-here{max-width:820px;margin-left:auto;margin-right:auto}
 @media(max-width:720px){.post-featured{display:block}.post-featured .post-thumb{margin-bottom:16px}}
