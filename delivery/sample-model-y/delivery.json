@@ -1,0 +1,40 @@
+{
+ "systemVersion": "6.1.0",
+ "vehicleType": "ev",
+ "slug": "sample-model-y",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-model-y/",
+ "reportNumber": "US-AI-2026-1211-000000",
+ "publicPath": "/delivery/sample-model-y/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-model-y/",
+ "vehicle": "2021 Tesla Model Y Long Range AWD",
+ "clientFirstName": "Sample",
+ "dealer": "WIN Motorsports",
+ "date": "December 11, 2026",
+ "assetsCopied": 86,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html"
+ ],
+ "clientConcerns": 5,
+ "galleryPhotos": 83,
+ "systemsListed": 14,
+ "documents": 2
+}
