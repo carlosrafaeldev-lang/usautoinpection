@@ -244,7 +244,7 @@ window.dataLayer = window.dataLayer || [];
       <p class="crumb"><a href="../index.html">Home</a> · Sample Report</p>
       <p class="eyebrow">Sample Report · From an Inspection We Performed</p>
       <h1>See Exactly <span class="gold">What You Receive</span></h1>
-      <p class="sub">This is not a mockup. It is the complete report package from an actual pre-purchase inspection — the same 49-page report, diagnostic scan and photo documentation every buyer receives by email about 2 hours after the inspection. Better still: open the live delivery below and browse a real client's report exactly as they received it — every section, photo, verdict and summary, navigable on your phone.</p>
+      <p class="sub">This is not a mockup — the complete report package from an actual pre-purchase inspection.</p>
       <div class="sr-veh">
         <span class="chip price">2021 Toyota Venza Limited</span>
         <span class="chip">AutoNation Toyota Fort Myers</span>
@@ -305,11 +305,25 @@ window.dataLayer = window.dataLayer || [];
 </section>
 
 <!-- ================= VIEWER ================= -->
+
+<!-- ================= HERO CARD (solid, off the photo) ================= -->
+<section class="section" style="padding:34px 0 6px">
+  <div class="wrap">
+    <div class="card" style="max-width:1040px;margin:0 auto;border-top:4px solid var(--orange-cta)">
+      <p class="eyebrow" style="margin-bottom:8px">What Every Buyer Receives</p>
+      <h2 style="font-size:1.45rem;margin-bottom:14px">The Full Package — In Your Inbox in About 2 Hours</h2>
+      <ul class="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>The same 49-page report, diagnostic scan and photo documentation every buyer receives</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Delivered by email about 2 hours after the inspection</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Open the live delivery and browse a real client's report exactly as they received it</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Every section, photo, verdict and summary — navigable on your phone</span></li></ul>
+      <p style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-gold" href="https://www.usautoinspection.com/delivery/samplecx5pub/" target="_blank" rel="noopener" onclick="trackAction('sample_delivery_app_click','sampleReport')">See exactly what you receive</a><a class="btn btn-navy" href="#contact" onclick="trackBookClick('hero_card')">Book My Inspection</a></p>
+    </div>
+  </div>
+</section>
+
 <section class="section" id="viewer">
   <div class="wrap">
     <p class="eyebrow">The Report Viewer</p>
     <h2>Flip Through the Report — Page by Page</h2>
-    <p class="lede">All 49 pages, exactly as delivered. Use the arrows, tap a thumbnail, or swipe — then open the full report in Google Drive or download the 1-page summary if you want it on your phone.</p>
+    <p class="lede">All 49 pages, exactly as delivered.</p>
+    <p style="margin-top:10px;color:var(--muted)">Use the arrows, tap a thumbnail, or swipe — then open the full report in Google Drive or download the 1-page summary if you want it on your phone.</p>
     <div class="viewer reveal" style="margin-top:30px">
       <div class="viewer-bar">
         <span class="vt">Sample Inspection Report — 2021 Toyota Venza Limited</span>
@@ -427,7 +441,8 @@ window.dataLayer = window.dataLayer || [];
   <div class="wrap">
     <p class="eyebrow">Diagnostic Scan</p>
     <h2>The Diagnostic Scan, Explained</h2>
-    <p class="lede">A dashboard can look perfect while the computers underneath are storing trouble. Every inspection includes a full-system diagnostic scan — and the complete scan output is inside the report, pages 41–43, not a summary.</p>
+    <p class="lede">A dashboard can look perfect while the computers underneath are storing trouble.</p>
+    <p style="margin-top:10px;color:var(--muted)">Every inspection includes a full-system diagnostic scan — and the complete scan output is inside the report, pages 41–43, not a summary.</p>
     <div class="grid grid-2" style="margin-top:34px;align-items:start">
       <div class="reveal">
         <h3>How to read it</h3>
@@ -440,7 +455,8 @@ window.dataLayer = window.dataLayer || [];
           <div class="row"><span class="dot y"></span>Driver seat switch<b>1 stored code</b></div>
           <div class="row"><span class="dot y"></span>Navigation system<b>1 stored code</b></div>
         </div>
-        <p style="margin-top:16px"><b>0 codes</b> means no faults stored. A stored code is then classified in your report: an <b>active</b> fault happening now, or a <b>history / intermittent</b> event the car recorded earlier — very different decisions, never blurred together.</p>
+        <p style="margin-top:16px"><b>0 codes</b> means no faults stored.</p>
+        <p style="margin-top:8px">A stored code is then classified in your report: an <b>active</b> fault happening now, or a <b>history / intermittent</b> event the car recorded earlier — very different decisions, never blurred together.</p>
         <div class="code-callout">
           <h3>What to look at on this car</h3>
           <p>Three codes in total — one active, two stored — with no warning lights and every function working:</p>
@@ -513,7 +529,8 @@ window.dataLayer = window.dataLayer || [];
   <div class="wrap center">
     <p class="eyebrow">Your Turn</p>
     <h2>Get This Exact Report on the Car You're About to Buy</h2>
-    <p class="lede" style="max-width:640px;margin-left:auto;margin-right:auto">Same format, same depth, same ~2-hour delivery — pointed at the car you are about to spend your money on. Tell us the vehicle and where it is; we handle the rest.</p>
+    <p class="lede" style="max-width:640px;margin-left:auto;margin-right:auto">Same format, same depth, same ~2-hour delivery — pointed at the car you are about to spend your money on.</p>
+    <p style="margin-top:10px;color:var(--muted)">Tell us the vehicle and where it is; we handle the rest.</p>
     <p style="margin-top:24px;display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
       <a class="btn btn-gold" href="#contact" onclick="trackBookClick('sample_page_cta')">Request My Inspection</a>
       <a class="btn btn-outline" href="tel:+12396725543" onclick="trackAction('phone_click_sample_cta','phone')">Call/Text (239) 672-5543</a>
