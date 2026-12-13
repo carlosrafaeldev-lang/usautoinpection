@@ -1445,3 +1445,12 @@ section[id]{scroll-margin-top:118px}
   .mobile-menu{transition:none}
   .mobile-menu a.mm-link{transition:none}
 }
+
+/* ===== Footer Google-rating button — Dec 12, 2026 (Maikel) =====
+   The blog footers' plain-text "Rated 5.0 on Google" line is now the
+   site's standard .hero-trust-card (Google logo + 5.0 + gold stars +
+   189 reviews, same share.google destination as every hero badge).
+   The .foot-col stacked-link rule above would force it to
+   display:block with 6px 0 padding; this equal-specificity rule,
+   appended later, restores the pill layout inside the footer column. */
+.foot-col:not(.foot-brand) a.hero-trust-card{display:inline-flex;padding:5px 12px;margin-top:10px}
