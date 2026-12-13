@@ -1454,3 +1454,12 @@ section[id]{scroll-margin-top:118px}
    display:block with 6px 0 padding; this equal-specificity rule,
    appended later, restores the pill layout inside the footer column. */
 .foot-col:not(.foot-brand) a.hero-trust-card{display:inline-flex;padding:5px 12px;margin-top:10px}
+
+/* ===== Footer Google-rating badge, main (.site-footer) variant — Dec 12, 2026 =====
+   The main footer's Contact column now ends with the same standard
+   .hero-trust-card badge as the heroes and blog footers. The generic
+   footer link rules (.site-footer a color, footer a:hover underline)
+   outrank the badge's own ink color, so restore the pill's ink text
+   and no-underline inside .site-footer only. */
+.site-footer a.hero-trust-card{display:inline-flex;color:var(--ink);text-decoration:none}
+.site-footer a.hero-trust-card:hover,.site-footer a.hero-trust-card:focus-visible{color:var(--ink);text-decoration:none}
