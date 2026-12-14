@@ -1070,6 +1070,9 @@ let bookingFormStarted = false;
 let turnstileToken = '';
 let turnstileResponded = false;
 
+let turnstileUnavailable = false;
+let turnstileUnavailableReason = '';
+
 let bookingSubmitting = false;
 
 const BOOKING_WORKER_URL =
@@ -1232,6 +1235,8 @@ function setTurnstileState(state, message) {
 function onTurnstileSuccess(token) {
   turnstileToken = token || '';
   turnstileResponded = true;
+  turnstileUnavailable = false;
+  turnstileUnavailableReason = '';
   const submit = document.getElementById('bookingSubmit');
   setTurnstileState('ok');
   if (submit) submit.disabled = bookingSubmitting;
@@ -1240,16 +1245,20 @@ function onTurnstileSuccess(token) {
 function onTurnstileExpired() {
   turnstileToken = '';
   turnstileResponded = true;
+  turnstileUnavailable = true;
+  turnstileUnavailableReason = 'expired';
   const submit = document.getElementById('bookingSubmit');
-  setTurnstileState('error', 'Your security verification expired, so your request has not been sent. The check runs again automatically \u2014 give it a moment and press the button again, or text us and we will take your request directly:');
+  setTurnstileState('error', 'Your security verification expired. You can still send your request with the button below \u2014 or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
 }
 
 function onTurnstileError() {
   turnstileToken = '';
   turnstileResponded = true;
+  turnstileUnavailable = true;
+  turnstileUnavailableReason = 'unavailable';
   const submit = document.getElementById('bookingSubmit');
-  setTurnstileState('error', 'The security check could not load, so your request cannot be sent yet. Check your connection and try again \u2014 or text us and we will take your request directly:');
+  setTurnstileState('error', 'The security check could not load. You can still send your request with the button below \u2014 or text us and we will take your request directly:');
   if (submit) submit.disabled = bookingSubmitting;
 }
 
@@ -1262,7 +1271,9 @@ function resetTurnstileVerification(message) {
     try {
       window.turnstile.reset();
     } catch (e) {
-      setTurnstileState('error', 'The security check could not be restarted. Reload the page and try again \u2014 or text us and we will take your request directly:');
+      turnstileUnavailable = true;
+      turnstileUnavailableReason = 'unavailable';
+      setTurnstileState('error', 'The security check could not be restarted. You can still send your request with the button below \u2014 or text us and we will take your request directly:');
     }
   }
 }
@@ -1342,12 +1353,10 @@ function setupBookingDoneStates() {
 
 function setupTurnstileWatchdog() {
   window.setTimeout(function() {
-    // Fix 37: fires ONLY when the Turnstile API never loaded AND no
-    // widget callback has responded. Once the widget renders or
-    // answers, its own state machine owns the status line and this
-    // watchdog stays silent.
-    if (!turnstileToken && !turnstileResponded && !window.turnstile) {
-      setTurnstileState('error', 'The security check did not load, so your request cannot be sent yet. Check your connection and reload the page \u2014 or text us and we will take your request directly:');
+    if (!turnstileToken && !turnstileResponded && !window.turnstile && document.querySelector('script[src*="challenges.cloudflare.com/turnstile"]')) {
+      turnstileUnavailable = true;
+      turnstileUnavailableReason = 'unavailable';
+      setTurnstileState('error', 'The security check did not load. You can still send your request with the button below \u2014 or text us and we will take your request directly:');
     }
   }, 5000);
 }
@@ -1403,7 +1412,7 @@ async function submitBookingRequest() {
 
   if (!validateBookingForm()) return false;
 
-  if (!turnstileToken) {
+  if (!turnstileToken && !turnstileUnavailable && typeof window.turnstile !== 'undefined') {
     setTurnstileState('error', 'The security check has not finished yet, so your request has not been sent. It runs on its own \u2014 no click is needed. Give it a moment and press the button again, or text us and we will take your request directly:');
     if (status) status.scrollIntoView({ behavior: 'smooth', block: 'center' });
     if (submit) window.setTimeout(function() { submit.focus({ preventScroll: true }); }, 350);
@@ -1424,7 +1433,8 @@ async function submitBookingRequest() {
       date: document.getElementById('date')?.value.trim() || '',
       flexibility: document.getElementById('flexibility')?.value.trim() || '',
       notes: document.getElementById('notes')?.value.trim() || '',
-      turnstileToken: turnstileToken
+      turnstileToken: turnstileToken,
+      turnstileStatus: turnstileToken ? 'passed' : (turnstileUnavailableReason || 'unavailable')
     };
 
     // Fix 61: deliberate, conditional extension of the payload
@@ -1457,8 +1467,13 @@ async function submitBookingRequest() {
     submit.textContent = 'Sending Request...';
   }
   if (status) {
-    status.textContent = 'Secure verification complete. Sending...';
-    status.className = 'turnstile-status ok';
+    if (turnstileToken) {
+      status.textContent = 'Secure verification complete. Sending...';
+      status.className = 'turnstile-status ok';
+    } else {
+      status.textContent = 'Sending your request...';
+      status.className = 'turnstile-status';
+    }
   }
 
   try {
