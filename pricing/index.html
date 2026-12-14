@@ -263,6 +263,7 @@
 <script>
 var BOOKING_WORKER_URL = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
 var turnstileToken = '';
+var turnstileFailedReason = '';
 function trackAction(){}
 
  function trackBookClick(){}
@@ -279,9 +280,9 @@ function trackAction(){}
  if(show)menu.scrollTop=0;
 }
  document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
-function onTurnstileSuccess(token){ turnstileToken = token || ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification complete'; }
-function onTurnstileExpired(){ turnstileToken = ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification expired — please try again'; }
-function onTurnstileError(){ turnstileToken = ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification unavailable — you can still submit your request'; }
+function onTurnstileSuccess(token){ turnstileToken = token || ''; turnstileFailedReason = ''; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification complete'; }
+function onTurnstileExpired(){ turnstileToken = ''; turnstileFailedReason = 'expired'; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification expired — you can still submit your request'; }
+function onTurnstileError(){ turnstileToken = ''; turnstileFailedReason = 'unavailable'; var s = document.getElementById('turnstileStatus'); if(s) s.textContent = 'Security verification unavailable — you can still submit your request'; }
 function updateDealerLabels(){
   var isPrivate = false;
   var r = document.querySelector('input[name="sellerType"]:checked');
@@ -306,7 +307,7 @@ function resetBookingForm(){
 }
 function submitBookingRequest(){
   var hp = document.getElementById('fieldRef');
-  if(hp && hp.value) return false;
+  if(hp) hp.value = '';
   var name = document.getElementById('name').value.trim();
   var phone = document.getElementById('phone').value.trim();
   var email = document.getElementById('email').value.trim();
@@ -347,6 +348,7 @@ function submitBookingRequest(){
     flexibility: document.getElementById('flexibility').value,
     notes: document.getElementById('notes').value.trim(),
     turnstileToken: turnstileToken,
+    turnstileStatus: turnstileToken ? 'passed' : (turnstileFailedReason || 'unavailable'),
     sourceUrl: window.location.href,
     gclid: params.get('gclid') || ''
   };
