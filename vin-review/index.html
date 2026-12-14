@@ -380,6 +380,7 @@
       config: null,
       card: null,
       turnstileToken: "",
+      turnstileFailed: "",
       order: null
     };
 
@@ -434,7 +435,15 @@
           throw new Error(state.config.error || "Online checkout is not available yet.");
         }
 
-        await loadScript("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit");
+        // Fix 62: the security check must never take the checkout
+        // down with it. If the challenge script cannot load (in-app
+        // webviews, blocked domains), continue without it and let
+        // the order through the worker's flagged fallback path.
+        try {
+          await loadScript("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit");
+        } catch (e) {
+          state.turnstileFailed = "unavailable";
+        }
 
         await loadScript(
           state.config.environment === "production"
@@ -450,25 +459,38 @@
         state.card = await payments.card();
         await state.card.attach("#card-container");
 
-        window.turnstile.render("#turnstile-container", {
-          sitekey: state.config.siteKey,
-          action: "vin_review",
-          theme: "light",
-          callback: token => {
-            state.turnstileToken = token;
-            enable();
-          },
-          "expired-callback": () => {
-            state.turnstileToken = "";
-            enable();
-          },
-          "error-callback": () => {
-            state.turnstileToken = "";
-            enable();
+        if (window.turnstile) {
+          try {
+            window.turnstile.render("#turnstile-container", {
+              sitekey: state.config.siteKey,
+              action: "vin_review",
+              theme: "light",
+              callback: token => {
+                state.turnstileToken = token;
+                state.turnstileFailed = "";
+                enable();
+              },
+              "expired-callback": () => {
+                state.turnstileToken = "";
+                state.turnstileFailed = "expired";
+                enable();
+              },
+              "error-callback": () => {
+                state.turnstileToken = "";
+                state.turnstileFailed = "unavailable";
+                enable();
+              }
+            });
+          } catch (e) {
+            state.turnstileFailed = "unavailable";
           }
-        });
+        } else {
+          state.turnstileFailed = "unavailable";
+        }
 
-        message("Complete the security verification to continue.");
+        message(state.turnstileFailed
+          ? "The automatic security check could not load here \u2014 you can still check out below."
+          : "Complete the security verification to continue.");
         enable();
       } catch (error) {
         message(error.message, "error");
@@ -477,7 +499,7 @@
     }
 
     function enable() {
-      const ready = state.card && state.turnstileToken;
+      const ready = state.card && (state.turnstileToken || state.turnstileFailed);
       button.disabled = !ready;
       button.textContent = ready ? "Pay $25 securely" : "Complete security verification";
     }
@@ -504,7 +526,7 @@
         return;
       }
 
-      if (!state.turnstileToken) {
+      if (!state.turnstileToken && !state.turnstileFailed) {
         message("Please complete the security verification.", "error");
         return;
       }
@@ -517,7 +539,8 @@
         state.order = await request("/vin/orders", {
           vin,
           email,
-          turnstileToken: state.turnstileToken
+          turnstileToken: state.turnstileToken,
+          turnstileStatus: state.turnstileToken ? "passed" : (state.turnstileFailed || "unavailable")
         });
 
         const token = await state.card.tokenize();
