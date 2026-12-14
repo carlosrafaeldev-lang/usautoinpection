@@ -1278,11 +1278,10 @@ footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
 .related-card p{padding:8px 16px 16px;margin:0;color:#5b6b82;font-size:14px}
 @media(max-width:720px){.related-grid{grid-template-columns:1fr}}
 /* ===== Blog redesign, Dec 7 2026 — blog index components ===== */
-/* Featured card: larger, two-column on desktop. */
-.post-featured .post-thumb{flex-basis:420px}
-.post-featured h2{font-size:26px}
+/* Featured card: SAME vertical format as every blog card — photo on top at full
+   card width, text below (permanent uniformity rule, Dec 13 2026; the old
+   two-column featured rules are removed in the uniformity fix block below). */
 .post-featured .post-kicker{color:#b78f1d}
-@media(max-width:720px){.post-featured .post-thumb{flex-basis:auto}}
 /* Category pills: plain labels, except Buying Guides which links to the one guide. */
 .blog-pills{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}
 .blog-pills .pill{display:inline-block;background:#fff;border:1px solid #dbe1e8;border-radius:999px;padding:8px 16px;font-weight:600;color:#101827;font-size:14px}
@@ -1312,13 +1311,20 @@ includes section: its area paragraphs get gold check marks without any wording c
 .checklist-areas p::before{content:"✓";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
 .callout ul{margin:0;padding-left:20px}
 .callout li{margin:6px 0}
-/* ===== Blog index fix, Dec 7 2026 — featured card flex layout + kicker + start-here width =====
-   The featured card is a two-column flex row on desktop (thumb 420px + text). The
-   .post-thumb/.post-kicker rules already target descendants of .post-featured, but the
-   card itself was never made a flex container. The kicker gets the same gold uppercase
-   treatment as .post-meta. The start-here block is centred at the blog content width. */
-.post-featured{display:flex;gap:24px;align-items:flex-start}
-.post-featured .post-thumb{flex:0 0 420px;max-width:100%}
+/* ===== Blog index fix, Dec 7 2026 — kicker + start-here width =====
+   The kicker gets the same gold uppercase treatment as .post-meta. The
+   start-here block is centred at the blog content width. (This block originally
+   also made the featured card a two-column flex row; that layout was removed
+   Dec 13 2026 by the uniformity fix below — do not reintroduce it.) */
+/* ===== Blog card uniformity fix, Dec 13 2026 =====
+   ALL blog cards share ONE format (Maikel's permanent uniformity rule): photo on
+   top at full card width in the uniform 16:9 cover format, text below, no dead
+   space inside the card. The featured card's old two-column flex row (420px
+   thumb beside a taller text column) left a large white gap under its photo and
+   made it look different from every other card — it is now a plain block,
+   structurally identical to a standard .post-card at every width. */
+.post-featured{display:block}
+.post-featured .post-thumb{display:block;margin-bottom:16px}
 .post-featured .post-thumb img{width:100%;height:auto;display:block;border-radius:10px}
 /* ===== Blog card image format fix, Dec 12 2026 =====
    A card thumb whose img carries width/height attributes but whose CSS sets no
