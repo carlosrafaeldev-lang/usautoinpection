@@ -1,0 +1,51 @@
+{
+ "systemVersion": "6.3.1",
+ "buildId": "BLD-977af5ac21d69deb",
+ "jobId": "jennifer-boyd-lexus-is250c",
+ "manifestRootHash": "e486f02ab2fb0be7d47f58e9aaceafaee5047a977e2928fc0bb74f1deae0e1da",
+ "capabilities": [
+  "has_ice",
+  "has_roof"
+ ],
+ "promptHash": "ff1be6b9bbff6679207d11f0e1594f330690ab578d9a6c5527b20e45a4aa35b9",
+ "aiModel": "Muse Wonder",
+ "vehicleType": "convertible",
+ "slug": "yzb0ymt82fwu",
+ "appUrl": "https://www.usautoinspection.com/delivery/yzb0ymt82fwu/",
+ "reportNumber": "US-AI-2026-1214-529817",
+ "publicPath": "/delivery/yzb0ymt82fwu/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/yzb0ymt82fwu/",
+ "vehicle": "2014 Lexus IS 250C",
+ "clientFirstName": "Jennifer",
+ "dealer": "Dal Auto Group \u00b7 Fort Myers, FL",
+ "date": "December 14, 2026",
+ "assetsCopied": 156,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html",
+  "convertible-top.html",
+  "videos.html"
+ ],
+ "clientConcerns": 5,
+ "galleryPhotos": 146,
+ "systemsListed": 29,
+ "documents": 4
+}
