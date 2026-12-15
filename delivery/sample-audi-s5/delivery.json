@@ -6,8 +6,8 @@
  "publicPath": "/delivery/sample-audi-s5/",
  "publicUrl": "https://www.usautoinspection.com/delivery/sample-audi-s5/",
  "vehicle": "2025 Audi S5 Prestige Sportback",
- "clientFirstName": "Sample",
- "dealer": "The selling dealer",
+ "clientFirstName": "Customer Name",
+ "dealer": "Fort Myers Dealer",
  "date": "December 11, 2026",
  "audioFile": "audio-summary.mp3",
  "pwaFiles": [
