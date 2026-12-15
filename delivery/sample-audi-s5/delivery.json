@@ -1,0 +1,35 @@
+{
+ "jobId": "sample-audi-s5-public",
+ "slug": "sample-audi-s5",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-audi-s5/",
+ "reportNumber": "US-AI-SAMPLE-S5",
+ "publicPath": "/delivery/sample-audi-s5/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-audi-s5/",
+ "vehicle": "2025 Audi S5 Prestige Sportback",
+ "clientFirstName": "Sample",
+ "dealer": "The selling dealer",
+ "date": "December 11, 2026",
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html"
+ ],
+ "documents": 4
+}
