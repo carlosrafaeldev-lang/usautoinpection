@@ -19,7 +19,7 @@
  "clientFirstName": "Andrew",
  "dealer": "Lexus of Fort Myers \u00b7 Fort Myers, FL",
  "date": "December 16, 2026",
- "assetsCopied": 140,
+ "assetsCopied": 142,
  "audioFile": "audio-summary.mp3",
  "pwaFiles": [
   "icon-180.png",
@@ -47,5 +47,5 @@
  "clientConcerns": 8,
  "galleryPhotos": 131,
  "systemsListed": 46,
- "documents": 2
+ "documents": 4
 }
