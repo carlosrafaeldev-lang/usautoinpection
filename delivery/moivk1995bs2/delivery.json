@@ -1,0 +1,49 @@
+{
+ "systemVersion": "6.4.4",
+ "buildId": "BLD-b7a7f72556c7289c",
+ "jobId": "chris-swasand-camaro-irocz",
+ "manifestRootHash": "eaf25423b6fbfc52cb97f0d54716fb6ef8a4c4fb9eb7493088acfcaf990c5b37",
+ "capabilities": [
+  "has_ice"
+ ],
+ "promptHash": null,
+ "aiModel": "Muse Wonder",
+ "vehicleType": "ice",
+ "slug": "moivk1995bs2",
+ "appUrl": "https://www.usautoinspection.com/delivery/moivk1995bs2/",
+ "reportNumber": "US-AI-2026-1216-163305",
+ "publicPath": "/delivery/moivk1995bs2/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/moivk1995bs2/",
+ "vehicle": "1986 Chevrolet Camaro Z28",
+ "clientFirstName": "Chris",
+ "dealer": "Private seller \u00b7 Cape Coral, FL",
+ "date": "December 16, 2026",
+ "assetsCopied": 123,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html",
+  "videos.html",
+  "videos.html"
+ ],
+ "clientConcerns": 0,
+ "galleryPhotos": 114,
+ "systemsListed": 0,
+ "documents": 3
+}
