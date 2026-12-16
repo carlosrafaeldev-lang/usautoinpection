@@ -1,0 +1,51 @@
+{
+ "systemVersion": "6.4.4",
+ "buildId": "BLD-0ded0699ea174c14",
+ "jobId": "andrew-choi-lexus-rx350",
+ "manifestRootHash": "2b119708cf497e5da06098ff86c8da0205941e8759cc6ebff40e357a2587e474",
+ "capabilities": [
+  "has_ice",
+  "has_4x4"
+ ],
+ "promptHash": null,
+ "aiModel": "Muse Wonder",
+ "vehicleType": "ice",
+ "slug": "ulnt6t7ezrt7",
+ "appUrl": "https://www.usautoinspection.com/delivery/ulnt6t7ezrt7/",
+ "reportNumber": "US-AI-2026-1216-224042",
+ "publicPath": "/delivery/ulnt6t7ezrt7/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/ulnt6t7ezrt7/",
+ "vehicle": "2020 Lexus RX 350 F Sport",
+ "clientFirstName": "Andrew",
+ "dealer": "Lexus of Fort Myers \u00b7 Fort Myers, FL",
+ "date": "December 16, 2026",
+ "assetsCopied": 140,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html",
+  "videos.html",
+  "videos.html"
+ ],
+ "clientConcerns": 8,
+ "galleryPhotos": 131,
+ "systemsListed": 46,
+ "documents": 2
+}
