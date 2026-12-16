@@ -1,7 +1,7 @@
 {
- "buildId": "6bfb1f4d43a5abff95b6664d8080476708ac1d2fc818e9866daa63289962448f",
+ "buildId": "c63da06c61ae47d6d0f3596e0788307e5ba5a335a4c609c4d46967663ce92ae2",
  "counts": {
-  "attentionItems": 1,
+  "attentionItems": 7,
   "codes": 0,
   "documents": 1,
   "photos": 37,
@@ -52,14 +52,14 @@
  "jobId": "fixture-job",
  "pieces": {
   "album": "5b659b0b73d309999660db75853e14c384cd0f58a80b2a63e2c0b8ac46dfcb3f",
-  "attention": "6c221bd41a8f7e7ba04f999363257e6a00bfec0a2e4329821c78095f2142ced4",
+  "attention": "4919ee337efaaeabaea74fde000b55d07367d229bd59a82a92ab29e1f5796f2c",
   "checklist": "dd28aa9388313ac75b58749e4a23865809e7bf16bb6d4a84744ceeba3903ae1c",
-  "concerns": "3a71dc2e4c44c5c8517d5e039e85a9bb92bcd5a752a503370f05501548bd25bf",
+  "concerns": "9d441d940661858136afa4e8df16da3edf6daa43907731057306697660870e12",
   "considerations": "a44f7dd2eea3b6b5eea18f6205ba1ddb43d1be8766bcc6d014328bafdc8d9070",
   "engine": "69304ef11034aecc579677c2b9107d4de48df7e3d00d66cd4e41a28238f4b276",
   "exterior": "e0bd80d3060d638b5eb170b39881773bd01597fd29881a1412769f4e3a13dc7c",
   "history": "910c16aa3bb268878644a48a9b2cf4f977c9f8f2a9953cc2d4159bee505d060f",
-  "index": "a135113766c2a1d4b64951e22549e8e848106367e4d0046ef9b019424bbe2cbd",
+  "index": "b7da14d2f6ddfcb2ca3e55d0413c10ff0593307f2459d5e12e23a20e6f4fa61b",
   "info": "28b704900052c22e01406c0ebcde2cecd9e71cfec39aa3e2ccc5dbf833f8ce5f",
   "interior": "dacfd5b1bea9204af35faaa52b2ec372c8bb2ef27f0e9b495ce3e835f6d65c2a",
   "limitations": "7d41f03145e135e9c659bc338a24a2c1ceb8ce67eb4d7b01bcabef950d5d5f21",
