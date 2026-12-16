@@ -1,8 +1,8 @@
 {
  "systemVersion": "6.4.4",
- "buildId": "BLD-b7a7f72556c7289c",
+ "buildId": "BLD-b03391b00e067fbd",
  "jobId": "chris-swasand-camaro-irocz",
- "manifestRootHash": "eaf25423b6fbfc52cb97f0d54716fb6ef8a4c4fb9eb7493088acfcaf990c5b37",
+ "manifestRootHash": "86562cd8fe6e10df3ad55a21e38b5b2d46ae662569af2b244825f5ddf8ba996a",
  "capabilities": [
   "has_ice"
  ],
@@ -14,7 +14,7 @@
  "reportNumber": "US-AI-2026-1216-163305",
  "publicPath": "/delivery/moivk1995bs2/",
  "publicUrl": "https://www.usautoinspection.com/delivery/moivk1995bs2/",
- "vehicle": "1986 Chevrolet Camaro Z28",
+ "vehicle": "1986 Chevrolet Camaro Z28 IROC-Z",
  "clientFirstName": "Chris",
  "dealer": "Private seller \u00b7 Cape Coral, FL",
  "date": "December 16, 2026",
@@ -37,7 +37,6 @@
   "engine.html",
   "underneath.html",
   "trunk.html",
-  "scan.html",
   "road-test.html",
   "videos.html",
   "videos.html"
