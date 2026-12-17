@@ -3,12 +3,12 @@
   "slug": "sample-v2-demo",
   "preInspection": true,
   "counts": {
-    "photos": 6,
-    "videos": 0,
+    "photos": 20,
+    "videos": 1,
     "documents": 1,
-    "attentionItems": 0,
+    "attentionItems": 1,
     "codes": 0,
-    "sections": 11
+    "sections": 12
   },
   "verdict": null,
   "sections": [
@@ -22,7 +22,8 @@
     "under",
     "trunk",
     "scan",
-    "road"
+    "road",
+    "video"
   ],
   "pages": [
     "client-concerns.html",
@@ -35,20 +36,22 @@
     "scan.html",
     "tires-brakes.html",
     "trunk.html",
-    "underneath.html"
+    "underneath.html",
+    "video.html"
   ],
   "pieces": {
-    "app:main": "24a3b44600ede33e3e6354ceb6d0e055a2b5bb38b8ac3e4c1dacd2cbc28fab04",
-    "app:documents": "cc735b1a748d475142f4badd6c9b9c329bd2956cba21e627eed008f431027c03",
-    "app:concerns": "9cc0c846a7349d7e608c1e93d9a42a22cd94fc758e214d9ffc9810609bc42e71",
-    "app:exterior": "397f2625fdc38c0317101b6c42c6a8d1ace628e4317a09fb3dc60a15e3bfb5c6",
-    "app:interior": "73b5cd1ee9d0ecb2e86f8f6b625b3e991fd6ca5b7280f59bba2a4749837224a4",
-    "app:tires": "f5f8211243c6e8f66de70bdd6103d73e7bbbb35215e5e9ebc4d1e68ea9b44bcd",
-    "app:engine": "f2a1959eafeec77fd42fd1f9416bf90fbe5806ecfcea5eb50dca049abea2a5cb",
-    "app:under": "ea026f90f1246c6619774ac3729123ae5a75d76968953ade6d7e3350681b9770",
-    "app:trunk": "0b0edfdd31f0fa05a66b9e75c20991d75fee3ef0b8a121bdf3459971ea1234b1",
-    "app:scan": "0c89e2be6d61dce0daa106f43cb9766aeca42f3ba9838d96a5c214a0ddde6583",
-    "app:road": "94b3a05595dcd8101cd8f599a8ecdaa8aab4ac961104f25d26aeecfee2e8c347"
+    "app:main": "1661f6293a5e846bdee57a346bb7c083f4cf749e77325e11bfc098acc4c66382",
+    "app:documents": "8cee3726fcced0453142ef0234faf5a370a8fb75ddf80242abfd3988ad65c582",
+    "app:concerns": "c1a653ddaaa6d63188605741a3a1c890d48497b198722f15649fc2810e2454ae",
+    "app:exterior": "6a7064938ca538602288321da518059610756d9e92543e835523a90b63bb8bfd",
+    "app:interior": "f1bd3b0082fc01da46b3e36c907e71f2367eb4d9dec190d6c1b8c418bc27a266",
+    "app:tires": "911e83931f003f10a62d76f648b1f2af33fc80d957574bb98aeff56ca74bd218",
+    "app:engine": "47dfecdfcc25f56e5bb1ba3a622bdb9cb28cf7d167be556d5872d87231c41997",
+    "app:under": "df66d585ec97cac2fbe4983fc970c4ce2509a48a48a526f5079efa5553cf3db6",
+    "app:trunk": "24f4c23d288a77f8d5fc33beb556a5980a34226f620967fbacddc3d7d1df6962",
+    "app:scan": "f54d67d352734acc67b2e9a84a9488c98e00f35c34140086c1a1900fc6279943",
+    "app:road": "a4a4aeaeee2522286a92f31ce40d943fb788624c83cdde30f42efc8721455c30",
+    "app:video": "e9da7a8d668bb70d0fa6e244ad8d483ef1fa4f94a13f3f004cce0f53a4344905"
   },
   "gallerySha256": [
     "83a8aaa8df252f733763c9e37e2fd85d9ab0485c409c0b88c450713924756008",
@@ -56,9 +59,24 @@
     "d485304a7555f95214d470a1bad4c9db2734d80769888b894dcea46999970a6f",
     "e4690d46598390cef47d133e0368c11ac823e2f4db90ef731409d5eb6f27ab78",
     "91b9347aafd1b027992ee51c1a53b04a6a7f186e55fcc7370c348993251ec73d",
-    "c5d01afe8186f912f8b2c10b230baab79aa13622927a20e0f1bbad4938f9fa55"
+    "c5d01afe8186f912f8b2c10b230baab79aa13622927a20e0f1bbad4938f9fa55",
+    "9d27d908645646401bbf64e9e63973090f488de33949447a34bef9bc686a9f29",
+    "28f84d68033ac4dda778b6a619c73123484e247d0f272b41ae965814e7c1285f",
+    "667d24e1c79ce57f6b8ca499327d343e7989703c3a8094b82740244179d779b1",
+    "d7ad65aa3cbf79dd442bd93d2b20188428f600a34aac139bec309f7e50090a12",
+    "81b4a1d8ca894acdef32a3d7c0e8e9280ad885c718313715f3d49342bbd7a46f",
+    "9cd8b6e6466746c4ca121705d46419e568834db08589b8b5ea88326201bb493b",
+    "7120fdf684975ee63bd37dfa36c4d96db3b71d699a47e6115aa247f8980f81c1",
+    "a0cf475e5ed9e31cb4d969c50d61bac5370f86a1ad9ccaf24d138ccba6313ab7",
+    "a7db380e66a538d11a9c583e3da38cfc7142a50abef8ed190871e42e325f9da8",
+    "b6e9c9622c703fefc5548e127d3eeda40bf686f33cb7b8434fdb3e5b20a86adb",
+    "477b728e4b6715cfd447cfdac549f28f016f7443c59fe3c41b5e78edd3224cd9",
+    "f3e96708ae9f9fa5b01b5641e274c5c9d439951188e37426b257913c8b5e2891",
+    "d3e970ae0c228e8dbaf0f4b0a7865a7c3645695dfd6efd369d331472c6eb546f",
+    "907e4f4211b1c4c8fb1bc2acfda0324209c4ba9313783f18c13c33528d3af9ab",
+    "0ed98a98c39e0884c3afd5478eb5b48d13adad2832b194484d8bb95caf377dcd"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-732bc8d85fbc613a"
+  "buildId": "BLD-949ae060621a0a38"
 }

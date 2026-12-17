@@ -24,8 +24,8 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-sample-v2-demo-v1139cc72';
-const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "assets/display.woff2", "assets/history-1.jpg", "assets/history-2.jpg", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/info-1.jpg", "assets/info-2.jpg", "assets/listing-1.jpg", "assets/listing-2.jpg", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/vehicle-history.pdf"];
+const CACHE = 'usai-sample-v2-demo-vfa4206b9';
+const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "video.html", "assets/cold-start.mp4", "assets/concerns-1.jpg", "assets/concerns-2.jpg", "assets/display.woff2", "assets/engine-1.jpg", "assets/engine-2.jpg", "assets/exterior-1.jpg", "assets/exterior-2.jpg", "assets/history-1.jpg", "assets/history-2.jpg", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/info-1.jpg", "assets/info-2.jpg", "assets/inspection-report.pdf", "assets/interior-1.jpg", "assets/interior-2.jpg", "assets/listing-1.jpg", "assets/listing-2.jpg", "assets/manifest.webmanifest", "assets/positives-1.jpg", "assets/positives-2.jpg", "assets/profile-render.png", "assets/scope-1.jpg", "assets/scope-2.jpg", "assets/share.jpg", "assets/snapshot-1.jpg", "assets/snapshot-2.jpg", "assets/summary-1-page.pdf", "assets/vehicle-history.pdf"];
 
 self.addEventListener('install', e => {
   e.waitUntil(
