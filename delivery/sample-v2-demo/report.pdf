@@ -8,8 +8,8 @@ endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 28
-/Kids [ 4 0 R 12 0 R 15 0 R 19 0 R 21 0 R 25 0 R 29 0 R 33 0 R 37 0 R 41 0 R 45 0 R 49 0 R 53 0 R 57 0 R 61 0 R 65 0 R 69 0 R 73 0 R 77 0 R 81 0 R 85 0 R 89 0 R 93 0 R 97 0 R 101 0 R 105 0 R 109 0 R 113 0 R ]
+/Count 27
+/Kids [ 4 0 R 12 0 R 15 0 R 19 0 R 23 0 R 27 0 R 31 0 R 35 0 R 39 0 R 43 0 R 47 0 R 51 0 R 55 0 R 59 0 R 63 0 R 67 0 R 71 0 R 75 0 R 79 0 R 83 0 R 87 0 R 91 0 R 95 0 R 99 0 R 103 0 R 107 0 R 111 0 R ]
 >>
 endobj
 3 0 obj
@@ -214,7 +214,7 @@ q
 1 0 0 1 211.4 3 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (28) Tj T* -41.456 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (27) Tj T* -41.456 0 Td ET
 Q
 Q
 q
@@ -820,7 +820,7 @@ endobj
 endobj
 16 0 obj
 <<
-/Length 17779
+/Length 9097
 >>
 stream
 q
@@ -889,7 +889,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Vehicle / Client / Inspection Information) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Engine) Tj T* ET
 Q
 Q
 q
@@ -921,7 +921,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Vehicle Listing Verification) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Battery) Tj T* ET
 Q
 Q
 q
@@ -990,7 +990,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Scope of Inspection) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Tires) Tj T* ET
 Q
 Q
 q
@@ -1022,7 +1022,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Condition Snapshot) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Brakes) Tj T* ET
 Q
 Q
 q
@@ -1091,7 +1091,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Dealer / Seller Action Checklist) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Exterior) Tj T* ET
 Q
 Q
 q
@@ -1123,7 +1123,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Positive Findings) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Diagnostic Scan) Tj T* ET
 Q
 Q
 q
@@ -1192,7 +1192,7 @@ q
 1 0 0 1 0 0 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Items Requiring Attention) Tj T* ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Road Test) Tj T* ET
 Q
 Q
 q
@@ -1210,38 +1210,7 @@ q
 Q
 Q
 Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Client Concerns) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
+BT 1 0 0 1 265.2 39 Tm  T* ET
 q
 1 J
 1 j
@@ -1270,503 +1239,13 @@ q
 1 0 0 1 52.8 376.5 cm
 Q
 q
-1 0 0 1 50.8 319.5 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Vehicle History Summary) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.5 Tm 14 TL /F2 11.5 Tf .062745 .094118 .152941 rg (Exterior & Body) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
-Q
-Q
-q
-1 0 0 1 52.8 311.5 cm
-Q
-q
-1 0 0 1 50.8 254.5 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Interior / Cabin / Electronics) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 2.5 Tm 14 TL /F2 11.5 Tf .062745 .094118 .152941 rg (Engine Bay & Fluids) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
-Q
-Q
-q
-1 0 0 1 52.8 246.5 cm
-Q
-q
-1 0 0 1 50.8 189.5 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Tires / Wheels / Brakes) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Undercarriage) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
-Q
-Q
-q
-1 0 0 1 52.8 181.5 cm
-Q
-q
-1 0 0 1 50.8 124.5 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Diagnostic Scan) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Road Test) Tj T* ET
-Q
-Q
-q
-Q
+1 0 0 1 52.8 366.5 cm
 Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
-Q
-Q
-q
-1 0 0 1 52.8 116.5 cm
-Q
-q
-1 0 0 1 50.8 59.5 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Considerations) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Recommendation) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
 q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
+1 0 0 1 52.8 279.5 cm
 q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 77 Tm /F1 10 Tf 14.5 TL (Framing note: each tile in this overview is derived from the corresponding section of this report and from the) Tj T* (confirmed items recorded in that section; a tile is a pointer to its section, not an independent inspection. No) Tj T* (additional components were checked for this overview, components that a section could not reach or test remain) Tj T* (unchecked here as well, and the access and method limits of each underlying section apply to its tile. A tile) Tj T* (summarizes observed condition only; it is not a statement that unobserved components are free of defects, and it) Tj T* (carries no certainty beyond what the underlying section observed.) Tj T* ET
 Q
 Q
  
@@ -1884,9 +1363,9 @@ endobj
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 17 0 R
+/F1 21 0 R
 /F1-0 8 0 R
-/F2 18 0 R
+/F2 22 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -1900,239 +1379,6 @@ endobj
 >>
 endobj
 20 0 obj
-<<
-/Length 3607
->>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 52.8 708 cm
-Q
-q
-1 0 0 1 50.8 651 cm
-q
-%begin table rect clip
-n 7 0 m 503.4 0 l 507.2696 0 510.4 3.1304 510.4 7 c 510.4 50 l 510.4 53.8696 507.2696 57 503.4 57 c 7 57 l 3.1304 57 0 53.8696 0 50 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.984314 .976471 .956863 rg
-n 0 57 510.4 -57 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 10 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Full Photo Album) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 265.2 8 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 27 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Limitations / Disclaimer) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 15.7 Tm /F1 9.3 Tf 12.5 TL (This section is ready and waiting \227 its photos and results) Tj T* (appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-.5 w
-n 255.2 0 m 255.2 57 l S
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 2.0489 54.9511 m 3.3152 56.2174 5.0652 57 7 57 c 503.4 57 l 505.3348 57 507.0848 56.2174 508.3511 54.9511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 503.4 0 l 505.3348 0 507.0848 .7826 508.3511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 50 l 0 51.9348 .7826 53.6848 2.0489 54.9511 c
-S
-n 508.3511 2.0489 m 509.6174 3.3152 510.4 5.0652 510.4 7 c 510.4 50 l 510.4 51.9348 509.6174 53.6848 508.3511 54.9511 c
-S
-Q
-Q
-q
-1 0 0 1 52.8 643 cm
-Q
-q
-1 0 0 1 52.8 633 cm
-Q
-q
-1 0 0 1 52.8 546 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 77 Tm /F1 10 Tf 14.5 TL (Framing note: each tile in this overview is derived from the corresponding section of this report and from the) Tj T* (confirmed items recorded in that section; a tile is a pointer to its section, not an independent inspection. No) Tj T* (additional components were checked for this overview, components that a section could not reach or test remain) Tj T* (unchecked here as well, and the access and method limits of each underlying section apply to its tile. A tile) Tj T* (summarizes observed condition only; it is not a statement that unobserved components are free of defects, and it) Tj T* (carries no certainty beyond what the underlying section observed.) Tj T* ET
-Q
-Q
- 
-
-Q
-q
-0.0 0.0 612 792 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-0.062745 0.094118 0.152941 rg
-n
-0 748 612 44 re
-f*
-0.788235 0.635294 0.152941 rg
-n
-0 745 612 3 re
-f*
-1 1 1 rg
-BT
-/F2-0 11.5 Tf
-13.8 TL
-ET
-BT
-1 0 0 1 46.8 767 Tm
-(U\056S\056 AUTO ) Tj
-T*
-ET
-0.788235 0.635294 0.152941 rg
-BT
-1 0 0 1 108.141 767 Tm
-(INSPECTION) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 46.8 755 Tm
-(Pre\055Purchase Inspection Report) Tj
-T*
-ET
-1 1 1 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 402.2125 767 Tm
-(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 450.384 755 Tm
-(mflautomotivegroup\100gmail\056com) Tj
-T*
-ET
-0.866667 0.835294 0.760784 RG
-0.6 w
-n
-46.8 37.4 m
-565.2 37.4 l
-S
-0.352941 0.4 0.458824 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 46.8 27 Tm
-(2021 Honda CR\055V EX\055L \267 VIN 5J6RW2H85ML012345) Tj
-T*
-ET
-BT
-1 0 0 1 538.2635 27 Tm
-(Page 4) Tj
-T*
-ET
-Q
-
-endstream
-endobj
-21 0 obj
-<<
-/Contents 22 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F1 23 0 R
-/F1-0 8 0 R
-/F2 24 0 R
-/F2-0 10 0 R
->>
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Annots [ ]
-/Parent 2 0 R
->>
-endobj
-22 0 obj
 <<
 /Length 1877
 >>
@@ -2270,14 +1516,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 5) Tj
+(Page 4) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-23 0 obj
+21 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -2286,7 +1532,7 @@ endobj
 /Type /Font
 >>
 endobj
-24 0 obj
+22 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -2295,15 +1541,15 @@ endobj
 /Type /Font
 >>
 endobj
-25 0 obj
+23 0 obj
 <<
-/Contents 26 0 R
+/Contents 24 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 27 0 R
+/F1 25 0 R
 /F1-0 8 0 R
-/F2 28 0 R
+/F2 26 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -2316,9 +1562,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-26 0 obj
+24 0 obj
 <<
-/Length 5627
+/Length 5626
 >>
 stream
 q
@@ -2374,159 +1620,159 @@ q
 1 0 0 1 52.8 596.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Action Plan \227 Now \267 Soon \267 Watch . . . . . . . . . . . . . . . . 5) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Action Plan \227 Now \267 Soon \267 Watch . . . . . . . . . . . . . . . . 4) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 577.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (02 Executive Buyer Summary . . . . . . . . . . . . . . . . 7) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (02 Executive Buyer Summary . . . . . . . . . . . . . . . . 6) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 558.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (03 Vehicle / Client / Inspection Information . . . . . . . . . . . . . . . . 8) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (03 Vehicle / Client / Inspection Information . . . . . . . . . . . . . . . . 7) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 539.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (04 Vehicle Listing Verification . . . . . . . . . . . . . . . . 9) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (04 Vehicle Listing Verification . . . . . . . . . . . . . . . . 8) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 520.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (05 Scope of Inspection . . . . . . . . . . . . . . . . 10) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (05 Scope of Inspection . . . . . . . . . . . . . . . . 9) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 501.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (06 Condition Snapshot . . . . . . . . . . . . . . . . 11) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (06 Condition Snapshot . . . . . . . . . . . . . . . . 10) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 482.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (07 Dealer / Seller Action Checklist . . . . . . . . . . . . . . . . 12) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (07 Dealer / Seller Action Checklist . . . . . . . . . . . . . . . . 11) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 463.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (08 Positive Findings . . . . . . . . . . . . . . . . 13) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (08 Positive Findings . . . . . . . . . . . . . . . . 12) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 444.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (09 Items Requiring Attention . . . . . . . . . . . . . . . . 14) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (09 Items Requiring Attention . . . . . . . . . . . . . . . . 13) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 425.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (10 Client Concerns . . . . . . . . . . . . . . . . 15) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (10 Client Concerns . . . . . . . . . . . . . . . . 14) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 406.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (11 Vehicle History Summary . . . . . . . . . . . . . . . . 16) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (11 Vehicle History Summary . . . . . . . . . . . . . . . . 15) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 387.5 cm
 q
-BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12 Exterior & Body . . . . . . . . . . . . . . . . 17) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12 Exterior & Body . . . . . . . . . . . . . . . . 16) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 368.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (13 Interior / Cabin / Electronics . . . . . . . . . . . . . . . . 18) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (13 Interior / Cabin / Electronics . . . . . . . . . . . . . . . . 17) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 349.5 cm
 q
-BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (14 Engine Bay & Fluids . . . . . . . . . . . . . . . . 19) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (14 Engine Bay & Fluids . . . . . . . . . . . . . . . . 18) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 330.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (15 Tires / Wheels / Brakes . . . . . . . . . . . . . . . . 20) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (15 Tires / Wheels / Brakes . . . . . . . . . . . . . . . . 19) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 311.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (16 Undercarriage . . . . . . . . . . . . . . . . 21) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (16 Undercarriage . . . . . . . . . . . . . . . . 20) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 292.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (17 Diagnostic Scan . . . . . . . . . . . . . . . . 22) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (17 Diagnostic Scan . . . . . . . . . . . . . . . . 21) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 273.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (18 Road Test . . . . . . . . . . . . . . . . 23) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (18 Road Test . . . . . . . . . . . . . . . . 22) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 254.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (19 Considerations . . . . . . . . . . . . . . . . 24) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (19 Considerations . . . . . . . . . . . . . . . . 23) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 235.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (20 Recommendation . . . . . . . . . . . . . . . . 25) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (20 Recommendation . . . . . . . . . . . . . . . . 24) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 216.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (21 Full Photo Album . . . . . . . . . . . . . . . . 26) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (21 Full Photo Album . . . . . . . . . . . . . . . . 25) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 197.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (22 Limitations / Disclaimer . . . . . . . . . . . . . . . . 27) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (22 Limitations / Disclaimer . . . . . . . . . . . . . . . . 26) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 178.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 28) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 27) Tj T* ET
 Q
 Q
  
@@ -2613,14 +1859,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 6) Tj
+(Page 5) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-27 0 obj
+25 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -2629,7 +1875,7 @@ endobj
 /Type /Font
 >>
 endobj
-28 0 obj
+26 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -2638,15 +1884,15 @@ endobj
 /Type /Font
 >>
 endobj
-29 0 obj
+27 0 obj
 <<
-/Contents 30 0 R
+/Contents 28 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 31 0 R
+/F1 29 0 R
 /F1-0 8 0 R
-/F2 32 0 R
+/F2 30 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -2659,7 +1905,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-30 0 obj
+28 0 obj
 <<
 /Length 2772
 >>
@@ -2814,14 +2060,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 7) Tj
+(Page 6) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-31 0 obj
+29 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -2830,7 +2076,7 @@ endobj
 /Type /Font
 >>
 endobj
-32 0 obj
+30 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -2839,15 +2085,15 @@ endobj
 /Type /Font
 >>
 endobj
-33 0 obj
+31 0 obj
 <<
-/Contents 34 0 R
+/Contents 32 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 35 0 R
+/F1 33 0 R
 /F1-0 8 0 R
-/F2 36 0 R
+/F2 34 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -2860,7 +2106,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-34 0 obj
+32 0 obj
 <<
 /Length 2755
 >>
@@ -3008,14 +2254,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 8) Tj
+(Page 7) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-35 0 obj
+33 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3024,7 +2270,7 @@ endobj
 /Type /Font
 >>
 endobj
-36 0 obj
+34 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -3033,15 +2279,15 @@ endobj
 /Type /Font
 >>
 endobj
-37 0 obj
+35 0 obj
 <<
-/Contents 38 0 R
+/Contents 36 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 39 0 R
+/F1 37 0 R
 /F1-0 8 0 R
-/F2 40 0 R
+/F2 38 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -3054,7 +2300,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-38 0 obj
+36 0 obj
 <<
 /Length 2678
 >>
@@ -3202,14 +2448,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 9) Tj
+(Page 8) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-39 0 obj
+37 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3218,7 +2464,7 @@ endobj
 /Type /Font
 >>
 endobj
-40 0 obj
+38 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -3227,15 +2473,15 @@ endobj
 /Type /Font
 >>
 endobj
-41 0 obj
+39 0 obj
 <<
-/Contents 42 0 R
+/Contents 40 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 43 0 R
+/F1 41 0 R
 /F1-0 8 0 R
-/F2 44 0 R
+/F2 42 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -3248,9 +2494,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-42 0 obj
+40 0 obj
 <<
-/Length 2686
+/Length 2685
 >>
 stream
 q
@@ -3395,15 +2641,15 @@ BT
 T*
 ET
 BT
-1 0 0 1 533.5375 27 Tm
-(Page 10) Tj
+1 0 0 1 538.2635 27 Tm
+(Page 9) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-43 0 obj
+41 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3412,7 +2658,7 @@ endobj
 /Type /Font
 >>
 endobj
-44 0 obj
+42 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -3421,15 +2667,15 @@ endobj
 /Type /Font
 >>
 endobj
-45 0 obj
+43 0 obj
 <<
-/Contents 46 0 R
+/Contents 44 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 47 0 R
+/F1 45 0 R
 /F1-0 8 0 R
-/F2 48 0 R
+/F2 46 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -3442,7 +2688,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-46 0 obj
+44 0 obj
 <<
 /Length 2549
 >>
@@ -3590,14 +2836,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 11) Tj
+(Page 10) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-47 0 obj
+45 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3606,7 +2852,7 @@ endobj
 /Type /Font
 >>
 endobj
-48 0 obj
+46 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -3615,15 +2861,15 @@ endobj
 /Type /Font
 >>
 endobj
-49 0 obj
+47 0 obj
 <<
-/Contents 50 0 R
+/Contents 48 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 51 0 R
+/F1 49 0 R
 /F1-0 8 0 R
-/F2 52 0 R
+/F2 50 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -3636,7 +2882,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-50 0 obj
+48 0 obj
 <<
 /Length 2601
 >>
@@ -3784,14 +3030,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 12) Tj
+(Page 11) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-51 0 obj
+49 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3800,7 +3046,7 @@ endobj
 /Type /Font
 >>
 endobj
-52 0 obj
+50 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -3809,15 +3055,15 @@ endobj
 /Type /Font
 >>
 endobj
-53 0 obj
+51 0 obj
 <<
-/Contents 54 0 R
+/Contents 52 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 55 0 R
+/F1 53 0 R
 /F1-0 8 0 R
-/F2 56 0 R
+/F2 54 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -3830,7 +3076,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-54 0 obj
+52 0 obj
 <<
 /Length 2594
 >>
@@ -3978,14 +3224,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 13) Tj
+(Page 12) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-55 0 obj
+53 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -3994,7 +3240,7 @@ endobj
 /Type /Font
 >>
 endobj
-56 0 obj
+54 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4003,15 +3249,15 @@ endobj
 /Type /Font
 >>
 endobj
-57 0 obj
+55 0 obj
 <<
-/Contents 58 0 R
+/Contents 56 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 59 0 R
+/F1 57 0 R
 /F1-0 8 0 R
-/F2 60 0 R
+/F2 58 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4024,7 +3270,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-58 0 obj
+56 0 obj
 <<
 /Length 2815
 >>
@@ -4172,14 +3418,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 14) Tj
+(Page 13) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-59 0 obj
+57 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4188,7 +3434,7 @@ endobj
 /Type /Font
 >>
 endobj
-60 0 obj
+58 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4197,15 +3443,15 @@ endobj
 /Type /Font
 >>
 endobj
-61 0 obj
+59 0 obj
 <<
-/Contents 62 0 R
+/Contents 60 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 63 0 R
+/F1 61 0 R
 /F1-0 8 0 R
-/F2 64 0 R
+/F2 62 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4218,7 +3464,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-62 0 obj
+60 0 obj
 <<
 /Length 4331
 >>
@@ -4419,14 +3665,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 15) Tj
+(Page 14) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-63 0 obj
+61 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4435,7 +3681,7 @@ endobj
 /Type /Font
 >>
 endobj
-64 0 obj
+62 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4444,15 +3690,15 @@ endobj
 /Type /Font
 >>
 endobj
-65 0 obj
+63 0 obj
 <<
-/Contents 66 0 R
+/Contents 64 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 67 0 R
+/F1 65 0 R
 /F1-0 8 0 R
-/F2 68 0 R
+/F2 66 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4465,7 +3711,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-66 0 obj
+64 0 obj
 <<
 /Length 2716
 >>
@@ -4613,14 +3859,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 16) Tj
+(Page 15) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-67 0 obj
+65 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4629,7 +3875,7 @@ endobj
 /Type /Font
 >>
 endobj
-68 0 obj
+66 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4638,15 +3884,15 @@ endobj
 /Type /Font
 >>
 endobj
-69 0 obj
+67 0 obj
 <<
-/Contents 70 0 R
+/Contents 68 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 71 0 R
+/F1 69 0 R
 /F1-0 8 0 R
-/F2 72 0 R
+/F2 70 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4659,7 +3905,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-70 0 obj
+68 0 obj
 <<
 /Length 2817
 >>
@@ -4806,14 +4052,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 17) Tj
+(Page 16) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-71 0 obj
+69 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4822,7 +4068,7 @@ endobj
 /Type /Font
 >>
 endobj
-72 0 obj
+70 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4831,15 +4077,15 @@ endobj
 /Type /Font
 >>
 endobj
-73 0 obj
+71 0 obj
 <<
-/Contents 74 0 R
+/Contents 72 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 75 0 R
+/F1 73 0 R
 /F1-0 8 0 R
-/F2 76 0 R
+/F2 74 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4852,7 +4098,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-74 0 obj
+72 0 obj
 <<
 /Length 2948
 >>
@@ -5000,14 +4246,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 18) Tj
+(Page 17) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-75 0 obj
+73 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5016,7 +4262,7 @@ endobj
 /Type /Font
 >>
 endobj
-76 0 obj
+74 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5025,15 +4271,15 @@ endobj
 /Type /Font
 >>
 endobj
-77 0 obj
+75 0 obj
 <<
-/Contents 78 0 R
+/Contents 76 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 79 0 R
+/F1 77 0 R
 /F1-0 8 0 R
-/F2 80 0 R
+/F2 78 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5046,7 +4292,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-78 0 obj
+76 0 obj
 <<
 /Length 3041
 >>
@@ -5193,14 +4439,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 19) Tj
+(Page 18) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-79 0 obj
+77 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5209,7 +4455,7 @@ endobj
 /Type /Font
 >>
 endobj
-80 0 obj
+78 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5218,15 +4464,15 @@ endobj
 /Type /Font
 >>
 endobj
-81 0 obj
+79 0 obj
 <<
-/Contents 82 0 R
+/Contents 80 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 83 0 R
+/F1 81 0 R
 /F1-0 8 0 R
-/F2 84 0 R
+/F2 82 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5239,7 +4485,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-82 0 obj
+80 0 obj
 <<
 /Length 2933
 >>
@@ -5387,14 +4633,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 20) Tj
+(Page 19) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-83 0 obj
+81 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5403,7 +4649,7 @@ endobj
 /Type /Font
 >>
 endobj
-84 0 obj
+82 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5412,15 +4658,15 @@ endobj
 /Type /Font
 >>
 endobj
-85 0 obj
+83 0 obj
 <<
-/Contents 86 0 R
+/Contents 84 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 87 0 R
+/F1 85 0 R
 /F1-0 8 0 R
-/F2 88 0 R
+/F2 86 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5433,7 +4679,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-86 0 obj
+84 0 obj
 <<
 /Length 3090
 >>
@@ -5581,14 +4827,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 21) Tj
+(Page 20) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-87 0 obj
+85 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5597,7 +4843,7 @@ endobj
 /Type /Font
 >>
 endobj
-88 0 obj
+86 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5606,15 +4852,15 @@ endobj
 /Type /Font
 >>
 endobj
-89 0 obj
+87 0 obj
 <<
-/Contents 90 0 R
+/Contents 88 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 91 0 R
+/F1 89 0 R
 /F1-0 8 0 R
-/F2 92 0 R
+/F2 90 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5627,7 +4873,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-90 0 obj
+88 0 obj
 <<
 /Length 3095
 >>
@@ -5775,14 +5021,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 22) Tj
+(Page 21) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-91 0 obj
+89 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5791,7 +5037,7 @@ endobj
 /Type /Font
 >>
 endobj
-92 0 obj
+90 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5800,15 +5046,15 @@ endobj
 /Type /Font
 >>
 endobj
-93 0 obj
+91 0 obj
 <<
-/Contents 94 0 R
+/Contents 92 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 95 0 R
+/F1 93 0 R
 /F1-0 8 0 R
-/F2 96 0 R
+/F2 94 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5821,7 +5067,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-94 0 obj
+92 0 obj
 <<
 /Length 3038
 >>
@@ -5969,14 +5215,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 23) Tj
+(Page 22) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-95 0 obj
+93 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5985,7 +5231,7 @@ endobj
 /Type /Font
 >>
 endobj
-96 0 obj
+94 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5994,15 +5240,15 @@ endobj
 /Type /Font
 >>
 endobj
-97 0 obj
+95 0 obj
 <<
-/Contents 98 0 R
+/Contents 96 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 99 0 R
+/F1 97 0 R
 /F1-0 8 0 R
-/F2 100 0 R
+/F2 98 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6015,7 +5261,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-98 0 obj
+96 0 obj
 <<
 /Length 2670
 >>
@@ -6163,14 +5409,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 24) Tj
+(Page 23) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-99 0 obj
+97 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6179,7 +5425,7 @@ endobj
 /Type /Font
 >>
 endobj
-100 0 obj
+98 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6188,15 +5434,15 @@ endobj
 /Type /Font
 >>
 endobj
-101 0 obj
+99 0 obj
 <<
-/Contents 102 0 R
+/Contents 100 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 103 0 R
+/F1 101 0 R
 /F1-0 8 0 R
-/F2 104 0 R
+/F2 102 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6209,7 +5455,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-102 0 obj
+100 0 obj
 <<
 /Length 2749
 >>
@@ -6357,14 +5603,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 25) Tj
+(Page 24) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-103 0 obj
+101 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6373,7 +5619,7 @@ endobj
 /Type /Font
 >>
 endobj
-104 0 obj
+102 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6382,15 +5628,15 @@ endobj
 /Type /Font
 >>
 endobj
-105 0 obj
+103 0 obj
 <<
-/Contents 106 0 R
+/Contents 104 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 107 0 R
+/F1 105 0 R
 /F1-0 8 0 R
-/F2 108 0 R
+/F2 106 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6403,7 +5649,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-106 0 obj
+104 0 obj
 <<
 /Length 2766
 >>
@@ -6551,14 +5797,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 26) Tj
+(Page 25) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-107 0 obj
+105 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6567,7 +5813,7 @@ endobj
 /Type /Font
 >>
 endobj
-108 0 obj
+106 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6576,15 +5822,15 @@ endobj
 /Type /Font
 >>
 endobj
-109 0 obj
+107 0 obj
 <<
-/Contents 110 0 R
+/Contents 108 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 111 0 R
+/F1 109 0 R
 /F1-0 8 0 R
-/F2 112 0 R
+/F2 110 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6597,9 +5843,9 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-110 0 obj
+108 0 obj
 <<
-/Length 4741
+/Length 5179
 >>
 stream
 q
@@ -6648,17 +5894,308 @@ q
 1 0 0 1 52.8 623.5 cm
 q
 .109804 .152941 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (The road test was performed on the route the seller authorized, at local traffic speeds.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 616.5 cm
+Q
+q
+1 0 0 1 52.8 601.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Components that require disassembly to inspect are outside the scope of this inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 594.5 cm
+Q
+q
+1 0 0 1 52.8 579.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (The spare tire's tread depth and pressure were not verified during this inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 572.5 cm
+Q
+q
+1 0 0 1 52.8 562.5 cm
+Q
+q
+1 0 0 1 52.8 214.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 338 Tm /F1 10 Tf 14.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component was removed, opened or disassembled,) Tj T* (and no repair, adjustment or diagnosis to root cause was performed. \(2\) What was checked: the systems and) Tj T* (areas recorded in the sections of this report, to the extent they could be observed, operated, measured or scanned) Tj T* (under the conditions on site. \(3\) What was not checked: internal engine, transmission and differential components;) Tj T* (components concealed by covers, shields, trim or other parts; systems requiring manufacturer-level access that) Tj T* (the scanner could not obtain; and any test the seller did not authorize or the location did not allow. \(4\) Access) Tj T* (limits: A lift was available at the inspection location, and the underside was inspected raised, from below. A) Tj T* (diagnostic scan was not performed during this inspection; the reason is recorded with this job's limitations, and no) Tj T* (scan results are reported. A road test was not performed during this inspection; the reason is recorded in the Road) Tj T* (Test section and with this job's limitations. The inspection took place at the seller's location, under the space,) Tj T* (lighting and time conditions available there. \(5\) Method limits: measurements are point measurements; a) Tj T* (diagnostic scan records system state at one moment; a road test is a short observation drive on an authorized) Tj T* (route; photographs show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions not reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report is labeled with its class) Tj T* (\227 measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its) Tj T* (basis. An estimate is an approximation, not a measurement. \(7\) No certainty: nothing in this report is a guarantee,) Tj T* (warranty or certification of the vehicle or of any component, and no statement in this report should be read as) Tj T* (excluding defects that were not observable under this inspection's scope, access and method. The vehicle should) Tj T* (be evaluated by a repair facility of the buyer's choice for any concern that requires disassembly or shop testing. \(8\)) Tj T* (Extended warranty: for a vehicle that is out of its factory warranty, the buyer is advised to obtain an) Tj T* (extended-warranty quote before completing the purchase, so the cost of protection against major mechanical) Tj T* (failures can be weighed as part of the decision.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2021 Honda CR\055V EX\055L \267 VIN 5J6RW2H85ML012345) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 26) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+109 0 obj
+<<
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+110 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+111 0 obj
+<<
+/Contents 112 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/XObject <<
+/FormXob.21f56086fff9f6691e8a84a9796f9f10 113 0 R
+>>
+/Font <<
+/F1 114 0 R
+/F1-0 8 0 R
+/F2 115 0 R
+/F2-0 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+112 0 obj
+<<
+/Length 4721
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 46.8 636 cm
+q
+.062745 .094118 .152941 rg
+n 0 80 518.4 -80 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 59 cm
+q
+.788235 .635294 .152941 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (FINAL PAGE \267 TAKE THIS WITH YOU) Tj T* ET
+Q
+Q
+q
+1 0 0 1 14 37 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 3.5 Tm /F2 17.5 Tf 21 TL (What to Ask the Dealer to Address) Tj T* ET
+Q
+Q
+q
+1 0 0 1 14 10 cm
+q
+.72549 .760784 .811765 rg
+BT 1 0 0 1 0 15.5 Tm /F1 9.5 Tf 12.5 TL (Print this page or keep it on your phone. Each item comes from a finding in this report \227 ask for it to be fixed, or) Tj T* (reflected in the price, before you sign.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.788235 .635294 .152941 RG
+3 w
+n 0 0 m 518.4 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 624 cm
+Q
+q
+1 0 0 1 52.8 609 cm
+q
+.109804 .152941 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 613.5 cm
+1 0 0 1 52.8 599 cm
 Q
 q
-1 0 0 1 52.8 265.5 cm
+1 0 0 1 46.8 487 cm
+q
+%begin table rect clip
+n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 105 l 518.4 108.8696 515.2696 112 511.4 112 c 7 112 l 3.1304 112 0 108.8696 0 105 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.984314 .976471 .956863 rg
+n 0 112 518.4 -112 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 10 cm
+q
+92 0 0 92 0 0 cm
+/FormXob.21f56086fff9f6691e8a84a9796f9f10 Do
+Q
+Q
+q
+1 0 0 1 126 15.75 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 63 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Everything for this vehicle, in one place) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 16.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 338 Tm /F1 10 Tf 14.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component was removed, opened or disassembled,) Tj T* (and no repair, adjustment or diagnosis to root cause was performed. \(2\) What was checked: the systems and) Tj T* (areas recorded in the sections of this report, to the extent they could be observed, operated, measured or scanned) Tj T* (under the conditions on site. \(3\) What was not checked: internal engine, transmission and differential components;) Tj T* (components concealed by covers, shields, trim or other parts; systems requiring manufacturer-level access that) Tj T* (the scanner could not obtain; and any test the seller did not authorize or the location did not allow. \(4\) Access) Tj T* (limits: A lift was available at the inspection location, and the underside was inspected raised, from below. A) Tj T* (diagnostic scan was not performed during this inspection; the reason is recorded with this job's limitations, and no) Tj T* (scan results are reported. A road test was not performed during this inspection; the reason is recorded in the Road) Tj T* (Test section and with this job's limitations. The inspection took place at the seller's location, under the space,) Tj T* (lighting and time conditions available there. \(5\) Method limits: measurements are point measurements; a) Tj T* (diagnostic scan records system state at one moment; a road test is a short observation drive on an authorized) Tj T* (route; photographs show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions not reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report is labeled with its class) Tj T* (\227 measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its) Tj T* (basis. An estimate is an approximation, not a measurement. \(7\) No certainty: nothing in this report is a guarantee,) Tj T* (warranty or certification of the vehicle or of any component, and no statement in this report should be read as) Tj T* (excluding defects that were not observable under this inspection's scope, access and method. The vehicle should) Tj T* (be evaluated by a repair facility of the buyer's choice for any concern that requires disassembly or shop testing. \(8\)) Tj T* (Extended warranty: for a vehicle that is out of its factory warranty, the buyer is advised to obtain an) Tj T* (extended-warranty quote before completing the purchase, so the cost of protection against major mechanical) Tj T* (failures can be weighed as part of the decision.) Tj T* ET
+BT 1 0 0 1 0 33.2 Tm /F1 10.3 Tf 14.5 TL -0.003277 Tw (Scan to open your inspection page: the full report, the diagnostic report, the vehicle) Tj T* 0 Tw (history report, all photos and the inspection videos will appear there as the) Tj T* (inspection is completed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1.5 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf .352941 .4 .458824 rg (Report No. sample-v2-demo  ) Tj (\267) Tj (  VIN 5J6RW2H85ML012345) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 2.0489 109.9511 m 3.3152 111.2174 5.0652 112 7 112 c 511.4 112 l 513.3348 112 515.0848 111.2174 516.3511 109.9511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 511.4 0 l 513.3348 0 515.0848 .7826 516.3511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 105 l 0 106.9348 .7826 108.6848 2.0489 109.9511 c
+S
+n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 105 l 518.4 106.9348 517.6174 108.6848 516.3511 109.9511 c
+S
+Q
+Q
+q
+1 0 0 1 52.8 477 cm
+Q
+q
+1 0 0 1 52.8 361 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 106 Tm /F1 10 Tf 14.5 TL (Framing note: this closing page brings together, for the buyer's conversation with the seller, the items this report) Tj T* (confirmed \227 each entry is derived from a confirmed finding and points back to the section and item it came from.) Tj T* (What was checked: only the findings recorded in this report are listed, as they were observed at the inspection.) Tj T* (What was not checked: this page adds no inspection of its own, includes no repair pricing and no repair-cost) Tj T* (estimation, and does not verify any statement, figure or history claim made by the seller or dealer beyond what the) Tj T* -0.06375 Tw (corresponding section of this report records. Access and method limits: every limit stated in the underlying sections) Tj T* 0 Tw -0.1345 Tw (applies to the entries drawn from them. Whether an item is repaired, credited or left as-is is a matter between buyer) Tj T* 0 Tw (and seller, and no certainty about the vehicle or about any repair should be drawn from this page alone.) Tj T* ET
 Q
 Q
  
@@ -6752,202 +6289,23 @@ Q
 
 endstream
 endobj
-111 0 obj
-<<
-/BaseFont /Helvetica
-/Encoding /WinAnsiEncoding
-/Name /F1
-/Subtype /Type1
-/Type /Font
->>
-endobj
-112 0 obj
-<<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
->>
-endobj
 113 0 obj
 <<
-/Contents 114 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F1 115 0 R
-/F1-0 8 0 R
-/F2 116 0 R
-/F2-0 10 0 R
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 296
+/Subtype /Image
+/Type /XObject
+/Width 296
+/Length 4894
 >>
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Annots [ ]
-/Parent 2 0 R
->>
+stream
+Gb"/b_6Lr"%7=(`d2=qD#^6gZkSf_bGn@b4]]p`"7"`EBs--DR.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h$U$;G&D">Q46Os/gOq^KgcJoVZ+^,gj?k_tCcLrj_Tu@6Z$b^?WW/^KgcJoVZ+^,gj?k_tCcLrj_Tu@6Z$b^?WW/^KgcJoVZ+^,gj?k_tCcLrj_Tu@6Z$b^?WW/^KgcJoVZ+^,gj?k_tCcLrj_Tu@6Z$b^*k)QF"'7OIG/!Ue:+FjW+k[kl"TRgC$mbLD"jX6];E-^e?dtdk3e]#/lU)>+.BfWR_)6VgO3c'Y%d;ZokaAr\\"`LbLElSLZ\#njt9S.g>/Xfm_4msoW*CZrE&AN`HE?OmVRl2[1BG?Wr8jJmR,^AD:,Q\_=_0CrtO498@u>_qUId>ri>ab@_3.bpU3N*g'?5Zec&K`pEAq\[cgfii;0Y2Iu<VWUtsc@rG!EZs&JqlZ/(2BHeY9%m=X`>CB#`kq`sD>r84Z4lE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F=V+"0;;45?QclE@@7h&F>45,dq0Rd9NOX`LL,c-PXhVOZq(qL5BR0)sH_Vu"m?SGm<HWBR9LLRRQ"?`eCL5L%O=^S[OdKDL%q\M!p43iDi'r1*b%b,IS'mt[@tnmAM?W^"bSl+a*cl@\q^W4=P\eN0W)e,5a8CW`V?W:,M1lgeDbF/hILcfr3ASEbb'I]0e0s4'0.qU>A4rbIC,Y$-nPc<^HJl_c`8hR:X.lY5chr=l0dgQoBb4j>"JTAn@IgG2j4Vn$=1;k//P>NVsY1j?$MMGrt\b?VHHk)RtfEU(5SRB+ofgp-]):;++gF4GT*4'"SbWV8m,9m`+CXj=(EH_9q/fK]/-&$8'k54*dH:LX:]QTheUN;BpU8O%q-K4"K%qD7EchC&79p()W:6gN's:OA`+;qO>0V%9[mUH\'ndSF<Oi0QX7rf$]\pIRT'rI\JRd/#Q`e(uJNjc<@/.SW--?d9e]Y*uubmMAF+X6-RqqZYF9Wjup5IY"l<C@7P&?Qea=R_._M(J)0=k,u8l"k)h=\SLX$OQN&/cI:pQku$bjp"t5]BmQ40Y7GA2<<)?0Su/EroD5-26hT>ck@o7240K004]MIKGFk\0\b#ZjejK,fIckEkRQI\`C->Prm<>/!Vn)EqT[lL'hgXa&HC?q!%r+7,s6Y"om;o9<e:6"i.3Dglg4!+qB^W%r:[=K3QL/nhM<=50s0TMNA(c<4T4mYqohXnC4-o8Xonhi!>5ttD\RX<A=.a0oY4YTVRlcr'GP-gTmTTXt^:@b,ITN.Tm]Q4Yl^Ku%m<A40f,cA(Bm7;Q*n:)CE^*Jc'\e%7hnNs0)YJQggs8q1`HL.gp[=QO7_R\2pG:>eZ/%A3rO_3l;=A_PrCll\D"gYPs/rnIeGJ'B5>s]ZgO3#X^MBtjomXC*cVtFoG2LgDn!^:H^#(F91Y"jth)G$*]B6+jmrutR9_G>]heeg2FcK`$R<JUpIb,XkW:)<4^Ns8P]t=-AldPR+7X]2hqUPI@n(lN$?(\Pq2<oN]e$%VpHLJ$9lM@kNW_qYXRXXqDe9cE4=4aA;;2tG/de'U7V;Ahb^UcUGO)!2=QDS$&0D41-rRLRTHW6cS[l"'KIAuu/lE@?dgS9\64*:;/I:'/Vg[F#g>$dZ0CXRTDm[fQ,Qfd_)1`r0uB;FXc\[s35LZ\"BBmFF\Y"A5Y\U-eL?CJKAdX5`rSro>*k3eZp+.BfSUueG`]-bdXk3eZirhSX]o1NCS24)bUlG)GP\*0@52g<U1;EC;ZBE(TQ3N[5fT$=*R2L!LHQ)8V+hqUAa9Bg9\T)C06kHqt6HT%5=g"\af=.7EKI<5.!/u>nbHhOX"S^[Gtmb(i;B63h6?YMR!p!)=!\WkBHbFRr/?$fH7ftMZQJ(NO_5-&h;mQ=4)qHjs%\LrB[HrfQTh0GG1otMp)F'\d@q5i03](7aAl@2[0kIUR_o3&3EFm!IbeGl7>cZT&Ik-J6hld!uOW;f;[T'Pqpc"FFZf:Ai(;?)P@4kJdkRa5`>XufG.U])'`HEPG`1nQ5Fm`j:3g.0s`c"D0*e8qPeW,_W#l(RrLql'Ciq+TVZC[T[o2(jA,4]MGq+*IT?T;h^3c(4^+`oR`-L[%+kU[Fc:1Ni`#\Pn"-\GW&m;#R;?eG[jDVXE>!GNt5-QTp]UWrKGe\pp0peG[#A:An&MnqYX\oq1qTpJ:CK\pr>eWBY-&r_Rp>rmO'rrb4Ppp[=P4onOa92mj]n5?'e"b@gL^W;ikpqaN_@O38WFT#0TqH=,0OeYmnk*i6p=%olEanl`XZlG%)`^/9s>j77u*Vf;I5hA>il2/;$I8*P$h6e,,FHrf]oqQCgFDq(QS\GW&c.9o';pI5$^NS6>V;0lLH;"YMTT@Nh5ri8NU)tbUB/q9gG$CB*(I8U#=RsXE@;G?QEf:L^BBqOk&rER+KcPD!Ym"ZV\e:(0iI(/M+qUL#&pd8ISm-pqHF5#fhD*QXUm^'kS$N"7e5II-452U5S\UJ[n/cJT!%m0]grLETWDVNM1X8?`'LVeMmiD8k([*NsNI]d&6B8\tgp;7AiC-SVE^>&@&rTZRNr1U>:G5,#53UQFo[X%gcHVs[;^6;p)=79EXQU7h3jhKLkFe;UueU(BDV,6K%q60K^h<3:6p"n5?.Fe3"ri>uppGoWf]m'-S$FP>Ls([&5I86nGmp/)C6ET/,^Y0cPT2Y(+HWSOi;!W?$YP(KBkL=hNhUQZreG<JMX8Poi3ON2,GP,2JQOd="7J0IJB8YEPC&N4IS%IhN%a?"eF4]4'Tt+ZIm[CaL1j:Lq?#t4Fk)Q:KC[UW;gp&\[c.sD/4-o$3\[t4Ma&5(egb&8gVVh'MmJ"%pc^&pIei.eh+,]3@S_Mr5e#0`<6dM'FS(9NBC`ePsNh+q[^!imi4%%>[H^iSFGAJ@Yk)Q"egqD17\N<1)Q@#+P2g9'[MGs7)mGmJ-kt/K_p"Zno9kj%.r@'nS?#up2X7#$5:[)T]RQJJnFWX\78l'N[gaVBcqmcK$HCDJ.:,,i+a46g1e(cg)MRi"9Y5XZWk,u6nbZ4CWor%F=GKns7qR#GVPO`Q`s(NQI^KM/E?X9;t>^fSbD<X:P6g7\<U%GDOe"4`Yb-ru$VgTulC-@f1Fa_tbq+:CjV>mn5V-g?[d]]fLHS.N3hmW0Lp7_,ZohbM8okDb6-fs*KrmO&qI^L4h^UcVr\br7NgX:T*LXNBW6g7\(V`gB=P]'e&:]!ubeTrYB<5#l($d,rc*,Y/ngp(qLB^RYQ1jA<A1n)&#50Y*02iZrPZVPY_c:t(EbO!^5Z#eB-mP=YrGO4*AR_-d-boJl)NTMk"ch?.ns-;`9qHm48>/,B$g:^?I9M+habPb-3;"\T%lFCX'7en_ac%dnF1[RQ[X7`OVVVN3Q_iuu"[bT39%oogaYF_5,Dj1c2dX9\f5LVeq]ir0sDVDd$5"nQ>@E\UCqbZs#rT^q-pI=s4--_2spG;2(eZ8ADkGI&Sjhm<>+1BtNZk$0?eut[7G&NTU^P;'WW'9LY;YNcS^Nk3^[(T941j@8nF4HUAde5lle(d+XbuJ-M8DF$K:NQ9S2ckG',Alnu50_n>hd#j9O0lSrq_WNCHumi)5LT6hmF0iRo?C9Br^bf@Zqkc;bVrTd"m*)e;?*A<E;<*$i6pkiVu3?0mDX3dPRfB2.3DeU?1jGS'X#-ZmZ$eRjX9/B9;eh^nrpqu(Y?>t5.LNdHuS=lePgop\G"pn2p)AlT9Kj=SZ[:]:C>][>k^_`i:<*&_55U\:\dT@g5G:R-m)]C;EhU4]':_/.9q4>h&GI.b>67cQVLUFjX8$HH<baKnmADHg>(i9X/ELDm[Cc^oe^m;?$#bST'!2dC[U'2e(cg)c/&8CR_.^b\U.[ZF4]2)GOOj3m[CbOEi8o?q@;%:e+B^09s&K[^*qkerD\:3?X*6f]$E4(>P:M]7d6iI;ubRW8(W0dl.iQtau;pWeXu]iQ9DhI1JR%uI8R^UqPjJD^UELVFe<A/\*T%DNRCVqVuF)8O08@Re%'$sP])e8W^$0[/UMTqB:@*tqkAJ5oMb^fIr3l6lTWd>DV5if)l91ln+tXXXr=_Je%+aioj,-%^;V2G^SZ)&W;W@6<S+;?b-gsqrj_qbSZ>6Is)bET?@>nX]l3G]ormUb2/</hF4KsK]5m:eMa+@o:$8NRq`gXPY#jMGC[YL*EW'Z6=,kr6l!/AEqQ=(Mhr9^_?dlQ#eG`8,WpA2ZjkBSIIpE#Bc;gY5Il^Y:YJ)O=hRE9Tri^,*Q?lUSf:2''ri>aJdR3ub20V^,X,lR@oi(ljqa9VArp-#bV;BbCoqqSbs/Q$koMGR1c.u:dlJm1hrR?>Ir_Rp>s17?1WH\#T]r?JG^M86H4k+seF19Z2qRGB]5P8Bk5Em5S^TP+Ol<SgCDlTH+YM('j&+s;]gb&3%5-?ip:]4?X=05![^ME<'H8VV_BM+`=k,u71me5p[mT;\&R_(f4F>e?f?$!JV:NOSQ8^Z>lOf#IqC[RY']m?,/ek_1cmZ02qc!>DbbIL8m0)]_Vim,<;HM(O0ITM"k:YKmSIrcEMr^GA<kIU;tqGV^gSkK*Q]=@GcWa7j?V;KgqdZaB0qVU)ISUXN0lFAPGY5XZW[-,m;jt?*"MlKk)Fm4,CVt?cJQi8pfET^\.]m?hS^T0Sq-geJ:^U]7as.\f/F'\WJr@'mDc_^Zd?/55l<Ni"[ddQI.8h$U$;G&C7PYt+&V3FkM.A`8,8h$U$;G&C7PYt+&V3M#C?c'7ZmJ~>
+endstream
 endobj
 114 0 obj
 <<
-/Length 3052
->>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 46.8 636 cm
-q
-.062745 .094118 .152941 rg
-n 0 80 518.4 -80 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 59 cm
-q
-.788235 .635294 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (FINAL PAGE \267 TAKE THIS WITH YOU) Tj T* ET
-Q
-Q
-q
-1 0 0 1 14 37 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 3.5 Tm /F2 17.5 Tf 21 TL (What to Ask the Dealer to Address) Tj T* ET
-Q
-Q
-q
-1 0 0 1 14 10 cm
-q
-.72549 .760784 .811765 rg
-BT 1 0 0 1 0 15.5 Tm /F1 9.5 Tf 12.5 TL (Print this page or keep it on your phone. Each item comes from a finding in this report \227 ask for it to be fixed, or) Tj T* (reflected in the price, before you sign.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.788235 .635294 .152941 RG
-3 w
-n 0 0 m 518.4 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 624 cm
-Q
-q
-1 0 0 1 52.8 609 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 599 cm
-Q
-q
-1 0 0 1 52.8 483 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 106 Tm /F1 10 Tf 14.5 TL (Framing note: this closing page brings together, for the buyer's conversation with the seller, the items this report) Tj T* (confirmed \227 each entry is derived from a confirmed finding and points back to the section and item it came from.) Tj T* (What was checked: only the findings recorded in this report are listed, as they were observed at the inspection.) Tj T* (What was not checked: this page adds no inspection of its own, includes no repair pricing and no repair-cost) Tj T* (estimation, and does not verify any statement, figure or history claim made by the seller or dealer beyond what the) Tj T* -0.06375 Tw (corresponding section of this report records. Access and method limits: every limit stated in the underlying sections) Tj T* 0 Tw -0.1345 Tw (applies to the entries drawn from them. Whether an item is repaired, credited or left as-is is a matter between buyer) Tj T* 0 Tw (and seller, and no certainty about the vehicle or about any repair should be drawn from this page alone.) Tj T* ET
-Q
-Q
- 
-
-Q
-q
-0.0 0.0 612 792 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-0.062745 0.094118 0.152941 rg
-n
-0 748 612 44 re
-f*
-0.788235 0.635294 0.152941 rg
-n
-0 745 612 3 re
-f*
-1 1 1 rg
-BT
-/F2-0 11.5 Tf
-13.8 TL
-ET
-BT
-1 0 0 1 46.8 767 Tm
-(U\056S\056 AUTO ) Tj
-T*
-ET
-0.788235 0.635294 0.152941 rg
-BT
-1 0 0 1 108.141 767 Tm
-(INSPECTION) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 46.8 755 Tm
-(Pre\055Purchase Inspection Report) Tj
-T*
-ET
-1 1 1 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 402.2125 767 Tm
-(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 450.384 755 Tm
-(mflautomotivegroup\100gmail\056com) Tj
-T*
-ET
-0.866667 0.835294 0.760784 RG
-0.6 w
-n
-46.8 37.4 m
-565.2 37.4 l
-S
-0.352941 0.4 0.458824 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 46.8 27 Tm
-(2021 Honda CR\055V EX\055L \267 VIN 5J6RW2H85ML012345) Tj
-T*
-ET
-BT
-1 0 0 1 533.5375 27 Tm
-(Page 28) Tj
-T*
-ET
-Q
-
-endstream
-endobj
-115 0 obj
-<<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
 /Name /F1
@@ -6955,7 +6313,7 @@ endobj
 /Type /Font
 >>
 endobj
-116 0 obj
+115 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6965,130 +6323,129 @@ endobj
 >>
 endobj
 xref
-0 117
+0 116
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000307 00000 n 
-0000000356 00000 n 
-0000000676 00000 n 
-0000008850 00000 n 
-0000013622 00000 n 
-0000013729 00000 n 
-0000013836 00000 n 
-0000013948 00000 n 
-0000014061 00000 n 
-0000014171 00000 n 
-0000014494 00000 n 
-0000018290 00000 n 
-0000043272 00000 n 
-0000043522 00000 n 
-0000061355 00000 n 
-0000061463 00000 n 
-0000061576 00000 n 
-0000061826 00000 n 
-0000065486 00000 n 
-0000065736 00000 n 
-0000067666 00000 n 
-0000067774 00000 n 
-0000067887 00000 n 
-0000068137 00000 n 
-0000073817 00000 n 
-0000073925 00000 n 
-0000074038 00000 n 
-0000074288 00000 n 
-0000077113 00000 n 
-0000077221 00000 n 
-0000077334 00000 n 
-0000077584 00000 n 
-0000080392 00000 n 
-0000080500 00000 n 
-0000080613 00000 n 
-0000080863 00000 n 
-0000083594 00000 n 
-0000083702 00000 n 
-0000083815 00000 n 
-0000084065 00000 n 
-0000086804 00000 n 
-0000086912 00000 n 
-0000087025 00000 n 
-0000087275 00000 n 
-0000089877 00000 n 
-0000089985 00000 n 
-0000090098 00000 n 
-0000090348 00000 n 
-0000093002 00000 n 
-0000093110 00000 n 
-0000093223 00000 n 
-0000093473 00000 n 
-0000096120 00000 n 
-0000096228 00000 n 
-0000096341 00000 n 
-0000096591 00000 n 
-0000099459 00000 n 
-0000099567 00000 n 
-0000099680 00000 n 
-0000099930 00000 n 
-0000104314 00000 n 
-0000104422 00000 n 
-0000104535 00000 n 
-0000104785 00000 n 
-0000107554 00000 n 
-0000107662 00000 n 
-0000107775 00000 n 
-0000108025 00000 n 
-0000110895 00000 n 
-0000111003 00000 n 
-0000111116 00000 n 
-0000111366 00000 n 
-0000114367 00000 n 
-0000114475 00000 n 
-0000114588 00000 n 
-0000114838 00000 n 
-0000117932 00000 n 
-0000118040 00000 n 
-0000118153 00000 n 
-0000118403 00000 n 
-0000121389 00000 n 
-0000121497 00000 n 
-0000121610 00000 n 
-0000121860 00000 n 
-0000125003 00000 n 
-0000125111 00000 n 
-0000125224 00000 n 
-0000125474 00000 n 
-0000128622 00000 n 
-0000128730 00000 n 
-0000128843 00000 n 
-0000129093 00000 n 
-0000132184 00000 n 
-0000132292 00000 n 
-0000132405 00000 n 
-0000132656 00000 n 
-0000135379 00000 n 
-0000135487 00000 n 
+0000000299 00000 n 
+0000000348 00000 n 
+0000000668 00000 n 
+0000008842 00000 n 
+0000013614 00000 n 
+0000013721 00000 n 
+0000013828 00000 n 
+0000013940 00000 n 
+0000014053 00000 n 
+0000014163 00000 n 
+0000014486 00000 n 
+0000018282 00000 n 
+0000043264 00000 n 
+0000043514 00000 n 
+0000052664 00000 n 
+0000052772 00000 n 
+0000052885 00000 n 
+0000053135 00000 n 
+0000055065 00000 n 
+0000055173 00000 n 
+0000055286 00000 n 
+0000055536 00000 n 
+0000061215 00000 n 
+0000061323 00000 n 
+0000061436 00000 n 
+0000061686 00000 n 
+0000064511 00000 n 
+0000064619 00000 n 
+0000064732 00000 n 
+0000064982 00000 n 
+0000067790 00000 n 
+0000067898 00000 n 
+0000068011 00000 n 
+0000068261 00000 n 
+0000070992 00000 n 
+0000071100 00000 n 
+0000071213 00000 n 
+0000071463 00000 n 
+0000074201 00000 n 
+0000074309 00000 n 
+0000074422 00000 n 
+0000074672 00000 n 
+0000077274 00000 n 
+0000077382 00000 n 
+0000077495 00000 n 
+0000077745 00000 n 
+0000080399 00000 n 
+0000080507 00000 n 
+0000080620 00000 n 
+0000080870 00000 n 
+0000083517 00000 n 
+0000083625 00000 n 
+0000083738 00000 n 
+0000083988 00000 n 
+0000086856 00000 n 
+0000086964 00000 n 
+0000087077 00000 n 
+0000087327 00000 n 
+0000091711 00000 n 
+0000091819 00000 n 
+0000091932 00000 n 
+0000092182 00000 n 
+0000094951 00000 n 
+0000095059 00000 n 
+0000095172 00000 n 
+0000095422 00000 n 
+0000098292 00000 n 
+0000098400 00000 n 
+0000098513 00000 n 
+0000098763 00000 n 
+0000101764 00000 n 
+0000101872 00000 n 
+0000101985 00000 n 
+0000102235 00000 n 
+0000105329 00000 n 
+0000105437 00000 n 
+0000105550 00000 n 
+0000105800 00000 n 
+0000108786 00000 n 
+0000108894 00000 n 
+0000109007 00000 n 
+0000109257 00000 n 
+0000112400 00000 n 
+0000112508 00000 n 
+0000112621 00000 n 
+0000112871 00000 n 
+0000116019 00000 n 
+0000116127 00000 n 
+0000116240 00000 n 
+0000116490 00000 n 
+0000119581 00000 n 
+0000119689 00000 n 
+0000119802 00000 n 
+0000120052 00000 n 
+0000122775 00000 n 
+0000122883 00000 n 
+0000122996 00000 n 
+0000123249 00000 n 
+0000126052 00000 n 
+0000126161 00000 n 
+0000126275 00000 n 
+0000126529 00000 n 
+0000129349 00000 n 
+0000129458 00000 n 
+0000129572 00000 n 
+0000129826 00000 n 
+0000135059 00000 n 
+0000135168 00000 n 
+0000135282 00000 n 
 0000135601 00000 n 
-0000135855 00000 n 
-0000138658 00000 n 
-0000138767 00000 n 
-0000138881 00000 n 
-0000139135 00000 n 
-0000141955 00000 n 
-0000142064 00000 n 
-0000142178 00000 n 
-0000142432 00000 n 
-0000147227 00000 n 
-0000147336 00000 n 
-0000147450 00000 n 
-0000147704 00000 n 
-0000150810 00000 n 
-0000150919 00000 n 
+0000140376 00000 n 
+0000145461 00000 n 
+0000145570 00000 n 
 trailer
 <<
-/Size 117
+/Size 116
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-151033
+145684
 %%EOF
