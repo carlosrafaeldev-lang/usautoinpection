@@ -8,8 +8,8 @@ endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 30
-/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 20 0 R 24 0 R 28 0 R 32 0 R 36 0 R 40 0 R 44 0 R 48 0 R 52 0 R 56 0 R 60 0 R 64 0 R 68 0 R 72 0 R 76 0 R 80 0 R 84 0 R 88 0 R 92 0 R 96 0 R 100 0 R 104 0 R 108 0 R 112 0 R 116 0 R 118 0 R ]
+/Count 33
+/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 20 0 R 24 0 R 28 0 R 32 0 R 36 0 R 40 0 R 44 0 R 48 0 R 52 0 R 56 0 R 60 0 R 64 0 R 68 0 R 70 0 R 72 0 R 74 0 R 78 0 R 82 0 R 86 0 R 90 0 R 94 0 R 98 0 R 102 0 R 106 0 R 110 0 R 114 0 R 118 0 R 122 0 R 124 0 R ]
 >>
 endobj
 3 0 obj
@@ -214,7 +214,7 @@ q
 1 0 0 1 211.4 3 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (30) Tj T* -41.456 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (33) Tj T* -41.456 0 Td ET
 Q
 Q
 q
@@ -1896,90 +1896,90 @@ Q
 q
 1 0 0 1 52.8 387.5 cm
 q
-BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12 Exterior & Body . . . . . . . . . . . . . . . . 17) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12 Exterior & Body . . . . . . . . . . . . . . . . 20) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 368.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (13 Convertible Top . . . . . . . . . . . . . . . . 18) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (13 Convertible Top . . . . . . . . . . . . . . . . 21) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 349.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (14 Interior / Cabin / Electronics . . . . . . . . . . . . . . . . 19) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (14 Interior / Cabin / Electronics . . . . . . . . . . . . . . . . 22) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 330.5 cm
 q
-BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (15 Engine Bay & Fluids . . . . . . . . . . . . . . . . 20) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm 19 TL /F2 11.5 Tf .062745 .094118 .152941 rg (15 Engine Bay & Fluids . . . . . . . . . . . . . . . . 23) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 311.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (16 Tires / Wheels / Brakes . . . . . . . . . . . . . . . . 21) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (16 Tires / Wheels / Brakes . . . . . . . . . . . . . . . . 24) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 292.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (17 Undercarriage . . . . . . . . . . . . . . . . 22) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (17 Undercarriage . . . . . . . . . . . . . . . . 25) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 273.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (18 Diagnostic Scan . . . . . . . . . . . . . . . . 23) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (18 Diagnostic Scan . . . . . . . . . . . . . . . . 26) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 254.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (19 Road Test . . . . . . . . . . . . . . . . 24) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (19 Road Test . . . . . . . . . . . . . . . . 27) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 235.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (20 Considerations . . . . . . . . . . . . . . . . 25) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (20 Considerations . . . . . . . . . . . . . . . . 28) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 216.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (21 Recommendation . . . . . . . . . . . . . . . . 26) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (21 Recommendation . . . . . . . . . . . . . . . . 29) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 197.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (22 Full Photo Album . . . . . . . . . . . . . . . . 27) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (22 Full Photo Album . . . . . . . . . . . . . . . . 30) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 178.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (23 Limitations / Disclaimer . . . . . . . . . . . . . . . . 28) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (23 Limitations / Disclaimer . . . . . . . . . . . . . . . . 31) Tj T* ET
 Q
 Q
 q
 1 0 0 1 52.8 159.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 30) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 33) Tj T* ET
 Q
 Q
  
@@ -3880,7 +3880,7 @@ endobj
 endobj
 65 0 obj
 <<
-/Length 2734
+/Length 7632
 >>
 stream
 q
@@ -3926,21 +3926,341 @@ q
 1 0 0 1 52.8 638.5 cm
 Q
 q
-1 0 0 1 52.8 623.5 cm
+1 0 0 1 52.8 593.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (This section presents the vehicle's documented history exactly as reported \(Documented \227 source:) Tj T* (CARFAX vehicle history report\). It is history, not inspection findings: what the inspection itself finds is) Tj T* (reported in the inspection sections.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 613.5 cm
+1 0 0 1 52.8 585.5 cm
 Q
 q
-1 0 0 1 52.8 512 cm
+1 0 0 1 52.8 585.5 cm
+Q
+q
+1 0 0 1 52.8 569.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Red Flags \227 Reported Accidents / Damage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 518.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/11/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Accident reported with another motor vehicle \227 damage to left rear,) Tj T* (disabling damage reported, vehicle towed, airbags did not deploy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Damage record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 459 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 43.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (07/25/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL (Accident reported \227 vehicle involved in a rear-end collision with) Tj T* (another motor vehicle, damage to rear and right rear, airbags did not) Tj T* (deploy) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Damage record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 459 cm
+Q
+q
+1 0 0 1 52.8 443 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Title Status) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 363 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 91.5 Tm /F1 10 Tf 14.5 TL (Scope of this section: the vehicle-history document mounted here was obtained from the history provider identified) Tj T* (in the document and was matched to this vehicle by the VIN recorded inside the document. U.S. Auto Inspection) Tj T* (did not compile the history and does not guarantee its completeness: history providers can only report events that) Tj T* -0.06625 Tw (were reported to them, and accidents, repairs, ownership changes or odometer events that were never reported do) Tj T* 0 Tw -0.068 Tw (not appear. The history was reviewed as presented; underlying records \(police reports, shop invoices, title records\)) Tj T* 0 Tw (were not independently obtained or verified. Statements in this section describe the document as received and) Tj T* (offer no certainty about events outside it.) Tj T* ET
+BT 1 0 0 1 0 64.2 Tm /F1 10.8 Tf 15 TL (No total loss, no structural damage and no airbag deployment reported to CARFAX; no odometer rollback) Tj T* (indicated; title brands \(salvage, junk, rebuilt, fire, flood, hail, lemon\) and odometer brands guaranteed no) Tj T* (problem by CARFAX; personal vehicle, 4 previous owners, last owned in Florida; 14 service history) Tj T* (records; CARFAX retail value $134,570 and wholesale value $99,710 \(Documented \227 source: CARFAX) Tj T* (vehicle history report dated 12/17/2026\)) Tj T* ET
 Q
+Q
+q
+1 0 0 1 52.8 355 cm
+Q
+q
+1 0 0 1 52.8 355 cm
+Q
+q
+1 0 0 1 52.8 339 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (History-Based Value) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 304 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Retail value $134,570 \267 Wholesale value $99,710 \(Documented \227 source: CARFAX vehicle history) Tj T* (report\). History-based values are the report's figures, not an appraisal by U.S. Auto Inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 296 cm
+Q
+q
+1 0 0 1 52.8 296 cm
+Q
+q
+1 0 0 1 52.8 280 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Ownership History) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 229 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, purchased 2010, Ohio \(North Canton\); first owner) Tj T* (reported 12/23/2010) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 183 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 2) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, purchased 2013, Ohio \(Ashtabula\); both 2015) Tj T* (accidents were reported during this ownership) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 137 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 3) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, purchased 2021, New York \(Geneva\); last reported) Tj T* (odometer 42,741 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 91 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 4) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, purchased 2025, Florida \(North Port\); titled 04/2025,) Tj T* (last owned in Florida) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 91 cm
 Q
  
 
@@ -4057,9 +4377,9 @@ endobj
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 70 0 R
+/F1 66 0 R
 /F1-0 8 0 R
-/F2 71 0 R
+/F2 67 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4073,6 +4393,1548 @@ endobj
 >>
 endobj
 69 0 obj
+<<
+/Length 10715
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 700 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Odometer Readings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 662.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/27/2012) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (2,359 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 630 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/16/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (21,729 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 597.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (10/10/2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (31,057 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 565 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (38,692 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 532.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/25/2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (41,407 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 500 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/28/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (42,741 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 467.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (01/05/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (44,851 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 435 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/10/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (46,200 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 435 cm
+Q
+q
+1 0 0 1 52.8 419 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Maintenance / Service History) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 354.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 43.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/27/2012) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at The Wyler Collection, Dublin, OH \(2,359 miles\) \227) Tj T* (maintenance inspection completed, battery/charging system checked,) Tj T* (battery replaced, drivability/performance checked) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 281.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 57 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/16/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 43.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(21,729 miles\) \227 alignment) Tj T* (performed, cooling system, exterior trim and steering/suspension) Tj T* (checked, tire condition and pressure checked, two tires replaced; days) Tj T* (after the 03/11/2015 accident) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 235.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (10/10/2016) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Perillo BMW, Chicago, IL \(31,057 miles\) \227 brakes) Tj T* (checked, front brake pads replaced) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 189.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/07/2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Perillo BMW, Chicago, IL \(33,809 miles\) \227 vehicle) Tj T* (washed/detailed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 157 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/21/2017) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Perillo BMW, Chicago, IL \(34,138 miles\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 124.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2019) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(38,692 miles\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 78.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/25/2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Passed safety inspection and passed emissions inspection, New York) Tj T* (\(41,407 miles\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 17) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+70 0 obj
+<<
+/Contents 71 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 66 0 R
+/F1-0 8 0 R
+/F2 67 0 R
+/F2-0 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+71 0 obj
+<<
+/Length 9048
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 61 670 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/10/2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Motorcars of Atlanta \(42,441 miles\) \227 maintenance) Tj T* (inspection completed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 624 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/27/2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Failed emissions inspection, Saint Louis, Missouri \(passed safety) Tj T* (inspection the same day\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 591.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/15/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(42,743 miles\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 532 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 43.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/22/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL -0.042944 Tw (Vehicle serviced at Firkins Chrysler Dodge Jeep Ram, Bradenton \(42,753) Tj T* 0 Tw (miles\) \227 maintenance inspection, oil and filter changed, tire condition) Tj T* (and pressure checked) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 486 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (05/06/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \227 camshaft\(s\)) Tj T* (replaced/repaired, engine/powertrain computer/module checked) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 440 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/10/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL -0.042944 Tw (Vehicle serviced at Firkins Chrysler Dodge Jeep Ram, Bradenton \(42,755) Tj T* 0 Tw (miles\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 394 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (01/05/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(44,851 miles\) \227) Tj T* (engine/powertrain computer/module checked, vehicle washed/detailed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 348 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/23/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(46,106 miles\) \227) Tj T* (steering/suspension checked, vehicle washed/detailed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 288.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 43.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/10/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lamborghini Sarasota \(46,200 miles\) \227 body) Tj T* (electrical system checked, engine/powertrain computer/module) Tj T* (replaced) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 288.5 cm
+Q
+q
+1 0 0 1 52.8 272.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Mileage, checked three ways) Tj T* ET
+Q
+Q
+q
+1 0 0 1 142 167 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 4 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 81.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (DASHBOARD) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 60.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL (47,000 mi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 48.7 Tm /F1 8.8 Tf 11.5 TL (On the dashboard at inspection) Tj T* (\(documented, mileage provided by the) Tj T* (client on the inspection request form;) Tj T* (the dashboard reading is recorded at) Tj T* (the inspection\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 170 27 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 58.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (HISTORY) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 37.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL (46,200 mi) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 25.7 Tm /F1 8.8 Tf 11.5 TL (Latest odometer reading in the history) Tj T* (report \(Documented \227 source:) Tj T* (CARFAX vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 161 cm
+Q
+q
+1 0 0 1 52.8 101 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (Declared difference: the last odometer reading in the vehicle history is 46,200 miles \(12/10/2026,) Tj T* (Documented \227 source: CARFAX vehicle history report\), while the mileage provided by the client on the) Tj T* (inspection request form is 47,000 miles. The dashboard reading is recorded at the inspection and) Tj T* (reconciled then; the difference is declared here as documented and is not explained by this report.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 94 cm
+Q
+q
+1 0 0 1 52.8 94 cm
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 18) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+72 0 obj
+<<
+/Contents 73 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 66 0 R
+/F1-0 8 0 R
+/F2 67 0 R
+/F2-0 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+73 0 obj
+<<
+/Length 2170
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 686 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 18.5 Tm /F2 11.5 Tf 15 TL (History document filed with this report:) Tj T* (media/CARFAX_2010_Lamborghini_Gallardo_ZHWGU6AU3ALA09289.pdf) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 672 cm
+Q
+q
+1 0 0 1 52.8 570.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 91.5 Tm /F1 10 Tf 14.5 TL (Scope of this section: the vehicle-history document mounted here was obtained from the history provider identified) Tj T* (in the document and was matched to this vehicle by the VIN recorded inside the document. U.S. Auto Inspection) Tj T* (did not compile the history and does not guarantee its completeness: history providers can only report events that) Tj T* -0.06625 Tw (were reported to them, and accidents, repairs, ownership changes or odometer events that were never reported do) Tj T* 0 Tw -0.068 Tw (not appear. The history was reviewed as presented; underlying records \(police reports, shop invoices, title records\)) Tj T* 0 Tw (were not independently obtained or verified. Statements in this section describe the document as received and) Tj T* (offer no certainty about events outside it.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 19) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+74 0 obj
+<<
+/Contents 75 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 76 0 R
+/F1-0 8 0 R
+/F2 77 0 R
+/F2-0 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+75 0 obj
 <<
 /Length 2835
 >>
@@ -4219,14 +6081,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 17) Tj
+(Page 20) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-70 0 obj
+76 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4235,7 +6097,7 @@ endobj
 /Type /Font
 >>
 endobj
-71 0 obj
+77 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4244,15 +6106,15 @@ endobj
 /Type /Font
 >>
 endobj
-72 0 obj
+78 0 obj
 <<
-/Contents 73 0 R
+/Contents 79 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 74 0 R
+/F1 80 0 R
 /F1-0 8 0 R
-/F2 75 0 R
+/F2 81 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4265,7 +6127,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-73 0 obj
+79 0 obj
 <<
 /Length 2709
 >>
@@ -4406,14 +6268,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 18) Tj
+(Page 21) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-74 0 obj
+80 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4422,7 +6284,7 @@ endobj
 /Type /Font
 >>
 endobj
-75 0 obj
+81 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4431,15 +6293,15 @@ endobj
 /Type /Font
 >>
 endobj
-76 0 obj
+82 0 obj
 <<
-/Contents 77 0 R
+/Contents 83 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 78 0 R
+/F1 84 0 R
 /F1-0 8 0 R
-/F2 79 0 R
+/F2 85 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4452,7 +6314,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-77 0 obj
+83 0 obj
 <<
 /Length 2966
 >>
@@ -4600,14 +6462,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 19) Tj
+(Page 22) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-78 0 obj
+84 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4616,7 +6478,7 @@ endobj
 /Type /Font
 >>
 endobj
-79 0 obj
+85 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4625,15 +6487,15 @@ endobj
 /Type /Font
 >>
 endobj
-80 0 obj
+86 0 obj
 <<
-/Contents 81 0 R
+/Contents 87 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 82 0 R
+/F1 88 0 R
 /F1-0 8 0 R
-/F2 83 0 R
+/F2 89 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4646,7 +6508,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-81 0 obj
+87 0 obj
 <<
 /Length 3059
 >>
@@ -4793,14 +6655,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 20) Tj
+(Page 23) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-82 0 obj
+88 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -4809,7 +6671,7 @@ endobj
 /Type /Font
 >>
 endobj
-83 0 obj
+89 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -4818,15 +6680,15 @@ endobj
 /Type /Font
 >>
 endobj
-84 0 obj
+90 0 obj
 <<
-/Contents 85 0 R
+/Contents 91 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 86 0 R
+/F1 92 0 R
 /F1-0 8 0 R
-/F2 87 0 R
+/F2 93 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -4839,7 +6701,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-85 0 obj
+91 0 obj
 <<
 /Length 2951
 >>
@@ -4987,14 +6849,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 21) Tj
+(Page 24) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-86 0 obj
+92 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5003,7 +6865,7 @@ endobj
 /Type /Font
 >>
 endobj
-87 0 obj
+93 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5012,15 +6874,15 @@ endobj
 /Type /Font
 >>
 endobj
-88 0 obj
+94 0 obj
 <<
-/Contents 89 0 R
+/Contents 95 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 90 0 R
+/F1 96 0 R
 /F1-0 8 0 R
-/F2 91 0 R
+/F2 97 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5033,7 +6895,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-89 0 obj
+95 0 obj
 <<
 /Length 3191
 >>
@@ -5181,14 +7043,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 22) Tj
+(Page 25) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-90 0 obj
+96 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5197,7 +7059,7 @@ endobj
 /Type /Font
 >>
 endobj
-91 0 obj
+97 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5206,15 +7068,15 @@ endobj
 /Type /Font
 >>
 endobj
-92 0 obj
+98 0 obj
 <<
-/Contents 93 0 R
+/Contents 99 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 94 0 R
+/F1 100 0 R
 /F1-0 8 0 R
-/F2 95 0 R
+/F2 101 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5227,7 +7089,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-93 0 obj
+99 0 obj
 <<
 /Length 3113
 >>
@@ -5375,14 +7237,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 23) Tj
+(Page 26) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-94 0 obj
+100 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5391,7 +7253,7 @@ endobj
 /Type /Font
 >>
 endobj
-95 0 obj
+101 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5400,15 +7262,15 @@ endobj
 /Type /Font
 >>
 endobj
-96 0 obj
+102 0 obj
 <<
-/Contents 97 0 R
+/Contents 103 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 98 0 R
+/F1 104 0 R
 /F1-0 8 0 R
-/F2 99 0 R
+/F2 105 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5421,7 +7283,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-97 0 obj
+103 0 obj
 <<
 /Length 3056
 >>
@@ -5569,14 +7431,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 24) Tj
+(Page 27) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-98 0 obj
+104 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5585,7 +7447,7 @@ endobj
 /Type /Font
 >>
 endobj
-99 0 obj
+105 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5594,15 +7456,15 @@ endobj
 /Type /Font
 >>
 endobj
-100 0 obj
+106 0 obj
 <<
-/Contents 101 0 R
+/Contents 107 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 102 0 R
+/F1 108 0 R
 /F1-0 8 0 R
-/F2 103 0 R
+/F2 109 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5615,7 +7477,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-101 0 obj
+107 0 obj
 <<
 /Length 2688
 >>
@@ -5763,14 +7625,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 25) Tj
+(Page 28) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-102 0 obj
+108 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5779,7 +7641,7 @@ endobj
 /Type /Font
 >>
 endobj
-103 0 obj
+109 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5788,15 +7650,15 @@ endobj
 /Type /Font
 >>
 endobj
-104 0 obj
+110 0 obj
 <<
-/Contents 105 0 R
+/Contents 111 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 106 0 R
+/F1 112 0 R
 /F1-0 8 0 R
-/F2 107 0 R
+/F2 113 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -5809,7 +7671,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-105 0 obj
+111 0 obj
 <<
 /Length 2767
 >>
@@ -5957,14 +7819,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 26) Tj
+(Page 29) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-106 0 obj
+112 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -5973,7 +7835,7 @@ endobj
 /Type /Font
 >>
 endobj
-107 0 obj
+113 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -5982,15 +7844,15 @@ endobj
 /Type /Font
 >>
 endobj
-108 0 obj
+114 0 obj
 <<
-/Contents 109 0 R
+/Contents 115 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 110 0 R
+/F1 116 0 R
 /F1-0 8 0 R
-/F2 111 0 R
+/F2 117 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6003,7 +7865,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-109 0 obj
+115 0 obj
 <<
 /Length 2784
 >>
@@ -6151,14 +8013,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 27) Tj
+(Page 30) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-110 0 obj
+116 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6167,7 +8029,7 @@ endobj
 /Type /Font
 >>
 endobj
-111 0 obj
+117 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6176,15 +8038,15 @@ endobj
 /Type /Font
 >>
 endobj
-112 0 obj
+118 0 obj
 <<
-/Contents 113 0 R
+/Contents 119 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 114 0 R
+/F1 120 0 R
 /F1-0 8 0 R
-/F2 115 0 R
+/F2 121 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6197,7 +8059,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-113 0 obj
+119 0 obj
 <<
 /Length 6173
 >>
@@ -6421,14 +8283,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 28) Tj
+(Page 31) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-114 0 obj
+120 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6437,7 +8299,7 @@ endobj
 /Type /Font
 >>
 endobj
-115 0 obj
+121 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6446,15 +8308,15 @@ endobj
 /Type /Font
 >>
 endobj
-116 0 obj
+122 0 obj
 <<
-/Contents 117 0 R
+/Contents 123 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /Font <<
-/F1 114 0 R
+/F1 120 0 R
 /F1-0 8 0 R
-/F2 115 0 R
+/F2 121 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6467,7 +8329,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-117 0 obj
+123 0 obj
 <<
 /Length 4013
 >>
@@ -6565,25 +8427,25 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 29) Tj
+(Page 32) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-118 0 obj
+124 0 obj
 <<
-/Contents 119 0 R
+/Contents 125 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /XObject <<
-/FormXob.dedfd516ac5e5124392b0189096a29d9 120 0 R
+/FormXob.12c071f6add52af625b2d1e6c08313f6 126 0 R
 >>
 /Font <<
-/F1 121 0 R
+/F1 127 0 R
 /F1-0 8 0 R
-/F2 122 0 R
+/F2 128 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -6596,7 +8458,7 @@ endobj
 /Parent 2 0 R
 >>
 endobj
-119 0 obj
+125 0 obj
 <<
 /Length 4744
 >>
@@ -6667,7 +8529,7 @@ q
 1 0 0 1 12 10 cm
 q
 92 0 0 92 0 0 cm
-/FormXob.dedfd516ac5e5124392b0189096a29d9 Do
+/FormXob.12c071f6add52af625b2d1e6c08313f6 Do
 Q
 Q
 q
@@ -6815,29 +8677,29 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 30) Tj
+(Page 33) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-120 0 obj
+126 0 obj
 <<
 /BitsPerComponent 8
 /ColorSpace /DeviceRGB
 /Filter [ /ASCII85Decode /FlateDecode ]
-/Height 296
+/Height 328
 /Subtype /Image
 /Type /XObject
-/Width 296
-/Length 4742
+/Width 328
+/Length 6182
 >>
 stream
-Gb"/c6'B$n%0OA,@t'O>^Mn7]Zb8`<@=T8<q5Am1M"!Y/PYt+&V3FkM.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,8h&jRs7u-`<d`D%lJ/i3W6\7^d_=sNc/F+(F`(E*eE<_jC#=$8k&<PO3k$\%lLRrFZu8!,F1@i8S_Fo#p%bR^g,GS'3S_rWc>AK"qYX;?m@2DO*:DufkI*fLI=A2[p.a^b%ek%DF5*Fa5!RRhqkeElL\nX3\S]_kT:bDEIFGa**7X_[q4[LYrU);1C-Pe_eSNpJ;uO(Im9T:sSa*,dC[[G\m8Q=;?$hpNDl<GGn(PD7I65tTHe7+#n(Xgjg:R&2H/DBie)%KVIpq5>Ia[AQhHfN@@`uAsVLO&5=q9hE?2@V`0)lVihF07!o6\r,:uCTe^X@,tVqCPmRd$I%S!J^'?C1YVNlsZ+Q?U_Ms8:`\*7X_ooWN@Ar[G:gMe;hKpSR&F^=T32V;q,BZ/o7Jdm(T+/I1s^0)[:@Q[alEn"Q6Lq7UK&W:+ln?g5)u;f$^qc1K?N:!4\3Ioi4Uq5<=Aq4ZH46X'Jl4O`jsbD5XUYs!lLr*=TFje%hLjbI;l%VbaNnk@4k/K`+G`V(;"nos2`Q@E(%PTPeM3Mbd*atkXL[!X8d'\d\"bMSRt>5i73:jsh$kE)"E/'kU#e+041:i+H$bs1;gXmaui[.dJ5$[$Ak%VbnkT5&f+I\sfFqH^%HdrJ"N:\duU]Cn&J^!uL;h4']tRX`JX>2Q`[C%%mI([Bka*7Fa`51TM4rChPkot+&pVWEp%TCSu4GO9%sH`>nV\i23r2#ie9[D$E@e)!ar0%@RK3McJKI&cjFqjI.al?>h3Qh'b"p1O9ZDVqqjpJQIo]CtY%mG0Q_m9P)5LA(&'TD#G$HUE/SbYNT;hS#VrHfh6>C[^-,hECJZhR.QGB^_PgC%'cf2l-+!mA"^fq98GEhj&Zuqg^>@kkR$[VgVYG.I7/Nbb=4G31onMq5:G-pbIVr5N@.FGNGI652aU(HN&lpC#>2*$N#?,F6NEUcDQ(lr[I19^<E;6cT%Qj?2:D&&,7o8Sj27_g3;Ynr1M?'H5EtagAXn2._BB_g:Qo=m9P'?^8JY[n&kC3GO8]3T(]>#/)Sh4[<L_Zg:R&r,AHVsrFGk*\Z*oQm>m]7F//A5F1M"%nk%*fg)i2Mk!nUIk&Ti(jcc.V[6JD$c&L.qc/mY0asT'5COaj(RN&*lR`i*?PYZ$HfD_^/2)e.b24&*^.%f!oY5M4=C2T9MCG+4F;*Lti>l1;YeD)I#f3GJlU3oj[\b8Nf>0^hGYKg'CpMT6U(8$g5Qd>BnT(Xec-frD1Zb<uK^!$%>q/Q4Hn*XoY14<&L>X$oSHeQ)*T9LFach?dup+FfAji?Jh]t:2UbOeC%EVXG>mV2,FI8YN!5,\4WheUEK;uPsoe9RC@lQ%G(muj!kQ@#P+dsJ(c/fiP*;Q/J!/[m>+:A(OZ;Wh=HY'6[<^IqaJ>OJ'I:[b.*]6%<H8>1L![+r+F44Tt[9:^:k\DE?7r@VfpD7Okj5J<CEn'Z3h,DGu"dW4)_mo4d_06Q-Jj*F3&ot.$][cQAFrq'O^]M$<<NYJXd>rfFgI*9-#r`qQhqUjZ4GO=5C4`'TTp"R+PmPf3dFgfUXeSjp1]ALi/f%E7U<56+^ms['Z>%d`F;uQEm^&-&ZC7Xb`:A*ARp?jk\WHGYq44S9<g:Q7(p+EN'.",/\n##:H;tI$f]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]267(V4Y27Pg8tBeFT^=]5Zl5RHECHog6>nBm[Jjh:);/GO=4Q3Y^?I[!1onQT>i8rNpe9h3U/:g\nL'mG4*i'\iSnGO=4Q3Y^?I[!1onQT>i8rNpe9h3U/:/jJWL;sUCF<U6UPFo;PMCmh?;C[[G\F39fZg:R&2GsA3CRB+#:mumEdb*KTl]Cmk&5Gr=cX1`<;P4s%?QFY_]p+CVTVehd%]kd)"pN+KC\[M:GK%e+@cb":t]lN@5F-tD4SUK@ke)&p0hOT)OV:4;We)$XDhPJ]Xh:(5OIGUgLhVHZ;SUK@ke)&p0hOT)OV:4;We)$XDhPJ]Xh;cYMnroBo?cuC8;k<)NLZ5N)#t948NR.=dR82J-:pbH(ph]Djl(m\Q7=4cgch?dp:>2:9[!1F&D"!t[V!SIWHhWNGp?n>Dg7D-JGMi13n"/d>m0Q4.pPmMmmMd155)&=;Z2HoFHJe,a[WasCGO=4QpU591[!1onQhRq45I>Y%h3[lEG<`HYmG4-'[WasCGO=4QpU591[!1onQhRq45I>Y%h3[l5]o-[/ZlE?I'P[G0OnOfL3E,lsjl"Rb8D=B,[!,3eRHg+h#F@VCg-/?/]jk6k<52Zu\F_5up44FT*Rf&+qW5l9V,*5^%hraHR$KPY038W9I>YC[TLaFM[%++E\T2ZR;l&d_7G9i#j\5?jQ%M`%,&JDMeGD&8Qh%-,U#t1&-fp-S8`_Z!R5W[h?HT0LLRNF6Ss1>>-^DU!BA-V>HRYS%*GXHuGuB)>T2Z;!T4r@@n"kE3Ff9Spk=PKCHr;suIAY7H]pJ;hetM6^SgWWTnk%psopI_ioNo\<>)/PjH_-HDasWIle7[K?dsEO9C)q'Gm<MTY.%aHK;kIcF:%+p+Wcb7c\*$?YTmT`u9RTg7mAF,prMfa3a]#=JSbB5";rjq/fhQnGhC8"plYNK4C[Vs_Wcbc!hR.Qb4OlLIC%'b;7@n7bmBh*)SK^k;c?@pRp.gaJ>%\6.GGK7X^C.ILBg2Qc5340Z?M4,nN_?#@[c`aL:\dSo=+,Otj3jj>m5_!,;h!0_<M,oK\Fcb=HOacdPb5=0e`Whk/q*$>SjSr1jX9G%p%bSI9:u'hkE)Q:q+82"I=A3Vd\jhH3Mbn<Ia[XaT:bDYoVlbU%Vbd(T.Te4F^4B.q/OZ+C<k>Bl?Oi,o&&HI2=IM);tm<TV+AdZM]^Q`Vrg\/X.GY%/cRDO>k=PU1NfmI?Ac,f\+jsfHYUjU^$9klddl;Ta#3=b3E,[PkG:_mIu>E#]Vjmch5d-6+t`gHIU)K9RPT)iH<uKrq5aIm^Ff&Sq/PLiOd>UNBm;jHp-Ci[RNGVV'PTSBRtg[DAKTFnVYP5n9TbY4]4lLS>P:?GDjhbLc4jtQ^RKuPZXk6.o;;>'j\1f&o=J^]5?mhI4`?c2=3_Lo3PV&<pTnEQeFTR5ETKlVQLh_&GX#F+5s9.T+'6`%lC=jOeUH"3?+ie`J+^EI;<t:OFmTLsa0j6XJ(MB:n&kYE[D)KDf:Gff>l.4jGMVT]Y5D'ml`9Jsm0Vmp[Ek(ef=e?Ub5W0`^A;0fSksl@qb6g0h<Xp?r(g2UX7(2u$0B48c]iq2]rphHrtMlTqHhdF:ju[H9_inglh[d^:JpGYmre"(ji=dTP^h;uY4'O5'Xdq>W:s,J\mMV3^<Pd(>\Ul8Q*`]Bdb`g/hIVkY-WAa2HeQ)*de73DHZr84QV#o&9PNt`C%!fKgQO)Rh*(.2->@f^V7jL=]uq[<:StLCpRKr!f3IS\eFul(drKElW,na)UeoCFA`'r_O#dN4N]K*K:C?c">P;pWrhsmWl)8Zunt]+.[:S7(m#O14Q]=*c.SgEE>[-o=bPnG]E9X<BU[k3Wca@?A[d9&9#FCH32_%T1oit_pD9MpWF)^BBF//<%:sZO\hmVm43X;"33]ANaMX>lBk:'[5OOcM95NO\<+4U$_IbMDPmS3:Kq+TNJot?T^p?nDse,3-.e+Q(U0BK+FqrZ`ls-1j:I8Jfoq.]<3\MqbtjYL`qeFujig:M:k:%M0V9\TgF]p,/_m[JRPr)5f.p-F*[jeofhk2%rpPg?^bE6Yf0c^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInDrMc^+<Gq/LhI:KMFuInH@(UWuBs;n]ZCr3uHsfTHd,8"G^p-^DHiO*WFd:Ppb":k$piW-qS>]DSVj;Z!9BOq6YESWDJPQ+tM'H7lU$MCnX#Ian1lI8]mQr2AdVqkVl-&*6<PO4ktH^WV[a0""K4/br4leG6%k;Yds&W97(UUtCh@j[Yl&g*`0#bE$s%[82Z3q/#eHFaf3@ht9ifV/bdlVtmka5K0JfqP^sQ3-EQrr*5ebimN%!e6H^X]'!dVY0Kg_l+9,oXu&o0o/&[5kGPi^>otq*)Q3"KR\-YP;dB1%O.%SY;tiE!cdhh?/q)>Ac'?;JH_0B_lMM?_^?_QV8gA1Zb)]39FZsZgm=c#&k:=u.[Wh+EnlulC523^C/pT(,1nX/@H^?i27@MQrY.[K"M^$DYHe7+#cUEuYZb:/CP38Q1o@`!.GKFo'fE6De)g+@3]j*a,Hg]=Sl;5!:7-.+5hu572He#f+lVDXO>Wng%VTs+0(Y?@c?E!Op3Y\_<;)qS<\%dje??IpNqGSCA=-';MWUnm%`HAAq(M`oJ%Y^rR<6j"hmI0&G=5=7lr`"ZieKZPVlMU@"ES[\`Kj&u+6fI;BPr!Q3qn'B+<VJh^5Lh3ZPYt+&V3FkM.A`8,8h$U$;G&C7PYt+&V3FkM.A`8,b4#-j<\1b>~>
+Gb"/cZ'?lfD?Eh!W=5#@KTbjG3P02hK5(CmW70ll,RB##^]-C8(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<hiuS-b^]14k9Cm`&9C$]mV6L7_`#nl,V*<7SBq;E@2"mSspgYDMe-EQ<Xjbge`ZEV@J*[9'qEXeOFh7FtfRk+%O+"fA+6^GG:01d@HVd*-Yn't%"5T<pl0:oO%r-nbp&Rg7T_m.u?%$GR5n3A)5%(?#FC/4LX"TGqW$2/Im"MT0qiJ6n<t8q-hjW_o^9jK=4J_@gGPqqaH`-bhHIDAG[bop61SjE/mRuk;b<t!4GLt0&[Wf;9XX>\2C&?^l5==/]l+XNrZok/OGB`uoBmZcTdX'@4OLF'&oeWE2SaK/:8]sKTIWsDiOLFoLHe2S/\TQFoo3!qhMk;WZY-e'klVZngbtIe2c.h6UbI9"h51"UT3aM@*I9#mIq!%A:9"PV@*gKLP]Q@N2]IeTDI(Rhp"0G(idkrf7=#FoST.]$([/3,S;<`2I9D;H2gZ#-S[k$i0d!AYP?1ZKm<V*Zol1446]+;7iPtorDFC3S2/Uk9Y]@-+7Rf9\.Zqa[CqRoP:MKU)ioV_AYFh6kbmp5ci[/5r^5HQT@doD0Pn'\D6h1micBmj]dXuc3%Q[T\:5,@F=lV$PceY1m4oW)["+\dGi?WsA.%fP7\?U_R;C&6<TdQ1ZVkk?_..b];Ae">3Xf'02%^N\pDdI%+=-d@FRGua_*^+,\\*Yn'+d!F,f8=N\WTC/c.8aB7$mK9R=c%iZO<Vkso.\3pf(%"33HI@13RocGYm]4c-lVZ't"0ErqLU;>,qWY^DS[9FQm68mCdX4TT=/DPWX3sT*;:4e6XXDAK[!>[Jl+SX<ZlTtL51"W(Hq9`.V4[1VdRib%iTdJl6g()u]?1B4T5.f#T(Y:UpJpHth'magF<+Q"92Bo+g\\#C\F,Tq$b?hMhkd56cg?-\H<bYdhZ[;@f'h&9T',g].QsprV=0#=6gJs\C!UjI?^2\aS^M^Jf:hlLoX*el]rt%hlV?]VT^0u$?$b5rgtl,/a*"<P?-m_-r@U8#H)CJ9I4F.JrboMHqgQts_EQn554&7)^[aSUqanO0qg]dbYkNMEb58R7-iGO]"+KIOhXCCnn'f"CoW,2,pn84F^\=qE:]#UhYJNK]LHb)'hS8VFmJBJi$N#>qqQT^@s2t5GmjJ&`liV_#_qsk\/+:s$TCe3Ei:<Mc>FH)0Dp/1Us.naTV)-AOh=Z#U[!\lqVYRI.*`%rb:R03^+*Q8r8^d1/d[B78mWpue>!>qIdsTeRO!dNBVb1Tj&%h/t,\d'RktL\WGMNG9(HNr9>dP$A\QnmWZM-2H1p/sQp7(2sC+`Qt>P=YcPK&l#f7)1r:sJ+E@E[NVFOI\im+QBH&$!0F3GdAqRSFc&SmD4fo0G7#.u,^':X_nqb-PluBg/KXEojN:mqFgs>^:M[2pDTX>co'Tloe&jN@W>XrMKC`R`gu6QG'3\FJ5-RD3*0AN(t,[>d!fRr`Tf0o9oG)4`h_@]o0Xk_s)QG^.JoALOS^OYN9^aT;f$B6eA$h]D-/%SBbd4X7Xb]kk?_/=q7J%RJJBrF<14kMnbRql$TAB8e53_Idc:"j`!8QWNX`;f:h*N>k^eTGL]LDM[J'cJC[*>;>K.mea@a-]t<-,n#j:T?14q?f=PfuI9Otb>,u:[h8Sf.GJ1WF?*!8>H?RnD4hL#4G1X@lh=^2><M.jK]@QQ)mf!"=Pq/-FZlHO;/^;V6B_PY0Is:i"m<M@ro-`7?<n6)55=9eSdes$"G+Ve-GLt0fT!pO@J"kb3<W1bH1UQ<sc-N"qpK:LGGPqs;Gt[c#-e`uLe_aXs6[R\<r;;CpT2kQ.f?_g8[h_3m3j*g$gS680oY,!gBK`MD<OhTkqk#c"?&.k6b.4NjbIf<0q5!sbS!U9FpN>S&e[K*r's;r4rhn"6f:i)QEj"]^19V$d5&(&Gk,%CjI9ej7okg*uKe&e&s(V)QFm-QBS?)LpbcAUG:YPiUH0IA3?WYNQI9Yi6iQ<P8J(hPW*P/F)kGl6Jo?sGZV:l=5=&m#SB=b9^n#lLDm<RGlC\=Xk?i08o[C#+6GHKDjWdjEJ]@PE%\)"GmO/i2en*X@PHerqt>!8n^f=nk4/a[i<?#0,3l<jGVY-kY"D0N,4UT/h2]=ZYBT"!O`<fa9[[I<P[4^>PoeigJ=8b]([8b;s<GMadm#Lsk[F63Asm=*K3Bn+S/s30<n8b56Ua3S"9^OEeeFC3ao2#fd]pO1J;;!md/=5L.<mO-hWp*\,bceNr@1`o\Dr61H#laQa_pSIg[oD^Ujh^?YReK-qrjo,&CIaWXYJ("8pbh`"bo0Ke)cWkb1I_24o?eV,/s$(T!IF<L>mI;u6hQPi)-f(-_-dD\;gjPg%]5Z;oF/@;Pf2:M\]?>ucp$VYi4`h\Z]Be9q6Clr?QJM6%3haje>0H>[GF_QCGHGG#]t7%<Zb+eo]A?g@eCe,Cfj4'L'C+qe[Ht'ZF$^A?d.`!kj2rse?b29`]a?f%fCuFqWc7@]jdU"GFFLB8>jk\>\[oM!j\pkKmk3KsH_g7SXlF`2K$Mp>]do^)>^L\jVV38cT5,J!HPLY*Y4#Zl<8lQCb;[rml24fP\DF9ZF*2p"b,5TuhHdjpp.4B0>0$;B"eD^[HWNC2\G#@]9smJP5M%s!pF>B3?/N9bWPZ&eQZ&ledeUH)EP5H4o$aG!f&OoTC0oN*V!1IogD)bfBf]rkF:N$b?$DO1-S97<ke*bVV"N(pV#>Mn;4=)`]Nq6&QDTks6g'R)hfVG'HIDA-L!Enk:0J1!6e[%A*Mr!lbM*amDeV7H4`h0Js'9i5VC*s6=6R;nl(n"!3McUth,0W4[(K\<o9Q8;ejJV^p>:!_BmS4u7ams0p3T[0V;Jb0/g"EWi%raVl+PGhE;=\E9>>E@>X#g7_.TG6dsIe[i:?9hQ[[i_\U8XMK?lgKVtWO@_<'FZ0E&WHF8>>%#+pIt:[a"_K?L`>?i#2okORU)%6alrTABsH#FBA\^@_;gcfN(1)ghin5J7jo%kcbBIHgJXT?E#A2u!fgIX3Yh*aHEbqpOq;5*le`Dt#o'J'rGMk&%(bqa8u/k>h>*XeY/Scg0$4^0eG]m13KXSlb%F[>q7?4g.LkqgRcjZp/XQH<ul_f/fqGoXlfImJEaGd/MC7k]p/l?gFZeddt%l[dTQc6i07&U$#GOI''1/9@)qPftLh)%dad4LRqT/o<jUY00QL3BD[/B3j_+n*I;%Wcdt4X^@]&jSaH<Nld5XXFm+*N5%!X&I9h<M5.g+/H;sb*H,$c$$^D7SpF\\ZlDN_km4R,Y]28<BIIH__XaXH&ddEjC^'g2:fCpm^e*<jm-g`P?lap!hE..3G1Tc+0Ia[YY]tOl>&(gP.5L\nqjX9FJg?Z@Iq/CcNnh[Cs>(4ofU:n8KPn2L@/jIhMVr];n0&#W@.k^k*Fm-Ol4YGVk\F-E:*uB%%B`I=%d<]'3WM'4)p/SeELX$Y%5Fj<.O39Hs[/\alWqYo-\YB&#F%,D7q5/c;s4UQI^)]79[/Y6NBK\!*<7(VOql8M^6g'@#T?\1Ra5rctgAbqqebaOR>g`Q"\YAc,HrE?.J*j:_h[Z2-g4).bZlYQP.VSjcI9#`?TQBPl\OB<;qeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTVZhBQ=5I2/CrpO_cG+OH1qRNTC%p&MF*F`tGHE1Y?<VI=Y-mW![A;VOMpC.dQJJs7[!QN7\\$Fu]@N-g0.f5/f33@L>12i87Ha)BbO/P,g:alWr78J\q5j.h4bp&O.Qr8U-U"ZVcRULFe+Rpd:[=_I:ZjP*])948niptufD;iq>5r\.1U#!J.k:SJp3!K5l_3uIk;2_@r4Jcp5AacZqQq;Is)^F\YKP6B.f[ukFfeI*U%M4E1\83U]V=s]D-tokZlWENF?VLabKh[gs3p[aX\\8VohXa,o=Fk46Mp#9l`/jmf9K-sITk(,etLc&n#en&:[@i-3]+J7h=W/lBg(?WLLtbD]Db2_XlipSd-RoZf:V9)omCNqRbdZ)q@ih7So:_uZb,("J"iRdo<!.KG1X@l:\<+^^9nGFg0M2c+'d1ejmkD`LFW8oo=b!Z/%P#LIt,5Fr`tRWs6a(6meZ\P]BeAIW:]P][Ht&GJ%rVp?&qVXmTRg%qY0`rlehB6o^Arjm&khf^UsJNO%TH?>0H@1p\2;cht<r?n#j(bY((r9]Dc)3RXTRDBlh[Ede^QIX)R1`W[CO@[;YqIFIfeQ0)[8)q75c^dspc>4r7KPXfkC4$<M\ZHIDFmqmOg>f1G;od]^NQT<"P?rR\dNF4#-YqRZ="E968_-VaWKDu3d]S[?*`r@2(J\`uc8J*kuS(L8DjY=lV;=+7;ude$oD[a.Co8aG]jYJQQsWudOTe`WCEeMf(h=6TNuq4@6V(#Q1_e,3(fjm&>$P:NZD>^:DP<^hqmY.7ecdrKIt24#h3Y2$$jn_#ddX)D0:Y,LK'jis&p'eMV]k&U,hbK1LL>ct`MEiYqRB@gCk^1fU<U708j2cjls[.s!VbLJO'-Wa8g\ann*Xbmmd?$!RQVWHlrC+`TE>e(mT_<&!R\#MKhqPs:3SSNZ*]]26CY2?:d]DfMCmb5kPqRnr%leh$sY.a2)hlF)qrk8=!g<8p\]fNdkhs9a6^$MoZX0]G;^&IHRbO55?3kO_8lgM!im&o6HZb-4MIf!EOnj%[WIss_lGM7g/5O!N/J$6_3Vf\ME<;WM?8FnY)NmcdbE8;t6B,]<LBcke$9Y7(,pF9El9';U3[9qXC1dBIW..+\Tf:C?8VGZ`Ip*%],Zo^m,YJPF[FIm2Gqk\^3o/#codb_$Dh'nn-)V':N+4C'\];)b-.U70ikF"fI?eU8l5L]$KmCeBqh)g$TFPh9?TB>'=3pHJj5?0bJ[-RP=]4fgrBb(-=PHM+[;l0(X]:NrSMg#&kk29T-l1uko<B@=jlhT,DB\38u%fW;gY-7CpV=R<kSo;<#G5\&qi*SP0qC4^03j5pVq:</kfDfOprhYg]YOYVgo1HWdDnV'PrL`61?TRHJ.R-ooYI*Wkf"5VIs(MuBV3A'cnl)CVMCT4ESkjc3j15U:qZ#LM<:`;aMcY",hp]<=hRdIC_\N%L6D&#L-[5*<cKfi22q<6k/U=j85="F2c26QS?I=%H:]%#8n"M*==6p.tIB%Rbgr1d)YO?2_<:=,"jPc!p!231GmutA.7Ha>,m@3CSMj?J1Yob+\WTJVL(U*&8^8HBX]m%keLF`'#KKdr!:[[3WS_*VCDlWOa>4QXOIXoeCReOp0]V>#oT(YmTk>T.F3`UUWEnfI&oj.ghInLic\G#7Z^L`Jnmo@a6\)cM*CVMM%>P?_K?3T_G9-17Gp?V:aAWQ6I<RC`SjPbu3^FoOjp=T@N"mpe4*j3$Hlghf%O6uC9d/LN8iJMEc0)o/Lf`#1\m=.bMY.42ko"SasmI+'%rhnk/f'i0hp<tmcb(hLS&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2%r(lEoXO=oIBI?+'rq:$g4*UVXjsbiI\r-_h6iQ7rMJ,u?#/,!CMDI?>+OKWQJJs7QMm]2fj/CH?#+0-Dd&^f[?fXVQBqKHe_+5Dfj/B-fl(&bh6iR)[2.Ilf3V^/DonJA^M5C4%fK[U[`mjUO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+F!7c/m*/WkM)dWilc]?;ruMH0Mu@E6[LeO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+E!1`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<h@uN.^pmqEe"2\Ye~>
 endstream
 endobj
-121 0 obj
+127 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -6846,7 +8708,7 @@ endobj
 /Type /Font
 >>
 endobj
-122 0 obj
+128 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -6856,136 +8718,142 @@ endobj
 >>
 endobj
 xref
-0 123
+0 129
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000323 00000 n 
-0000000372 00000 n 
-0000000692 00000 n 
-0000008635 00000 n 
-0001160946 00000 n 
-0001161053 00000 n 
-0001161160 00000 n 
-0001161272 00000 n 
-0001161385 00000 n 
-0001161495 00000 n 
-0001161754 00000 n 
-0001163475 00000 n 
-0001163734 00000 n 
-0001166388 00000 n 
-0001166638 00000 n 
-0001177999 00000 n 
-0001178107 00000 n 
-0001178220 00000 n 
-0001178470 00000 n 
-0001180418 00000 n 
-0001180526 00000 n 
-0001180639 00000 n 
-0001180889 00000 n 
-0001186747 00000 n 
-0001186855 00000 n 
-0001186968 00000 n 
-0001187218 00000 n 
-0001190061 00000 n 
-0001190169 00000 n 
-0001190282 00000 n 
-0001190532 00000 n 
-0001193358 00000 n 
-0001193466 00000 n 
-0001193579 00000 n 
-0001193829 00000 n 
-0001196578 00000 n 
-0001196686 00000 n 
-0001196799 00000 n 
-0001197049 00000 n 
-0001199806 00000 n 
-0001199914 00000 n 
-0001200027 00000 n 
-0001200277 00000 n 
-0001202897 00000 n 
-0001203005 00000 n 
-0001203118 00000 n 
-0001203368 00000 n 
-0001206040 00000 n 
-0001206148 00000 n 
-0001206261 00000 n 
-0001206511 00000 n 
-0001209176 00000 n 
-0001209284 00000 n 
-0001209397 00000 n 
-0001209647 00000 n 
-0001212533 00000 n 
-0001212641 00000 n 
-0001212754 00000 n 
-0001213004 00000 n 
-0001216691 00000 n 
-0001216799 00000 n 
-0001216912 00000 n 
-0001217162 00000 n 
-0001219949 00000 n 
-0001220057 00000 n 
-0001220170 00000 n 
-0001220420 00000 n 
-0001223308 00000 n 
-0001223416 00000 n 
-0001223529 00000 n 
-0001223779 00000 n 
-0001226541 00000 n 
-0001226649 00000 n 
-0001226762 00000 n 
-0001227012 00000 n 
-0001230031 00000 n 
-0001230139 00000 n 
-0001230252 00000 n 
-0001230502 00000 n 
-0001233614 00000 n 
-0001233722 00000 n 
-0001233835 00000 n 
-0001234085 00000 n 
-0001237089 00000 n 
-0001237197 00000 n 
-0001237310 00000 n 
-0001237560 00000 n 
-0001240804 00000 n 
-0001240912 00000 n 
-0001241025 00000 n 
-0001241275 00000 n 
-0001244441 00000 n 
-0001244549 00000 n 
-0001244662 00000 n 
-0001244912 00000 n 
-0001248021 00000 n 
-0001248129 00000 n 
-0001248242 00000 n 
-0001248496 00000 n 
-0001251238 00000 n 
-0001251347 00000 n 
-0001251461 00000 n 
-0001251715 00000 n 
-0001254536 00000 n 
-0001254645 00000 n 
-0001254759 00000 n 
-0001255013 00000 n 
-0001257851 00000 n 
-0001257960 00000 n 
-0001258074 00000 n 
-0001258328 00000 n 
-0001264555 00000 n 
-0001264664 00000 n 
-0001264778 00000 n 
-0001265032 00000 n 
-0001269099 00000 n 
-0001269418 00000 n 
-0001274216 00000 n 
-0001279149 00000 n 
-0001279258 00000 n 
+0000000345 00000 n 
+0000000394 00000 n 
+0000000714 00000 n 
+0000008657 00000 n 
+0001160968 00000 n 
+0001161075 00000 n 
+0001161182 00000 n 
+0001161294 00000 n 
+0001161407 00000 n 
+0001161517 00000 n 
+0001161776 00000 n 
+0001163497 00000 n 
+0001163756 00000 n 
+0001166410 00000 n 
+0001166660 00000 n 
+0001178021 00000 n 
+0001178129 00000 n 
+0001178242 00000 n 
+0001178492 00000 n 
+0001180440 00000 n 
+0001180548 00000 n 
+0001180661 00000 n 
+0001180911 00000 n 
+0001186769 00000 n 
+0001186877 00000 n 
+0001186990 00000 n 
+0001187240 00000 n 
+0001190083 00000 n 
+0001190191 00000 n 
+0001190304 00000 n 
+0001190554 00000 n 
+0001193380 00000 n 
+0001193488 00000 n 
+0001193601 00000 n 
+0001193851 00000 n 
+0001196600 00000 n 
+0001196708 00000 n 
+0001196821 00000 n 
+0001197071 00000 n 
+0001199828 00000 n 
+0001199936 00000 n 
+0001200049 00000 n 
+0001200299 00000 n 
+0001202919 00000 n 
+0001203027 00000 n 
+0001203140 00000 n 
+0001203390 00000 n 
+0001206062 00000 n 
+0001206170 00000 n 
+0001206283 00000 n 
+0001206533 00000 n 
+0001209198 00000 n 
+0001209306 00000 n 
+0001209419 00000 n 
+0001209669 00000 n 
+0001212555 00000 n 
+0001212663 00000 n 
+0001212776 00000 n 
+0001213026 00000 n 
+0001216713 00000 n 
+0001216821 00000 n 
+0001216934 00000 n 
+0001217184 00000 n 
+0001224869 00000 n 
+0001224977 00000 n 
+0001225090 00000 n 
+0001225340 00000 n 
+0001236109 00000 n 
+0001236359 00000 n 
+0001245460 00000 n 
+0001245710 00000 n 
+0001247933 00000 n 
+0001248183 00000 n 
+0001251071 00000 n 
+0001251179 00000 n 
+0001251292 00000 n 
+0001251542 00000 n 
+0001254304 00000 n 
+0001254412 00000 n 
+0001254525 00000 n 
+0001254775 00000 n 
+0001257794 00000 n 
+0001257902 00000 n 
+0001258015 00000 n 
+0001258265 00000 n 
+0001261377 00000 n 
+0001261485 00000 n 
+0001261598 00000 n 
+0001261848 00000 n 
+0001264852 00000 n 
+0001264960 00000 n 
+0001265073 00000 n 
+0001265323 00000 n 
+0001268567 00000 n 
+0001268675 00000 n 
+0001268788 00000 n 
+0001269040 00000 n 
+0001272206 00000 n 
+0001272315 00000 n 
+0001272429 00000 n 
+0001272683 00000 n 
+0001275793 00000 n 
+0001275902 00000 n 
+0001276016 00000 n 
+0001276270 00000 n 
+0001279012 00000 n 
+0001279121 00000 n 
+0001279235 00000 n 
+0001279489 00000 n 
+0001282310 00000 n 
+0001282419 00000 n 
+0001282533 00000 n 
+0001282787 00000 n 
+0001285625 00000 n 
+0001285734 00000 n 
+0001285848 00000 n 
+0001286102 00000 n 
+0001292329 00000 n 
+0001292438 00000 n 
+0001292552 00000 n 
+0001292806 00000 n 
+0001296873 00000 n 
+0001297192 00000 n 
+0001301990 00000 n 
+0001308363 00000 n 
+0001308472 00000 n 
 trailer
 <<
-/Size 123
+/Size 129
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-1279372
+1308586
 %%EOF
