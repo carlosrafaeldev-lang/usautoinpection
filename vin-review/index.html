@@ -179,7 +179,12 @@
           "priceCurrency": "USD",
           "price": "25",
           "availability": "https://schema.org/InStock",
-          "seller": {"@id": "https://www.usautoinspection.com/#business"}
+          "seller": {"@id": "https://www.usautoinspection.com/#business"},
+          "hasMerchantReturnPolicy": {
+            "@type": "MerchantReturnPolicy",
+            "applicableCountry": "US",
+            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+          }
         }
       }
     ]
@@ -300,6 +305,7 @@
             <li><span class="check">✓</span><span style="color:#e2e8f0">Easy-to-understand buyer summary</span></li>
             <li><span class="check">✓</span><span style="color:#e2e8f0">We receive your request immediately after payment</span></li>
           </ul>
+          <p style="margin-top:26px">Full refund if we cannot produce your report. Once delivered, all sales are final.</p>
         </aside>
 
         <div class="formcard">
