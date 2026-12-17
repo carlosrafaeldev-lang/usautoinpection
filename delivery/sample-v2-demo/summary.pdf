@@ -30,7 +30,6 @@ endobj
 /F1 7 0 R
 /F1-0 8 0 R
 /F2 9 0 R
-/F3 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -44,7 +43,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 13727
+/Length 5576
 >>
 stream
 q
@@ -105,148 +104,32 @@ q
 1 0 0 1 52.8 639 cm
 Q
 q
-1 0 0 1 47 593.5 cm
+1 0 0 1 46.8 581 cm
+q
+.788235 .635294 .152941 rg
+n 0 58 3.5 -58 re f*
+.984314 .976471 .956863 rg
+n 3.5 58 514.9 -58 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT 1 0 0 1 0 40 Tm  T* ET
+q
+1 0 0 1 15.5 8 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 31 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (INSPECTION SCHEDULED) Tj T* ET
+Q
+Q
 q
 1 0 0 1 0 0 cm
 q
-%begin table rect clip
-n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.968627 .937255 .854902 rg
-n 0 45.5 168 -45.5 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 6 28 cm
-q
-.372549 .290196 .062745 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 35.332 0 Td (OVERALL CONDITION) Tj T* -35.332 0 Td ET
-Q
-Q
-q
-1 0 0 1 6 8 cm
-q
-.372549 .290196 .062745 rg
-BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 59.336 0 Td (FAIR) Tj T* -59.336 0 Td ET
-Q
-Q
-q
-1 J
-1 j
-.890196 .827451 .643137 RG
-.8 w
-Q
-Q
-q
-1 J
-1 j
-.890196 .827451 .643137 RG
-.8 w
-n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
-S
-n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
-S
-Q
-Q
-BT 1 0 0 1 168 35.5 Tm  T* ET
-q
-1 0 0 1 175 0 cm
-q
-%begin table rect clip
-n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.968627 .937255 .854902 rg
-n 0 45.5 168 -45.5 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 6 28 cm
-q
-.372549 .290196 .062745 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 36.444 0 Td (BUYER CONFIDENCE) Tj T* -36.444 0 Td ET
-Q
-Q
-q
-1 0 0 1 6 8 cm
-q
-.372549 .290196 .062745 rg
-BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 32.224 0 Td (MODERATE) Tj T* -32.224 0 Td ET
-Q
-Q
-q
-1 J
-1 j
-.890196 .827451 .643137 RG
-.8 w
-Q
-Q
-q
-1 J
-1 j
-.890196 .827451 .643137 RG
-.8 w
-n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
-S
-n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
-S
-Q
-Q
-BT 1 0 0 1 343 35.5 Tm  T* ET
-q
-1 0 0 1 350 0 cm
-q
-%begin table rect clip
-n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
-%end table rect clip
-.976471 .913725 .905882 rg
-n 0 45.5 168 -45.5 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 6 28 cm
-q
-.690196 .164706 .12549 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 41.776 0 Td (ATTENTION ITEMS) Tj T* -41.776 0 Td ET
-Q
-Q
-q
-1 0 0 1 6 8 cm
-q
-.690196 .164706 .12549 rg
-BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 73.552 0 Td (7) Tj T* -73.552 0 Td ET
-Q
-Q
-q
-1 J
-1 j
-.890196 .701961 .682353 RG
-.8 w
-Q
-Q
-q
-1 J
-1 j
-.890196 .701961 .682353 RG
-.8 w
-n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
-S
-n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
-S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
-S
-n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
-S
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL (Inspection scheduled This section is ready and waiting \227 its photos and results appear here as the) Tj T* (inspection progresses.) Tj T* ET
 Q
 Q
 q
@@ -254,88 +137,101 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 583.5 cm
+Q
+Q
 Q
 q
-1 0 0 1 47 426.06 cm
+1 0 0 1 52.8 575 cm
+Q
 q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 19.44 cm
+1 0 0 1 46.8 443 cm
 q
 .956863 .945098 .917647 rg
-n 0 138 92 -138 re f*
+n 0 132 110 -132 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 8 120.5 cm
+1 0 0 1 8 114.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118 113.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (2021 Honda CR-V EX-L) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 92.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (VIN) Tj T* ET
+Q
+Q
+q
+1 0 0 1 118 91.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (5J6RW2H85ML012345) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 70.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Mileage) Tj T* ET
 Q
 Q
 q
-1 0 0 1 100 119.5 cm
+1 0 0 1 118 69.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (58,214 miles \(documented\)) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (58,214 miles \(documented, dashboard odometer photograph\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 98.5 cm
+1 0 0 1 8 48.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Photos) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Client) Tj T* ET
 Q
 Q
 q
-1 0 0 1 100 97.5 cm
+1 0 0 1 118 47.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (40 photos, plus 2 videos) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Sample Client) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 62.5 cm
+1 0 0 1 8 26.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 17.7 Tm /F2 10.3 Tf 14 TL (Diagnostic) Tj T* (scan) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Inspection date) Tj T* ET
 Q
 Q
 q
-1 0 0 1 100 75.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (4 systems \227 no fault codes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 41.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle history) Tj T* ET
-Q
-Q
-q
-1 0 0 1 100 25.5 cm
+1 0 0 1 118 25.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Reviewed \227 2 owners, 3 services,) Tj T* (damage reported) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (December 16, 2026) Tj T* ET
 Q
 Q
 q
 1 0 0 1 8 4.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Road test) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Location) Tj T* ET
 Q
 Q
 q
-1 0 0 1 100 3.5 cm
+1 0 0 1 118 3.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Performed) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Sample Motors \227 Fort Myers) Tj T* ET
 Q
 Q
 q
@@ -343,242 +239,46 @@ q
 1 j
 .866667 .835294 .760784 RG
 .5 w
-n 0 138 m 292 138 l S
-n 0 0 m 292 0 l S
-n 0 0 m 0 138 l S
-n 292 0 m 292 138 l S
-n 0 116 m 292 116 l S
-n 0 94 m 292 94 l S
-n 0 59 m 292 59 l S
-n 0 22 m 292 22 l S
-n 92 0 m 92 138 l S
+n 0 132 m 518.4 132 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 132 l S
+n 518.4 0 m 518.4 132 l S
+n 0 110 m 518.4 110 l S
+n 0 88 m 518.4 88 l S
+n 0 66 m 518.4 66 l S
+n 0 44 m 518.4 44 l S
+n 0 22 m 518.4 22 l S
+n 110 0 m 110 132 l S
 Q
 Q
 Q
 q
-1 0 0 1 300 141.44 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL 37.8 0 Td (Buyer Confidence Level) Tj T* -37.8 0 Td ET
-Q
+1 0 0 1 52.8 431 cm
 Q
 q
-1 0 0 1 300 139.44 cm
-Q
-q
-1 0 0 1 300 123.44 cm
-q
-.690196 .490196 .062745 rg
-BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL 71.807 0 Td (MODERATE) Tj T* -71.807 0 Td ET
-Q
-Q
-q
-1 0 0 1 300 119.44 cm
-Q
-q
-1 0 0 1 300 34 cm
-q
-1 0 0 1 0 0 cm
-0 0 0 RG
-1 w
-0 J
-0 j
-[] 0 d
-0 0 0 rg
-BT /F3 10 Tf 12 TL ET
-BT /F3 10 Tf 12 TL ET
-q
-.48 0 0 .48 0 0 cm
-q
-.690196 .164706 .12549 rg
-1 w
-0 J
-0 j
-[] 0 d
-n 180 26 m 106 154.1718 l 60.20864 127.7341 32 78.87531 32 26 c h
-f*
-Q
-q
-.85098 .603922 .090196 rg
-1 w
-0 J
-0 j
-[] 0 d
-n 180 26 m 254 154.1718 l 208.2086 180.6094 151.7914 180.6094 106 154.1718 c h
-f*
-Q
-q
-.117647 .490196 .27451 rg
-1 w
-0 J
-0 j
-[] 0 d
-n 180 26 m 328 26 l 328 78.87531 299.7914 127.7341 254 154.1718 c h
-f*
-Q
-q
-1 1 1 rg
-1 w
-0 J
-0 j
-[] 0 d
-n 180 26 m 281 26 l 281 81.78076 235.7808 127 180 127 c 124.2192 127 79 81.78076 79 26 c h
-f*
-Q
-q
-BT /F2 13 Tf 15.6 TL ET
-BT /F2 13 Tf 15.6 TL ET
-.690196 .164706 .12549 rg
-BT 1 0 0 1 -2.329 28 Tm (LOW) Tj T* ET
-Q
-q
-BT /F2 13 Tf 15.6 TL ET
-BT /F2 13 Tf 15.6 TL ET
-.117647 .490196 .27451 rg
-BT 1 0 0 1 332 28 Tm (HIGH) Tj T* ET
-Q
-q
-.062745 .094118 .152941 RG
-3 w
-0 J
-0 j
-[] 0 d
-n 180 26 m 180 162 l S
-Q
-q
-.062745 .094118 .152941 rg
-1 w
-0 J
-0 j
-[] 0 d
-n
-191 26 m
-191 32.07513 186.0751 37 180 37 c
-173.9249 37 169 32.07513 169 26 c
-169 19.92487 173.9249 15 180 15 c
-186.0751 15 191 19.92487 191 26 c
-f*
-Q
-q
-.85098 .603922 .090196 rg
-1 w
-0 J
-0 j
-[] 0 d
-n
-185 26 m
-185 28.76142 182.7614 31 180 31 c
-177.2386 31 175 28.76142 175 26 c
-175 23.23858 177.2386 21 180 21 c
-182.7614 21 185 23.23858 185 26 c
-f*
-Q
-Q
-Q
-Q
-q
-1 0 0 1 300 32 cm
-Q
-q
-1 0 0 1 300 20 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 62.2495 0 Td (BUYER CONFIDENCE) Tj T* -62.2495 0 Td ET
-Q
-Q
-q
-1 0 0 1 300 0 cm
-q
-.690196 .490196 .062745 rg
-BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 63.224 0 Td (MODERATE) Tj T* -63.224 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 52.8 416.06 cm
-Q
-q
-1 0 0 1 52.8 416.06 cm
-Q
-q
-1 0 0 1 52.8 400.06 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 358.46 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 1 \227 Front driver tire tread measured at 3/32 in - replacement due now.) Tj /F1 9.6 Tf ( The front driver tire measured 3/32 in) Tj T* (of tread at the wear bars \(measured \227 tread depth gauge\), inside the replace-now band of the unified scale. This tire) Tj T* (governs the tire verdict and should be replaced before the vehicle is driven on a long trip.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 355.46 cm
-Q
-q
-1 0 0 1 52.8 318.86 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 2 \227 Rear passenger tire tread measured at 6/32 in - replacement approaching.) Tj /F1 9.6 Tf ( The rear passenger tire) Tj T* (measured 6/32 in of tread \(measured \227 tread depth gauge\), in the replace-soon band. Plan its replacement with the) Tj T* (front axle work so tread depths stay matched on this all-wheel-drive vehicle.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 315.86 cm
-Q
-q
-1 0 0 1 52.8 279.26 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 3 \227 Rear passenger brake pads measured at 5 mm - replacement approaching.) Tj /F1 9.6 Tf ( The rear passenger brake) Tj T* (pads measured 5 mm \(measured \227 brake pad gauge at the corner, without removing the wheel\), in the replace-soon) Tj T* (band. The other corners measured 8 to 10 mm. Budget for rear pads in the coming months.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 276.26 cm
-Q
-q
-1 0 0 1 52.8 239.66 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 4 \227 Front passenger wheel shows curb damage on the rim edge.) Tj /F1 9.6 Tf ( Curb damage was observed on the rim) Tj T* (edge of the front passenger wheel, as photographed. The tire sidewall at that corner showed no cut or bulge at the) Tj T* (surfaces visible on site; have the wheel checked for balance when the tires are replaced.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 236.66 cm
-Q
-q
-1 0 0 1 52.8 200.06 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 5 \227 Tire pressure monitoring warning light on at start-up; one sensor not reading.) Tj /F1 9.6 Tf ( The tire-pressure) Tj T* (warning light was on at start-up and one sensor was not reading during the inspection. Until the sensor is repaired or) Tj T* (replaced, tire pressures on this vehicle must be checked manually with a gauge.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 197.06 cm
-Q
-q
-1 0 0 1 46.8 111.06 cm
+1 0 0 1 46.8 319 cm
 q
 %begin table rect clip
-n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 79 l 518.4 82.8696 515.2696 86 511.4 86 c 7 86 l 3.1304 86 0 82.8696 0 79 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 105 l 518.4 108.8696 515.2696 112 511.4 112 c 7 112 l 3.1304 112 0 108.8696 0 105 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 86 518.4 -86 re f*
+n 0 112 518.4 -112 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 12 15 cm
+1 0 0 1 12 10 cm
 q
-56 0 0 56 0 0 cm
+92 0 0 92 0 0 cm
 /FormXob.21f56086fff9f6691e8a84a9796f9f10 Do
 Q
 Q
 q
-1 0 0 1 90 10 cm
+1 0 0 1 126 15.75 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 48.5 cm
+1 0 0 1 0 63 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Everything for this vehicle, in one place) Tj T* ET
@@ -588,7 +288,7 @@ q
 1 0 0 1 0 16.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL (Scan to open your inspection app: the full report, the diagnostic report, the vehicle) Tj T* (history report, all photos and the inspection videos.) Tj T* ET
+BT 1 0 0 1 0 33.2 Tm /F1 10.3 Tf 14.5 TL -0.003277 Tw (Scan to open your inspection page: the full report, the diagnostic report, the vehicle) Tj T* 0 Tw (history report, all photos and the inspection videos will appear there as the) Tj T* (inspection is completed.) Tj T* ET
 Q
 Q
 q
@@ -613,24 +313,14 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 83.9511 m 3.3152 85.2174 5.0652 86 7 86 c 511.4 86 l 513.3348 86 515.0848 85.2174 516.3511 83.9511 c
+n 2.0489 109.9511 m 3.3152 111.2174 5.0652 112 7 112 c 511.4 112 l 513.3348 112 515.0848 111.2174 516.3511 109.9511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 511.4 0 l 513.3348 0 515.0848 .7826 516.3511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 79 l 0 80.9348 .7826 82.6848 2.0489 83.9511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 105 l 0 106.9348 .7826 108.6848 2.0489 109.9511 c
 S
-n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 79 l 518.4 80.9348 517.6174 82.6848 516.3511 83.9511 c
+n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 105 l 518.4 106.9348 517.6174 108.6848 516.3511 109.9511 c
 S
-Q
-Q
-q
-1 0 0 1 52.8 105.06 cm
-Q
-q
-1 0 0 1 52.8 48.06 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 49.8 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
 Q
 Q
  
@@ -712,34 +402,24 @@ endobj
 /Type /Font
 >>
 endobj
-10 0 obj
-<<
-/BaseFont /Times-Roman
-/Encoding /WinAnsiEncoding
-/Name /F3
-/Subtype /Type1
-/Type /Font
->>
-endobj
 xref
-0 11
+0 10
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
 0000000113 00000 n 
 0000000162 00000 n 
-0000000469 00000 n 
-0000014249 00000 n 
-0000019332 00000 n 
-0000019439 00000 n 
-0000019546 00000 n 
-0000019658 00000 n 
+0000000458 00000 n 
+0000006086 00000 n 
+0000011169 00000 n 
+0000011276 00000 n 
+0000011383 00000 n 
 trailer
 <<
-/Size 11
+/Size 10
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-19768
+11495
 %%EOF
