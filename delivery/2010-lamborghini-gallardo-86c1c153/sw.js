@@ -24,7 +24,7 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-2010-lamborghini-gallardo-86c1c153-vb47f976f';
+const CACHE = 'usai-2010-lamborghini-gallardo-86c1c153-ve3006554';
 const PRECACHE = ["./", "client-concerns.html", "convertible-top.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/inspection-report.pdf", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/summary-1-page.pdf", "assets/vehicle-history.pdf"];
 
 self.addEventListener('install', e => {
