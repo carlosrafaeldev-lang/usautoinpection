@@ -3,10 +3,10 @@
   "slug": "sample-v2-demo",
   "preInspection": true,
   "counts": {
-    "photos": 20,
+    "photos": 28,
     "videos": 1,
     "documents": 1,
-    "attentionItems": 1,
+    "attentionItems": 6,
     "codes": 0,
     "sections": 12
   },
@@ -40,18 +40,18 @@
     "video.html"
   ],
   "pieces": {
-    "app:main": "1661f6293a5e846bdee57a346bb7c083f4cf749e77325e11bfc098acc4c66382",
-    "app:documents": "8cee3726fcced0453142ef0234faf5a370a8fb75ddf80242abfd3988ad65c582",
-    "app:concerns": "c1a653ddaaa6d63188605741a3a1c890d48497b198722f15649fc2810e2454ae",
-    "app:exterior": "6a7064938ca538602288321da518059610756d9e92543e835523a90b63bb8bfd",
-    "app:interior": "f1bd3b0082fc01da46b3e36c907e71f2367eb4d9dec190d6c1b8c418bc27a266",
-    "app:tires": "911e83931f003f10a62d76f648b1f2af33fc80d957574bb98aeff56ca74bd218",
-    "app:engine": "47dfecdfcc25f56e5bb1ba3a622bdb9cb28cf7d167be556d5872d87231c41997",
-    "app:under": "df66d585ec97cac2fbe4983fc970c4ce2509a48a48a526f5079efa5553cf3db6",
-    "app:trunk": "24f4c23d288a77f8d5fc33beb556a5980a34226f620967fbacddc3d7d1df6962",
-    "app:scan": "f54d67d352734acc67b2e9a84a9488c98e00f35c34140086c1a1900fc6279943",
-    "app:road": "a4a4aeaeee2522286a92f31ce40d943fb788624c83cdde30f42efc8721455c30",
-    "app:video": "e9da7a8d668bb70d0fa6e244ad8d483ef1fa4f94a13f3f004cce0f53a4344905"
+    "app:main": "7399865c46620ca8aa4f6c5c6d18d886a320cc2835207230e9cbaa1e3d8f3895",
+    "app:documents": "314280222b1f021f32ccb8da5df3c17c7cf18755f9f5890b44bc97ecb51a0e63",
+    "app:concerns": "76a574c5e7d06dbb71c904a7d5f283d13871f459735c8e62376088c0c83d4b48",
+    "app:exterior": "125cb5cf6a3beb18d8d36e12845232b712af19b8154c01331dbe1a0c81305738",
+    "app:interior": "2ef748d6d93d7f15568e09d341823989dc5ab7713426cd5af368e9638ac37eee",
+    "app:tires": "ebefc09d914a1821580f7cda74ecba3510eabb88ddb0f25280c8fa4840e1245e",
+    "app:engine": "d75543f9b100b60776ddb41e5e3bfe2ab87c90ee12ceb2a75950f433a967e9ef",
+    "app:under": "748262f9aab9e3a676ccd9a4d349dd7dd7e7f20e8c5ec33b0e42817019d599a4",
+    "app:trunk": "ba77ee7118b4bcecd276ba62ad82f8c4475e646f8660c9f4f9b8aa239aeb5885",
+    "app:scan": "47b46c0815132b5948e4d920246c15be1c565ef403a6c3215d9ee6b9533431c5",
+    "app:road": "763e60c010b41be7847b38ae38f08db7b1cf615149fa69567367c6348105cebe",
+    "app:video": "ef4568650fbcf8085a9dd3c9a5f6b5a04a820cac9bc023314efcde8cd8493d88"
   },
   "gallerySha256": [
     "83a8aaa8df252f733763c9e37e2fd85d9ab0485c409c0b88c450713924756008",
@@ -74,9 +74,17 @@
     "f3e96708ae9f9fa5b01b5641e274c5c9d439951188e37426b257913c8b5e2891",
     "d3e970ae0c228e8dbaf0f4b0a7865a7c3645695dfd6efd369d331472c6eb546f",
     "907e4f4211b1c4c8fb1bc2acfda0324209c4ba9313783f18c13c33528d3af9ab",
-    "0ed98a98c39e0884c3afd5478eb5b48d13adad2832b194484d8bb95caf377dcd"
+    "0ed98a98c39e0884c3afd5478eb5b48d13adad2832b194484d8bb95caf377dcd",
+    "f5bb38c4dbb8eeb0bf9a171ea012bce6221d321235268a2bf886bdbd60dfceff",
+    "7a5e3a1e4c6fd09c133fbd2b902a699ad82b5e7b14978e08b1f3d007a6f6db4e",
+    "efd8fb2ea7d20bc8548100d32ba28f3017cc8e589fa7e8a1cc540edf6d5235ef",
+    "b92ed65fdc9e021c250cbb23620af13b166ab06fa48ac830236d5b240ce5bef6",
+    "a7baec93739a8ec5631fd0e37683af08a3f716f521e5529fb283d268f117218f",
+    "01c52b82d022b1ecf1ffd78fcf27312ea695c01051729f4da7673353814a2796",
+    "749475330563177eebff7a8710159d026a6a58bc5c03256f912f3ee89fa3e65b",
+    "76450239dbaaf4968195038e5778de8da27200c177ebb7ecb128e33f1946530d"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-949ae060621a0a38"
+  "buildId": "BLD-aa22e7fca1fbbb07"
 }
