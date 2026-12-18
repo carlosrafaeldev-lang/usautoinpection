@@ -42,7 +42,7 @@
     --sar:env(safe-area-inset-right, 0px);
     --barh:68px; /* phone bottom app bar height, before the bottom inset */
   }
-  body.bigtext{--t12:16px; --t14:19px; --t16:22px; --t20:28px; --t26:36px; --t34:47px}
+  body.bigtext{--t12:13px; --t14:15px; --t16:17px; --t20:21px; --t26:28px; --t34:36px}
   *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
   html,body{height:100%}
   html{background:var(--navy)}
@@ -228,14 +228,14 @@
   .neg-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
             padding:18px calc(16px + var(--sar)) calc(30px + var(--sab)) calc(16px + var(--sal))}
   .neg-in{max-width:640px;margin:0 auto}
-  .neg-in h2{font-size:var(--t26);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}
+  .neg-in h2{font-size:var(--t20);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}
   .neg-loc{color:var(--mut);font-size:var(--t16);margin-top:4px}
   .neg-verd{margin-top:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);
             border-radius:14px;padding:8px 16px}
-  .neg-vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0}
+  .vbtn{background:none;border:0;padding:0;font:inherit;cursor:pointer} button.st{cursor:pointer;border:0;font:inherit} .neg-vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0}
   .neg-vrow + .neg-vrow{border-top:1px dashed var(--line)}
-  .neg-vrow .k{font-size:15px;font-weight:700;color:var(--mut);letter-spacing:.5px}
-  .neg-vrow .st{font-size:var(--t20);padding:8px 18px;font-family:'USAI Display',Arial,Helvetica,sans-serif}
+  .neg-vrow .k{font-size:var(--t14);font-weight:700;color:var(--mut);letter-spacing:.5px}
+  .neg-vrow .st{font-size:var(--t16);padding:6px 14px;font-family:'USAI Display',Arial,Helvetica,sans-serif}
   .neg-sec{margin:24px 0 10px;font-size:var(--t16);font-weight:700;color:var(--navy);letter-spacing:.8px}
   .neg-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
   .neg-item .nh{display:flex;gap:11px;align-items:center;margin-bottom:9px}
@@ -620,7 +620,7 @@ try{
 }catch(e){}
 function t(k){ return (STRINGS[LANG] && STRINGS[LANG][k]) || STRINGS.en[k] || k; }
 function vw(w){ return LANG === 'es' ? (VERD_ES[String(w).toUpperCase()] || w) : w; }
-function confSegCls(w){ w = String(w).toUpperCase(); if(w==='HIGH'||w==='ALTA') return 'good'; if(w==='LOW'||w==='VERY LOW'||w==='POOR'||w==='BAJA'||w==='MUY BAJA'||w==='MALO') return 'bad'; return 'amber'; }
+function confSegCls(w){ w = String(w).toUpperCase(); if(w==='HIGH'||w==='ALTA') return 'good'; if(w.includes('LOW')||w==='POOR'||w.includes('BAJA')||w==='MALO') return 'bad'; return 'amber'; }
 function confPillInner(v){ const m = String(v).match(/^(.+?)\s+(TO|A)\s+(.+)$/); if(!m) return null; return '<span class="' + confSegCls(m[1]) + '">' + m[1] + '</span><span class="s-t">' + m[2] + '</span><span class="' + confSegCls(m[3]) + '">' + m[3] + '</span>'; }
 function confSpanHTML(v){ const p = confPillInner(vw(v)); if(p) return '<span class="st cfp">' + p + '</span>'; return '<span class="st ' + confSegCls(v) + '">' + vw(v) + '</span>'; }
 
@@ -1458,6 +1458,7 @@ function openNeg(){
 }
 function closeNeg(){ negEl.classList.remove('open'); }
 document.getElementById('negBack').addEventListener('click', closeNeg);
+negEl.addEventListener('click',e=>{const b=e.target.closest('[data-verdict]'); if(b) openVerdict(b.dataset.verdict);});
 
 /* ================= VERDICT CARD (seller view) =================
    The two ratings, big, with the confidence gauge — the same card the
@@ -1465,8 +1466,8 @@ document.getElementById('negBack').addEventListener('click', closeNeg);
 function verdictCardHTML(){
   if(!L_JOB.verdict) return '';
   return '<div class="neg-verd">'
-    +'<div class="neg-vrow"><span class="k">'+t('overallC')+'</span><span class="st '+(['GOOD','HIGH','EXCELLENT'].includes(L_JOB.verdict.overall.toUpperCase())?'good':['POOR','LOW','VERY LOW','BAD'].includes(L_JOB.verdict.overall.toUpperCase())?'bad':'amber')+'">'+vw(L_JOB.verdict.overall)+'</span></div>'
-    +'<div class="neg-vrow"><span class="k">'+t('confidenceC')+'</span><span>'+gaugeSVG(L_JOB.verdict.confidence)+'</span>'+confSpanHTML(L_JOB.verdict.confidence)+'</div>'
+    +'<div class="neg-vrow"><span class="k">'+t('overallC')+'</span><button type="button" data-verdict="overall" class="st '+(['GOOD','HIGH','EXCELLENT'].includes(L_JOB.verdict.overall.toUpperCase())?'good':['POOR','LOW','VERY LOW','BAD'].includes(L_JOB.verdict.overall.toUpperCase())?'bad':'amber')+'">'+vw(L_JOB.verdict.overall)+'</button></div>'
+    +'<div class="neg-vrow"><span class="k">'+t('confidenceC')+'</span><span>'+gaugeSVG(L_JOB.verdict.confidence)+'</span>'+'<button type="button" data-verdict="confidence" class="vbtn">'+confSpanHTML(L_JOB.verdict.confidence)+'</button></div>'
     +'</div>';
 }
 /* ================= VERDICT SHEETS (hero chips, main page) =================
