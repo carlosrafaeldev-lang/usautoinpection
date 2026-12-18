@@ -1,0 +1,63 @@
+{
+  "jobId": "tal-bach-mclaren",
+  "slug": "2025-mclaren-750s-6ad32a24",
+  "preInspection": true,
+  "counts": {
+    "photos": 0,
+    "videos": 0,
+    "documents": 1,
+    "attentionItems": 0,
+    "codes": 0,
+    "sections": 13
+  },
+  "verdict": null,
+  "sections": [
+    "main",
+    "documents",
+    "concerns",
+    "exterior",
+    "interior",
+    "tires",
+    "engine",
+    "under",
+    "trunk",
+    "road",
+    "vehicle-history",
+    "convertible-top",
+    "frunk"
+  ],
+  "pages": [
+    "client-concerns.html",
+    "convertible-top.html",
+    "documents.html",
+    "engine.html",
+    "exterior.html",
+    "frunk.html",
+    "index.html",
+    "interior.html",
+    "road-test.html",
+    "tires-brakes.html",
+    "trunk.html",
+    "underneath.html",
+    "vehicle-history.html"
+  ],
+  "pieces": {
+    "app:main": "489882c867ffcc0ed2bd8f48019fa2b26575f1716c2a7885929a9079f6b5d765",
+    "app:documents": "a816ac8063b02b6c68584894aedb454c649fdaa1c6acf90f7bebbd4961f47d52",
+    "app:concerns": "c2100125e97e87c85e0f804ea88739e622af37a10c361851acd1d38cce799211",
+    "app:exterior": "68b294e81754f62a4fa36fe3c6ab18051e6639807c35a731a2f612772dce2e22",
+    "app:interior": "312c7ba1548205253101c2002d35dea5301b9d7fb9f71386931625926d173480",
+    "app:tires": "b8f2cc4cda020e41a89eb945c62524bdef097bf0b2ff59e9186ef4e49de0be53",
+    "app:engine": "2a523710ebcd3efedb6d87988ca613df08382fad55fdc933260268fe6dae884a",
+    "app:under": "4f2037b1d2f1dd7168e97018182a0ec90b956531598e9cb03ed5c7dc2989a718",
+    "app:trunk": "dde4b40eeea5d94bfef26cd155384ae6deae6cb098f518bed478931abe68a668",
+    "app:road": "878d6eb5ac65a3540076cb92763d237af9ad64bc409ce5b71e90e87d6e5ef6cd",
+    "app:vehicle-history": "66a362ca3ef717360bffdad5d59eaf7b4b91721c8ce27f1db982e40f2f9e3d19",
+    "app:convertible-top": "80c9c8b891ba67d8b5c120d5eaac158722770e8fd3fed9823bbe390502d13d21",
+    "app:frunk": "ac9e88452fc205c5a3093db226688da7e8b65047c78642cb1f238145471c82b1"
+  },
+  "gallerySha256": [],
+  "shareImage": "assets/share.jpg",
+  "systemVersion": "2.0.0",
+  "buildId": "BLD-6d00b25fd02a9d48"
+}
