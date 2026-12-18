@@ -8,8 +8,8 @@ endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 2
-/Kids [ 4 0 R 12 0 R ]
+/Count 1
+/Kids [ 4 0 R ]
 >>
 endobj
 3 0 obj
@@ -30,8 +30,7 @@ endobj
 /F1 7 0 R
 /F1-0 8 0 R
 /F2 9 0 R
-/F2-0 10 0 R
-/F3 11 0 R
+/F3 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -45,7 +44,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 13648
+/Length 14196
 >>
 stream
 q
@@ -294,7 +293,7 @@ q
 1 0 0 1 100 97.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (108 photos, plus 2 videos) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (111 photos, plus 2 videos) Tj T* ET
 Q
 Q
 q
@@ -308,7 +307,7 @@ q
 1 0 0 1 100 75.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (6 systems \227 5 stored code\(s\)) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (7 systems \227 6 stored code\(s\)) Tj T* ET
 Q
 Q
 q
@@ -336,7 +335,7 @@ q
 1 0 0 1 100 3.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Performed) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Performed \227 3 miles driven) Tj T* ET
 Q
 Q
 q
@@ -512,52 +511,52 @@ BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS \227 5 OF 18 \(+13 MO
 Q
 Q
 q
+1 0 0 1 52.8 351.5 cm
+q
+BT 1 0 0 1 0 24.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 1 \227 MAJOR: Active P0019 cam/crank correlation fault, Bank 2 \(check engine light on\).) Tj /F1 8.8 Tf ( Active/static fault P0019 in) Tj T* (ECM2: crankshaft\226camshaft position correlation, Bank 2 Sensor A, upper limit exceeded. The Bank 2 cam/crank correlation is out) Tj T* (of range, consistent with the check engine light observed on site.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 348.5 cm
+Q
+q
+1 0 0 1 52.8 326.5 cm
+q
+BT 1 0 0 1 0 13.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 2 \227 Check engine light on with the engine running.) Tj /F1 8.8 Tf ( Inspector-reported on site: the check engine light was on with the) Tj T* -0.122063 Tw (engine running. Stored fault codes require diagnostic scanning; see the Scan section for the connection result and any codes read.) Tj T* 0 Tw ET
+Q
+Q
+q
 1 0 0 1 52.8 323.5 cm
+Q
 q
-BT 1 0 0 1 0 51.4 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 1 \227 Accident reported in the vehicle history \227 03/11/2015.) Tj /F1 9.6 Tf ( Documented item from the vehicle history report) Tj T* (\(source: CARFAX vehicle history report; the VIN inside the document was verified against this vehicle\): 03/11/2015) Tj T* (accident reported with another motor vehicle \227 damage to the left rear, disabling damage reported, vehicle towed,) Tj T* (airbags did not deploy. This is a documentary item confirmed by the verified document, not an on-site photo) Tj T* (observation.) Tj T* ET
+1 0 0 1 52.8 290.5 cm
+q
+BT 1 0 0 1 0 24.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 3 \227 Warning lights on the cluster \227 check engine and traction/ESP stayed on.) Tj /F1 8.8 Tf ( Inspector-confirmed: the check engine) Tj T* (and traction/ESP lights stayed on with the engine running and for the entire limited drive. See the Scan section for the active) Tj T* (P0019 fault.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 320.5 cm
+1 0 0 1 52.8 287.5 cm
 Q
 q
-1 0 0 1 52.8 259.5 cm
+1 0 0 1 52.8 243.5 cm
 q
-BT 1 0 0 1 0 51.4 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 2 \227 Accident reported in the vehicle history \227 07/25/2015.) Tj /F1 9.6 Tf ( Documented item from the vehicle history report) Tj T* (\(source: CARFAX vehicle history report; the VIN inside the document was verified against this vehicle\): 07/25/2015) Tj T* (accident reported \227 vehicle involved in a rear-end collision with another motor vehicle, damage to the rear and right) Tj T* (rear, airbags did not deploy. This is a documentary item confirmed by the verified document, not an on-site photo) Tj T* (observation.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 256.5 cm
-Q
-q
-1 0 0 1 52.8 219.9 cm
-q
-BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 3 \227 Only one key presented with the vehicle.) Tj /F1 9.6 Tf ( Inspector-reported on site: only one key was presented with the) Tj T* (vehicle. A second key was not provided at the inspection; confirm with the seller whether a second key exists, as a) Tj T* (replacement Lamborghini key and programming can be costly.) Tj T* ET
+BT 1 0 0 1 0 35.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 4 \227 Oil leak present underneath \227 wet residue on undertray, source not identified.) Tj /F1 8.8 Tf ( Inspector-confirmed on site: an oil) Tj T* (leak is present underneath, with wet oil residue on the undertray at a seam. The source was not identified because the undertrays) Tj T* (were not removed and no lift was available at this private property; ground-level access only. No oil leak was observed in the) Tj T* (visible engine-bay top areas, but concealed areas were not verified.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 216.9 cm
+1 0 0 1 52.8 240.5 cm
 Q
 q
-1 0 0 1 52.8 192.5 cm
+1 0 0 1 52.8 196.5 cm
 q
-BT 1 0 0 1 0 14.8 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 4 \227 Rear honeycomb grille fading/oxidation.) Tj /F1 9.6 Tf ( Inspector-confirmed at closing: the rear honeycomb grille shows) Tj T* (visible fading/oxidation whitening on the mesh.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 189.5 cm
-Q
-q
-1 0 0 1 52.8 165.1 cm
-q
-BT 1 0 0 1 0 14.8 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 5 \227 Minor cosmetic details on the exterior.) Tj /F1 9.6 Tf ( Inspector-reported on site: minor cosmetic details were noted on) Tj T* (the exterior, consistent with the vehicle's age and mileage. See the exterior close-up photos in this section.) Tj T* ET
+BT 1 0 0 1 0 35.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 5 \227 Slight milky emulsion residue on the oil filler cap \227 cause not determined.) Tj /F1 8.8 Tf ( Inspector-confirmed on site: a slight) Tj T* (milky, moisture-emulsion residue is present on the engine oil filler cap. The cause was not determined in this inspection:) Tj T* (condensation from short trips and coolant contamination are both possible causes of this appearance, and distinguishing them) Tj T* (requires further testing. No head-gasket conclusion is drawn.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 162.1 cm
+1 0 0 1 52.8 193.5 cm
 Q
 q
-1 0 0 1 46.8 76.1 cm
+1 0 0 1 46.8 107.5 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 79 l 518.4 82.8696 515.2696 86 511.4 86 c 7 86 l 3.1304 86 0 82.8696 0 79 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -625,13 +624,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 70.1 cm
+1 0 0 1 52.8 101.5 cm
 Q
 q
-1 0 0 1 52.8 41.6 cm
+1 0 0 1 52.8 44.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 21.3 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw ET
+BT 1 0 0 1 0 49.8 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
 Q
 Q
  
@@ -715,15 +714,6 @@ endobj
 endobj
 10 0 obj
 <<
-/BaseFont /Helvetica-Bold
-/Encoding /WinAnsiEncoding
-/Name /F2
-/Subtype /Type1
-/Type /Font
->>
-endobj
-11 0 obj
-<<
 /BaseFont /Times-Roman
 /Encoding /WinAnsiEncoding
 /Name /F3
@@ -731,155 +721,25 @@ endobj
 /Type /Font
 >>
 endobj
-12 0 obj
-<<
-/Contents 13 0 R
-/MediaBox [ 0 0 612 792 ]
-/Resources <<
-/Font <<
-/F1 7 0 R
-/F1-0 8 0 R
-/F2 9 0 R
-/F2-0 10 0 R
-/F3 11 0 R
->>
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
-/Annots [ ]
-/Parent 2 0 R
->>
-endobj
-13 0 obj
-<<
-/Length 1541
->>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 52.8 729.5 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 21.3 Tm /F1 7.2 Tf 9.5 TL (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
-Q
-Q
- 
-
-Q
-q
-0.0 0.0 612 792 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-0 12 Tf
-14.4 TL
-ET
-0.062745 0.094118 0.152941 rg
-n
-0 748 612 44 re
-f*
-0.788235 0.635294 0.152941 rg
-n
-0 745 612 3 re
-f*
-1 1 1 rg
-BT
-/F2-0 11.5 Tf
-13.8 TL
-ET
-BT
-1 0 0 1 46.8 767 Tm
-(U\056S\056 AUTO ) Tj
-T*
-ET
-0.788235 0.635294 0.152941 rg
-BT
-1 0 0 1 108.141 767 Tm
-(INSPECTION) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 46.8 755 Tm
-(Pre\055Purchase Inspection Report) Tj
-T*
-ET
-1 1 1 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 402.2125 767 Tm
-(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-0 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 450.384 755 Tm
-(mflautomotivegroup\100gmail\056com) Tj
-T*
-ET
-0.866667 0.835294 0.760784 RG
-0.6 w
-n
-46.8 37.4 m
-565.2 37.4 l
-S
-0.352941 0.4 0.458824 rg
-BT
-/F1-0 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 46.8 27 Tm
-(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
-T*
-ET
-BT
-1 0 0 1 538.2635 27 Tm
-(Page 2) Tj
-T*
-ET
-Q
-
-endstream
-endobj
 xref
-0 14
+0 11
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000120 00000 n 
-0000000169 00000 n 
-0000000489 00000 n 
-0000014190 00000 n 
-0000020561 00000 n 
-0000020668 00000 n 
-0000020775 00000 n 
-0000020887 00000 n 
-0000021000 00000 n 
-0000021110 00000 n 
-0000021369 00000 n 
+0000000113 00000 n 
+0000000162 00000 n 
+0000000469 00000 n 
+0000014718 00000 n 
+0000021089 00000 n 
+0000021196 00000 n 
+0000021303 00000 n 
+0000021415 00000 n 
 trailer
 <<
-/Size 14
+/Size 11
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-22963
+21525
 %%EOF
