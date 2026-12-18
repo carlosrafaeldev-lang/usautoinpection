@@ -3,10 +3,10 @@
   "slug": "2010-lamborghini-gallardo-86c1c153",
   "preInspection": true,
   "counts": {
-    "photos": 72,
+    "photos": 83,
     "videos": 1,
     "documents": 2,
-    "attentionItems": 7,
+    "attentionItems": 8,
     "codes": 0,
     "sections": 14
   },
@@ -44,20 +44,20 @@
     "video.html"
   ],
   "pieces": {
-    "app:main": "4463933d7623d4b9da47eb77df1f074f3a0a798b3af28125dcafa4966a2aa9f7",
-    "app:documents": "3339557431b680cffb28e65a44f4ad32e4d295b4a95fb2ee84255ea149dcfac8",
-    "app:concerns": "e3253e7aea02d9bbfa28f11139c493c5c21f1dbd5a67890552326f2008a7fd76",
-    "app:exterior": "f8b96c00f246e57fe13744715349969007590e2cb4d9c5b0bbede2d82cc4c6c2",
-    "app:interior": "daeed33468bbd37b28394c7a67107f9e999b3c8b1eb40d8084a1026558b44c85",
-    "app:tires": "e137758ae49e863c50cef6c7491f879cc13b4930505c14eca2192167e2be82c1",
-    "app:engine": "029fd79fbe7b21890656d1994a5a97c044eda2c37afb8e3ee93a348c741f20c6",
-    "app:under": "690bfd0c965ed4cf5fa943a61681e0dc1fa65f4d2839b6a580ecd4591e182486",
-    "app:trunk": "c3bdd3ab9e2556f02abef433c566cb3f27d1773c1fad54913b8266e72a40b89b",
-    "app:scan": "2967dcc090403ec61841cc7f8c3e6557aa62b74fa62886d8de61b684df5e7ae2",
-    "app:road": "c684a6bfbda4cd5fc78a5c7ed4eaa63948a09ccff79ea762685bef90b0686db2",
-    "app:video": "185ba8c85c9b1ae7f92be6f311b75b0dbdcebad16aa6ee906307e510a0852245",
-    "app:vehicle-history": "febd56a753904b765d6b26d229adeb163e6e49dd1a029b2bbd25d525a167e83c",
-    "app:convertible-top": "ded20634ffd887cae86a1fa9df4373a4f45936bf00e58ed6f4d2ed54bcceda18"
+    "app:main": "76bfd46fc7d277229d14cd3166b72e348ff6620fcc08fb510beec377d06f7fc3",
+    "app:documents": "558bfeb5eaec13c759c265f855f3ea0b04044b925971c24d4f826195354b83ae",
+    "app:concerns": "ee24e0564a3c77c8eeb5692bbb41cc65f363a61cac3319c286bf306ad63f2b65",
+    "app:exterior": "38d2c37f99a5de985ff4bea598d5884b16cf958146e53c8dac0cb015dd180b67",
+    "app:interior": "3990c5479e06590319751c830b1d4e722bf05476f2ee6067db554b6912e9e6fc",
+    "app:tires": "5d3a03a0f96bd13f5c9b490ab455ac14fe788980295e7b2ce4972820f73739f6",
+    "app:engine": "057612808256ff0538b1aaef54fdc5ae7906e682ca14e3807ac7903d0f4f0537",
+    "app:under": "41b21aa2e89afd9dff4518e8a872ff1450bb9bd77ebf8bbe5ba6a8a234a883e6",
+    "app:trunk": "be7df47caa5361b001ec8421a03dd2ca5477b11c9798905dffd90b3080e082dd",
+    "app:scan": "81799dc5836fb4e59079a1fe7acea9ecd474138d1c97203e2c9c527e3747d851",
+    "app:road": "a62519a474bdbda8fac9e0bd0b29906e1005241f214a87dd6fea05f300974ceb",
+    "app:video": "c6ebdd0d4fea9eb3dd9d7fff35e07832428cf543e52e6ad78c5e8722ef46d1c8",
+    "app:vehicle-history": "324b89757af73b8442dd82022ef301a1dd1cf4e51f76498e0c77cb4799cc5df3",
+    "app:convertible-top": "b2fb194baa554ac7ca3573d95058e82c023f2f68870e6ec981bf4f308c73b3e4"
   },
   "gallerySha256": [
     "363e4a83a9d19740547f996728946df86cf4386c919692f7ca971b6c87a6b0e3",
@@ -132,9 +132,20 @@
     "c668760c933cf50e1a75d439f2aca97eb7905697b6d2a123743b8727bad789e8",
     "337a8a79cf519c751d53395d4921c0e3748f4079d83bf8619a06098e58aeb555",
     "6a28439acbc088bab8182e932b7e17dcce2bc9c8170a3b13c4393ea03b216471",
-    "c51282ca4e2ecdc429e719a35587900a6a5d3e15d738a2677fd1cbd98b3743b6"
+    "c51282ca4e2ecdc429e719a35587900a6a5d3e15d738a2677fd1cbd98b3743b6",
+    "af715d11f41367a3e43fa72e9f88b93aa33971503ea4cdeb89755541b5b170d2",
+    "59027defafcb01f63c5034dea607fdbd014d11883a018dc94f4fe81f8e04b3ec",
+    "16d046588edde0f1f3837964fece9699e6876546dde2571e1fc3ecc0000ac4d3",
+    "211adc2918292cd07ab00bf40fc02a6e4597fecb90f9c6903521ba5f3295d170",
+    "588fe85364b33307f20f2987766b9ccaa99242b231ac5c4e8d839b2c7ad2edc8",
+    "bdac36f7bfca3972940c1395c55fcca9252c3626766b2bf15f84393a5133d22d",
+    "9c54e0a658b3a257e95eed3d443dfbcc51fa9a5c8e89a75717baf572e01663ee",
+    "33ef7096b057fde7ef5e268b83c1618023a596b5196c5092cb9494d0651bc442",
+    "6782e8ec43a9deef8365c5783a76978e569a63a44cb54f5f974e24708a659a70",
+    "e331798cf3296c6dee980d1cbc81ebbdeb6b39c73aaff4d4b118fc56f6d3108b",
+    "b82e395d0c9586977e726c0c341cae78191440a28cac6377c328cec8b9d21998"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-5d5ba1ab532df6b0"
+  "buildId": "BLD-18037cc75a7b7a11"
 }
