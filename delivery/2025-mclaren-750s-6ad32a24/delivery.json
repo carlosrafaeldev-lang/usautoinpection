@@ -8,7 +8,7 @@
     "documents": 1,
     "attentionItems": 0,
     "codes": 0,
-    "sections": 13
+    "sections": 12
   },
   "verdict": null,
   "sections": [
@@ -23,8 +23,7 @@
     "trunk",
     "road",
     "vehicle-history",
-    "convertible-top",
-    "frunk"
+    "convertible-top"
   ],
   "pages": [
     "client-concerns.html",
@@ -32,7 +31,6 @@
     "documents.html",
     "engine.html",
     "exterior.html",
-    "frunk.html",
     "index.html",
     "interior.html",
     "road-test.html",
@@ -42,22 +40,21 @@
     "vehicle-history.html"
   ],
   "pieces": {
-    "app:main": "489882c867ffcc0ed2bd8f48019fa2b26575f1716c2a7885929a9079f6b5d765",
-    "app:documents": "a816ac8063b02b6c68584894aedb454c649fdaa1c6acf90f7bebbd4961f47d52",
-    "app:concerns": "c2100125e97e87c85e0f804ea88739e622af37a10c361851acd1d38cce799211",
-    "app:exterior": "68b294e81754f62a4fa36fe3c6ab18051e6639807c35a731a2f612772dce2e22",
-    "app:interior": "312c7ba1548205253101c2002d35dea5301b9d7fb9f71386931625926d173480",
-    "app:tires": "b8f2cc4cda020e41a89eb945c62524bdef097bf0b2ff59e9186ef4e49de0be53",
-    "app:engine": "2a523710ebcd3efedb6d87988ca613df08382fad55fdc933260268fe6dae884a",
-    "app:under": "4f2037b1d2f1dd7168e97018182a0ec90b956531598e9cb03ed5c7dc2989a718",
-    "app:trunk": "dde4b40eeea5d94bfef26cd155384ae6deae6cb098f518bed478931abe68a668",
-    "app:road": "878d6eb5ac65a3540076cb92763d237af9ad64bc409ce5b71e90e87d6e5ef6cd",
-    "app:vehicle-history": "66a362ca3ef717360bffdad5d59eaf7b4b91721c8ce27f1db982e40f2f9e3d19",
-    "app:convertible-top": "80c9c8b891ba67d8b5c120d5eaac158722770e8fd3fed9823bbe390502d13d21",
-    "app:frunk": "ac9e88452fc205c5a3093db226688da7e8b65047c78642cb1f238145471c82b1"
+    "app:main": "295c2004bffa81d5a6185c8a44369819a5ae50b1cbb56332737644230a2b61cd",
+    "app:documents": "16d82ad52a4988de45131f117647b1485128e84bb6a8da2fc52f9b5a4bb8ba6f",
+    "app:concerns": "8bd8a11f34e68dc1bf73f6b94be229f481dbe8bd94bf8475508b95f537426471",
+    "app:exterior": "ec7b36b3da05163de1af42bae6a2b9d9b517b6d3d6884c33edfd751e39938cc6",
+    "app:interior": "dcb9a736168325a979f1e03896bba4f9ad0655849d7b2c19c48c97a4032d3f00",
+    "app:tires": "3b4a7936c0240e342b56282312250c7f4d5b54c04a5e70ee886eacd425db8f9b",
+    "app:engine": "9bd6601ab7e4fafe679b97e490d18ad28e6a29159e26f9bcabbe420ec099ee0e",
+    "app:under": "9cef0a72f69a4b237396e804cd9e3a7cc6eb4684a60d7b3f4451c147ccdf2c12",
+    "app:trunk": "5fc8473f866df501fc27db82b171bab18116c920563faab49b29badb903bb62a",
+    "app:road": "f0ff816fd960f54d8e45ca1ba231009c320768f7e7207ea214daa11d5aa1eb75",
+    "app:vehicle-history": "5eb64ccb2f80487f08a5b867d10585fdbba1d803064ad2a421d7561b91cc6391",
+    "app:convertible-top": "979e65c0a5226c7071d2ad697656c0188d5519b95b048e6150704c7d270bf814"
   },
   "gallerySha256": [],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-6d00b25fd02a9d48"
+  "buildId": "BLD-e0bd2f6594327bc3"
 }
