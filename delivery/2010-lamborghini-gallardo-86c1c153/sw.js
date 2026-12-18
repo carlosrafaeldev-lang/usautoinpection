@@ -24,8 +24,8 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-2010-lamborghini-gallardo-86c1c153-v39e3e767';
-const PRECACHE = ["./", "client-concerns.html", "convertible-top.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "assets/display.woff2", "assets/exterior-1-hero.jpg", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/info-1-vin-plate.jpg", "assets/info-2-door-jamb-plate.jpg", "assets/inspection-report.pdf", "assets/interior-1-dash-odometer.jpg", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/summary-1-page.pdf", "assets/tires-1-loading-label.jpg", "assets/vehicle-history.pdf"];
+const CACHE = 'usai-2010-lamborghini-gallardo-86c1c153-va1105d0d';
+const PRECACHE = ["./", "client-concerns.html", "convertible-top.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "assets/display.woff2", "assets/exterior-1-hero.jpg", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/info-1-vin-plate.jpg", "assets/info-2-door-jamb-plate.jpg", "assets/inspection-report.pdf", "assets/interior-1-dash-odometer.jpg", "assets/interior-2-key-fob.jpg", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/summary-1-page.pdf", "assets/tires-1-loading-label.jpg", "assets/vehicle-history.pdf"];
 
 self.addEventListener('install', e => {
   e.waitUntil(
