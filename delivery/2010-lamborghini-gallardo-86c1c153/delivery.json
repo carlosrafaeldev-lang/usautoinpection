@@ -3,7 +3,7 @@
   "slug": "2010-lamborghini-gallardo-86c1c153",
   "preInspection": true,
   "counts": {
-    "photos": 0,
+    "photos": 5,
     "videos": 0,
     "documents": 1,
     "attentionItems": 0,
@@ -42,22 +42,28 @@
     "vehicle-history.html"
   ],
   "pieces": {
-    "app:main": "e72c751e3ef80a7f46687db56eedbb30e41b945963ca65855d2b4e33e764531f",
-    "app:documents": "b52fab34dc65c46aed632e06440fe7a35432a10e6dec979d3fc59139c7939fa1",
-    "app:concerns": "60c01131ec42bb08bdfda38adafc6921ddaf7f458aedb05a6fbc1fa54fb62261",
-    "app:exterior": "12739cb10860261be3762ff652bce8a63a227354a0f31670ddffb77ee80e53fc",
-    "app:interior": "1aab62509bc02b9f96d0eb3b368e00a81fb05d9745b5961e535d9d68f78a9796",
-    "app:tires": "a003eded4aba712db9b54b741eb29eb3812b99ed8c772e442884ce75b77cb87d",
-    "app:engine": "1c97b2a26be6c1099e0d9e783db64519bed98eb620dc49996307f5c35c26f7c2",
-    "app:under": "83881741a895dc6c83ac201bf1aae4dd8a202d6d83722fbd4e84f494cf5e53ee",
-    "app:trunk": "2dc33b6796f923da485123dba4f7a20f6a896938279669c76f7f14f6de82a150",
-    "app:scan": "c50cac91c9e77eba9f61199f5b2295b1043bd096d91c912ff0a768975bda1aee",
-    "app:road": "0463c250115bd7835fa4efca81b52f9d800391bf1638c3043e64dfc9615d1ea9",
-    "app:vehicle-history": "fb16121fc88ca79e05d3b5a5e9a8144b5e648828acf30d4e1cb41e9d80450a72",
-    "app:convertible-top": "a460ac0c53ac1fe68cf3a9eb707abf3bb57720c60cada799e6c787c8fbfb6635"
+    "app:main": "b6707a418188d8747e0327a0b2fea9b8284412b2a03843276c3cefbcb8df4160",
+    "app:documents": "828df26a0cb58d8fbc585bb6d00fe56337e6663b655d3614ad6851cf9909c1d5",
+    "app:concerns": "f737ad034f61f7340cccd0c07f532d497b7c90ee8f5de9bec3af671613f1eae1",
+    "app:exterior": "7fed21b4abf9f9151a1be67225061cab8750de652bea3cde3685ed8dee8c81da",
+    "app:interior": "f3255fae552f0cdfebebb1ba951f29571ea4d087950204b7d9442f31e93988d1",
+    "app:tires": "61569bae373577d40a84479e938fa10cdef4e6d18609d3959f26e78530efbf89",
+    "app:engine": "96860cb090cc5cc1cb791a2019ffd1547804df0719b6708ec7089832fbaa550e",
+    "app:under": "974e25df2f4e4d31a0244a3c5457a32b23f5f5487076a797db3fed6bc6ee4f7e",
+    "app:trunk": "a8536b870edf55330edb8a66f775aa62b18eb6427fdb4ff4c8a76ab00399a7e0",
+    "app:scan": "a2bebbd49268de05b0934bbfdbd884c0df55be7bd532353119202d7721e35b5c",
+    "app:road": "41ad8bb69790efd20301b3989944459060de07924b89c89b29c0d7538130886d",
+    "app:vehicle-history": "3102a377c25e55f6da260f8b15960c439cf22db517ce727d9712512cd85ebf9e",
+    "app:convertible-top": "c648e55e017032a32d019c0cae53e01a45136bed4f14b790cc76b466547934b3"
   },
-  "gallerySha256": [],
+  "gallerySha256": [
+    "363e4a83a9d19740547f996728946df86cf4386c919692f7ca971b6c87a6b0e3",
+    "042c256de643851d4ee9d1550ab2a7e4a6aae5721f00f4e4d4f9aad8158de11e",
+    "b243f6001fae26fbcc0e0369fb106b94061be88c980621a1dcb1c77111f5b518",
+    "b4a80c63a1b5e6c9ef901360d146c99b047c225df126663d62bcaea256f5e9c0",
+    "0908ba105412b2c7b56a4ef5713b76d486e15199afa423aa7208320f1062c1f8"
+  ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-68ce8d55f9c58d55"
+  "buildId": "BLD-ddd96f53a1264b65"
 }
