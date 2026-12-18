@@ -8,8 +8,8 @@ endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 33
-/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 20 0 R 24 0 R 28 0 R 32 0 R 36 0 R 40 0 R 44 0 R 48 0 R 52 0 R 56 0 R 60 0 R 64 0 R 68 0 R 70 0 R 72 0 R 74 0 R 78 0 R 82 0 R 86 0 R 90 0 R 94 0 R 98 0 R 102 0 R 106 0 R 110 0 R 114 0 R 118 0 R 122 0 R 124 0 R ]
+/Count 34
+/Kids [ 4 0 R 12 0 R 14 0 R 16 0 R 20 0 R 24 0 R 28 0 R 32 0 R 36 0 R 40 0 R 44 0 R 48 0 R 52 0 R 56 0 R 60 0 R 64 0 R 68 0 R 70 0 R 72 0 R 74 0 R 78 0 R 82 0 R 86 0 R 90 0 R 94 0 R 98 0 R 102 0 R 106 0 R 110 0 R 114 0 R 118 0 R 122 0 R 124 0 R 126 0 R ]
 >>
 endobj
 3 0 obj
@@ -45,7 +45,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 7866
+/Length 7913
 >>
 stream
 q
@@ -179,7 +179,7 @@ q
 1 0 0 1 4 17 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 2 Tm /F2 7.5 Tf 9.5 TL 30.765 0 Td (MILEAGE) Tj T* -30.765 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 7.5 Tf 9.5 TL .3525 0 Td (MILEAGE \(DOCUMENTED\)) Tj T* -0.3525 0 Td ET
 Q
 Q
 q
@@ -214,7 +214,7 @@ q
 1 0 0 1 211.4 3 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (33) Tj T* -41.456 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (34) Tj T* -41.456 0 Td ET
 Q
 Q
 q
@@ -308,7 +308,7 @@ q
 BT /F2 7.5 Tf 9 TL ET
 BT /F2 7.5 Tf 9 TL ET
 .062745 .094118 .152941 rg
-BT 1 0 0 1 11.705 33 Tm (VERIFIED) Tj T* ET
+BT 1 0 0 1 5.6675 33 Tm (SCHEDULED) Tj T* ET
 Q
 q
 BT /F2 7.5 Tf 9 TL ET
@@ -322,7 +322,7 @@ Q
 q
 1 0 0 1 70 0 cm
 q
-BT 1 0 0 1 0 58 Tm 13.5 TL /F2 9.5 Tf .352941 .4 .458824 rg (Report \227 December 18, 2026) Tj /F1 9.5 Tf ( \267 Report No. ian-broudy-gallardo) Tj  T* (Inspection scheduled at 1766 Natrona Dr, North Port, FL 34286 \227 North Port \267 Inspection date: December) Tj T* (18, 2026) Tj  T* (VIN ZHWGU6AU\267\267\26709289 \(full VIN inside\) \267 Prepared for the buyer named in this report.) Tj  T* (This report documents the vehicle's condition on the inspection date only.) Tj T* ET
+BT 1 0 0 1 0 58 Tm 13.5 TL /F2 9.5 Tf .352941 .4 .458824 rg (Report \227 December 18, 2026) Tj /F1 9.5 Tf ( \267 Report No. ian-broudy-gallardo) Tj  T* (Inspection scheduled at 1766 Natrona Dr, North Port, FL 34286 \227 North Port \267 Inspection date: December) Tj T* (18, 2026) Tj  T* (VIN ZHWGU6AU\267\267\26709289 \(full VIN inside\) \267 Prepared for the buyer named in this report.) Tj  T* (This package was prepared before the inspection; condition results are recorded during the inspection.) Tj T* ET
 Q
 Q
 q
@@ -383,7 +383,7 @@ q
 1 0 0 1 139 55 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 33.7 Tm /F2 11.3 Tf 15 TL (47,000 miles \(documented, mileage provided by the client on the) Tj T* (inspection request form; the dashboard reading is recorded at the) Tj T* (inspection\)) Tj T* ET
+BT 1 0 0 1 0 33.7 Tm /F2 11.3 Tf 15 TL (47,000 miles \(Documented \227 mileage provided by the client on the) Tj T* (inspection request form; the dashboard reading is recorded at the) Tj T* (inspection\)) Tj T* ET
 Q
 Q
 q
@@ -1979,7 +1979,7 @@ q
 1 0 0 1 52.8 159.5 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 33) Tj T* ET
+BT 1 0 0 1 2 7.5 Tm /F2 11.5 Tf 19 TL (Dealer Sheet \227 What to Ask the Dealer to Address . . . . . . . . . . . . . . . . 34) Tj T* ET
 Q
 Q
  
@@ -8061,7 +8061,7 @@ endobj
 endobj
 119 0 obj
 <<
-/Length 6173
+/Length 6007
 >>
 stream
 q
@@ -8117,87 +8117,51 @@ q
 1 0 0 1 52.8 526.5 cm
 Q
 q
-1 0 0 1 52.8 466.5 cm
+1 0 0 1 52.8 451.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (E-GEAR TRANSMISSION: clutch wear and remaining clutch life on the automated-manual \(e-gear\)) Tj T* (transmission can only be assessed to the extent the diagnostic equipment can communicate with the) Tj T* (vehicle and report it; no remaining useful life is guaranteed or estimated for the clutch or any other) Tj T* (component. A component that operates normally during the inspection may fail afterward.) Tj T* ET
+BT 1 0 0 1 0 64.2 Tm /F1 10.8 Tf 15 TL (E-GEAR TRANSMISSION: clutch wear and remaining clutch life on the automated-manual \(e-gear\)) Tj T* (transmission cannot be measured without Lamborghini factory diagnostic tooling; only engagement and) Tj T* (shifting behavior observed during the limited test on site is documented, and no remaining useful life is) Tj T* (guaranteed or estimated for the clutch or any other component. A component that operates normally) Tj T* (during the inspection may fail afterward.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 459.5 cm
+1 0 0 1 52.8 444.5 cm
 Q
 q
-1 0 0 1 52.8 414.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (CONVERTIBLE TOP: the top mechanism is not disassembled; hydraulic and electric components) Tj T* (concealed by trim are not inspected, and water tightness is not certified by operating the top. Seal) Tj T* (performance in rain and hidden water-intrusion damage cannot be certified from this inspection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 407.5 cm
-Q
-q
-1 0 0 1 52.8 362.5 cm
+1 0 0 1 52.8 384.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (DIAGNOSTIC SCAN LIMITS: scan results depend on vehicle compatibility and module accessibility;) Tj T* (Lamborghini gateway restrictions may limit what the scanner can access. The absence of diagnostic) Tj T* (trouble codes or warning lights does not mean the vehicle is free of defects.) Tj T* ET
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (CONVERTIBLE TOP: only the full visible operating cycle and the accessible seals are checked. The) Tj T* (hydraulic mechanism, internal seals and components concealed by trim are not inspected, hidden water) Tj T* (leaks are not verified, and water tightness is not certified by operating the top. Seal performance in rain) Tj T* (and hidden water-intrusion damage cannot be certified from this inspection.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 355.5 cm
+1 0 0 1 52.8 377.5 cm
 Q
 q
-1 0 0 1 52.8 295.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (ROAD TEST CONDITIONS: the road test is performed only when the seller authorizes it, a representative) Tj T* (of the seller rides along, and the vehicle is legally road-ready with valid registration and insurance. If any) Tj T* (condition is not met, the road test is not performed and that is documented in the report. Driving behavior) Tj T* (is observed only on the route and at the speeds the conditions on site allow.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 288.5 cm
-Q
-q
-1 0 0 1 52.8 243.5 cm
+1 0 0 1 52.8 287.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (UNDERBODY ACCESS: no lift access was confirmed for this private-seller inspection; the underside is) Tj T* (inspected from ground level to the extent the vehicle's ground clearance permits, unless the seller raises) Tj T* (the vehicle on a lift. Our inspector never operates the seller's lift.) Tj T* ET
+BT 1 0 0 1 0 79.2 Tm /F1 10.8 Tf 15 TL (DIAGNOSTIC SCAN \227 CONNECTION PENDING AND UNCERTAIN: it is not known whether the) Tj T* (diagnostic scanner will be able to connect and communicate with this vehicle's systems, because) Tj T* (manufacturer gateway and access restrictions on this vehicle may prevent connection. If connection) Tj T* (cannot be established, no stored diagnostic codes can be read, and that limitation will be documented in) Tj T* (this report. The absence of warning lights does NOT guarantee the absence of stored faults, and no) Tj T* (system that the scanner cannot access is verified or certified fault-free.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 236.5 cm
+1 0 0 1 52.8 280.5 cm
 Q
 q
-1 0 0 1 52.8 191.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (HISTORY LIMITS: vehicle history information comes from third-party sources \(CARFAX\) and is not) Tj T* (guaranteed to be complete or accurate; not all accidents, damage or service events are reported.) Tj T* (Documented history facts in this report are attributed to their source and are not on-site observations.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 184.5 cm
-Q
-q
-1 0 0 1 52.8 124.5 cm
+1 0 0 1 52.8 145.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (LIABILITY: to the maximum extent permitted by Florida law, the total liability of U.S. Auto Inspection \(MFL) Tj T* (Automotive Group LLC\) for any claim arising from this inspection is limited to the amount paid for this) Tj T* (inspection, as stated in the signed service agreement, which governs in the event of any difference with) Tj T* (this report.) Tj T* ET
+BT 1 0 0 1 0 124.2 Tm /F1 10.8 Tf 15 TL (ROAD TEST \227 LIMITED LOCAL ROUTE: the road test is performed only when the seller authorizes it, a) Tj T* (representative of the seller rides along, and the vehicle is legally road-ready with valid registration and) Tj T* (insurance; if any condition is not met, the road test is not performed and that is documented in this report.) Tj T* (Even when performed, the road test is limited to a short route around the immediate area, with no) Tj T* (sustained high-speed driving and no extended driving time. How this vehicle behaves over many hours of) Tj T* (driving cannot be known from a limited test: faults that appear only with prolonged use, heat soak or) Tj T* (sustained load may not present during the test, and more faults can appear with extended driving. A) Tj T* (limited road test without symptoms does NOT guarantee the vehicle will perform the same way over) Tj T* (extended use.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 117.5 cm
+1 0 0 1 52.8 138.5 cm
 Q
 q
-1 0 0 1 52.8 72.5 cm
+1 0 0 1 52.8 63.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (EXTENDED WARRANTY: this vehicle is outside its factory warranty. We recommend obtaining an) Tj T* -0.120776 Tw (extended warranty quote before closing the purchase; coverage for a vehicle of this age and type is limited) Tj T* 0 Tw (and must be confirmed in writing by the warranty provider.) Tj T* ET
+BT 1 0 0 1 0 64.2 Tm /F1 10.8 Tf 15 TL -0.140486 Tw (UNDERBODY ACCESS \227 SEVERELY LIMITED: this inspection takes place at a private property with NO) Tj T* 0 Tw (lift, and this vehicle sits very low to the ground. Underbody access is therefore severely limited: only what) Tj T* (is visible and accessible from ground level, without lifting the vehicle and without disassembly, can be) Tj T* (documented. Components that cannot be seen from ground level \227 including subframe areas, underbody) Tj T* (panels and covers, lines, and seals hidden behind covers \227 are NOT verified, and no conclusion is drawn) Tj T* ET
 Q
-Q
-q
-1 0 0 1 52.8 65.5 cm
-Q
-q
-1 0 0 1 52.8 55.5 cm
 Q
  
 
@@ -8331,17 +8295,120 @@ endobj
 endobj
 123 0 obj
 <<
-/Length 4013
+/Length 5980
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 368 cm
+1 0 0 1 52.8 686 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 338 Tm /F1 10 Tf 14.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component was removed, opened or disassembled,) Tj T* (and no repair, adjustment or diagnosis to root cause was performed. \(2\) What was checked: the systems and) Tj T* (areas recorded in the sections of this report, to the extent they could be observed, operated, measured or scanned) Tj T* (under the conditions on site. \(3\) What was not checked: internal engine, transmission and differential components;) Tj T* (components concealed by covers, shields, trim or other parts; systems requiring manufacturer-level access that) Tj T* (the scanner could not obtain; and any test the seller did not authorize or the location did not allow. \(4\) Access) Tj T* (limits: No lift was available at the inspection location; the underside was inspected from ground level only, which) Tj T* (restricts viewing angles and reach. A diagnostic scan was not performed during this inspection; the reason is) Tj T* (recorded with this job's limitations, and no scan results are reported. A road test was not performed during this) Tj T* -0.102778 Tw (inspection; the reason is recorded in the Road Test section and with this job's limitations. The inspection took place) Tj T* 0 Tw (at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits:) Tj T* (measurements are point measurements; a diagnostic scan records system state at one moment; a road test is a) Tj T* (short observation drive on an authorized route; photographs show the surfaces and angles they capture.) Tj T* (Intermittent faults, faults that appear only under load, temperature or speed conditions not reproduced on site, and) Tj T* (defects concealed by cleaning or cosmetic preparation may not be detectable in this inspection. \(6\) Figures: every) Tj T* (figure in this report is labeled with its class \227 measured by the inspector, documented from a stated source, or) Tj T* (derived and labeled as an estimate with its basis. An estimate is an approximation, not a measurement. \(7\) No) Tj T* (certainty: nothing in this report is a guarantee, warranty or certification of the vehicle or of any component, and no) Tj T* (statement in this report should be read as excluding defects that were not observable under this inspection's) Tj T* (scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory) Tj T* (warranty, the buyer is advised to obtain an extended-warranty quote before completing the purchase, so the cost) Tj T* (of protection against major mechanical failures can be weighed as part of the decision.) Tj T* ET
+BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (about their condition. The absence of a reported underbody finding does NOT mean the underbody was) Tj T* (fully inspected, and it does not mean the underbody is free of leaks, damage or corrosion.) Tj T* ET
 Q
+Q
+q
+1 0 0 1 52.8 679 cm
+Q
+q
+1 0 0 1 52.8 634 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (HISTORY LIMITS: vehicle history information comes from third-party sources \(CARFAX\) and is not) Tj T* (guaranteed to be complete or accurate; not all accidents, damage or service events are reported.) Tj T* (Documented history facts in this report are attributed to their source and are not on-site observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 627 cm
+Q
+q
+1 0 0 1 52.8 567 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (LIABILITY: to the maximum extent permitted by Florida law, the total liability of U.S. Auto Inspection \(MFL) Tj T* (Automotive Group LLC\) for any claim arising from this inspection is limited to the amount paid for this) Tj T* (inspection, as stated in the signed service agreement, which governs in the event of any difference with) Tj T* (this report.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 560 cm
+Q
+q
+1 0 0 1 52.8 515 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (EXTENDED WARRANTY: this vehicle is outside its factory warranty. We recommend obtaining an) Tj T* -0.120776 Tw (extended warranty quote before closing the purchase; coverage for a vehicle of this age and type is limited) Tj T* 0 Tw (and must be confirmed in writing by the warranty provider.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 508 cm
+Q
+q
+1 0 0 1 52.8 433 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 64.2 Tm /F1 10.8 Tf 15 TL (ELECTRONICS AND MODULES: electronic systems are checked visually and functionally only where) Tj T* -0.015877 Tw (accessible, with no disassembly and no module-level testing. Intermittent electronic faults may not present) Tj T* 0 Tw (during a limited inspection window, and systems that appear to operate at inspection time can fail later) Tj T* (without warning. If scanner connection cannot be established, stored electronic faults remain unread, as) Tj T* (stated in the diagnostic scan limitation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 426 cm
+Q
+q
+1 0 0 1 52.8 366 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (BATTERY: on this vehicle the battery sits in the front trunk beneath a cover/insulation panel. Battery and) Tj T* (terminal inspection is performed only where accessible without removing panels or covers beyond normal) Tj T* (access; if the cover is not removed, battery condition, date and terminals are documented as not directly) Tj T* (verified, and any voltage reading is taken from accessible points only.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 359 cm
+Q
+q
+1 0 0 1 52.8 314 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (ENGINE \(V10\): engine internals, compression, oil consumption, timing chains and hidden seals are NOT) Tj T* (verified. Only the cold start, engine sound, visible leaks and accessible areas are documented; no) Tj T* (conclusion is drawn about internal engine condition or remaining engine life.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 307 cm
+Q
+q
+1 0 0 1 52.8 262 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (DIFFERENTIALS AND ALL-WHEEL DRIVE: differential and all-wheel-drive internals and fluid condition) Tj T* (are NOT verified; only visible external condition and behavior observed during the limited test on site are) Tj T* (documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 255 cm
+Q
+q
+1 0 0 1 52.8 210 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (BRAKES: inner brake pads and inner rotor faces are NOT verified without wheel removal, and wheels are) Tj T* (not removed in this inspection. Only the brake components visible and measurable with the wheels) Tj T* (installed are documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 203 cm
+Q
+q
+1 0 0 1 52.8 143 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (SUSPENSION: bushings, ball joints and related components under load cannot be lever-tested without) Tj T* (lifting the vehicle, and no lift is available at this private-property inspection. Only visible condition and) Tj T* (behavior observed on site are documented; play or wear that only appears under load or on a lift is not) Tj T* (verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 136 cm
+Q
+q
+1 0 0 1 52.8 76 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (BODY AND PRIOR ACCIDENT REPAIRS: vehicle history records two rear accidents in 2015. The true) Tj T* (quality of those repairs beneath panels and paint, and the condition of hidden structure behind them,) Tj T* (cannot be verified by a visual inspection; only visible panel, paint and repair evidence on the surface is) Tj T* (documented. No conclusion is drawn about concealed structural condition.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 69 cm
 Q
  
 
@@ -8439,13 +8506,10 @@ endobj
 /Contents 125 0 R
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
-/XObject <<
-/FormXob.12c071f6add52af625b2d1e6c08313f6 126 0 R
->>
 /Font <<
-/F1 127 0 R
+/F1 120 0 R
 /F1-0 8 0 R
-/F2 128 0 R
+/F2 121 0 R
 /F2-0 10 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
@@ -8460,7 +8524,179 @@ endobj
 endobj
 125 0 obj
 <<
-/Length 4744
+/Length 5528
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 671 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (FLUIDS: the internal condition of engine oil, transmission, differential and coolant fluids is NOT verified) Tj T* (without laboratory samples, and no laboratory analysis is performed. Only visible level, color and) Tj T* (contamination signs where accessible are documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 664 cm
+Q
+q
+1 0 0 1 52.8 619 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (AIR CONDITIONING: A/C system pressures are not measured without gauges, and no gauge testing is) Tj T* -0.0172 Tw (performed; only perceived cooling performance at inspection time is documented. Refrigerant charge level) Tj T* 0 Tw (and hidden A/C component condition are not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 612 cm
+Q
+q
+1 0 0 1 52.8 582 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (EXHAUST AND CATALYTIC CONVERTERS: exhaust and catalytic converter internals are NOT verified;) Tj T* (only visible external condition, sound and accessible areas are documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 575 cm
+Q
+q
+1 0 0 1 52.8 530 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL -0.013971 Tw (ALIGNMENT AND BALANCE: wheel alignment and balance are not measured in a visual inspection. Only) Tj T* 0 Tw (tire wear patterns and driving behavior observed during the limited test are documented; alignment values) Tj T* (are not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 523 cm
+Q
+q
+1 0 0 1 52.8 513 cm
+Q
+q
+1 0 0 1 52.8 165 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 338 Tm /F1 10 Tf 14.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component was removed, opened or disassembled,) Tj T* (and no repair, adjustment or diagnosis to root cause was performed. \(2\) What was checked: the systems and) Tj T* (areas recorded in the sections of this report, to the extent they could be observed, operated, measured or scanned) Tj T* (under the conditions on site. \(3\) What was not checked: internal engine, transmission and differential components;) Tj T* (components concealed by covers, shields, trim or other parts; systems requiring manufacturer-level access that) Tj T* (the scanner could not obtain; and any test the seller did not authorize or the location did not allow. \(4\) Access) Tj T* (limits: No lift was available at the inspection location; the underside was inspected from ground level only, which) Tj T* (restricts viewing angles and reach. A diagnostic scan was not performed during this inspection; the reason is) Tj T* (recorded with this job's limitations, and no scan results are reported. A road test was not performed during this) Tj T* -0.102778 Tw (inspection; the reason is recorded in the Road Test section and with this job's limitations. The inspection took place) Tj T* 0 Tw (at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits:) Tj T* (measurements are point measurements; a diagnostic scan records system state at one moment; a road test is a) Tj T* (short observation drive on an authorized route; photographs show the surfaces and angles they capture.) Tj T* (Intermittent faults, faults that appear only under load, temperature or speed conditions not reproduced on site, and) Tj T* (defects concealed by cleaning or cosmetic preparation may not be detectable in this inspection. \(6\) Figures: every) Tj T* (figure in this report is labeled with its class \227 measured by the inspector, documented from a stated source, or) Tj T* (derived and labeled as an estimate with its basis. An estimate is an approximation, not a measurement. \(7\) No) Tj T* (certainty: nothing in this report is a guarantee, warranty or certification of the vehicle or of any component, and no) Tj T* (statement in this report should be read as excluding defects that were not observable under this inspection's) Tj T* (scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory) Tj T* (warranty, the buyer is advised to obtain an extended-warranty quote before completing the purchase, so the cost) Tj T* (of protection against major mechanical failures can be weighed as part of the decision.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 33) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+126 0 obj
+<<
+/Contents 127 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/XObject <<
+/FormXob.fec8091d3409169769b3a7055622f8cb 128 0 R
+>>
+/Font <<
+/F1 129 0 R
+/F1-0 8 0 R
+/F2 130 0 R
+/F2-0 10 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+127 0 obj
+<<
+/Length 4689
 >>
 stream
 q
@@ -8529,16 +8765,16 @@ q
 1 0 0 1 12 10 cm
 q
 92 0 0 92 0 0 cm
-/FormXob.12c071f6add52af625b2d1e6c08313f6 Do
+/FormXob.fec8091d3409169769b3a7055622f8cb Do
 Q
 Q
 q
-1 0 0 1 126 15.75 cm
+1 0 0 1 126 23 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 63 cm
+1 0 0 1 0 48.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Everything for this vehicle, in one place) Tj T* ET
@@ -8548,7 +8784,7 @@ q
 1 0 0 1 0 16.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 33.2 Tm /F1 10.3 Tf 14.5 TL -0.003277 Tw (Scan to open your inspection page: the full report, the diagnostic report, the vehicle) Tj T* 0 Tw (history report, all photos and the inspection videos will appear there as the) Tj T* (inspection is completed.) Tj T* ET
+BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL -0.084707 Tw (Scan to open your inspection page: the full report, all photos and the vehicle history) Tj T* 0 Tw (report will appear there as the inspection is completed.) Tj T* ET
 Q
 Q
 q
@@ -8677,14 +8913,14 @@ T*
 ET
 BT
 1 0 0 1 533.5375 27 Tm
-(Page 33) Tj
+(Page 34) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-126 0 obj
+128 0 obj
 <<
 /BitsPerComponent 8
 /ColorSpace /DeviceRGB
@@ -8693,13 +8929,13 @@ endobj
 /Subtype /Image
 /Type /XObject
 /Width 328
-/Length 6182
+/Length 6057
 >>
 stream
-Gb"/cZ'?lfD?Eh!W=5#@KTbjG3P02hK5(CmW70ll,RB##^]-C8(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<hiuS-b^]14k9Cm`&9C$]mV6L7_`#nl,V*<7SBq;E@2"mSspgYDMe-EQ<Xjbge`ZEV@J*[9'qEXeOFh7FtfRk+%O+"fA+6^GG:01d@HVd*-Yn't%"5T<pl0:oO%r-nbp&Rg7T_m.u?%$GR5n3A)5%(?#FC/4LX"TGqW$2/Im"MT0qiJ6n<t8q-hjW_o^9jK=4J_@gGPqqaH`-bhHIDAG[bop61SjE/mRuk;b<t!4GLt0&[Wf;9XX>\2C&?^l5==/]l+XNrZok/OGB`uoBmZcTdX'@4OLF'&oeWE2SaK/:8]sKTIWsDiOLFoLHe2S/\TQFoo3!qhMk;WZY-e'klVZngbtIe2c.h6UbI9"h51"UT3aM@*I9#mIq!%A:9"PV@*gKLP]Q@N2]IeTDI(Rhp"0G(idkrf7=#FoST.]$([/3,S;<`2I9D;H2gZ#-S[k$i0d!AYP?1ZKm<V*Zol1446]+;7iPtorDFC3S2/Uk9Y]@-+7Rf9\.Zqa[CqRoP:MKU)ioV_AYFh6kbmp5ci[/5r^5HQT@doD0Pn'\D6h1micBmj]dXuc3%Q[T\:5,@F=lV$PceY1m4oW)["+\dGi?WsA.%fP7\?U_R;C&6<TdQ1ZVkk?_..b];Ae">3Xf'02%^N\pDdI%+=-d@FRGua_*^+,\\*Yn'+d!F,f8=N\WTC/c.8aB7$mK9R=c%iZO<Vkso.\3pf(%"33HI@13RocGYm]4c-lVZ't"0ErqLU;>,qWY^DS[9FQm68mCdX4TT=/DPWX3sT*;:4e6XXDAK[!>[Jl+SX<ZlTtL51"W(Hq9`.V4[1VdRib%iTdJl6g()u]?1B4T5.f#T(Y:UpJpHth'magF<+Q"92Bo+g\\#C\F,Tq$b?hMhkd56cg?-\H<bYdhZ[;@f'h&9T',g].QsprV=0#=6gJs\C!UjI?^2\aS^M^Jf:hlLoX*el]rt%hlV?]VT^0u$?$b5rgtl,/a*"<P?-m_-r@U8#H)CJ9I4F.JrboMHqgQts_EQn554&7)^[aSUqanO0qg]dbYkNMEb58R7-iGO]"+KIOhXCCnn'f"CoW,2,pn84F^\=qE:]#UhYJNK]LHb)'hS8VFmJBJi$N#>qqQT^@s2t5GmjJ&`liV_#_qsk\/+:s$TCe3Ei:<Mc>FH)0Dp/1Us.naTV)-AOh=Z#U[!\lqVYRI.*`%rb:R03^+*Q8r8^d1/d[B78mWpue>!>qIdsTeRO!dNBVb1Tj&%h/t,\d'RktL\WGMNG9(HNr9>dP$A\QnmWZM-2H1p/sQp7(2sC+`Qt>P=YcPK&l#f7)1r:sJ+E@E[NVFOI\im+QBH&$!0F3GdAqRSFc&SmD4fo0G7#.u,^':X_nqb-PluBg/KXEojN:mqFgs>^:M[2pDTX>co'Tloe&jN@W>XrMKC`R`gu6QG'3\FJ5-RD3*0AN(t,[>d!fRr`Tf0o9oG)4`h_@]o0Xk_s)QG^.JoALOS^OYN9^aT;f$B6eA$h]D-/%SBbd4X7Xb]kk?_/=q7J%RJJBrF<14kMnbRql$TAB8e53_Idc:"j`!8QWNX`;f:h*N>k^eTGL]LDM[J'cJC[*>;>K.mea@a-]t<-,n#j:T?14q?f=PfuI9Otb>,u:[h8Sf.GJ1WF?*!8>H?RnD4hL#4G1X@lh=^2><M.jK]@QQ)mf!"=Pq/-FZlHO;/^;V6B_PY0Is:i"m<M@ro-`7?<n6)55=9eSdes$"G+Ve-GLt0fT!pO@J"kb3<W1bH1UQ<sc-N"qpK:LGGPqs;Gt[c#-e`uLe_aXs6[R\<r;;CpT2kQ.f?_g8[h_3m3j*g$gS680oY,!gBK`MD<OhTkqk#c"?&.k6b.4NjbIf<0q5!sbS!U9FpN>S&e[K*r's;r4rhn"6f:i)QEj"]^19V$d5&(&Gk,%CjI9ej7okg*uKe&e&s(V)QFm-QBS?)LpbcAUG:YPiUH0IA3?WYNQI9Yi6iQ<P8J(hPW*P/F)kGl6Jo?sGZV:l=5=&m#SB=b9^n#lLDm<RGlC\=Xk?i08o[C#+6GHKDjWdjEJ]@PE%\)"GmO/i2en*X@PHerqt>!8n^f=nk4/a[i<?#0,3l<jGVY-kY"D0N,4UT/h2]=ZYBT"!O`<fa9[[I<P[4^>PoeigJ=8b]([8b;s<GMadm#Lsk[F63Asm=*K3Bn+S/s30<n8b56Ua3S"9^OEeeFC3ao2#fd]pO1J;;!md/=5L.<mO-hWp*\,bceNr@1`o\Dr61H#laQa_pSIg[oD^Ujh^?YReK-qrjo,&CIaWXYJ("8pbh`"bo0Ke)cWkb1I_24o?eV,/s$(T!IF<L>mI;u6hQPi)-f(-_-dD\;gjPg%]5Z;oF/@;Pf2:M\]?>ucp$VYi4`h\Z]Be9q6Clr?QJM6%3haje>0H>[GF_QCGHGG#]t7%<Zb+eo]A?g@eCe,Cfj4'L'C+qe[Ht'ZF$^A?d.`!kj2rse?b29`]a?f%fCuFqWc7@]jdU"GFFLB8>jk\>\[oM!j\pkKmk3KsH_g7SXlF`2K$Mp>]do^)>^L\jVV38cT5,J!HPLY*Y4#Zl<8lQCb;[rml24fP\DF9ZF*2p"b,5TuhHdjpp.4B0>0$;B"eD^[HWNC2\G#@]9smJP5M%s!pF>B3?/N9bWPZ&eQZ&ledeUH)EP5H4o$aG!f&OoTC0oN*V!1IogD)bfBf]rkF:N$b?$DO1-S97<ke*bVV"N(pV#>Mn;4=)`]Nq6&QDTks6g'R)hfVG'HIDA-L!Enk:0J1!6e[%A*Mr!lbM*amDeV7H4`h0Js'9i5VC*s6=6R;nl(n"!3McUth,0W4[(K\<o9Q8;ejJV^p>:!_BmS4u7ams0p3T[0V;Jb0/g"EWi%raVl+PGhE;=\E9>>E@>X#g7_.TG6dsIe[i:?9hQ[[i_\U8XMK?lgKVtWO@_<'FZ0E&WHF8>>%#+pIt:[a"_K?L`>?i#2okORU)%6alrTABsH#FBA\^@_;gcfN(1)ghin5J7jo%kcbBIHgJXT?E#A2u!fgIX3Yh*aHEbqpOq;5*le`Dt#o'J'rGMk&%(bqa8u/k>h>*XeY/Scg0$4^0eG]m13KXSlb%F[>q7?4g.LkqgRcjZp/XQH<ul_f/fqGoXlfImJEaGd/MC7k]p/l?gFZeddt%l[dTQc6i07&U$#GOI''1/9@)qPftLh)%dad4LRqT/o<jUY00QL3BD[/B3j_+n*I;%Wcdt4X^@]&jSaH<Nld5XXFm+*N5%!X&I9h<M5.g+/H;sb*H,$c$$^D7SpF\\ZlDN_km4R,Y]28<BIIH__XaXH&ddEjC^'g2:fCpm^e*<jm-g`P?lap!hE..3G1Tc+0Ia[YY]tOl>&(gP.5L\nqjX9FJg?Z@Iq/CcNnh[Cs>(4ofU:n8KPn2L@/jIhMVr];n0&#W@.k^k*Fm-Ol4YGVk\F-E:*uB%%B`I=%d<]'3WM'4)p/SeELX$Y%5Fj<.O39Hs[/\alWqYo-\YB&#F%,D7q5/c;s4UQI^)]79[/Y6NBK\!*<7(VOql8M^6g'@#T?\1Ra5rctgAbqqebaOR>g`Q"\YAc,HrE?.J*j:_h[Z2-g4).bZlYQP.VSjcI9#`?TQBPl\OB<;qeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTVZhBQ=5I2/CrpO_cG+OH1qRNTC%p&MF*F`tGHE1Y?<VI=Y-mW![A;VOMpC.dQJJs7[!QN7\\$Fu]@N-g0.f5/f33@L>12i87Ha)BbO/P,g:alWr78J\q5j.h4bp&O.Qr8U-U"ZVcRULFe+Rpd:[=_I:ZjP*])948niptufD;iq>5r\.1U#!J.k:SJp3!K5l_3uIk;2_@r4Jcp5AacZqQq;Is)^F\YKP6B.f[ukFfeI*U%M4E1\83U]V=s]D-tokZlWENF?VLabKh[gs3p[aX\\8VohXa,o=Fk46Mp#9l`/jmf9K-sITk(,etLc&n#en&:[@i-3]+J7h=W/lBg(?WLLtbD]Db2_XlipSd-RoZf:V9)omCNqRbdZ)q@ih7So:_uZb,("J"iRdo<!.KG1X@l:\<+^^9nGFg0M2c+'d1ejmkD`LFW8oo=b!Z/%P#LIt,5Fr`tRWs6a(6meZ\P]BeAIW:]P][Ht&GJ%rVp?&qVXmTRg%qY0`rlehB6o^Arjm&khf^UsJNO%TH?>0H@1p\2;cht<r?n#j(bY((r9]Dc)3RXTRDBlh[Ede^QIX)R1`W[CO@[;YqIFIfeQ0)[8)q75c^dspc>4r7KPXfkC4$<M\ZHIDFmqmOg>f1G;od]^NQT<"P?rR\dNF4#-YqRZ="E968_-VaWKDu3d]S[?*`r@2(J\`uc8J*kuS(L8DjY=lV;=+7;ude$oD[a.Co8aG]jYJQQsWudOTe`WCEeMf(h=6TNuq4@6V(#Q1_e,3(fjm&>$P:NZD>^:DP<^hqmY.7ecdrKIt24#h3Y2$$jn_#ddX)D0:Y,LK'jis&p'eMV]k&U,hbK1LL>ct`MEiYqRB@gCk^1fU<U708j2cjls[.s!VbLJO'-Wa8g\ann*Xbmmd?$!RQVWHlrC+`TE>e(mT_<&!R\#MKhqPs:3SSNZ*]]26CY2?:d]DfMCmb5kPqRnr%leh$sY.a2)hlF)qrk8=!g<8p\]fNdkhs9a6^$MoZX0]G;^&IHRbO55?3kO_8lgM!im&o6HZb-4MIf!EOnj%[WIss_lGM7g/5O!N/J$6_3Vf\ME<;WM?8FnY)NmcdbE8;t6B,]<LBcke$9Y7(,pF9El9';U3[9qXC1dBIW..+\Tf:C?8VGZ`Ip*%],Zo^m,YJPF[FIm2Gqk\^3o/#codb_$Dh'nn-)V':N+4C'\];)b-.U70ikF"fI?eU8l5L]$KmCeBqh)g$TFPh9?TB>'=3pHJj5?0bJ[-RP=]4fgrBb(-=PHM+[;l0(X]:NrSMg#&kk29T-l1uko<B@=jlhT,DB\38u%fW;gY-7CpV=R<kSo;<#G5\&qi*SP0qC4^03j5pVq:</kfDfOprhYg]YOYVgo1HWdDnV'PrL`61?TRHJ.R-ooYI*Wkf"5VIs(MuBV3A'cnl)CVMCT4ESkjc3j15U:qZ#LM<:`;aMcY",hp]<=hRdIC_\N%L6D&#L-[5*<cKfi22q<6k/U=j85="F2c26QS?I=%H:]%#8n"M*==6p.tIB%Rbgr1d)YO?2_<:=,"jPc!p!231GmutA.7Ha>,m@3CSMj?J1Yob+\WTJVL(U*&8^8HBX]m%keLF`'#KKdr!:[[3WS_*VCDlWOa>4QXOIXoeCReOp0]V>#oT(YmTk>T.F3`UUWEnfI&oj.ghInLic\G#7Z^L`Jnmo@a6\)cM*CVMM%>P?_K?3T_G9-17Gp?V:aAWQ6I<RC`SjPbu3^FoOjp=T@N"mpe4*j3$Hlghf%O6uC9d/LN8iJMEc0)o/Lf`#1\m=.bMY.42ko"SasmI+'%rhnk/f'i0hp<tmcb(hLS&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2%r(lEoXO=oIBI?+'rq:$g4*UVXjsbiI\r-_h6iQ7rMJ,u?#/,!CMDI?>+OKWQJJs7QMm]2fj/CH?#+0-Dd&^f[?fXVQBqKHe_+5Dfj/B-fl(&bh6iR)[2.Ilf3V^/DonJA^M5C4%fK[U[`mjUO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+F!7c/m*/WkM)dWilc]?;ruMH0Mu@E6[LeO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+E!1`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<h@uN.^pmqEe"2\Ye~>
+Gb"/b]9Pb"%7=?=kRQBtKm)Cmai[7.TF3j_B>QYSIf/rTLLD$S@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2O`-(l!8(O+7/0ihbnNmVVurQ6XA@nj2AAg.Tn;h:qon/Ot[_jb(^b[$RZU]!qWf>)j;Hap42MBeN34F`70WZlCOoPRf8$dU&BFle_@8BfT)h.3DO'V7e]kf=gSOdrM8Z;a..-97(BaY'\q'Vr^J>VgM>:QM/aK?2(f-:Wnm[:\irBmAYKeIA$#l3lg(Vp)Mi]VX\Bp+mgn*f.<Qi_!Y4m8\9o:29TVrY^9AtddCRgc1785ls:F![(FsrZ[Cm;]2us!m4NS6/>)aRmT&dK]8PK&b@a#CHW>IAmUCCbnko'MPug$hC(B>-V<^1_mAGi&$LL$QnY,)A5#AhnF525Epo)R-6Q.%]%cmehlT3)RVi$NBm67?9U#o08:qEfNgjZ9uW6js")BW](jTD@F3lgWcMN8,35,@_Bk"n6<\up,0I]E1Ad-a7>+)2;I"/Y<Ea6fd^Nsb8<V"(/@:d.^eY&iBIWq`O>mXr,im_(2n<-tTL./n+tWkE+1V"KN&hr6kc$cV#*=1(!3LU@%Wr*0)sEhW9?or@__q2j/LMLUQa<%\l7[pIVA1`t0B6h,*bT?;lIn(+PnS*!(AIjk:Jr_p@(r7u[!Hdd@5lOUtL`IB?RMSEB!C2]OOC&Ob#\+ib\6Lf9c<UENP+`6[Ds&Dnk:Z\169,`9pg3lNHqpU$0<;oh,Vra)]?\NYFde<\4?Nl_p<:4J2V"%N[h1rAN5Q+YLjZf#W=tXOe<G;+MD=::#<D`Kejdqc2)LiLUI7W,idsi*3r_pA*jc[VjKm"QdpAX\k"dT*emV05-nQ2F?LU=`ZrDu;H5F$S!/nt5`T_>D\Uug%q?^5tb?>`Seg3lNX8]uT`md5;161J[`+g!+Ds&HV=kN)oeVqm-8T!\DsjkcSq)\eof+4>J`nm@Z/HX:SdI+j!>lUf9L<UT7"\O#b"pE?Xd/cSh]\*)iW`M_OI[%=Z&=68;1QQ$V\Q-\lrnnnEAo7,KkM8'D-^d%\"s82hcs(UpLr[Qh-s6.B"n,I>*VnJ_tX+1TUUC[7:s1eB%p3u#)!\Wu'54&=Ks5ngbqh`&p\A1?*YlFV#S,[3k-iPUR!rqK%rpTl*rhmH%poAoQr1af"^]2(ETD!`n5Pu=3rk!NX6<ZV*s5AI4]7(:&lQI.Xlh@Wq*g3e?ILj'V+W7oXpTV7NP-MWJ&%h-N)8#5/Ye(s>Z+GGq]Ba)se\eckEq<AWDs./MHn#%E/9`Zf\#qRe:X,6cYJP>3no<tfj8[VV.K1eJG:aoGXu-,Rc'RFn_K+9!EU-6Ws3uEFr[KIC/K_I)2#^:qQf>3cEnBl%lUp4;e9i_E.P,cq+1JC0r_Le*ipVW%%rORKSgn#[4\<iK]sjgcDPZON?#,RgYBt1\:Y\Li[Cb!6/RS8/QCbUKVJCCX79[Fn]e)Be,>HeX>)Tb8h0W@Pi^TB>h6e#4q7?=/oYc_G?+Xl(ddhPLD<ZlrBtAK>>,:9GhV6Hl2d6,YnSpc.J!F@7Hr]Sdrho:snoW2LlX<GiY'Spq<OoU6T>p':dlf(\LFp3Nl?1ESjkf!H)P8NUpRJT3[e/jbf0*K+H].o<I',TfF4,Bed]9ETpO$!//cM[<\ajjg8aBeXYHE3-o2W?1pn,Rhb0rL$XbSLA]'=Fa=68;uIi=q0:\UBd*k(_+Wn0C@Q$\GhBmd(&kNMo;eruC@Wd),Pj6i1)YA1cYPb7C!h0i>gEpn/Ji9lZ<=":n`q'o3i\oW)i=f'<TfBn4&5OMjWoW%&S5l'Zih;)_/0)&\]&+9G,H_o/kR]ceSV`T*HT2iJXHeglqqr@+09!<!D$C%1NgtdBZl#Q68qr$n']2pJqWqe,@I_'TEpK=?9^";Y(]0G^iWV!4QX$HLFcJ@;hPqMf;[h%p+\9k(#X-ug-m2hnR:DM=KU@qKr>0rG!8s`cNQ)@6@MEg3,g@M-73OIkDdcK&,jf-\)i_TB9p,qSf%P;t*FLh'NH)btcpf"o'4\pBr6VC`8?#I>WSgn"qrfh>8c]d5Kd#s_fQWrpDVb3;55NQ,'o;)+@[,e(3jjne?WR@X&:\g=M4R%8(/U==;\b09SWcY68;nf(k:O;L,URLZ6J,Q":Qg/k./iWeG[.IT\^I@VZqE8,%r[hgJ\S?SOhVIjO]%m3fd*d!cr"cuXlh>M3q7!#nkGn>0H?\!0l#QB65tfO(o3:kTY2@^ik21cVSu_"_khTOZVp!?""YDl=c#;"A]7*PBS,]r`eZ6'DVY?:BIM-N?de`Gl[lt%skL:NKnS*d5LU98Cc)o<Cl8`uWBmeXnp*$OKIrjpsTR'Ah;&Z'M\:$p6_r'8G*2oH-GEg+F*GutIqX?GQ4pS+Ne/bCUBntGuZp+E4Xj;R`3H[i+I+mQQ+fu9)F6dn?H;<9n)P;2_I7W\AhqZZGFn<.qo"V"K.\<Y(V"%ON;X&>mV>+<CIP398<IIEuYL98qleY;)\YB%/>'R(DON(Y(9;U7RQf<'Tqn9B+<:qDo^IjhbYBqqAkDJt[C#Q&V6Q1H>/sTc;?Ad&DmJ#&G;q6X[r[M2'^$`QJT.AXaV1khI%r(rA\l="3HRV-[[,4La:K8LbpoAM9oMTYkX308#bM>rQJ+n=_DgRKYg2g-98aD#@="SaQF/70SMeZ!j+5FPEdG(6;L%\bNF40pCmT#2%p)GNgkG"E/ed$E&>4f8d8>/0_eXX!1\9lc#[lm4gmCB1XV"MR[WtrD93DsP:75ZHp&+3c3k\\XCKs^_TnQ3t,o-^ZL'VF8Ep6dp?s4odd>uY,^rD``nI%Yl!cCt+'k"4g3nnREel9FA4jkFnfeUKMR8f*ao90ZGV.3BtqY&gQ@]6R;cW4Z=1WVTEd5l#So6hT?]PL;n]e^@7DJ'&#=\*G$6s)+Em/h4&jI]EBG5#At!k>;,$o;$J*H+!9Coq1f+o'JJnlG![Drb6T1rnRKOH)]r%nYb=-8br;6kOtOj9/S)V56WuAb3,Zd\,TE6W]=ek.CaY$5!S_NrMT3abt6qk_9J27q5M^-5F%RM:)\ThDP!*=:OR-\WOu2OdeHa[o;$b_l>uhuje\E0`h.jP-fsquTA+iF0@cRLrkiMJ5,\(oh=DCHWVbCTCU(M.?%8#Mg>8`:GJ1Wf,gWj2:W;aJGPt+)BmZJ0h=^44P<@=f4r(]qh=W.@VX8d]G1X@l:\%36qc)pbGLrJJRC60#GAeq%e/_E"`<D]NEU1=7g]D]'.%Y[gs2\.#:Q&O/hlG'TE;,7LM&6&M4B;Bfkb[j`qV2-rY:,ueZ2_mDj\Le@.c7;Q/TCHAie\KKO$$GA[-4@W^&$LcGHWEdGd7:i;rpf5?7Oj5cRj,1MW0I/qi<j>rj:mco"FnT!dCgrSp7O?aA_1rMd@mjX3VL8r$d,orjY8M&Z+fmHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHW?_bmd?c@YA-hd??^>DrhT4Ho(gGKc/7op9!;u)g0T!\h#=,BNUlnfa3EN/ZV%E9:>0#uhq\4,oo8P<b/_camB]EgC/3JhGMh3TV"K`<q9$b&hsIaBYA-hd??b;^rhT4Ho(gGKc/7op9!;u)g0T!\h#=,BNUlnfa3EN/ZV%E9:>0#uhq\4,oo8P<b/_camB]EgC/3JhGMh3TV"K`<fo7ifWZ9dbV=_?EIbT5WC&CtZ<qW!RLXPMNq/,^PV"%OZ=k.T9+%i`+kI8^6ON(YXB3!8,Iji!JT&2Gu65k>RT2e%Pr1WboH%+Lq$>KE<I9-$2nqYZZk4rlc.AZK8oi]gdara6ZS*.9*Vi\o*eRqn..=WbZDP#`Dhp(>`rE"R8O$h)tp9sVVWP)=-s&=KNE9j7rET^!fkGc-pq>XEDY&N^$r,Lmmp#i<f<VcYoJ$*bVUAT#o9D.JI]iFn.<.D&il_=;sk=bL2WP)=-s&=KNE9j7rET^!fkGc-pq>XEDY&N^$r,Lmmp#i<f<VcYoJ$*bVUAT#o9D.JI]qp,GW;6Ha]8O%fV"%F/Dt!'.]BepuQPQ1)lh@Wqrm#k)iOQRL&%h/r]U'D*]Bf3q]Dg*&C#QV7ILj'Vn%=u&T"F=_Ye0n[HYMHL]7(:&lgMKQ(7r/(pQ4MVjaYu(ebk^pV>?kE6i!_P5rFG?Z"8r1ITd9<HmjIm5?0nGk"n(HbYcV\l_0dYjU^INap6H:.`[i8Wqg?lFRu4(U&7mcTUJ70fJ5rS5HT]Y5*S9rT.1p^F/U'_k,@F?p!Cs=nqZd7jb%:XQ".uWeblcq](o2%:k#El:sG\SCmh&eT@Q@g+3G\J:W`pmhDD&(d*fgM];%2HDZ5l,(".JC\I1@BZo^n?j5s/%<?]VBQFh,-9Y7&V5&U@a?5:n9BXnL0ca5c+j5]8tkuAnOLR,Pko1Zck1d5gVP[5*QHt^%u2p\im9&nso:[(k&c%hUsE:Zc8UGP/Prfg_(dX5`=$THD=4%eP.ir@O(/UW$)K\(IK5A<<^5l'2!^P1#&S+%=lodA!s'e#^/kI9sVI1orIWW&^hX9.L)qtq3n^Mgu)4Op&\T2hP3DP,h'kP%\qNMlW:k-GDZcgC=.q#%i4YOPSAdX5)Ho!s0t$_Q<8iAI4l:R]TZ:d2A7DrL<b-G7>srCQU+pb,T0U&JE^UtsX&Qc]R-r7s#aZod)LCU(MN:8H_1mTPP)olhVI:3Y;nm&n):Bm7/#em`k%SOgBAh6e$1lgI6qSaNYgfNitSddD4$Xi9`)4]))Ko@)OeZo_1]^]/,1f=bmZntG1F'e97XT?Zo;2sjI+[/@[*jo>=d3F;HW4j&PGs&Z/shg[Q)le]!=q9\^4$C1YgcfTK.S+\6P>5hm&npg\m*3X_<*p#c4s!q(Jmm!<%F`6!/Ht`>*L!'GoB6-c$X5]o6J*hOYh,1bdB^qMMT=.h?B6V&$G0JiLZ[?rJ]5,Ibh)3AgGJ1V3bhl^4I!4,RCWHA/29TWV]t8I3hd*R9G1X?Aa8FaNb@c%4]6;Eu[_$_WK];%;Z/q"KE;NGEX'X>+'i[<EHunnTr(2OqJ*L>4WrB&ligJquRj[;n)Vk<jn#BI^?Nh1j1uI(N.=]e(p7HY4]rM)^W-G38k2o82P6SMre@Y!GrDu;(1X.j;:Wf:d\G`>^<Nk]&$7_W]^:AMerhRBt5P;1*<W?&qnP&Q!c'.]G%;u3FGL`bjYC_XERVuoNVtljkf?NnJL\e2@>2L_lDZ4?6VsSWu][!5MX,tmkMN=6VRa5\ph)ql^W;e?Coo7tkk+CdWg0Q_alQ#3)$>Fp`ppg-tq4+nFc1<uOqQE4hh^C[+rb4Qom</$5cCt6<OOc@JO.1WfcY7a^4Kih)s!ji;NT0!\TB:4K?8p3r*9t9GBmk'o;=2&K\eiKob"pRclX"dq.\;kW2]pT,/#YX.5#?^.k$RkoF&_\*FLh4Gp0L&XJb"B_;`4Tdf:A[o-`,#28%&'uWXk=)Pb4uOf=gSl<BM^9DEb)6=&==<I%^C:c+i[hkG[B3l#QAmmCe,:"6BXHVeZ3RY<,5h:J-tCO)"+u<$*M1-pL`'YC#(cWd%FQgjE(JYFt_Wq*=bTRXa/Zc;DR0]sjP.>/%$6Fn9PG/T#sjhKD*MrS1\nk0l(MD/VM.p3uG4?h8!"T=25":O><Mf<>"WbYR!JcDS@J]Be'r>3;aMD<KC)ce\804tZBTp9sR,n)s-824p31Bm\V1[.eWcrL-O*r9N4HVt)FA5:o$Bqb6+=VFq):hl(p&H<YcoGe3QG4=OPc\GJbWX4#b^1W@hFQf:U$;Sh0J.USIt(8!%IDS6`[8s]nQ^/=^+oX=NgnT=)nGZ)+PE;,@7=/ECFB8WTk0?'.'V1Q<t<5'iq/O!)qh0LNAPV*^+IA?@5l##sYip##enYC79__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%'T1Co]m#o~>
 endstream
 endobj
-127 0 obj
+129 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -8708,7 +8944,7 @@ endobj
 /Type /Font
 >>
 endobj
-128 0 obj
+130 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -8718,142 +8954,144 @@ endobj
 >>
 endobj
 xref
-0 129
+0 131
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000345 00000 n 
-0000000394 00000 n 
-0000000714 00000 n 
-0000008632 00000 n 
-0001160943 00000 n 
-0001161050 00000 n 
-0001161157 00000 n 
-0001161269 00000 n 
-0001161382 00000 n 
-0001161492 00000 n 
-0001161751 00000 n 
-0001163472 00000 n 
-0001163731 00000 n 
-0001166385 00000 n 
-0001166635 00000 n 
-0001177996 00000 n 
-0001178104 00000 n 
-0001178217 00000 n 
-0001178467 00000 n 
-0001180415 00000 n 
-0001180523 00000 n 
-0001180636 00000 n 
-0001180886 00000 n 
-0001186744 00000 n 
-0001186852 00000 n 
-0001186965 00000 n 
-0001187215 00000 n 
-0001190058 00000 n 
-0001190166 00000 n 
-0001190279 00000 n 
-0001190529 00000 n 
-0001193355 00000 n 
-0001193463 00000 n 
-0001193576 00000 n 
-0001193826 00000 n 
-0001196575 00000 n 
-0001196683 00000 n 
-0001196796 00000 n 
-0001197046 00000 n 
-0001199803 00000 n 
-0001199911 00000 n 
-0001200024 00000 n 
-0001200274 00000 n 
-0001202894 00000 n 
-0001203002 00000 n 
-0001203115 00000 n 
-0001203365 00000 n 
-0001206037 00000 n 
-0001206145 00000 n 
-0001206258 00000 n 
-0001206508 00000 n 
-0001209173 00000 n 
-0001209281 00000 n 
-0001209394 00000 n 
-0001209644 00000 n 
-0001212530 00000 n 
-0001212638 00000 n 
-0001212751 00000 n 
-0001213001 00000 n 
-0001216688 00000 n 
-0001216796 00000 n 
-0001216909 00000 n 
-0001217159 00000 n 
-0001224844 00000 n 
-0001224952 00000 n 
-0001225065 00000 n 
-0001225315 00000 n 
-0001236084 00000 n 
-0001236334 00000 n 
-0001245435 00000 n 
-0001245685 00000 n 
-0001247908 00000 n 
-0001248158 00000 n 
-0001251046 00000 n 
-0001251154 00000 n 
-0001251267 00000 n 
-0001251517 00000 n 
-0001254279 00000 n 
-0001254387 00000 n 
-0001254500 00000 n 
-0001254750 00000 n 
-0001257769 00000 n 
-0001257877 00000 n 
-0001257990 00000 n 
-0001258240 00000 n 
-0001261352 00000 n 
-0001261460 00000 n 
-0001261573 00000 n 
-0001261823 00000 n 
-0001264827 00000 n 
-0001264935 00000 n 
-0001265048 00000 n 
-0001265298 00000 n 
-0001268542 00000 n 
-0001268650 00000 n 
-0001268763 00000 n 
-0001269015 00000 n 
-0001272181 00000 n 
-0001272290 00000 n 
-0001272404 00000 n 
-0001272658 00000 n 
-0001275768 00000 n 
-0001275877 00000 n 
-0001275991 00000 n 
-0001276245 00000 n 
-0001278987 00000 n 
-0001279096 00000 n 
-0001279210 00000 n 
-0001279464 00000 n 
-0001282285 00000 n 
-0001282394 00000 n 
-0001282508 00000 n 
-0001282762 00000 n 
-0001285600 00000 n 
-0001285709 00000 n 
-0001285823 00000 n 
-0001286077 00000 n 
-0001292304 00000 n 
-0001292413 00000 n 
-0001292527 00000 n 
-0001292781 00000 n 
-0001296848 00000 n 
-0001297167 00000 n 
-0001301965 00000 n 
-0001308338 00000 n 
-0001308447 00000 n 
+0000000353 00000 n 
+0000000402 00000 n 
+0000000722 00000 n 
+0000008687 00000 n 
+0001160998 00000 n 
+0001161105 00000 n 
+0001161212 00000 n 
+0001161324 00000 n 
+0001161437 00000 n 
+0001161547 00000 n 
+0001161806 00000 n 
+0001163527 00000 n 
+0001163786 00000 n 
+0001166440 00000 n 
+0001166690 00000 n 
+0001178051 00000 n 
+0001178159 00000 n 
+0001178272 00000 n 
+0001178522 00000 n 
+0001180470 00000 n 
+0001180578 00000 n 
+0001180691 00000 n 
+0001180941 00000 n 
+0001186799 00000 n 
+0001186907 00000 n 
+0001187020 00000 n 
+0001187270 00000 n 
+0001190113 00000 n 
+0001190221 00000 n 
+0001190334 00000 n 
+0001190584 00000 n 
+0001193410 00000 n 
+0001193518 00000 n 
+0001193631 00000 n 
+0001193881 00000 n 
+0001196630 00000 n 
+0001196738 00000 n 
+0001196851 00000 n 
+0001197101 00000 n 
+0001199858 00000 n 
+0001199966 00000 n 
+0001200079 00000 n 
+0001200329 00000 n 
+0001202949 00000 n 
+0001203057 00000 n 
+0001203170 00000 n 
+0001203420 00000 n 
+0001206092 00000 n 
+0001206200 00000 n 
+0001206313 00000 n 
+0001206563 00000 n 
+0001209228 00000 n 
+0001209336 00000 n 
+0001209449 00000 n 
+0001209699 00000 n 
+0001212585 00000 n 
+0001212693 00000 n 
+0001212806 00000 n 
+0001213056 00000 n 
+0001216743 00000 n 
+0001216851 00000 n 
+0001216964 00000 n 
+0001217214 00000 n 
+0001224899 00000 n 
+0001225007 00000 n 
+0001225120 00000 n 
+0001225370 00000 n 
+0001236139 00000 n 
+0001236389 00000 n 
+0001245490 00000 n 
+0001245740 00000 n 
+0001247963 00000 n 
+0001248213 00000 n 
+0001251101 00000 n 
+0001251209 00000 n 
+0001251322 00000 n 
+0001251572 00000 n 
+0001254334 00000 n 
+0001254442 00000 n 
+0001254555 00000 n 
+0001254805 00000 n 
+0001257824 00000 n 
+0001257932 00000 n 
+0001258045 00000 n 
+0001258295 00000 n 
+0001261407 00000 n 
+0001261515 00000 n 
+0001261628 00000 n 
+0001261878 00000 n 
+0001264882 00000 n 
+0001264990 00000 n 
+0001265103 00000 n 
+0001265353 00000 n 
+0001268597 00000 n 
+0001268705 00000 n 
+0001268818 00000 n 
+0001269070 00000 n 
+0001272236 00000 n 
+0001272345 00000 n 
+0001272459 00000 n 
+0001272713 00000 n 
+0001275823 00000 n 
+0001275932 00000 n 
+0001276046 00000 n 
+0001276300 00000 n 
+0001279042 00000 n 
+0001279151 00000 n 
+0001279265 00000 n 
+0001279519 00000 n 
+0001282340 00000 n 
+0001282449 00000 n 
+0001282563 00000 n 
+0001282817 00000 n 
+0001285655 00000 n 
+0001285764 00000 n 
+0001285878 00000 n 
+0001286132 00000 n 
+0001292193 00000 n 
+0001292302 00000 n 
+0001292416 00000 n 
+0001292670 00000 n 
+0001298704 00000 n 
+0001298958 00000 n 
+0001304540 00000 n 
+0001304859 00000 n 
+0001309602 00000 n 
+0001315850 00000 n 
+0001315959 00000 n 
 trailer
 <<
-/Size 129
+/Size 131
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-1308561
+1316073
 %%EOF
