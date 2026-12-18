@@ -8,8 +8,8 @@ endobj
 2 0 obj
 <<
 /Type /Pages
-/Count 1
-/Kids [ 4 0 R ]
+/Count 2
+/Kids [ 4 0 R 12 0 R ]
 >>
 endobj
 3 0 obj
@@ -24,12 +24,14 @@ endobj
 /MediaBox [ 0 0 612 792 ]
 /Resources <<
 /XObject <<
-/FormXob.fec8091d3409169769b3a7055622f8cb 6 0 R
+/FormXob.12c071f6add52af625b2d1e6c08313f6 6 0 R
 >>
 /Font <<
 /F1 7 0 R
 /F1-0 8 0 R
 /F2 9 0 R
+/F2-0 10 0 R
+/F3 11 0 R
 >>
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
 >>
@@ -43,7 +45,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 5752
+/Length 13648
 >>
 stream
 q
@@ -104,134 +106,237 @@ q
 1 0 0 1 52.8 639 cm
 Q
 q
-1 0 0 1 46.8 581 cm
-q
-.788235 .635294 .152941 rg
-n 0 58 3.5 -58 re f*
-.984314 .976471 .956863 rg
-n 3.5 58 514.9 -58 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-BT 1 0 0 1 0 40 Tm  T* ET
-q
-1 0 0 1 15.5 8 cm
+1 0 0 1 47 593.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 31 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (INSPECTION SCHEDULED) Tj T* ET
-Q
-Q
 q
 1 0 0 1 0 0 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL (Inspection scheduled This section is ready and waiting \227 its photos and results appear here as the) Tj T* (inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 52.8 575 cm
-Q
-q
-1 0 0 1 46.8 428 cm
-q
-.956863 .945098 .917647 rg
-n 0 147 110 -147 re f*
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.968627 .937255 .854902 rg
+n 0 45.5 168 -45.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 8 129.5 cm
+1 0 0 1 6 28 cm
 q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle) Tj T* ET
+.372549 .290196 .062745 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 35.332 0 Td (OVERALL CONDITION) Tj T* -35.332 0 Td ET
 Q
 Q
 q
-1 0 0 1 118 128.5 cm
+1 0 0 1 6 8 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (2010 Lamborghini Gallardo LP 560-4 Spyder) Tj T* ET
+.372549 .290196 .062745 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 59.336 0 Td (FAIR) Tj T* -59.336 0 Td ET
 Q
 Q
 q
-1 0 0 1 8 107.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (VIN) Tj T* ET
+1 J
+1 j
+.890196 .827451 .643137 RG
+.8 w
 Q
 Q
 q
-1 0 0 1 118 106.5 cm
+1 J
+1 j
+.890196 .827451 .643137 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+BT 1 0 0 1 168 35.5 Tm  T* ET
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (ZHWGU6AU3ALA09289) Tj T* ET
+1 0 0 1 175 0 cm
+q
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.976471 .913725 .905882 rg
+n 0 45.5 168 -45.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 28 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 36.444 0 Td (BUYER CONFIDENCE) Tj T* -36.444 0 Td ET
 Q
 Q
 q
-1 0 0 1 8 85.5 cm
+1 0 0 1 6 8 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 14.888 0 Td (LOW \227 LIMITED) Tj T* -14.888 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+Q
+Q
+q
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+BT 1 0 0 1 343 35.5 Tm  T* ET
+q
+1 0 0 1 350 0 cm
+q
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.976471 .913725 .905882 rg
+n 0 45.5 168 -45.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 28 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 41.776 0 Td (ATTENTION ITEMS) Tj T* -41.776 0 Td ET
+Q
+Q
+q
+1 0 0 1 6 8 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 69.104 0 Td (18) Tj T* -69.104 0 Td ET
+Q
+Q
+q
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+Q
+Q
+q
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 583.5 cm
+Q
+q
+1 0 0 1 47 415.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.956863 .945098 .917647 rg
+n 0 168 92 -168 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 150.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Mileage) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 69.5 cm
+1 0 0 1 100 119.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (47,000 miles \(Documented \227 mileage provided by the client on the inspection) Tj T* (request form; the dashboard reading is recorded at the inspection\)) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (47,854 miles \(Measured \227 dashboard) Tj T* (odometer reading recorded on site at) Tj T* (the inspection, December 18, 2026\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 48.5 cm
+1 0 0 1 8 98.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Client) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 47.5 cm
+1 0 0 1 100 97.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Ian Broudy) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (108 photos, plus 2 videos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 26.5 cm
+1 0 0 1 8 62.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Inspection date) Tj T* ET
+BT 1 0 0 1 0 17.7 Tm /F2 10.3 Tf 14 TL (Diagnostic) Tj T* (scan) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 25.5 cm
+1 0 0 1 100 75.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (December 18, 2026) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (6 systems \227 5 stored code\(s\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 8 41.5 cm
+q
+.541176 .427451 .109804 rg
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle history) Tj T* ET
+Q
+Q
+q
+1 0 0 1 100 25.5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Reviewed \227 4 owners, 16 services,) Tj T* (damage reported) Tj T* ET
 Q
 Q
 q
 1 0 0 1 8 4.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Location) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Road test) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 3.5 cm
+1 0 0 1 100 3.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (1766 Natrona Dr, North Port, FL 34286 \227 North Port) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Performed) Tj T* ET
 Q
 Q
 q
@@ -239,41 +344,237 @@ q
 1 j
 .866667 .835294 .760784 RG
 .5 w
-n 0 147 m 518.4 147 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 147 l S
-n 518.4 0 m 518.4 147 l S
-n 0 125 m 518.4 125 l S
-n 0 103 m 518.4 103 l S
-n 0 66 m 518.4 66 l S
-n 0 44 m 518.4 44 l S
-n 0 22 m 518.4 22 l S
-n 110 0 m 110 147 l S
+n 0 168 m 292 168 l S
+n 0 0 m 292 0 l S
+n 0 0 m 0 168 l S
+n 292 0 m 292 168 l S
+n 0 116 m 292 116 l S
+n 0 94 m 292 94 l S
+n 0 59 m 292 59 l S
+n 0 22 m 292 22 l S
+n 92 0 m 92 168 l S
 Q
 Q
 Q
 q
-1 0 0 1 52.8 416 cm
+1 0 0 1 300 152 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL 37.8 0 Td (Buyer Confidence Level) Tj T* -37.8 0 Td ET
+Q
 Q
 q
-1 0 0 1 46.8 304 cm
+1 0 0 1 300 150 cm
+Q
+q
+1 0 0 1 300 134 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL 57.7215 0 Td (LOW \227 LIMITED) Tj T* -57.7215 0 Td ET
+Q
+Q
+q
+1 0 0 1 300 130 cm
+Q
+q
+1 0 0 1 300 44.56 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[] 0 d
+0 0 0 rg
+BT /F3 10 Tf 12 TL ET
+BT /F3 10 Tf 12 TL ET
+q
+.48 0 0 .48 0 0 cm
+q
+.690196 .164706 .12549 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 106 154.1718 l 60.20864 127.7341 32 78.87531 32 26 c h
+f*
+Q
+q
+.85098 .603922 .090196 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 254 154.1718 l 208.2086 180.6094 151.7914 180.6094 106 154.1718 c h
+f*
+Q
+q
+.117647 .490196 .27451 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 328 26 l 328 78.87531 299.7914 127.7341 254 154.1718 c h
+f*
+Q
+q
+1 1 1 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 281 26 l 281 81.78076 235.7808 127 180 127 c 124.2192 127 79 81.78076 79 26 c h
+f*
+Q
+q
+BT /F2 13 Tf 15.6 TL ET
+BT /F2 13 Tf 15.6 TL ET
+.690196 .164706 .12549 rg
+BT 1 0 0 1 -2.329 28 Tm (LOW) Tj T* ET
+Q
+q
+BT /F2 13 Tf 15.6 TL ET
+BT /F2 13 Tf 15.6 TL ET
+.117647 .490196 .27451 rg
+BT 1 0 0 1 332 28 Tm (HIGH) Tj T* ET
+Q
+q
+.062745 .094118 .152941 RG
+3 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 83.83348 122.1665 l S
+Q
+q
+.062745 .094118 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n
+191 26 m
+191 32.07513 186.0751 37 180 37 c
+173.9249 37 169 32.07513 169 26 c
+169 19.92487 173.9249 15 180 15 c
+186.0751 15 191 19.92487 191 26 c
+f*
+Q
+q
+.85098 .603922 .090196 rg
+1 w
+0 J
+0 j
+[] 0 d
+n
+185 26 m
+185 28.76142 182.7614 31 180 31 c
+177.2386 31 175 28.76142 175 26 c
+175 23.23858 177.2386 21 180 21 c
+182.7614 21 185 23.23858 185 26 c
+f*
+Q
+Q
+Q
+Q
+q
+1 0 0 1 300 42.56 cm
+Q
+q
+1 0 0 1 300 30.56 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 62.2495 0 Td (BUYER CONFIDENCE) Tj T* -62.2495 0 Td ET
+Q
+Q
+q
+1 0 0 1 300 10.56 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 45.888 0 Td (LOW \227 LIMITED) Tj T* -45.888 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 405.5 cm
+Q
+q
+1 0 0 1 52.8 405.5 cm
+Q
+q
+1 0 0 1 52.8 389.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS \227 5 OF 18 \(+13 MORE IN THE FULL REPORT\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 323.5 cm
+q
+BT 1 0 0 1 0 51.4 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 1 \227 Accident reported in the vehicle history \227 03/11/2015.) Tj /F1 9.6 Tf ( Documented item from the vehicle history report) Tj T* (\(source: CARFAX vehicle history report; the VIN inside the document was verified against this vehicle\): 03/11/2015) Tj T* (accident reported with another motor vehicle \227 damage to the left rear, disabling damage reported, vehicle towed,) Tj T* (airbags did not deploy. This is a documentary item confirmed by the verified document, not an on-site photo) Tj T* (observation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 320.5 cm
+Q
+q
+1 0 0 1 52.8 259.5 cm
+q
+BT 1 0 0 1 0 51.4 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 2 \227 Accident reported in the vehicle history \227 07/25/2015.) Tj /F1 9.6 Tf ( Documented item from the vehicle history report) Tj T* (\(source: CARFAX vehicle history report; the VIN inside the document was verified against this vehicle\): 07/25/2015) Tj T* (accident reported \227 vehicle involved in a rear-end collision with another motor vehicle, damage to the rear and right) Tj T* (rear, airbags did not deploy. This is a documentary item confirmed by the verified document, not an on-site photo) Tj T* (observation.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 256.5 cm
+Q
+q
+1 0 0 1 52.8 219.9 cm
+q
+BT 1 0 0 1 0 27 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 3 \227 Only one key presented with the vehicle.) Tj /F1 9.6 Tf ( Inspector-reported on site: only one key was presented with the) Tj T* (vehicle. A second key was not provided at the inspection; confirm with the seller whether a second key exists, as a) Tj T* (replacement Lamborghini key and programming can be costly.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 216.9 cm
+Q
+q
+1 0 0 1 52.8 192.5 cm
+q
+BT 1 0 0 1 0 14.8 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 4 \227 Rear honeycomb grille fading/oxidation.) Tj /F1 9.6 Tf ( Inspector-confirmed at closing: the rear honeycomb grille shows) Tj T* (visible fading/oxidation whitening on the mesh.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 189.5 cm
+Q
+q
+1 0 0 1 52.8 165.1 cm
+q
+BT 1 0 0 1 0 14.8 Tm 12.2 TL /F2 9.6 Tf .109804 .152941 .2 rg (Item 5 \227 Minor cosmetic details on the exterior.) Tj /F1 9.6 Tf ( Inspector-reported on site: minor cosmetic details were noted on) Tj T* (the exterior, consistent with the vehicle's age and mileage. See the exterior close-up photos in this section.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 162.1 cm
+Q
+q
+1 0 0 1 46.8 76.1 cm
 q
 %begin table rect clip
-n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 105 l 518.4 108.8696 515.2696 112 511.4 112 c 7 112 l 3.1304 112 0 108.8696 0 105 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 79 l 518.4 82.8696 515.2696 86 511.4 86 c 7 86 l 3.1304 86 0 82.8696 0 79 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 112 518.4 -112 re f*
+n 0 86 518.4 -86 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 12 10 cm
+1 0 0 1 12 15 cm
 q
-92 0 0 92 0 0 cm
-/FormXob.fec8091d3409169769b3a7055622f8cb Do
+56 0 0 56 0 0 cm
+/FormXob.12c071f6add52af625b2d1e6c08313f6 Do
 Q
 Q
 q
-1 0 0 1 126 23 cm
+1 0 0 1 90 10 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -288,7 +589,7 @@ q
 1 0 0 1 0 16.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL -0.084707 Tw (Scan to open your inspection page: the full report, all photos and the vehicle history) Tj T* 0 Tw (report will appear there as the inspection is completed.) Tj T* ET
+BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL (Scan to open your inspection app: the full report, the diagnostic report, all photos,) Tj T* (the vehicle history report and the inspection videos.) Tj T* ET
 Q
 Q
 q
@@ -313,14 +614,24 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 109.9511 m 3.3152 111.2174 5.0652 112 7 112 c 511.4 112 l 513.3348 112 515.0848 111.2174 516.3511 109.9511 c
+n 2.0489 83.9511 m 3.3152 85.2174 5.0652 86 7 86 c 511.4 86 l 513.3348 86 515.0848 85.2174 516.3511 83.9511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 511.4 0 l 513.3348 0 515.0848 .7826 516.3511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 105 l 0 106.9348 .7826 108.6848 2.0489 109.9511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 79 l 0 80.9348 .7826 82.6848 2.0489 83.9511 c
 S
-n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 105 l 518.4 106.9348 517.6174 108.6848 516.3511 109.9511 c
+n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 79 l 518.4 80.9348 517.6174 82.6848 516.3511 83.9511 c
 S
+Q
+Q
+q
+1 0 0 1 52.8 70.1 cm
+Q
+q
+1 0 0 1 52.8 41.6 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 21.3 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw ET
 Q
 Q
  
@@ -369,10 +680,10 @@ endobj
 /Subtype /Image
 /Type /XObject
 /Width 328
-/Length 6057
+/Length 6182
 >>
 stream
-Gb"/b]9Pb"%7=?=kRQBtKm)Cmai[7.TF3j_B>QYSIf/rTLLD$S@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2O`-(l!8(O+7/0ihbnNmVVurQ6XA@nj2AAg.Tn;h:qon/Ot[_jb(^b[$RZU]!qWf>)j;Hap42MBeN34F`70WZlCOoPRf8$dU&BFle_@8BfT)h.3DO'V7e]kf=gSOdrM8Z;a..-97(BaY'\q'Vr^J>VgM>:QM/aK?2(f-:Wnm[:\irBmAYKeIA$#l3lg(Vp)Mi]VX\Bp+mgn*f.<Qi_!Y4m8\9o:29TVrY^9AtddCRgc1785ls:F![(FsrZ[Cm;]2us!m4NS6/>)aRmT&dK]8PK&b@a#CHW>IAmUCCbnko'MPug$hC(B>-V<^1_mAGi&$LL$QnY,)A5#AhnF525Epo)R-6Q.%]%cmehlT3)RVi$NBm67?9U#o08:qEfNgjZ9uW6js")BW](jTD@F3lgWcMN8,35,@_Bk"n6<\up,0I]E1Ad-a7>+)2;I"/Y<Ea6fd^Nsb8<V"(/@:d.^eY&iBIWq`O>mXr,im_(2n<-tTL./n+tWkE+1V"KN&hr6kc$cV#*=1(!3LU@%Wr*0)sEhW9?or@__q2j/LMLUQa<%\l7[pIVA1`t0B6h,*bT?;lIn(+PnS*!(AIjk:Jr_p@(r7u[!Hdd@5lOUtL`IB?RMSEB!C2]OOC&Ob#\+ib\6Lf9c<UENP+`6[Ds&Dnk:Z\169,`9pg3lNHqpU$0<;oh,Vra)]?\NYFde<\4?Nl_p<:4J2V"%N[h1rAN5Q+YLjZf#W=tXOe<G;+MD=::#<D`Kejdqc2)LiLUI7W,idsi*3r_pA*jc[VjKm"QdpAX\k"dT*emV05-nQ2F?LU=`ZrDu;H5F$S!/nt5`T_>D\Uug%q?^5tb?>`Seg3lNX8]uT`md5;161J[`+g!+Ds&HV=kN)oeVqm-8T!\DsjkcSq)\eof+4>J`nm@Z/HX:SdI+j!>lUf9L<UT7"\O#b"pE?Xd/cSh]\*)iW`M_OI[%=Z&=68;1QQ$V\Q-\lrnnnEAo7,KkM8'D-^d%\"s82hcs(UpLr[Qh-s6.B"n,I>*VnJ_tX+1TUUC[7:s1eB%p3u#)!\Wu'54&=Ks5ngbqh`&p\A1?*YlFV#S,[3k-iPUR!rqK%rpTl*rhmH%poAoQr1af"^]2(ETD!`n5Pu=3rk!NX6<ZV*s5AI4]7(:&lQI.Xlh@Wq*g3e?ILj'V+W7oXpTV7NP-MWJ&%h-N)8#5/Ye(s>Z+GGq]Ba)se\eckEq<AWDs./MHn#%E/9`Zf\#qRe:X,6cYJP>3no<tfj8[VV.K1eJG:aoGXu-,Rc'RFn_K+9!EU-6Ws3uEFr[KIC/K_I)2#^:qQf>3cEnBl%lUp4;e9i_E.P,cq+1JC0r_Le*ipVW%%rORKSgn#[4\<iK]sjgcDPZON?#,RgYBt1\:Y\Li[Cb!6/RS8/QCbUKVJCCX79[Fn]e)Be,>HeX>)Tb8h0W@Pi^TB>h6e#4q7?=/oYc_G?+Xl(ddhPLD<ZlrBtAK>>,:9GhV6Hl2d6,YnSpc.J!F@7Hr]Sdrho:snoW2LlX<GiY'Spq<OoU6T>p':dlf(\LFp3Nl?1ESjkf!H)P8NUpRJT3[e/jbf0*K+H].o<I',TfF4,Bed]9ETpO$!//cM[<\ajjg8aBeXYHE3-o2W?1pn,Rhb0rL$XbSLA]'=Fa=68;uIi=q0:\UBd*k(_+Wn0C@Q$\GhBmd(&kNMo;eruC@Wd),Pj6i1)YA1cYPb7C!h0i>gEpn/Ji9lZ<=":n`q'o3i\oW)i=f'<TfBn4&5OMjWoW%&S5l'Zih;)_/0)&\]&+9G,H_o/kR]ceSV`T*HT2iJXHeglqqr@+09!<!D$C%1NgtdBZl#Q68qr$n']2pJqWqe,@I_'TEpK=?9^";Y(]0G^iWV!4QX$HLFcJ@;hPqMf;[h%p+\9k(#X-ug-m2hnR:DM=KU@qKr>0rG!8s`cNQ)@6@MEg3,g@M-73OIkDdcK&,jf-\)i_TB9p,qSf%P;t*FLh'NH)btcpf"o'4\pBr6VC`8?#I>WSgn"qrfh>8c]d5Kd#s_fQWrpDVb3;55NQ,'o;)+@[,e(3jjne?WR@X&:\g=M4R%8(/U==;\b09SWcY68;nf(k:O;L,URLZ6J,Q":Qg/k./iWeG[.IT\^I@VZqE8,%r[hgJ\S?SOhVIjO]%m3fd*d!cr"cuXlh>M3q7!#nkGn>0H?\!0l#QB65tfO(o3:kTY2@^ik21cVSu_"_khTOZVp!?""YDl=c#;"A]7*PBS,]r`eZ6'DVY?:BIM-N?de`Gl[lt%skL:NKnS*d5LU98Cc)o<Cl8`uWBmeXnp*$OKIrjpsTR'Ah;&Z'M\:$p6_r'8G*2oH-GEg+F*GutIqX?GQ4pS+Ne/bCUBntGuZp+E4Xj;R`3H[i+I+mQQ+fu9)F6dn?H;<9n)P;2_I7W\AhqZZGFn<.qo"V"K.\<Y(V"%ON;X&>mV>+<CIP398<IIEuYL98qleY;)\YB%/>'R(DON(Y(9;U7RQf<'Tqn9B+<:qDo^IjhbYBqqAkDJt[C#Q&V6Q1H>/sTc;?Ad&DmJ#&G;q6X[r[M2'^$`QJT.AXaV1khI%r(rA\l="3HRV-[[,4La:K8LbpoAM9oMTYkX308#bM>rQJ+n=_DgRKYg2g-98aD#@="SaQF/70SMeZ!j+5FPEdG(6;L%\bNF40pCmT#2%p)GNgkG"E/ed$E&>4f8d8>/0_eXX!1\9lc#[lm4gmCB1XV"MR[WtrD93DsP:75ZHp&+3c3k\\XCKs^_TnQ3t,o-^ZL'VF8Ep6dp?s4odd>uY,^rD``nI%Yl!cCt+'k"4g3nnREel9FA4jkFnfeUKMR8f*ao90ZGV.3BtqY&gQ@]6R;cW4Z=1WVTEd5l#So6hT?]PL;n]e^@7DJ'&#=\*G$6s)+Em/h4&jI]EBG5#At!k>;,$o;$J*H+!9Coq1f+o'JJnlG![Drb6T1rnRKOH)]r%nYb=-8br;6kOtOj9/S)V56WuAb3,Zd\,TE6W]=ek.CaY$5!S_NrMT3abt6qk_9J27q5M^-5F%RM:)\ThDP!*=:OR-\WOu2OdeHa[o;$b_l>uhuje\E0`h.jP-fsquTA+iF0@cRLrkiMJ5,\(oh=DCHWVbCTCU(M.?%8#Mg>8`:GJ1Wf,gWj2:W;aJGPt+)BmZJ0h=^44P<@=f4r(]qh=W.@VX8d]G1X@l:\%36qc)pbGLrJJRC60#GAeq%e/_E"`<D]NEU1=7g]D]'.%Y[gs2\.#:Q&O/hlG'TE;,7LM&6&M4B;Bfkb[j`qV2-rY:,ueZ2_mDj\Le@.c7;Q/TCHAie\KKO$$GA[-4@W^&$LcGHWEdGd7:i;rpf5?7Oj5cRj,1MW0I/qi<j>rj:mco"FnT!dCgrSp7O?aA_1rMd@mjX3VL8r$d,orjY8M&Z+fmHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHem=[^]'jkqsO:uHW?_bmd?c@YA-hd??^>DrhT4Ho(gGKc/7op9!;u)g0T!\h#=,BNUlnfa3EN/ZV%E9:>0#uhq\4,oo8P<b/_camB]EgC/3JhGMh3TV"K`<q9$b&hsIaBYA-hd??b;^rhT4Ho(gGKc/7op9!;u)g0T!\h#=,BNUlnfa3EN/ZV%E9:>0#uhq\4,oo8P<b/_camB]EgC/3JhGMh3TV"K`<fo7ifWZ9dbV=_?EIbT5WC&CtZ<qW!RLXPMNq/,^PV"%OZ=k.T9+%i`+kI8^6ON(YXB3!8,Iji!JT&2Gu65k>RT2e%Pr1WboH%+Lq$>KE<I9-$2nqYZZk4rlc.AZK8oi]gdara6ZS*.9*Vi\o*eRqn..=WbZDP#`Dhp(>`rE"R8O$h)tp9sVVWP)=-s&=KNE9j7rET^!fkGc-pq>XEDY&N^$r,Lmmp#i<f<VcYoJ$*bVUAT#o9D.JI]iFn.<.D&il_=;sk=bL2WP)=-s&=KNE9j7rET^!fkGc-pq>XEDY&N^$r,Lmmp#i<f<VcYoJ$*bVUAT#o9D.JI]qp,GW;6Ha]8O%fV"%F/Dt!'.]BepuQPQ1)lh@Wqrm#k)iOQRL&%h/r]U'D*]Bf3q]Dg*&C#QV7ILj'Vn%=u&T"F=_Ye0n[HYMHL]7(:&lgMKQ(7r/(pQ4MVjaYu(ebk^pV>?kE6i!_P5rFG?Z"8r1ITd9<HmjIm5?0nGk"n(HbYcV\l_0dYjU^INap6H:.`[i8Wqg?lFRu4(U&7mcTUJ70fJ5rS5HT]Y5*S9rT.1p^F/U'_k,@F?p!Cs=nqZd7jb%:XQ".uWeblcq](o2%:k#El:sG\SCmh&eT@Q@g+3G\J:W`pmhDD&(d*fgM];%2HDZ5l,(".JC\I1@BZo^n?j5s/%<?]VBQFh,-9Y7&V5&U@a?5:n9BXnL0ca5c+j5]8tkuAnOLR,Pko1Zck1d5gVP[5*QHt^%u2p\im9&nso:[(k&c%hUsE:Zc8UGP/Prfg_(dX5`=$THD=4%eP.ir@O(/UW$)K\(IK5A<<^5l'2!^P1#&S+%=lodA!s'e#^/kI9sVI1orIWW&^hX9.L)qtq3n^Mgu)4Op&\T2hP3DP,h'kP%\qNMlW:k-GDZcgC=.q#%i4YOPSAdX5)Ho!s0t$_Q<8iAI4l:R]TZ:d2A7DrL<b-G7>srCQU+pb,T0U&JE^UtsX&Qc]R-r7s#aZod)LCU(MN:8H_1mTPP)olhVI:3Y;nm&n):Bm7/#em`k%SOgBAh6e$1lgI6qSaNYgfNitSddD4$Xi9`)4]))Ko@)OeZo_1]^]/,1f=bmZntG1F'e97XT?Zo;2sjI+[/@[*jo>=d3F;HW4j&PGs&Z/shg[Q)le]!=q9\^4$C1YgcfTK.S+\6P>5hm&npg\m*3X_<*p#c4s!q(Jmm!<%F`6!/Ht`>*L!'GoB6-c$X5]o6J*hOYh,1bdB^qMMT=.h?B6V&$G0JiLZ[?rJ]5,Ibh)3AgGJ1V3bhl^4I!4,RCWHA/29TWV]t8I3hd*R9G1X?Aa8FaNb@c%4]6;Eu[_$_WK];%;Z/q"KE;NGEX'X>+'i[<EHunnTr(2OqJ*L>4WrB&ligJquRj[;n)Vk<jn#BI^?Nh1j1uI(N.=]e(p7HY4]rM)^W-G38k2o82P6SMre@Y!GrDu;(1X.j;:Wf:d\G`>^<Nk]&$7_W]^:AMerhRBt5P;1*<W?&qnP&Q!c'.]G%;u3FGL`bjYC_XERVuoNVtljkf?NnJL\e2@>2L_lDZ4?6VsSWu][!5MX,tmkMN=6VRa5\ph)ql^W;e?Coo7tkk+CdWg0Q_alQ#3)$>Fp`ppg-tq4+nFc1<uOqQE4hh^C[+rb4Qom</$5cCt6<OOc@JO.1WfcY7a^4Kih)s!ji;NT0!\TB:4K?8p3r*9t9GBmk'o;=2&K\eiKob"pRclX"dq.\;kW2]pT,/#YX.5#?^.k$RkoF&_\*FLh4Gp0L&XJb"B_;`4Tdf:A[o-`,#28%&'uWXk=)Pb4uOf=gSl<BM^9DEb)6=&==<I%^C:c+i[hkG[B3l#QAmmCe,:"6BXHVeZ3RY<,5h:J-tCO)"+u<$*M1-pL`'YC#(cWd%FQgjE(JYFt_Wq*=bTRXa/Zc;DR0]sjP.>/%$6Fn9PG/T#sjhKD*MrS1\nk0l(MD/VM.p3uG4?h8!"T=25":O><Mf<>"WbYR!JcDS@J]Be'r>3;aMD<KC)ce\804tZBTp9sR,n)s-824p31Bm\V1[.eWcrL-O*r9N4HVt)FA5:o$Bqb6+=VFq):hl(p&H<YcoGe3QG4=OPc\GJbWX4#b^1W@hFQf:U$;Sh0J.USIt(8!%IDS6`[8s]nQ^/=^+oX=NgnT=)nGZ)+PE;,@7=/ECFB8WTk0?'.'V1Q<t<5'iq/O!)qh0LNAPV*^+IA?@5l##sYip##enYC79__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%'T1Co]m#o~>
+Gb"/cZ'?lfD?Eh!W=5#@KTbjG3P02hK5(CmW70ll,RB##^]-C8(h8LZ`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<hiuS-b^]14k9Cm`&9C$]mV6L7_`#nl,V*<7SBq;E@2"mSspgYDMe-EQ<Xjbge`ZEV@J*[9'qEXeOFh7FtfRk+%O+"fA+6^GG:01d@HVd*-Yn't%"5T<pl0:oO%r-nbp&Rg7T_m.u?%$GR5n3A)5%(?#FC/4LX"TGqW$2/Im"MT0qiJ6n<t8q-hjW_o^9jK=4J_@gGPqqaH`-bhHIDAG[bop61SjE/mRuk;b<t!4GLt0&[Wf;9XX>\2C&?^l5==/]l+XNrZok/OGB`uoBmZcTdX'@4OLF'&oeWE2SaK/:8]sKTIWsDiOLFoLHe2S/\TQFoo3!qhMk;WZY-e'klVZngbtIe2c.h6UbI9"h51"UT3aM@*I9#mIq!%A:9"PV@*gKLP]Q@N2]IeTDI(Rhp"0G(idkrf7=#FoST.]$([/3,S;<`2I9D;H2gZ#-S[k$i0d!AYP?1ZKm<V*Zol1446]+;7iPtorDFC3S2/Uk9Y]@-+7Rf9\.Zqa[CqRoP:MKU)ioV_AYFh6kbmp5ci[/5r^5HQT@doD0Pn'\D6h1micBmj]dXuc3%Q[T\:5,@F=lV$PceY1m4oW)["+\dGi?WsA.%fP7\?U_R;C&6<TdQ1ZVkk?_..b];Ae">3Xf'02%^N\pDdI%+=-d@FRGua_*^+,\\*Yn'+d!F,f8=N\WTC/c.8aB7$mK9R=c%iZO<Vkso.\3pf(%"33HI@13RocGYm]4c-lVZ't"0ErqLU;>,qWY^DS[9FQm68mCdX4TT=/DPWX3sT*;:4e6XXDAK[!>[Jl+SX<ZlTtL51"W(Hq9`.V4[1VdRib%iTdJl6g()u]?1B4T5.f#T(Y:UpJpHth'magF<+Q"92Bo+g\\#C\F,Tq$b?hMhkd56cg?-\H<bYdhZ[;@f'h&9T',g].QsprV=0#=6gJs\C!UjI?^2\aS^M^Jf:hlLoX*el]rt%hlV?]VT^0u$?$b5rgtl,/a*"<P?-m_-r@U8#H)CJ9I4F.JrboMHqgQts_EQn554&7)^[aSUqanO0qg]dbYkNMEb58R7-iGO]"+KIOhXCCnn'f"CoW,2,pn84F^\=qE:]#UhYJNK]LHb)'hS8VFmJBJi$N#>qqQT^@s2t5GmjJ&`liV_#_qsk\/+:s$TCe3Ei:<Mc>FH)0Dp/1Us.naTV)-AOh=Z#U[!\lqVYRI.*`%rb:R03^+*Q8r8^d1/d[B78mWpue>!>qIdsTeRO!dNBVb1Tj&%h/t,\d'RktL\WGMNG9(HNr9>dP$A\QnmWZM-2H1p/sQp7(2sC+`Qt>P=YcPK&l#f7)1r:sJ+E@E[NVFOI\im+QBH&$!0F3GdAqRSFc&SmD4fo0G7#.u,^':X_nqb-PluBg/KXEojN:mqFgs>^:M[2pDTX>co'Tloe&jN@W>XrMKC`R`gu6QG'3\FJ5-RD3*0AN(t,[>d!fRr`Tf0o9oG)4`h_@]o0Xk_s)QG^.JoALOS^OYN9^aT;f$B6eA$h]D-/%SBbd4X7Xb]kk?_/=q7J%RJJBrF<14kMnbRql$TAB8e53_Idc:"j`!8QWNX`;f:h*N>k^eTGL]LDM[J'cJC[*>;>K.mea@a-]t<-,n#j:T?14q?f=PfuI9Otb>,u:[h8Sf.GJ1WF?*!8>H?RnD4hL#4G1X@lh=^2><M.jK]@QQ)mf!"=Pq/-FZlHO;/^;V6B_PY0Is:i"m<M@ro-`7?<n6)55=9eSdes$"G+Ve-GLt0fT!pO@J"kb3<W1bH1UQ<sc-N"qpK:LGGPqs;Gt[c#-e`uLe_aXs6[R\<r;;CpT2kQ.f?_g8[h_3m3j*g$gS680oY,!gBK`MD<OhTkqk#c"?&.k6b.4NjbIf<0q5!sbS!U9FpN>S&e[K*r's;r4rhn"6f:i)QEj"]^19V$d5&(&Gk,%CjI9ej7okg*uKe&e&s(V)QFm-QBS?)LpbcAUG:YPiUH0IA3?WYNQI9Yi6iQ<P8J(hPW*P/F)kGl6Jo?sGZV:l=5=&m#SB=b9^n#lLDm<RGlC\=Xk?i08o[C#+6GHKDjWdjEJ]@PE%\)"GmO/i2en*X@PHerqt>!8n^f=nk4/a[i<?#0,3l<jGVY-kY"D0N,4UT/h2]=ZYBT"!O`<fa9[[I<P[4^>PoeigJ=8b]([8b;s<GMadm#Lsk[F63Asm=*K3Bn+S/s30<n8b56Ua3S"9^OEeeFC3ao2#fd]pO1J;;!md/=5L.<mO-hWp*\,bceNr@1`o\Dr61H#laQa_pSIg[oD^Ujh^?YReK-qrjo,&CIaWXYJ("8pbh`"bo0Ke)cWkb1I_24o?eV,/s$(T!IF<L>mI;u6hQPi)-f(-_-dD\;gjPg%]5Z;oF/@;Pf2:M\]?>ucp$VYi4`h\Z]Be9q6Clr?QJM6%3haje>0H>[GF_QCGHGG#]t7%<Zb+eo]A?g@eCe,Cfj4'L'C+qe[Ht'ZF$^A?d.`!kj2rse?b29`]a?f%fCuFqWc7@]jdU"GFFLB8>jk\>\[oM!j\pkKmk3KsH_g7SXlF`2K$Mp>]do^)>^L\jVV38cT5,J!HPLY*Y4#Zl<8lQCb;[rml24fP\DF9ZF*2p"b,5TuhHdjpp.4B0>0$;B"eD^[HWNC2\G#@]9smJP5M%s!pF>B3?/N9bWPZ&eQZ&ledeUH)EP5H4o$aG!f&OoTC0oN*V!1IogD)bfBf]rkF:N$b?$DO1-S97<ke*bVV"N(pV#>Mn;4=)`]Nq6&QDTks6g'R)hfVG'HIDA-L!Enk:0J1!6e[%A*Mr!lbM*amDeV7H4`h0Js'9i5VC*s6=6R;nl(n"!3McUth,0W4[(K\<o9Q8;ejJV^p>:!_BmS4u7ams0p3T[0V;Jb0/g"EWi%raVl+PGhE;=\E9>>E@>X#g7_.TG6dsIe[i:?9hQ[[i_\U8XMK?lgKVtWO@_<'FZ0E&WHF8>>%#+pIt:[a"_K?L`>?i#2okORU)%6alrTABsH#FBA\^@_;gcfN(1)ghin5J7jo%kcbBIHgJXT?E#A2u!fgIX3Yh*aHEbqpOq;5*le`Dt#o'J'rGMk&%(bqa8u/k>h>*XeY/Scg0$4^0eG]m13KXSlb%F[>q7?4g.LkqgRcjZp/XQH<ul_f/fqGoXlfImJEaGd/MC7k]p/l?gFZeddt%l[dTQc6i07&U$#GOI''1/9@)qPftLh)%dad4LRqT/o<jUY00QL3BD[/B3j_+n*I;%Wcdt4X^@]&jSaH<Nld5XXFm+*N5%!X&I9h<M5.g+/H;sb*H,$c$$^D7SpF\\ZlDN_km4R,Y]28<BIIH__XaXH&ddEjC^'g2:fCpm^e*<jm-g`P?lap!hE..3G1Tc+0Ia[YY]tOl>&(gP.5L\nqjX9FJg?Z@Iq/CcNnh[Cs>(4ofU:n8KPn2L@/jIhMVr];n0&#W@.k^k*Fm-Ol4YGVk\F-E:*uB%%B`I=%d<]'3WM'4)p/SeELX$Y%5Fj<.O39Hs[/\alWqYo-\YB&#F%,D7q5/c;s4UQI^)]79[/Y6NBK\!*<7(VOql8M^6g'@#T?\1Ra5rctgAbqqebaOR>g`Q"\YAc,HrE?.J*j:_h[Z2-g4).bZlYQP.VSjcI9#`?TQBPl\OB<;qeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTa$n1#^K"(QqeI4;*n@0WlWV=tbC73+:WrWN*L.\rVjcpTVZhBQ=5I2/CrpO_cG+OH1qRNTC%p&MF*F`tGHE1Y?<VI=Y-mW![A;VOMpC.dQJJs7[!QN7\\$Fu]@N-g0.f5/f33@L>12i87Ha)BbO/P,g:alWr78J\q5j.h4bp&O.Qr8U-U"ZVcRULFe+Rpd:[=_I:ZjP*])948niptufD;iq>5r\.1U#!J.k:SJp3!K5l_3uIk;2_@r4Jcp5AacZqQq;Is)^F\YKP6B.f[ukFfeI*U%M4E1\83U]V=s]D-tokZlWENF?VLabKh[gs3p[aX\\8VohXa,o=Fk46Mp#9l`/jmf9K-sITk(,etLc&n#en&:[@i-3]+J7h=W/lBg(?WLLtbD]Db2_XlipSd-RoZf:V9)omCNqRbdZ)q@ih7So:_uZb,("J"iRdo<!.KG1X@l:\<+^^9nGFg0M2c+'d1ejmkD`LFW8oo=b!Z/%P#LIt,5Fr`tRWs6a(6meZ\P]BeAIW:]P][Ht&GJ%rVp?&qVXmTRg%qY0`rlehB6o^Arjm&khf^UsJNO%TH?>0H@1p\2;cht<r?n#j(bY((r9]Dc)3RXTRDBlh[Ede^QIX)R1`W[CO@[;YqIFIfeQ0)[8)q75c^dspc>4r7KPXfkC4$<M\ZHIDFmqmOg>f1G;od]^NQT<"P?rR\dNF4#-YqRZ="E968_-VaWKDu3d]S[?*`r@2(J\`uc8J*kuS(L8DjY=lV;=+7;ude$oD[a.Co8aG]jYJQQsWudOTe`WCEeMf(h=6TNuq4@6V(#Q1_e,3(fjm&>$P:NZD>^:DP<^hqmY.7ecdrKIt24#h3Y2$$jn_#ddX)D0:Y,LK'jis&p'eMV]k&U,hbK1LL>ct`MEiYqRB@gCk^1fU<U708j2cjls[.s!VbLJO'-Wa8g\ann*Xbmmd?$!RQVWHlrC+`TE>e(mT_<&!R\#MKhqPs:3SSNZ*]]26CY2?:d]DfMCmb5kPqRnr%leh$sY.a2)hlF)qrk8=!g<8p\]fNdkhs9a6^$MoZX0]G;^&IHRbO55?3kO_8lgM!im&o6HZb-4MIf!EOnj%[WIss_lGM7g/5O!N/J$6_3Vf\ME<;WM?8FnY)NmcdbE8;t6B,]<LBcke$9Y7(,pF9El9';U3[9qXC1dBIW..+\Tf:C?8VGZ`Ip*%],Zo^m,YJPF[FIm2Gqk\^3o/#codb_$Dh'nn-)V':N+4C'\];)b-.U70ikF"fI?eU8l5L]$KmCeBqh)g$TFPh9?TB>'=3pHJj5?0bJ[-RP=]4fgrBb(-=PHM+[;l0(X]:NrSMg#&kk29T-l1uko<B@=jlhT,DB\38u%fW;gY-7CpV=R<kSo;<#G5\&qi*SP0qC4^03j5pVq:</kfDfOprhYg]YOYVgo1HWdDnV'PrL`61?TRHJ.R-ooYI*Wkf"5VIs(MuBV3A'cnl)CVMCT4ESkjc3j15U:qZ#LM<:`;aMcY",hp]<=hRdIC_\N%L6D&#L-[5*<cKfi22q<6k/U=j85="F2c26QS?I=%H:]%#8n"M*==6p.tIB%Rbgr1d)YO?2_<:=,"jPc!p!231GmutA.7Ha>,m@3CSMj?J1Yob+\WTJVL(U*&8^8HBX]m%keLF`'#KKdr!:[[3WS_*VCDlWOa>4QXOIXoeCReOp0]V>#oT(YmTk>T.F3`UUWEnfI&oj.ghInLic\G#7Z^L`Jnmo@a6\)cM*CVMM%>P?_K?3T_G9-17Gp?V:aAWQ6I<RC`SjPbu3^FoOjp=T@N"mpe4*j3$Hlghf%O6uC9d/LN8iJMEc0)o/Lf`#1\m=.bMY.42ko"SasmI+'%rhnk/f'i0hp<tmcb(hLS&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2&+03tE^fFCXY9Y0Pm8&2%r(lEoXO=oIBI?+'rq:$g4*UVXjsbiI\r-_h6iQ7rMJ,u?#/,!CMDI?>+OKWQJJs7QMm]2fj/CH?#+0-Dd&^f[?fXVQBqKHe_+5Dfj/B-fl(&bh6iR)[2.Ilf3V^/DonJA^M5C4%fK[U[`mjUO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+F!7c/m*/WkM)dWilc]?;ruMH0Mu@E6[LeO/fodO/fAjf3VE;l$;O+WGp,Db)`R:8rp!U$J/T`3pCqS]W#kpjiWXa^.OHdY6rlf<''8hl+E!1`Y`3E0ub&?N%r<h@uN.^(h8LZ`Y`3E0ub&?N%r<h@uN.^pmqEe"2\Ye~>
 endstream
 endobj
 7 0 obj
@@ -402,24 +713,173 @@ endobj
 /Type /Font
 >>
 endobj
+10 0 obj
+<<
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+11 0 obj
+<<
+/BaseFont /Times-Roman
+/Encoding /WinAnsiEncoding
+/Name /F3
+/Subtype /Type1
+/Type /Font
+>>
+endobj
+12 0 obj
+<<
+/Contents 13 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font <<
+/F1 7 0 R
+/F1-0 8 0 R
+/F2 9 0 R
+/F2-0 10 0 R
+/F3 11 0 R
+>>
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Annots [ ]
+/Parent 2 0 R
+>>
+endobj
+13 0 obj
+<<
+/Length 1541
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 729.5 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 21.3 Tm /F1 7.2 Tf 9.5 TL (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
+Q
+Q
+ 
+
+Q
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-0 12 Tf
+14.4 TL
+ET
+0.062745 0.094118 0.152941 rg
+n
+0 748 612 44 re
+f*
+0.788235 0.635294 0.152941 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-0 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+0.788235 0.635294 0.152941 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-0 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.352941 0.4 0.458824 rg
+BT
+/F1-0 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2010 Lamborghini Gallardo LP 560\0554 Spyder \267 VIN ZHWGU6AU3ALA09289) Tj
+T*
+ET
+BT
+1 0 0 1 538.2635 27 Tm
+(Page 2) Tj
+T*
+ET
+Q
+
+endstream
+endobj
 xref
-0 10
+0 14
 0000000000 65535 f 
 0000000015 00000 n 
 0000000054 00000 n 
-0000000113 00000 n 
-0000000162 00000 n 
-0000000458 00000 n 
-0000006262 00000 n 
-0000012508 00000 n 
-0000012615 00000 n 
-0000012722 00000 n 
+0000000120 00000 n 
+0000000169 00000 n 
+0000000489 00000 n 
+0000014190 00000 n 
+0000020561 00000 n 
+0000020668 00000 n 
+0000020775 00000 n 
+0000020887 00000 n 
+0000021000 00000 n 
+0000021110 00000 n 
+0000021369 00000 n 
 trailer
 <<
-/Size 10
+/Size 14
 /Root 3 0 R
 /Info 1 0 R
 >>
 startxref
-12834
+22963
 %%EOF
