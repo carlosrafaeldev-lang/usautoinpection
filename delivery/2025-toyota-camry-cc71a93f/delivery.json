@@ -1,0 +1,63 @@
+{
+  "jobId": "craig-mcshaffry-camry",
+  "slug": "2025-toyota-camry-cc71a93f",
+  "preInspection": true,
+  "counts": {
+    "photos": 0,
+    "videos": 0,
+    "documents": 0,
+    "attentionItems": 0,
+    "codes": 0,
+    "sections": 13
+  },
+  "verdict": null,
+  "sections": [
+    "main",
+    "documents",
+    "concerns",
+    "exterior",
+    "interior",
+    "tires",
+    "engine",
+    "under",
+    "trunk",
+    "scan",
+    "road",
+    "video",
+    "vehicle-history"
+  ],
+  "pages": [
+    "client-concerns.html",
+    "documents.html",
+    "engine.html",
+    "exterior.html",
+    "index.html",
+    "interior.html",
+    "road-test.html",
+    "scan.html",
+    "tires-brakes.html",
+    "trunk.html",
+    "underneath.html",
+    "vehicle-history.html",
+    "video.html"
+  ],
+  "pieces": {
+    "app:main": "5ce3fbd3e5c338970c1bf6a1aeeec3d3b43562593caf023934ba93ac159ac45a",
+    "app:documents": "7de8a465cfd4bd457707597e97136981380cccad5fa0b353a918c43819cdb28b",
+    "app:concerns": "966a78d80a3fd68f1f40c3a98c433968bfd42cd6d680b4c5dda3051bdee9acbf",
+    "app:exterior": "d92f9dd5595681ad9e3414d7ad3da6df064ec5c108446aaca00346428d3f74b9",
+    "app:interior": "0a67128767cdae811989ace7e122108adce3e62564654cd1f9d9b842bca02fcd",
+    "app:tires": "630ce144c60cb39758f2fa945b0c36269298da2b69bc6bdceb01c44160dcd7c9",
+    "app:engine": "f526c795a2bca3015309c8153d9a4bdd3fbed90150d6c30c70684569cd943799",
+    "app:under": "1f456881ae8d31ebc739143654ad518a2f0477c57369934abea44f05f6677d7d",
+    "app:trunk": "c0f18e2c6fe1f1f58825e60e5a719c2aa7ffc621f38d61d4a653d26df33efb08",
+    "app:scan": "cc10fbacc05d008fabfdb35ee371fa0c51e1ca8196e92e1e95fac3c854887eb8",
+    "app:road": "1703f91764414dda56b8deb2daab00b91fe8ba9760ccf39127f143fdd5bb5b3d",
+    "app:video": "c4efb2d0b21ee5fce209129167d707b4c246ef912f5819eaef49e3175c0b7a3a",
+    "app:vehicle-history": "ede933a60a94084393308796b8b932f6206229d54234c4082c754b2e8a56c63f"
+  },
+  "gallerySha256": [],
+  "shareImage": "assets/share.jpg",
+  "systemVersion": "2.0.0",
+  "buildId": "BLD-b75cb2b891008c6f"
+}
