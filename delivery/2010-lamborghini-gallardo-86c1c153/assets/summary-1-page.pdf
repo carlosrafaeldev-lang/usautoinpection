@@ -44,7 +44,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 14196
+/Length 13835
 >>
 stream
 q
@@ -95,17 +95,17 @@ BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (5.2L V10 gasoline \267 6-speed automated manu
 Q
 Q
 q
-1 0 0 1 52.8 647 cm
+1 0 0 1 52.8 634 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F1 10 Tf 13 TL (1766 Natrona Dr, North Port, FL 34286 \227 North Port \267 December 18, 2026 \267 Prepared for Ian Broudy) Tj T* ET
+BT 1 0 0 1 0 16 Tm /F1 10 Tf 13 TL (Aaron Mohr \(private seller\) \227 1766 Natrona Dr, North Port, FL 34286 \267 December 18, 2026 \267 Prepared for Ian) Tj T* (Broudy) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 639 cm
+1 0 0 1 52.8 626 cm
 Q
 q
-1 0 0 1 47 593.5 cm
+1 0 0 1 47 580.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -254,10 +254,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 583.5 cm
+1 0 0 1 52.8 570.5 cm
 Q
 q
-1 0 0 1 47 415.5 cm
+1 0 0 1 47 402.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -498,65 +498,65 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 405.5 cm
+1 0 0 1 52.8 392.5 cm
 Q
 q
-1 0 0 1 52.8 405.5 cm
+1 0 0 1 52.8 392.5 cm
 Q
 q
-1 0 0 1 52.8 389.5 cm
+1 0 0 1 52.8 376.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS \227 5 OF 18 \(+13 MORE IN THE FULL REPORT\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 351.5 cm
+1 0 0 1 52.8 340 cm
 q
-BT 1 0 0 1 0 24.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 1 \227 MAJOR: Active P0019 cam/crank correlation fault, Bank 2 \(check engine light on\).) Tj /F1 8.8 Tf ( Active/static fault P0019 in) Tj T* (ECM2: crankshaft\226camshaft position correlation, Bank 2 Sensor A, upper limit exceeded. The Bank 2 cam/crank correlation is out) Tj T* (of range, consistent with the check engine light observed on site.) Tj T* ET
+BT 1 0 0 1 0 23.1 Tm 10.5 TL /F2 8.4 Tf .109804 .152941 .2 rg (Item 1 \227 MAJOR: Active P0019 cam/crank correlation fault, Bank 2 \(check engine light on\).) Tj /F1 8.4 Tf ( Active/static fault P0019 in ECM2:) Tj T* (crankshaft\226camshaft position correlation, Bank 2 Sensor A, upper limit exceeded. The Bank 2 cam/crank correlation is out of range,) Tj T* (consistent with the check engine light observed on site.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 348.5 cm
+1 0 0 1 52.8 337 cm
 Q
 q
-1 0 0 1 52.8 326.5 cm
+1 0 0 1 52.8 316 cm
 q
-BT 1 0 0 1 0 13.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 2 \227 Check engine light on with the engine running.) Tj /F1 8.8 Tf ( Inspector-reported on site: the check engine light was on with the) Tj T* -0.122063 Tw (engine running. Stored fault codes require diagnostic scanning; see the Scan section for the connection result and any codes read.) Tj T* 0 Tw ET
-Q
-Q
-q
-1 0 0 1 52.8 323.5 cm
-Q
-q
-1 0 0 1 52.8 290.5 cm
-q
-BT 1 0 0 1 0 24.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 3 \227 Warning lights on the cluster \227 check engine and traction/ESP stayed on.) Tj /F1 8.8 Tf ( Inspector-confirmed: the check engine) Tj T* (and traction/ESP lights stayed on with the engine running and for the entire limited drive. See the Scan section for the active) Tj T* (P0019 fault.) Tj T* ET
+BT 1 0 0 1 0 12.6 Tm 10.5 TL /F2 8.4 Tf .109804 .152941 .2 rg (Item 2 \227 Check engine light on with the engine running.) Tj /F1 8.4 Tf ( Inspector-reported on site: the check engine light was on with the engine) Tj T* (running. Stored fault codes require diagnostic scanning; see the Scan section for the connection result and any codes read.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 287.5 cm
+1 0 0 1 52.8 313 cm
 Q
 q
-1 0 0 1 52.8 243.5 cm
+1 0 0 1 52.8 292 cm
 q
-BT 1 0 0 1 0 35.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 4 \227 Oil leak present underneath \227 wet residue on undertray, source not identified.) Tj /F1 8.8 Tf ( Inspector-confirmed on site: an oil) Tj T* (leak is present underneath, with wet oil residue on the undertray at a seam. The source was not identified because the undertrays) Tj T* (were not removed and no lift was available at this private property; ground-level access only. No oil leak was observed in the) Tj T* (visible engine-bay top areas, but concealed areas were not verified.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 240.5 cm
-Q
-q
-1 0 0 1 52.8 196.5 cm
-q
-BT 1 0 0 1 0 35.2 Tm 11 TL /F2 8.8 Tf .109804 .152941 .2 rg (Item 5 \227 Slight milky emulsion residue on the oil filler cap \227 cause not determined.) Tj /F1 8.8 Tf ( Inspector-confirmed on site: a slight) Tj T* (milky, moisture-emulsion residue is present on the engine oil filler cap. The cause was not determined in this inspection:) Tj T* (condensation from short trips and coolant contamination are both possible causes of this appearance, and distinguishing them) Tj T* (requires further testing. No head-gasket conclusion is drawn.) Tj T* ET
+BT 1 0 0 1 0 12.6 Tm 10.5 TL /F2 8.4 Tf .109804 .152941 .2 rg (Item 3 \227 Warning lights on the cluster \227 check engine and traction/ESP stayed on.) Tj /F1 8.4 Tf ( Inspector-confirmed: the check engine and) Tj T* (traction/ESP lights stayed on with the engine running and for the entire limited drive. See the Scan section for the active P0019 fault.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 193.5 cm
+1 0 0 1 52.8 289 cm
 Q
 q
-1 0 0 1 46.8 107.5 cm
+1 0 0 1 52.8 257.5 cm
+q
+BT 1 0 0 1 0 23.1 Tm 10.5 TL /F2 8.4 Tf .109804 .152941 .2 rg (Item 4 \227 Oil leak present underneath \227 wet residue on undertray, source not identified.) Tj /F1 8.4 Tf ( Inspector-confirmed on site: an oil leak is) Tj T* (present underneath, with wet oil residue on the undertray at a seam. The source was not identified because the undertrays were not) Tj T* (removed and no lift was available at this private property; ground-level access only.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 254.5 cm
+Q
+q
+1 0 0 1 52.8 233.5 cm
+q
+BT 1 0 0 1 0 12.6 Tm 10.5 TL /F2 8.4 Tf .109804 .152941 .2 rg (Item 5 \227 Slight milky emulsion residue on the oil filler cap \227 cause not determined.) Tj /F1 8.4 Tf ( Inspector-confirmed on site: a slight milky,) Tj T* (moisture-emulsion residue is present on the engine oil filler cap.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 230.5 cm
+Q
+q
+1 0 0 1 46.8 144.5 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 79 l 518.4 82.8696 515.2696 86 511.4 86 c 7 86 l 3.1304 86 0 82.8696 0 79 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -624,10 +624,10 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 101.5 cm
+1 0 0 1 52.8 138.5 cm
 Q
 q
-1 0 0 1 52.8 44.5 cm
+1 0 0 1 52.8 81.5 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 49.8 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
@@ -729,11 +729,11 @@ xref
 0000000113 00000 n 
 0000000162 00000 n 
 0000000469 00000 n 
-0000014718 00000 n 
-0000021089 00000 n 
-0000021196 00000 n 
-0000021303 00000 n 
-0000021415 00000 n 
+0000014357 00000 n 
+0000020728 00000 n 
+0000020835 00000 n 
+0000020942 00000 n 
+0000021054 00000 n 
 trailer
 <<
 /Size 11
@@ -741,5 +741,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-21525
+21164
 %%EOF
