@@ -49,8 +49,33 @@ body{background:#edf1f7}.page-hero{background:linear-gradient(180deg,#101827,#0d
 .btn-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
 @media(max-width:640px){.post-card h2{font-size:21px}}
 </style>
-<!-- Cloudflare Turnstile (booking form protection) --><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script></head>
+<!-- Cloudflare Turnstile (booking form protection) --><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><!-- Google Tag Manager -->
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+<!-- End Google Tag Manager -->
+</head>
 <body class="loc-page">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <header class="site-header hp-header">
 <div class="wrap header-in">
 <div class="brand">

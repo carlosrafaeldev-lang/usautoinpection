@@ -27,8 +27,33 @@
   .btn{display:inline-block;margin-top:20px;background:#c9a227;color:#101827;font-weight:bold;font-size:18px;text-decoration:none;padding:15px 34px;border-radius:999px}
 </style>
 <script>window.location.replace("https://inspector-platform-app.mflautomotivegroup.workers.dev/#/apply");</script>
+<!-- Google Tag Manager -->
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+<!-- End Google Tag Manager -->
 </head>
 <body>
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <nav class="sticky-bar top-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_top','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="/#contact" onclick="trackBookClick('top')">Book</a><a class="text" href="sms:+12396725543?&body=Hi, I would like to book an inspection." onclick="trackAction('text_click_top','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav><main>
   <img src="https://inspector-platform-app.mflautomotivegroup.workers.dev/api/branding/logo.jpg" alt="U.S. Auto Inspection" width="120" height="120"/>
   <h1>Join our inspector team</h1>

@@ -30,7 +30,7 @@
 "@graph":[
 {"@type":"Article","@id":"https://www.usautoinspection.com/blog/used-tesla-inspection/#article","headline":"What We Inspect on a Used Tesla (And What a Test Drive Won’t Tell You)","description":"Buying a used Tesla? Here is exactly what a Tesla pre-purchase inspection checks — battery status as the car reports it, a charging test, a full module scan, the underbody and battery pack, tires and brakes — and what a test drive never shows you.","image":"https://www.usautoinspection.com/blog/used-tesla-inspection/assets/tesla-og-1200x630.jpg","author":{"@type":"Organization","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"},"publisher":{"@type":"Organization","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/","logo":{"@type":"ImageObject","url":"https://www.usautoinspection.com/assets/img/logo.jpg"}},"datePublished":"2026-12-12","dateModified":"2026-12-12","mainEntityOfPage":{"@type":"WebPage","@id":"https://www.usautoinspection.com/blog/used-tesla-inspection/"}},
 {"@type":"FAQPage","@id":"https://www.usautoinspection.com/blog/used-tesla-inspection/#faq","mainEntity":[{"@type":"Question","name":"What does a Tesla pre-purchase inspection check?","acceptedAnswer":{"@type":"Answer","text":"The battery status exactly as the car reports it, a charging test when the car includes its charger, a full module scan, screens, software and Service Mode checks, the underbody, suspension and battery pack, measured tires and brakes, the full exterior and interior pass, and a road test when the seller authorizes it and a representative rides along."}},{"@type":"Question","name":"Can you tell me the battery’s exact health percentage?","acceptedAnswer":{"@type":"Answer","text":"No — and be careful with anyone who promises one from a parking lot. We report the battery status exactly as the car itself reports it: displayed range, charge behavior and any battery alerts, read from the car and its Service Mode. That is not a laboratory capacity or state-of-health test, which requires controlled discharge equipment in a lab."}},{"@type":"Question","name":"Do you test whether the car charges?","acceptedAnswer":{"@type":"Answer","text":"Yes, when the car includes its charger — a Tesla Mobile Connector, for example. We plug in, confirm the car accepts a charge, and check the port, the connector and the charging screen. If the car is sold without its charger, the report states plainly that the charging test could not be performed."}},{"@type":"Question","name":"What does the module scan find that the screen does not show?","acceptedAnswer":{"@type":"Answer","text":"Active and stored alerts across the car’s systems. A Tesla can drive perfectly with stored alerts the seller never mentioned; the full module scan is where they surface, and they are delivered to you in the scan report."}},{"@type":"Question","name":"Do you road test the Tesla?","acceptedAnswer":{"@type":"Answer","text":"When the seller authorizes it and a representative of the seller rides along. The road test covers steering, suspension behavior, braking and regenerative braking feel, and any alert that appears while driving."}},{"@type":"Question","name":"How much does a Tesla inspection cost, and when do I pay?","acceptedAnswer":{"@type":"Answer","text":"One flat price: $280. If the vehicle is outside our home area, a travel fee applies and is always quoted separately, in writing, before you pay. You pay nothing until your inspection is confirmed."}}]},
-{"@type":"LocalBusiness","@id":"https://www.usautoinspection.com/#business","name":"U.S. Auto Inspection","description":"Mobile pre-purchase vehicle inspections in Cape Coral, Fort Myers and surrounding areas.","url":"https://www.usautoinspection.com/","telephone":"+1-239-672-5543","email":"mflautomotivegroup@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Cape Coral","addressRegion":"FL","addressCountry":"US"},"areaServed":["Fort Myers","Cape Coral","Naples","Lehigh Acres","Punta Gorda","Port Charlotte","Bonita Springs","Estero","North Fort Myers"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"},"sameAs":["https://share.google/1oUbB8XQR8v7MXddo","https://www.facebook.com/usautoinspection","https://www.instagram.com/usautoinspection","https://www.youtube.com/@u.s.autoinspection","https://www.tiktok.com/@usautoinspection"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"189","bestRating":"5"}},
+{"@type":"LocalBusiness","@id":"https://www.usautoinspection.com/#business","name":"U.S. Auto Inspection","description":"Mobile pre-purchase vehicle inspections in Cape Coral, Fort Myers and surrounding areas.","url":"https://www.usautoinspection.com/","telephone":"+1-239-672-5543","email":"mflautomotivegroup@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Cape Coral","addressRegion":"FL","addressCountry":"US"},"areaServed":["Fort Myers","Cape Coral","Naples","Lehigh Acres","Punta Gorda","Port Charlotte","Bonita Springs","Estero","North Fort Myers"],"openingHoursSpecification":{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"08:00","closes":"16:00"},"sameAs":["https://share.google/1oUbB8XQR8v7MXddo","https://www.facebook.com/usautoinspection","https://www.instagram.com/usautoinspection","https://www.youtube.com/@u.s.autoinspection","https://www.tiktok.com/@usautoinspection"],"aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"190","bestRating":"5"}},
 {"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.usautoinspection.com/"},{"@type":"ListItem","position":2,"name":"Blog","item":"https://www.usautoinspection.com/blog/"},{"@type":"ListItem","position":3,"name":"What We Inspect on a Used Tesla (And What a Test Drive Won’t Tell You)","item":"https://www.usautoinspection.com/blog/used-tesla-inspection/"}]}
 ]
 }
@@ -65,8 +65,33 @@ body{background:#edf1f7}.page-hero{background:linear-gradient(180deg,#101827,#0d
 .blog-fig{margin:26px 0}.blog-fig img{width:100%;height:auto;border-radius:14px;display:block}.blog-fig figcaption{font-size:14px;color:#64748b;margin-top:8px;line-height:1.55}
 @media(max-width:640px){.content h2,.faq h2{font-size:22px}}
 </style>
+<!-- Google Tag Manager -->
+<script>
+/* Fix 49 — third-party tags deferred off the critical path: GTM and
+   Google Ads load on the first interaction or shortly after window
+   load, whichever comes first. dataLayer exists from the start and
+   every event fired before the tags arrive stays queued in order, so
+   Ads conversion tracking and GTM triggers are fully preserved. */
+window.dataLayer = window.dataLayer || [];
+(function(){
+  var done = false;
+  function loadTags(){
+    if (done) return; done = true;
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5FMZBB9B');
+    var g = document.createElement('script');
+    g.async = true;
+    g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
+    document.head.appendChild(g);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
+  setTimeout(loadTags, 6000);
+})();
+</script>
+<!-- End Google Tag Manager -->
 </head>
-<body class="loc-page"><div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
+<body class="loc-page">
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
 <header class="site-header hp-header">
 <div class="wrap header-in">
 <div class="brand">
