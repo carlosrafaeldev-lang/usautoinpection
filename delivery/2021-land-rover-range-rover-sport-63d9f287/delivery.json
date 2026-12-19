@@ -3,12 +3,12 @@
   "slug": "2021-land-rover-range-rover-sport-63d9f287",
   "preInspection": false,
   "counts": {
-    "photos": 123,
-    "videos": 0,
+    "photos": 122,
+    "videos": 2,
     "documents": 2,
     "attentionItems": 11,
     "codes": 35,
-    "sections": 11
+    "sections": 12
   },
   "verdict": {
     "overall": "GOOD",
@@ -26,6 +26,7 @@
     "trunk",
     "scan",
     "road",
+    "video",
     "vehicle-history"
   ],
   "pages": [
@@ -39,20 +40,22 @@
     "tires-brakes.html",
     "trunk.html",
     "underneath.html",
-    "vehicle-history.html"
+    "vehicle-history.html",
+    "video.html"
   ],
   "pieces": {
-    "app:main": "77cdbc547fa01e20a5b933a102e6b20cf6d2109e8d92df674b09431649bd150d",
-    "app:documents": "de361ef9f495fd3ac206abe24f7f0ab41d7680c7749cf55f03ea5c5c8e96d050",
-    "app:exterior": "f88432a8eacdbdd1167b74edc2023846b22ce12bc40073af6e1f4f5c5f96710e",
-    "app:interior": "cb82f365e76a8b4215631cee371124e7cb0fd79966b58265929c1f0557fa0b65",
-    "app:tires": "2dd292938e74ff2a96bd25a0fdd2620b824e10b2102318ac422f6acb70fbbad0",
-    "app:engine": "e6454fd44bb781fd72eee6f88c00b528cc74a758eb6970e789ce5a7a0bab1be8",
-    "app:under": "253a20d4a75021d34c033770ac039b20e697f0b5225acf54d4aeaa183230c7f3",
-    "app:trunk": "dc63048b83eec827575b9b4ab000fe2592ddb258521962152659804cf195513c",
-    "app:scan": "ba78be0b43c8d9f6a1d9b8137181c7c7bda872e00b0f1b01a6a6e4ea2eb85f5c",
-    "app:road": "23ed42384d97a6e019b818e242092be5a815b17e5f2547d47e802b7464bc2dd2",
-    "app:vehicle-history": "17dc1b26a780296a9d4ea950a5360f54a8762127f04369d89109d6759a22436f"
+    "app:main": "66c9f9c72c827520a0d7870a79e264f63722b0e697e61fb09ebf63a6147a9369",
+    "app:documents": "e9e2a22913505ba0474af6a2c243bdb1f19d7581dcaed3716d23046323a9e6dd",
+    "app:exterior": "d8e664b5d1b5ace96a4072357dea94d254124807fb7fbf29c411046245609a5b",
+    "app:interior": "d632dc72ff906730adb244ebe92f5fa726e4e36a5d74b71f1cd6d2931edf6b28",
+    "app:tires": "8575e7673b4720838c2b795d359cd896690137fda0629a1fdc2e51b4501d7f29",
+    "app:engine": "1f9712a99b7bdb6ab86718cdd587e6f14e054848621e5621e9245968318c281f",
+    "app:under": "ecff54b97002be67e5869bfbd91905878ab31fbf92ee5a360f37ce3e511969a7",
+    "app:trunk": "16a5ae27897c5b3994994eba286adb2b5e7be044770adf09c7ce5fcde9a35462",
+    "app:scan": "4848a018583c6ac4cc2ff81d56ec32f76f141744f930d2dc1ca667b028a05924",
+    "app:road": "03ab64317b89336cf70c445712917c066abcac2d1353ccf414d0deb735ceafe9",
+    "app:video": "0b53f005d6e4972090854d578dd49c2ce542bf07adf8cd072f2a9893e8cb80df",
+    "app:vehicle-history": "31ea2a139bedd27a2f1452689f1ddd61a62431cff5659bf715a48211ea06a6b9"
   },
   "gallerySha256": [
     "dcb3fb9bd2344ed59c4ae636b92245c00a7c5d6f5964ca93dafa716b9fcb07e6",
@@ -177,9 +180,11 @@
     "8a9e153f86f463a7ca175db3b2fd8afc36921079cf1ff309cabf08b400681caa",
     "1637c1f67367b38f6acc60819518863a588e1ddd08a986474e9a106cfb69926e",
     "419d767ab57f939cc30311483ed74e5d3b1e37ba1d4fd4299fcda5b65140e8c4",
-    "128a958c41aa65bd039cbc5619316b1816dfdafd137f6abb32ba766528f3eaa3"
+    "128a958c41aa65bd039cbc5619316b1816dfdafd137f6abb32ba766528f3eaa3",
+    "9d1ca76962fb5989649f2d26bd6f6315264f11107b845d1515ab8044de66f87c",
+    "ef5011b87740d85a2e6024b310d3a1c09bee59a4b0a96c89097dc6f5c6a60b0d"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-ee934fbf044a4a65"
+  "buildId": "BLD-c161f505c9bb3ca6"
 }
