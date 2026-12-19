@@ -24,8 +24,8 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-2025-mclaren-750s-6ad32a24-v72ba5bda';
-const PRECACHE = ["./", "client-concerns.html", "convertible-top.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/inspection-report.pdf", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/summary-1-page.pdf", "assets/vehicle-history.pdf"];
+const CACHE = 'usai-2025-mclaren-750s-6ad32a24-vc782fab7';
+const PRECACHE = ["./", "client-concerns.html", "convertible-top.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/exterior-1-hero.jpg", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/info-1-vin-plate.jpg", "assets/info-2-dealer-sticker.jpg", "assets/inspection-report.pdf", "assets/interior-1-dash-odometer.jpg", "assets/interior-2-sill-plaque.jpg", "assets/interior-3-key-fob.jpg", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/summary-1-page.pdf", "assets/vehicle-history.pdf"];
 
 self.addEventListener('install', e => {
   e.waitUntil(
