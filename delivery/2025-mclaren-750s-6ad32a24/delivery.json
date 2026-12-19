@@ -1,16 +1,20 @@
 {
   "jobId": "tal-bach-mclaren",
   "slug": "2025-mclaren-750s-6ad32a24",
-  "preInspection": true,
+  "preInspection": false,
   "counts": {
-    "photos": 95,
+    "photos": 99,
     "videos": 3,
     "documents": 1,
     "attentionItems": 0,
     "codes": 0,
-    "sections": 13
+    "sections": 12
   },
-  "verdict": null,
+  "verdict": {
+    "overall": "VERY GOOD",
+    "confidence": "HIGH",
+    "limited": true
+  },
   "sections": [
     "main",
     "documents",
@@ -20,7 +24,6 @@
     "tires",
     "engine",
     "under",
-    "trunk",
     "road",
     "video",
     "vehicle-history",
@@ -36,25 +39,23 @@
     "interior.html",
     "road-test.html",
     "tires-brakes.html",
-    "trunk.html",
     "underneath.html",
     "vehicle-history.html",
     "video.html"
   ],
   "pieces": {
-    "app:main": "ba38b90de8831b697fd10ae1f4a7480fdcc3b2c20b67fe773679cdf93cd62070",
-    "app:documents": "c52c55f2821cb7a535f863e13081cf492caa02a5f09ddd271bfcb8141fbf8bd9",
-    "app:concerns": "0b645d48c849b601b2f4051d1f2e93acecf5cd3dd85d75c920c34707a7b23d74",
-    "app:exterior": "18a22df28e782bbd9aa3de64c06a58b13727eaaabe80e283d046068c6122304f",
-    "app:interior": "2c40841f59043c5c66aa6232f942f22ac74a16059993ced77837ef34fe4def74",
-    "app:tires": "280ca1f7089d06608ca5037f9cb68367703c2322f6ee6369c1e8b6514165764b",
-    "app:engine": "ef57626b9124f1ef86447168badcb2a33fa234adb96c35f8fcfc52341aa2189c",
-    "app:under": "790430b7306b8947362c3f00be988c608549d8e6150b6bf44d41f00d3b837312",
-    "app:trunk": "bbe2ea4d4e89651504a5591581a95dbfaec2a612f832ce6f70902583aeeb6057",
-    "app:road": "2e62b2a58b22f40f6a57380053822097193b80a5169f3a353bd8ad1ff2577362",
-    "app:video": "26014c86142fa3ee93c63f25ab4aebf6e14da2762a4759d7c5985fad53d63bad",
-    "app:vehicle-history": "ef926c9a8ae329016039e279a7fe6f2f1f35e66c3c382bd532533fd004bff8bf",
-    "app:convertible-top": "b53a2726799211d7e855090220d37d1ea57c83e243dfeaecae2ef1124b7d56c9"
+    "app:main": "9af68e6405b44bef242360001f5e7b125f964171ec03ea1e40d65057fbc30a03",
+    "app:documents": "05dec5675c0a7e2f65ee8839a0003900f4916011c40f499fe787255b7b387e9d",
+    "app:concerns": "ab8b985cd0f094482c0eed1d43b38655466f596e7bf5b9a3b8f83e142b5c4310",
+    "app:exterior": "063383c32575bcccd56a9f14db44e2d4e68ea27926a695060510f9ca9de95095",
+    "app:interior": "8e3a368d25d4c815c11845b52e7009d65c4d41b22ac5f1dd1837bea7a0eb220d",
+    "app:tires": "faa54493adcef72f748e9d3bd1e9c776d85fa3ab63053ca810e9c5eee088510a",
+    "app:engine": "5891710ca9d9ba7460394a3bb95675aba598ff65931b864d6c49c3d71164ca6d",
+    "app:under": "2f5586e52ea3d4eebb4f1aad81996246ae1f52928d6c059d58f38c63de03429f",
+    "app:road": "785d5566a8b6e6d101e46f8a9bc4dc23fd9509cc1a8f86251e22a31b915a67e6",
+    "app:video": "7870177d526def107709fef424e7581ea45fc4d03dec871654693d9df3c88505",
+    "app:vehicle-history": "bac2eae9bc8b196661201f1c6bfb50f85f0dfaf352ddd1ac0b7bc7f44d57d52a",
+    "app:convertible-top": "de4d0334548bbe2f5594cf32dda3d71d5c9943856b56f2254f2e238f08b830e2"
   },
   "gallerySha256": [
     "5194b63de59659de1e850b6066303bac6629225dd8a01ea8ad2b834722bd5198",
@@ -154,9 +155,13 @@
     "d56b77ad0c722e9c39baf70de07ae3be8fef6132c47871b691078a3beaab7f36",
     "fb2b0a97abcfac874c4affa61e409bc1d2c8317eb524cc948077f2679fd72551",
     "196559ab2ec40494bd10f69f79b5231cf410f16b4324c6101fb3e0ac3ad680f6",
-    "0fb5bbc568bab399a3b3f482b92b6e744ef66b706523c1a5f0720580f6e3dcfc"
+    "0fb5bbc568bab399a3b3f482b92b6e744ef66b706523c1a5f0720580f6e3dcfc",
+    "aa03c2ac5e04466cefa82fbaa0bc102b4518345406aa27575d5ac7dc38a02da2",
+    "51c1b1524c1b16c863c0ba2ff9548658ed895c6fa458c7d9322d60b9753c82d3",
+    "02caa578bad7674281f2ddab290f00db78cd706644979fac4baebf5b673c6e7b",
+    "48f7559e2660cf51e0d76ac713a205b3f7fca9a41bcbc1a10705fd25c5ed46cc"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-016d1d01f3b67336"
+  "buildId": "BLD-49a84271ba33a4c1"
 }
