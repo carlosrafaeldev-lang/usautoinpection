@@ -6561,35 +6561,35 @@ endobj
 endobj
 45 0 obj
 <<
-/Length 5777
+/Length 6300
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 653.5 cm
+1 0 0 1 52.8 603.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .984314 .976471 .956863 rg
-n -12 -8 530.4 78.5 re B*
+n -12 -8 530.4 128.5 re B*
 Q
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 53.7 Tm /F1 8.8 Tf 12.5 TL (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision.) Tj T* ET
+BT 1 0 0 1 0 103.7 Tm /F1 8.8 Tf 12.5 TL (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision. \(9\) Purchase decision: U.S. Auto Inspection does not recommend) Tj T* (buying or not buying any vehicle and does not provide a purchase recommendation. This report will present the information) Tj T* (observed during the inspection and the documented history, with their limits, so the buyer can decide; no conclusion in this report) Tj T* -0.120211 Tw (will be a purchase recommendation or a guarantee of safety, condition or future performance. The decision to purchase the vehicle) Tj T* 0 Tw (is the buyer's alone.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 639.5 cm
+1 0 0 1 52.8 589.5 cm
 Q
 q
-1 0 0 1 52.8 639.5 cm
+1 0 0 1 52.8 589.5 cm
 Q
 q
-1 0 0 1 52.8 639.5 cm
+1 0 0 1 52.8 589.5 cm
 Q
 q
-1 0 0 1 46.8 559.5 cm
+1 0 0 1 46.8 509.5 cm
 q
 .062745 .094118 .152941 rg
 n 0 80 518.4 -80 re f*
@@ -6626,20 +6626,20 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 547.5 cm
+1 0 0 1 52.8 497.5 cm
 Q
 q
-1 0 0 1 52.8 532.5 cm
+1 0 0 1 52.8 482.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 522.5 cm
+1 0 0 1 52.8 472.5 cm
 Q
 q
-1 0 0 1 46.8 410.5 cm
+1 0 0 1 46.8 360.5 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 105 l 518.4 108.8696 515.2696 112 511.4 112 c 7 112 l 3.1304 112 0 108.8696 0 105 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -6707,10 +6707,10 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 402.5 cm
+1 0 0 1 52.8 352.5 cm
 Q
 q
-1 0 0 1 52.8 302.5 cm
+1 0 0 1 52.8 252.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -6723,7 +6723,7 @@ BT 1 0 0 1 0 91.2 Tm /F1 8.8 Tf 12.5 TL (Framing note: this closing page will br
 Q
 Q
 q
-1 0 0 1 52.8 288.5 cm
+1 0 0 1 52.8 238.5 cm
 Q
  
 
@@ -6879,7 +6879,7 @@ xref
 0000174516 00000 n 
 0000183117 00000 n 
 0000183440 00000 n 
-0000189270 00000 n 
+0000189793 00000 n 
 trailer
 <<
 /Size 47
@@ -6887,5 +6887,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-197084
+197607
 %%EOF
