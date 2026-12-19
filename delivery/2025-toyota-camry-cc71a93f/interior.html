@@ -522,14 +522,14 @@
 "use strict";
 const PAGE_KIND = 'interior';
 /* ================= DATA — every image is a real photo from this inspection ================= */
-const JOB = {"client": {"firstName": "Craig", "name": "Craig McShaffry"}, "vehicle": {"fullName": "2025 Toyota Camry XLE Hybrid", "yearMakeLine": "2025 · TOYOTA", "modelTrimLine": "Camry XLE Hybrid", "vin": "4T1DAACK9SU568028"}, "dealer": "AutoNation Toyota Fort Myers", "dealerAddress": "2555 Colonial Boulevard, Fort Myers, FL 33907", "dealerContact": "Daniel", "dealerPhone": "239-788-1336", "arrivalWindow": "9:00–9:30 AM", "exterior360": false, "emptyPhotoText": "Photos will appear here during the inspection.", "date": "December 21, 2026", "tires": {"spec": "", "dotLine": "", "pad": "", "rotor": "", "note": "", "spareCap": "", "spare": {"chip": "CHECK", "chipClass": "amber", "rows": [["Tread depth", "Not measured"]]}}, "fluids": [], "underNote": "", "scan": {"cleanChip": "NO SYSTEMS RECORDED", "totalSystems": 0, "codesSummary": "No codes recorded", "noCodesIn": "—", "odometer": "31,162 mi (documented)"}, "reportNumber": "craig-mcshaffry-camry", "verdictExplain": {"overall": [], "confidence": []}, "positives": [], "considerations": [], "sectionsPresent": ["documents", "exterior", "interior", "tires", "engine", "under", "trunk", "scan", "road"], "preInspection": true, "pendingText": "This section is ready and waiting — its photos and results appear here as the inspection progresses."};
+const JOB = {"client": {"firstName": "Craig", "name": "Craig McShaffry"}, "vehicle": {"fullName": "2025 Toyota Camry XLE Hybrid", "yearMakeLine": "2025 · TOYOTA", "modelTrimLine": "Camry XLE Hybrid", "vin": "4T1DAACK9SU568028"}, "dealer": "AutoNation Toyota Fort Myers", "dealerAddress": "2555 Colonial Boulevard, Fort Myers, FL 33907", "dealerContact": "Daniel", "dealerPhone": "239-788-1336", "arrivalWindow": "9:00–9:30 AM", "exterior360": false, "emptyPhotoText": "Photos will appear here during the inspection.", "date": "December 21, 2026", "tires": {"spec": "", "dotLine": "", "pad": "", "rotor": "", "note": "", "spareCap": "", "spare": {"chip": "CHECK", "chipClass": "amber", "rows": []}}, "fluids": [], "underNote": "", "scan": {"cleanChip": "NO SYSTEMS RECORDED", "totalSystems": 0, "codesSummary": "No codes recorded", "noCodesIn": "—", "odometer": "31,162 mi (documented)"}, "reportNumber": "craig-mcshaffry-camry", "verdictExplain": {"overall": [], "confidence": []}, "positives": [], "considerations": [], "sectionsPresent": ["documents", "exterior", "interior", "tires", "engine", "under", "trunk", "scan", "road"], "preInspection": true, "pendingText": "This section is ready and waiting — its photos and results appear here as the inspection progresses."};
 const SPIN = [];
 const FINDINGS = {};
 const SECTIONSTATUS = {};
 const SPOTS = {};
 const PHOTOVIEWS = {"scan": {"photos": []}};
 const SUMMARIES = {"exterior": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "interior": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "engine": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "under": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "trunk": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "tires": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "scan": "This section is ready and waiting — its photos and results appear here as the inspection progresses.", "road": "The road test will be performed only if the dealer authorizes it, and it will be driven by a representative of the dealer with our inspector riding as passenger; our inspector will not drive this vehicle. If the dealer cannot provide a representative to drive, the road test will not be performed and that will be documented in this report."};
-const CORNERS = [{"id": "F1", "name": "Front — corner 1", "tread": "Not measured", "pad": "Not measured", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "F2", "name": "Front — corner 2", "tread": "Not measured", "pad": "Not measured", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "R1", "name": "Rear — corner 1", "tread": "Not measured", "pad": "Not measured", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "R2", "name": "Rear — corner 2", "tread": "Not measured", "pad": "Not measured", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}];
+const CORNERS = [{"id": "F1", "name": "Front Driver", "tread": "Not measured", "pad": "Not measured", "built": "", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "R1", "name": "Rear Driver", "tread": "Not measured", "pad": "Not measured", "built": "", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "R2", "name": "Rear Passenger", "tread": "Not measured", "pad": "Not measured", "built": "", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}, {"id": "F2", "name": "Front Passenger", "tread": "Not measured", "pad": "Not measured", "built": "", "photos": {}, "chip": "NOT MEASURED", "chipClass": "gray"}];
 const CODES = [];
 const SYSTEMS = [];
 const DOCS = [{"t": "Inspection Report", "d": "The inspection report — it fills in as the inspection progresses", "m": "PDF · 19 pages · 0.3 MB", "u": "assets/inspection-report.pdf"}, {"t": "1-Page Summary", "d": "The one-page summary — it fills in as the inspection progresses", "m": "PDF · 1 page", "u": "assets/summary-1-page.pdf"}, {"t": "Vehicle History Report", "d": "Vehicle history report — owners, title, service and damage records", "m": "PDF · 8 pages · 1.0 MB", "m2": "1 owner · 11 service history records", "u": "assets/vehicle-history.pdf"}];
@@ -584,7 +584,7 @@ en: {
   pageW:'Page', scanSummaryBack:'‹ Scan summary', codeW:'CODE',
   photoW2:'Photo', prevW:'‹ Prev', nextW:'Next ›',
   summaryT:'SUMMARY', attSheetT:'ATTENTION ITEMS', viewOrig:'View the original scan report',
-  det_wheel:'Wheel & tire', det_dot:'Tire date code', det_gauge:'Tread gauge', det_rotor:'Brake rotor', det_tools:'Jack & tools',
+  det_wheel:'Wheel & tire', det_dot:'Tire date code', det_gauge:'Tread gauge', det_caliper:'Brake caliper', det_brakegauge:'Brake pad gauge', det_strut:'Air suspension strut', det_sidewall:'Sidewall', det_rotor:'Brake rotor', det_tools:'Jack & tools',
   negAttPre:'ITEMS THAT NEED ATTENTION — ', negAtt:'ITEMS THAT NEED ATTENTION',
   negNone:'No attention items were recorded for the areas covered in this inspection.',
   negSummary:'Open the 1-page summary',
@@ -638,7 +638,7 @@ es: {
   pageW:'Página', scanSummaryBack:'‹ Resumen del escaneo', codeW:'CÓDIGO',
   photoW2:'Foto', prevW:'‹ Anterior', nextW:'Siguiente ›',
   summaryT:'RESUMEN', attSheetT:'PUNTOS DE ATENCIÓN', viewOrig:'Ver el informe de escaneo original',
-  det_wheel:'Rueda y llanta', det_dot:'Fecha de la llanta', det_gauge:'Medidor de profundidad', det_rotor:'Disco de freno', det_tools:'Gato y herramientas',
+  det_wheel:'Rueda y llanta', det_dot:'Fecha de la llanta', det_gauge:'Medidor de profundidad', det_caliper:'Pinza de freno', det_brakegauge:'Medidor de pastilla', det_strut:'Amortiguador de aire', det_sidewall:'Flanco', det_rotor:'Disco de freno', det_tools:'Gato y herramientas',
   negAttPre:'PUNTOS QUE REQUIEREN ATENCIÓN — ', negAtt:'PUNTOS QUE REQUIEREN ATENCIÓN',
   negNone:'Ningún punto requiere atención — cada área que revisamos pasó ese día.',
   negSummary:'Abrir el resumen de 1 página',
@@ -1045,11 +1045,11 @@ function createStage(shell, opts){
         + '</div>' + summaryCard('tires');
     } else {
       panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>'
-        +'<div class="drow"><span class="k">'+t('tireT')+'</span><span class="v">'+L_JOB.tires.spec+'</span></div>'
-        +'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+L_JOB.tires.dotLine+'</span></div>'
+        +(L_JOB.tires.spec?'<div class="drow"><span class="k">'+t('tireT')+'</span><span class="v">'+L_JOB.tires.spec+'</span></div>':'')
+        +((c.built||L_JOB.tires.dotLine)?'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+(c.built||L_JOB.tires.dotLine)+'</span></div>':'')
         +'<div class="drow"><span class="k">'+t('tireTread')+'</span><span class="v big">'+c.tread+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tirePad')+'</span><span class="v big">'+(c.pad||L_JOB.tires.pad)+'</span></div>'
-        +'<div class="drow"><span class="k">'+t('tireRotor')+'</span><span class="v">'+(c.rotor||L_JOB.tires.rotor)+'</span></div></div>'
+        +((c.rotor||L_JOB.tires.rotor)?'<div class="drow"><span class="k">'+t('tireRotor')+'</span><span class="v">'+(c.rotor||L_JOB.tires.rotor)+'</span></div>':'')+'</div>'
         + summaryCard('tires');
     }
   };
