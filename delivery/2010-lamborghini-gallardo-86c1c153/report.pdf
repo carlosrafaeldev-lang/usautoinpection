@@ -48,7 +48,7 @@ endobj
 endobj
 5 0 obj
 <<
-/Length 8692
+/Length 8597
 >>
 stream
 q
@@ -442,11 +442,7 @@ q
 1 0 0 1 52.8 71 cm
 Q
 q
-1 0 0 1 52.8 55 cm
-q
-.062745 .094118 .152941 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Report Details) Tj T* ET
-Q
+1 0 0 1 52.8 71 cm
 Q
  
 
@@ -714,13 +710,20 @@ endobj
 endobj
 19 0 obj
 <<
-/Length 4022
+/Length 4141
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 46.8 478 cm
+1 0 0 1 52.8 700 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Report Details) Tj T* ET
+Q
+Q
+q
+1 0 0 1 46.8 458 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -6171,7 +6174,7 @@ endobj
 endobj
 51 0 obj
 <<
-/Length 7837
+/Length 6034
 >>
 stream
 q
@@ -6412,74 +6415,7 @@ q
 1 0 0 1 52.8 370 cm
 Q
 q
-1 0 0 1 46.8 239 cm
-q
-.984314 .976471 .956863 rg
-n 0 131 518.4 -131 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 94 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (1  ) Tj (MAJOR: Active P0019 cam/crank correlation fault, Bank 2 \(check) Tj T* (engine light on\)) Tj T* ET
-Q
-Q
-q
-1 0 0 1 427.6 7 cm
-q
-%begin table rect clip
-n 7.5 0 m 55.3 0 l 59.446 0 62.8 3.354 62.8 7.5 c 62.8 7.5 l 62.8 11.646 59.446 15 55.3 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.690196 .164706 .12549 rg
-n 0 15 62.8 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 10.736 0 Td (CRITICAL) Tj T* -10.736 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 74 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Active/static fault P0019 in ECM2: crankshaft\226camshaft position correlation, Bank 2 Sensor A,) Tj T* (upper limit exceeded. The Bank 2 cam/crank correlation is out of range, consistent with the check engine light) Tj T* (observed on site. Possible causes in this class include timing chain stretch, cam adjuster or sensor faults; this) Tj T* (is an expensive class of repair and specialist Lamborghini diagnosis is required before purchase. Do not clear) Tj T* (the code and drive. Documented history: camshaft work recorded May 2025 and engine/powertrain computer) Tj T* (replaced December 10, 2026, yet the fault is active today. No repair cost estimate is provided.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 131 m 518.4 131 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 131 l S
-n 518.4 0 m 518.4 131 l S
-.690196 .164706 .12549 RG
-4 w
-n 0 0 m 0 131 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 233 cm
-Q
-q
-1 0 0 1 52.8 233 cm
+1 0 0 1 52.8 370 cm
 Q
  
 
@@ -6602,20 +6538,90 @@ endobj
 endobj
 53 0 obj
 <<
-/Length 3864
+/Length 4399
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 585 cm
+q
+.984314 .976471 .956863 rg
+n 0 131 518.4 -131 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 94 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (1  ) Tj (MAJOR: Active P0019 cam/crank correlation fault, Bank 2 \(check) Tj T* (engine light on\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 427.6 7 cm
+q
+%begin table rect clip
+n 7.5 0 m 55.3 0 l 59.446 0 62.8 3.354 62.8 7.5 c 62.8 7.5 l 62.8 11.646 59.446 15 55.3 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.690196 .164706 .12549 rg
+n 0 15 62.8 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 10.736 0 Td (CRITICAL) Tj T* -10.736 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 74 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Active/static fault P0019 in ECM2: crankshaft\226camshaft position correlation, Bank 2 Sensor A,) Tj T* (upper limit exceeded. The Bank 2 cam/crank correlation is out of range, consistent with the check engine light) Tj T* (observed on site. Possible causes in this class include timing chain stretch, cam adjuster or sensor faults; this) Tj T* (is an expensive class of repair and specialist Lamborghini diagnosis is required before purchase. Do not clear) Tj T* (the code and drive. Documented history: camshaft work recorded May 2025 and engine/powertrain computer) Tj T* (replaced December 10, 2026, yet the fault is active today. No repair cost estimate is provided.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 131 m 518.4 131 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 131 l S
+n 518.4 0 m 518.4 131 l S
+.690196 .164706 .12549 RG
+4 w
+n 0 0 m 0 131 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 579 cm
+Q
+q
+1 0 0 1 52.8 579 cm
+Q
+q
+1 0 0 1 52.8 563 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 48.8 214.7307 cm
+1 0 0 1 48.8 77.73067 cm
 q
 %begin table rect clip
 n 6 0 m 508.4 0 l 511.7168 0 514.4 2.6832 514.4 6 c 514.4 474.2693 l 514.4 477.5861 511.7168 480.2693 508.4 480.2693 c 6 480.2693 l 2.6832 480.2693 0 477.5861 0 474.2693 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -6660,80 +6666,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 208.7307 cm
+1 0 0 1 52.8 71.73067 cm
 Q
 q
-1 0 0 1 52.8 200.7307 cm
+1 0 0 1 52.8 63.73067 cm
 Q
 q
-1 0 0 1 46.8 139.7307 cm
-q
-.984314 .976471 .956863 rg
-n 0 61 518.4 -61 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (2  ) Tj (Check engine light on with the engine running) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: the check engine light was on with the engine running. Stored fault) Tj T* (codes require diagnostic scanning; see the Scan section for the connection result and any codes read.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 61 m 518.4 61 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 61 l S
-n 518.4 0 m 518.4 61 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 61 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 133.7307 cm
-Q
-q
-1 0 0 1 52.8 133.7307 cm
+1 0 0 1 52.8 63.73067 cm
 Q
  
 
@@ -6871,20 +6810,90 @@ endobj
 endobj
 56 0 obj
 <<
-/Length 3690
+/Length 3691
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 655 cm
+q
+.984314 .976471 .956863 rg
+n 0 61 518.4 -61 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (2  ) Tj (Check engine light on with the engine running) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: the check engine light was on with the engine running. Stored fault) Tj T* (codes require diagnostic scanning; see the Scan section for the connection result and any codes read.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 61 m 518.4 61 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 61 l S
+n 518.4 0 m 518.4 61 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 61 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 633 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 297.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -6929,80 +6938,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 291.5 cm
 Q
 q
-1 0 0 1 52.8 350.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
 q
-1 0 0 1 46.8 275.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (3  ) Tj (Warning lights on the cluster \227 check engine and traction/ESP) Tj T* (stayed on) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 7 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed: the check engine and traction/ESP lights stayed on with the engine running) Tj T* (and for the entire limited drive. See the Scan section for the active P0019 fault.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 269.5 cm
-Q
-q
-1 0 0 1 52.8 269.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
  
 
@@ -7142,8 +7084,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 55 0 R /XYZ 106 387.2 0 ]
-/Rect [ 96 676.84 503.8329 688 ]
+/Dest [ 55 0 R /XYZ 106 320.2 0 ]
+/Rect [ 96 595.84 503.8329 607 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -7152,28 +7094,98 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 55 0 R /XYZ 106 387.2 0 ]
-/Rect [ 96 664.34 178.6863 675.5 ]
+/Dest [ 55 0 R /XYZ 106 320.2 0 ]
+/Rect [ 96 583.34 178.6863 594.5 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 61 0 obj
 <<
-/Length 5194
+/Length 6541
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (3  ) Tj (Warning lights on the cluster \227 check engine and traction/ESP) Tj T* (stayed on) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 7 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed: the check engine and traction/ESP lights stayed on with the engine running) Tj T* (and for the entire limited drive. See the Scan section for the active P0019 fault.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 652 cm
+1 0 0 1 96 571 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 37 l 420 40.3168 417.3168 43 414 43 c 6 43 l 2.6832 43 0 40.3168 0 37 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -7214,13 +7226,16 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 646 cm
+1 0 0 1 52.8 565 cm
 Q
 q
-1 0 0 1 52.8 638 cm
+1 0 0 1 52.8 557 cm
 Q
 q
-1 0 0 1 46.8 521 cm
+1 0 0 1 52.8 557 cm
+Q
+q
+1 0 0 1 46.8 440 cm
 q
 .984314 .976471 .956863 rg
 n 0 117 518.4 -117 re f*
@@ -7284,20 +7299,20 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 515 cm
+1 0 0 1 52.8 434 cm
 Q
 q
-1 0 0 1 52.8 515 cm
+1 0 0 1 52.8 434 cm
 Q
 q
-1 0 0 1 52.8 499 cm
+1 0 0 1 52.8 418 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 163.5 cm
+1 0 0 1 96 82.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -7342,7 +7357,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 157.5 cm
+1 0 0 1 52.8 76.5 cm
 Q
  
 
@@ -7722,7 +7737,7 @@ endobj
 endobj
 68 0 obj
 <<
-/Length 4601
+/Length 2970
 >>
 stream
 q
@@ -7818,74 +7833,7 @@ q
 1 0 0 1 52.8 346 cm
 Q
 q
-1 0 0 1 46.8 229 cm
-q
-.984314 .976471 .956863 rg
-n 0 117 518.4 -117 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 80 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (5  ) Tj (Slight milky emulsion residue on the oil filler cap \227 cause not) Tj T* (determined) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 7 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 60 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed on site: a slight milky, moisture-emulsion residue is present on the engine) Tj T* (oil filler cap. The cause was not determined in this inspection: condensation from short trips and coolant) Tj T* (contamination are both possible causes of this appearance, and distinguishing them requires further testing.) Tj T* (No head-gasket conclusion is drawn. Specialist testing is recommended before purchase, especially together) Tj T* (with the active P0019 fault and the underbody oil leak.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 117 m 518.4 117 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 117 l S
-n 518.4 0 m 518.4 117 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 117 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 223 cm
-Q
-q
-1 0 0 1 52.8 223 cm
+1 0 0 1 52.8 346 cm
 Q
  
 
@@ -8023,20 +7971,90 @@ endobj
 endobj
 71 0 obj
 <<
-/Length 2285
+/Length 3940
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 599 cm
+q
+.984314 .976471 .956863 rg
+n 0 117 518.4 -117 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 80 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (5  ) Tj (Slight milky emulsion residue on the oil filler cap \227 cause not) Tj T* (determined) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 7 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 60 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed on site: a slight milky, moisture-emulsion residue is present on the engine) Tj T* (oil filler cap. The cause was not determined in this inspection: condensation from short trips and coolant) Tj T* (contamination are both possible causes of this appearance, and distinguishing them requires further testing.) Tj T* (No head-gasket conclusion is drawn. Specialist testing is recommended before purchase, especially together) Tj T* (with the active P0019 fault and the underbody oil leak.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 117 m 518.4 117 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 117 l S
+n 518.4 0 m 518.4 117 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 117 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 593 cm
+Q
+q
+1 0 0 1 52.8 593 cm
+Q
+q
+1 0 0 1 52.8 577 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 241.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -8081,7 +8099,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 235.5 cm
 Q
  
 
@@ -8219,7 +8237,7 @@ endobj
 endobj
 74 0 obj
 <<
-/Length 3739
+/Length 2228
 >>
 stream
 q
@@ -8276,74 +8294,7 @@ q
 1 0 0 1 52.8 371.5 cm
 Q
 q
-1 0 0 1 46.8 282.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 89 518.4 -89 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 66 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (6  ) Tj (Accident reported in the vehicle history \227 03/11/2015) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 46 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Documented item from the vehicle history report \(source: vehicle history report; the VIN inside) Tj T* (the document was verified against this vehicle\): 03/11/2015 accident reported with another motor vehicle \227) Tj T* (damage to the left rear, disabling damage reported, vehicle towed, airbags did not deploy. This is a) Tj T* (documentary item confirmed by the verified document, not an on-site photo observation.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 89 m 518.4 89 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 89 l S
-n 518.4 0 m 518.4 89 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 89 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 276.5 cm
-Q
-q
-1 0 0 1 52.8 276.5 cm
+1 0 0 1 52.8 371.5 cm
 Q
  
 
@@ -8481,20 +8432,90 @@ endobj
 endobj
 77 0 obj
 <<
-/Length 4127
+/Length 4131
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 627 cm
+q
+.984314 .976471 .956863 rg
+n 0 89 518.4 -89 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 66 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (6  ) Tj (Accident reported in the vehicle history \227 03/11/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 46 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Documented item from the vehicle history report \(source: vehicle history report; the VIN inside) Tj T* (the document was verified against this vehicle\): 03/11/2015 accident reported with another motor vehicle \227) Tj T* (damage to the left rear, disabling damage reported, vehicle towed, airbags did not deploy. This is a) Tj T* (documentary item confirmed by the verified document, not an on-site photo observation.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 89 m 518.4 89 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 89 l S
+n 518.4 0 m 518.4 89 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 89 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 621 cm
+Q
+q
+1 0 0 1 52.8 621 cm
+Q
+q
+1 0 0 1 52.8 605 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 48.8 372.9387 cm
+1 0 0 1 48.8 277.9387 cm
 q
 %begin table rect clip
 n 6 0 m 508.4 0 l 511.7168 0 514.4 2.6832 514.4 6 c 514.4 316.0613 l 514.4 319.3781 511.7168 322.0613 508.4 322.0613 c 6 322.0613 l 2.6832 322.0613 0 319.3781 0 316.0613 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -8539,74 +8560,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 366.9387 cm
-Q
-q
-1 0 0 1 52.8 358.9387 cm
-Q
-q
-1 0 0 1 46.8 269.9387 cm
-q
-.984314 .976471 .956863 rg
-n 0 89 518.4 -89 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 66 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (7  ) Tj (Accident reported in the vehicle history \227 07/25/2015) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 46 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Documented item from the vehicle history report \(source: vehicle history report; the VIN inside) Tj T* (the document was verified against this vehicle\): 07/25/2015 accident reported \227 vehicle involved in a rear-end) Tj T* (collision with another motor vehicle, damage to the rear and right rear, airbags did not deploy. This is a) Tj T* (documentary item confirmed by the verified document, not an on-site photo observation.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 89 m 518.4 89 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 89 l S
-n 518.4 0 m 518.4 89 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 89 l S
-Q
-Q
+1 0 0 1 52.8 271.9387 cm
 Q
 q
 1 0 0 1 52.8 263.9387 cm
@@ -8752,8 +8706,8 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 76 0 R /XYZ 58.8 408.1387 0 ]
-/Rect [ 48.8 676.84 546.5639 688 ]
+/Dest [ 76 0 R /XYZ 58.8 313.1387 0 ]
+/Rect [ 48.8 581.84 546.5639 593 ]
 /Subtype /Link
 /Type /Annot
 >>
@@ -8762,28 +8716,98 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 76 0 R /XYZ 58.8 408.1387 0 ]
-/Rect [ 48.8 664.34 544.4528 675.5 ]
+/Dest [ 76 0 R /XYZ 58.8 313.1387 0 ]
+/Rect [ 48.8 569.34 544.4528 580.5 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 82 0 obj
 <<
-/Length 5278
+/Length 6841
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 627 cm
+q
+.984314 .976471 .956863 rg
+n 0 89 518.4 -89 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 66 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (7  ) Tj (Accident reported in the vehicle history \227 07/25/2015) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 46 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Documented item from the vehicle history report \(source: vehicle history report; the VIN inside) Tj T* (the document was verified against this vehicle\): 07/25/2015 accident reported \227 vehicle involved in a rear-end) Tj T* (collision with another motor vehicle, damage to the rear and right rear, airbags did not deploy. This is a) Tj T* (documentary item confirmed by the verified document, not an on-site photo observation.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 89 m 518.4 89 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 89 l S
+n 518.4 0 m 518.4 89 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 89 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 621 cm
+Q
+q
+1 0 0 1 52.8 621 cm
+Q
+q
+1 0 0 1 52.8 605 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 48.8 652 cm
+1 0 0 1 48.8 557 cm
 q
 %begin table rect clip
 n 6 0 m 508.4 0 l 511.7168 0 514.4 2.6832 514.4 6 c 514.4 37 l 514.4 40.3168 511.7168 43 508.4 43 c 6 43 l 2.6832 43 0 40.3168 0 37 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -8824,13 +8848,16 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 646 cm
+1 0 0 1 52.8 551 cm
 Q
 q
-1 0 0 1 52.8 638 cm
+1 0 0 1 52.8 543 cm
 Q
 q
-1 0 0 1 46.8 535 cm
+1 0 0 1 52.8 543 cm
+Q
+q
+1 0 0 1 46.8 440 cm
 q
 .984314 .976471 .956863 rg
 n 0 103 518.4 -103 re f*
@@ -8894,20 +8921,20 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 529 cm
+1 0 0 1 52.8 434 cm
 Q
 q
-1 0 0 1 52.8 529 cm
+1 0 0 1 52.8 434 cm
 Q
 q
-1 0 0 1 52.8 513 cm
+1 0 0 1 52.8 418 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 177.5 cm
+1 0 0 1 96 82.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -8952,7 +8979,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 171.5 cm
+1 0 0 1 52.8 76.5 cm
 Q
  
 
@@ -9332,7 +9359,7 @@ endobj
 endobj
 89 0 obj
 <<
-/Length 4273
+/Length 3000
 >>
 stream
 q
@@ -9428,74 +9455,7 @@ q
 1 0 0 1 52.8 346 cm
 Q
 q
-1 0 0 1 46.8 285 cm
-q
-.984314 .976471 .956863 rg
-n 0 61 518.4 -61 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (9  ) Tj (Hole in the soft-top headliner fabric) Tj T* ET
-Q
-Q
-q
-1 0 0 1 422 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 68.4 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: there is a hole in the soft-top headliner fabric, documented in the) Tj T* (close-up photo. Repair or replacement of the affected material should be priced before purchase.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 61 m 518.4 61 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 61 l S
-n 518.4 0 m 518.4 61 l S
-.85098 .603922 .090196 RG
-4 w
-n 0 0 m 0 61 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 279 cm
-Q
-q
-1 0 0 1 52.8 279 cm
+1 0 0 1 52.8 346 cm
 Q
  
 
@@ -9633,20 +9593,90 @@ endobj
 endobj
 92 0 obj
 <<
-/Length 3699
+/Length 3648
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 655 cm
+q
+.984314 .976471 .956863 rg
+n 0 61 518.4 -61 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (9  ) Tj (Hole in the soft-top headliner fabric) Tj T* ET
+Q
+Q
+q
+1 0 0 1 422 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 60.9 0 l 65.046 0 68.4 3.354 68.4 7.5 c 68.4 7.5 l 68.4 11.646 65.046 15 60.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 68.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 9.312 0 Td (ATTENTION) Tj T* -9.312 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: there is a hole in the soft-top headliner fabric, documented in the) Tj T* (close-up photo. Repair or replacement of the affected material should be priced before purchase.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 61 m 518.4 61 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 61 l S
+n 518.4 0 m 518.4 61 l S
+.85098 .603922 .090196 RG
+4 w
+n 0 0 m 0 61 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 633 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 297.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -9691,80 +9721,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 291.5 cm
 Q
 q
-1 0 0 1 52.8 350.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
 q
-1 0 0 1 46.8 275.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 52 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (10  ) Tj (Inner-structure seam-sealer smear underneath) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 32 Tm -0.068462 Tw 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: a seam-sealer smear is visible on the inner structure underneath.) Tj T* 0 Tw (With two documented 2015 rear accidents in the history, the quality of prior repairs beneath panels cannot be) Tj T* (verified in this visual inspection.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 269.5 cm
-Q
-q
-1 0 0 1 52.8 269.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
  
 
@@ -9902,20 +9865,90 @@ endobj
 endobj
 95 0 obj
 <<
-/Length 3551
+/Length 3721
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 52 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (10  ) Tj (Inner-structure seam-sealer smear underneath) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 32 Tm -0.068462 Tw 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: a seam-sealer smear is visible on the inner structure underneath.) Tj T* 0 Tw (With two documented 2015 rear accidents in the history, the quality of prior repairs beneath panels cannot be) Tj T* (verified in this visual inspection.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 283.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -9960,80 +9993,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 277.5 cm
 Q
 q
-1 0 0 1 52.8 350.5 cm
+1 0 0 1 52.8 269.5 cm
 Q
 q
-1 0 0 1 46.8 289.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 61 518.4 -61 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (11  ) Tj (Deteriorated heat-shield insulation above the airboxes) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: heat-shield insulation at the edge above the airboxes is) Tj T* (deteriorated/rusted.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 61 m 518.4 61 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 61 l S
-n 518.4 0 m 518.4 61 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 61 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 283.5 cm
-Q
-q
-1 0 0 1 52.8 283.5 cm
+1 0 0 1 52.8 269.5 cm
 Q
  
 
@@ -10171,20 +10137,90 @@ endobj
 endobj
 98 0 obj
 <<
-/Length 3677
+/Length 3575
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 655 cm
+q
+.984314 .976471 .956863 rg
+n 0 61 518.4 -61 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (11  ) Tj (Deteriorated heat-shield insulation above the airboxes) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed at closing: heat-shield insulation at the edge above the airboxes is) Tj T* (deteriorated/rusted.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 61 m 518.4 61 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 61 l S
+n 518.4 0 m 518.4 61 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 61 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 633 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 297.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -10229,80 +10265,13 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 291.5 cm
 Q
 q
-1 0 0 1 52.8 350.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
 q
-1 0 0 1 46.8 275.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 52 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12  ) Tj (Only one key presented with the vehicle) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 32 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: only one key was presented with the vehicle. A second key was not) Tj T* (provided at the inspection; confirm with the seller whether a second key exists, as a replacement Lamborghini) Tj T* (key and programming can be costly.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 269.5 cm
-Q
-q
-1 0 0 1 52.8 269.5 cm
+1 0 0 1 52.8 283.5 cm
 Q
  
 
@@ -10440,20 +10409,90 @@ endobj
 endobj
 101 0 obj
 <<
-/Length 3692
+/Length 3708
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 52 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (12  ) Tj (Only one key presented with the vehicle) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 32 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: only one key was presented with the vehicle. A second key was not) Tj T* (provided at the inspection; confirm with the seller whether a second key exists, as a replacement Lamborghini) Tj T* (key and programming can be costly.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 283.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -10498,74 +10537,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
-Q
-q
-1 0 0 1 52.8 350.5 cm
-Q
-q
-1 0 0 1 46.8 275.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (13  ) Tj (Interior wear more noticeable than exterior \227 seat leather wear and) Tj T* (carpet soiling) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 7 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: interior wear is a bit more noticeable than the exterior. Seat leather) Tj T* (shows wear, creasing and scuffs, and the carpets show dirt and debris. Detailing is recommended.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
+1 0 0 1 52.8 277.5 cm
 Q
 q
 1 0 0 1 52.8 269.5 cm
@@ -10709,20 +10681,90 @@ endobj
 endobj
 104 0 obj
 <<
-/Length 2302
+/Length 3646
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (13  ) Tj (Interior wear more noticeable than exterior \227 seat leather wear and) Tj T* (carpet soiling) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 7 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: interior wear is a bit more noticeable than the exterior. Seat leather) Tj T* (shows wear, creasing and scuffs, and the carpets show dirt and debris. Detailing is recommended.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 283.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -10767,7 +10809,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 277.5 cm
 Q
  
 
@@ -11617,7 +11659,7 @@ endobj
 endobj
 118 0 obj
 <<
-/Length 4260
+/Length 4286
 >>
 stream
 q
@@ -11660,6 +11702,9 @@ Q
 Q
 q
 1 0 0 1 52.8 690.5 cm
+Q
+q
+1 0 0 1 52.8 682.5 cm
 Q
 q
 1 0 0 1 52.8 682.5 cm
@@ -11925,7 +11970,7 @@ endobj
 endobj
 121 0 obj
 <<
-/Length 3449
+/Length 2221
 >>
 stream
 q
@@ -11982,74 +12027,7 @@ q
 1 0 0 1 52.8 371.5 cm
 Q
 q
-1 0 0 1 46.8 296.5 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 38 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-q
-BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (15  ) Tj (A/C vent louvers loose \227 do not stay fixed, move/close on their) Tj T* (own) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 7 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed on site: the A/C vent louvers do not stay fixed in position; they move and) Tj T* (close on their own.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 290.5 cm
-Q
-q
-1 0 0 1 52.8 290.5 cm
+1 0 0 1 52.8 371.5 cm
 Q
  
 
@@ -12189,28 +12167,98 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 79 0 R /XYZ 106 200.2 0 ]
-/Rect [ 96 676.84 445.3917 688 ]
+/Dest [ 79 0 R /XYZ 106 105.2 0 ]
+/Rect [ 96 595.84 445.3917 607 ]
 /Subtype /Link
 /Type /Annot
 >>
 endobj
 125 0 obj
 <<
-/Length 6152
+/Length 6073
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 38 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+BT 1 0 0 1 0 17.5 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (15  ) Tj (A/C vent louvers loose \227 do not stay fixed, move/close on their) Tj T* (own) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 7 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 18 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-confirmed on site: the A/C vent louvers do not stay fixed in position; they move and) Tj T* (close on their own.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 664.5 cm
+1 0 0 1 96 583.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 24.5 l 420 27.8168 417.3168 30.5 414 30.5 c 6 30.5 l 2.6832 30.5 0 27.8168 0 24.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -12251,13 +12299,16 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 658.5 cm
+1 0 0 1 52.8 577.5 cm
 Q
 q
-1 0 0 1 52.8 650.5 cm
+1 0 0 1 52.8 569.5 cm
 Q
 q
-1 0 0 1 46.8 589.5 cm
+1 0 0 1 52.8 569.5 cm
+Q
+q
+1 0 0 1 46.8 508.5 cm
 q
 .984314 .976471 .956863 rg
 n 0 61 518.4 -61 re f*
@@ -12321,20 +12372,20 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 583.5 cm
+1 0 0 1 52.8 502.5 cm
 Q
 q
-1 0 0 1 52.8 583.5 cm
+1 0 0 1 52.8 502.5 cm
 Q
 q
-1 0 0 1 52.8 567.5 cm
+1 0 0 1 52.8 486.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 232 cm
+1 0 0 1 96 151 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -12379,74 +12430,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 226 cm
-Q
-q
-1 0 0 1 52.8 218 cm
-Q
-q
-1 0 0 1 46.8 143 cm
-q
-.984314 .976471 .956863 rg
-n 0 75 518.4 -75 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 14 52 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 .25 cm
-q
-BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (17  ) Tj (Minor cosmetic details on the exterior) Tj T* ET
-Q
-Q
-q
-1 0 0 1 444.4 0 cm
-q
-%begin table rect clip
-n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
-%end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 46 -15 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 2 1.25 cm
-q
-1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 14 8 cm
-q
-BT 1 0 0 1 0 32 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: minor cosmetic details were noted on the exterior, consistent with the) Tj T* -0.035882 Tw (vehicle's age and mileage. See the exterior close-up photos in this section. Paint cracking/crazing with a chip is) Tj T* 0 Tw (documented at the front bumper lower corner.) Tj T* ET
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.7 w
-n 0 75 m 518.4 75 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 75 l S
-n 518.4 0 m 518.4 75 l S
-.603922 .639216 .678431 RG
-4 w
-n 0 0 m 0 75 l S
-Q
-Q
+1 0 0 1 52.8 145 cm
 Q
 q
 1 0 0 1 52.8 137 cm
@@ -12590,20 +12574,90 @@ endobj
 endobj
 128 0 obj
 <<
-/Length 2303
+/Length 3680
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 700 cm
+1 0 0 1 46.8 641 cm
+q
+.984314 .976471 .956863 rg
+n 0 75 518.4 -75 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 14 52 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 .25 cm
+q
+BT 1 0 0 1 0 3 Tm 14.5 TL /F2 11.5 Tf .062745 .094118 .152941 rg (17  ) Tj (Minor cosmetic details on the exterior) Tj T* ET
+Q
+Q
+q
+1 0 0 1 444.4 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 38.5 0 l 42.646 0 46 3.354 46 7.5 c 46 7.5 l 46 11.646 42.646 15 38.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.603922 .639216 .678431 rg
+n 0 15 46 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 6.116 0 Td (WATCH) Tj T* -6.116 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 14 8 cm
+q
+BT 1 0 0 1 0 32 Tm 14 TL /F2 10 Tf .352941 .4 .458824 rg (Observation:) Tj /F1 10 Tf ( Inspector-reported on site: minor cosmetic details were noted on the exterior, consistent with the) Tj T* -0.035882 Tw (vehicle's age and mileage. See the exterior close-up photos in this section. Paint cracking/crazing with a chip is) Tj T* 0 Tw (documented at the front bumper lower corner.) Tj T* ET
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.7 w
+n 0 75 m 518.4 75 l S
+n 0 0 m 518.4 0 l S
+n 0 0 m 0 75 l S
+n 518.4 0 m 518.4 75 l S
+.603922 .639216 .678431 RG
+4 w
+n 0 0 m 0 75 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 635 cm
+Q
+q
+1 0 0 1 52.8 619 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Supporting Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 96 364.5 cm
+1 0 0 1 96 283.5 cm
 q
 %begin table rect clip
 n 6 0 m 414 0 l 417.3168 0 420 2.6832 420 6 c 420 324.5 l 420 327.8168 417.3168 330.5 414 330.5 c 6 330.5 l 2.6832 330.5 0 327.8168 0 324.5 c 0 6 l 0 2.6832 2.6832 0 6 0 c h W* n
@@ -12648,7 +12702,7 @@ S
 Q
 Q
 q
-1 0 0 1 52.8 358.5 cm
+1 0 0 1 52.8 277.5 cm
 Q
  
 
@@ -13028,7 +13082,7 @@ endobj
 endobj
 135 0 obj
 <<
-/Length 4436
+/Length 4462
 >>
 stream
 q
@@ -13071,6 +13125,9 @@ Q
 Q
 q
 1 0 0 1 52.8 690.5 cm
+Q
+q
+1 0 0 1 52.8 682.5 cm
 Q
 q
 1 0 0 1 52.8 682.5 cm
@@ -13917,7 +13974,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 52 0 R /XYZ 58.8 249.9307 0 ]
+/Dest [ 52 0 R /XYZ 58.8 112.9307 0 ]
 /Rect [ 48.8 380.84 538.3055 392 ]
 /Subtype /Link
 /Type /Annot
@@ -13927,7 +13984,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 52 0 R /XYZ 58.8 249.9307 0 ]
+/Dest [ 52 0 R /XYZ 58.8 112.9307 0 ]
 /Rect [ 48.8 368.34 440.0882 379.5 ]
 /Subtype /Link
 /Type /Annot
@@ -14991,7 +15048,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 70 0 R /XYZ 106 387.2 0 ]
+/Dest [ 70 0 R /XYZ 106 264.2 0 ]
 /Rect [ 96 243.34 392.67 254.5 ]
 /Subtype /Link
 /Type /Annot
@@ -17497,7 +17554,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 76 0 R /XYZ 58.8 408.1387 0 ]
+/Dest [ 76 0 R /XYZ 58.8 313.1387 0 ]
 /Rect [ 48.8 653.84 546.5639 665 ]
 /Subtype /Link
 /Type /Annot
@@ -17507,7 +17564,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 76 0 R /XYZ 58.8 408.1387 0 ]
+/Dest [ 76 0 R /XYZ 58.8 313.1387 0 ]
 /Rect [ 48.8 641.34 544.4528 652.5 ]
 /Subtype /Link
 /Type /Annot
@@ -18576,7 +18633,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 127 0 R /XYZ 106 387.2 0 ]
+/Dest [ 127 0 R /XYZ 106 306.2 0 ]
 /Rect [ 96 335.84 482.0988 347 ]
 /Subtype /Link
 /Type /Annot
@@ -18606,7 +18663,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 123 0 R /XYZ 106 254.7 0 ]
+/Dest [ 123 0 R /XYZ 106 173.7 0 ]
 /Rect [ 96 250.34 447.9678 261.5 ]
 /Subtype /Link
 /Type /Annot
@@ -20662,7 +20719,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 91 0 R /XYZ 106 387.2 0 ]
+/Dest [ 91 0 R /XYZ 106 320.2 0 ]
 /Rect [ 96 623.34 453.6687 634.5 ]
 /Subtype /Link
 /Type /Annot
@@ -21015,7 +21072,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 100 0 R /XYZ 106 387.2 0 ]
+/Dest [ 100 0 R /XYZ 106 306.2 0 ]
 /Rect [ 96 342.34 492.9705 353.5 ]
 /Subtype /Link
 /Type /Annot
@@ -21025,7 +21082,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 100 0 R /XYZ 106 387.2 0 ]
+/Dest [ 100 0 R /XYZ 106 306.2 0 ]
 /Rect [ 96 329.84 123.3885 341 ]
 /Subtype /Link
 /Type /Annot
@@ -21035,7 +21092,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 55 0 R /XYZ 106 387.2 0 ]
+/Dest [ 55 0 R /XYZ 106 320.2 0 ]
 /Rect [ 96 293.34 503.8329 304.5 ]
 /Subtype /Link
 /Type /Annot
@@ -21045,7 +21102,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 55 0 R /XYZ 106 387.2 0 ]
+/Dest [ 55 0 R /XYZ 106 320.2 0 ]
 /Rect [ 96 280.84 178.6863 292 ]
 /Subtype /Link
 /Type /Annot
@@ -21743,7 +21800,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 103 0 R /XYZ 106 387.2 0 ]
+/Dest [ 103 0 R /XYZ 106 306.2 0 ]
 /Rect [ 96 335.84 462.4479 347 ]
 /Subtype /Link
 /Type /Annot
@@ -22494,7 +22551,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 79 0 R /XYZ 106 200.2 0 ]
+/Dest [ 79 0 R /XYZ 106 105.2 0 ]
 /Rect [ 96 361.34 445.3917 372.5 ]
 /Subtype /Link
 /Type /Annot
@@ -25541,7 +25598,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 97 0 R /XYZ 106 387.2 0 ]
+/Dest [ 97 0 R /XYZ 106 320.2 0 ]
 /Rect [ 96 335.84 484.6842 347 ]
 /Subtype /Link
 /Type /Annot
@@ -26072,7 +26129,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 70 0 R /XYZ 106 387.2 0 ]
+/Dest [ 70 0 R /XYZ 106 264.2 0 ]
 /Rect [ 96 635.84 392.67 647 ]
 /Subtype /Link
 /Type /Annot
@@ -31180,7 +31237,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 58 0 R /XYZ 106 186.2 0 ]
+/Dest [ 58 0 R /XYZ 106 105.2 0 ]
 /Rect [ 96 672.34 489.855 683.5 ]
 /Subtype /Link
 /Type /Annot
@@ -31758,7 +31815,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 94 0 R /XYZ 106 387.2 0 ]
+/Dest [ 94 0 R /XYZ 106 306.2 0 ]
 /Rect [ 96 672.34 467.628 683.5 ]
 /Subtype /Link
 /Type /Annot
@@ -33493,7 +33550,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 52 0 R /XYZ 58.8 249.9307 0 ]
+/Dest [ 52 0 R /XYZ 58.8 112.9307 0 ]
 /Rect [ 48.8 361.34 538.3055 372.5 ]
 /Subtype /Link
 /Type /Annot
@@ -33503,7 +33560,7 @@ endobj
 <<
 /Border [ 0 0 0 ]
 /Contents ()
-/Dest [ 52 0 R /XYZ 58.8 249.9307 0 ]
+/Dest [ 52 0 R /XYZ 58.8 112.9307 0 ]
 /Rect [ 48.8 348.84 440.0882 360 ]
 /Subtype /Link
 /Type /Annot
@@ -37473,426 +37530,426 @@ xref
 0000000999 00000 n 
 0000001048 00000 n 
 0000001403 00000 n 
-0000010147 00000 n 
-0000040182 00000 n 
-0000040289 00000 n 
-0000040396 00000 n 
-0000040508 00000 n 
-0000040621 00000 n 
-0000040731 00000 n 
-0000042046 00000 n 
-0000042313 00000 n 
-0000060679 00000 n 
-0000061439 00000 n 
-0000061517 00000 n 
-0000061601 00000 n 
-0000061895 00000 n 
-0000065970 00000 n 
-0000066328 00000 n 
-0000069515 00000 n 
-0000204877 00000 n 
-0000205171 00000 n 
-0000226327 00000 n 
-0000226621 00000 n 
-0000234340 00000 n 
-0000234634 00000 n 
-0000241715 00000 n 
-0000242009 00000 n 
-0000247945 00000 n 
-0000248239 00000 n 
-0000259588 00000 n 
-0000259882 00000 n 
-0000266998 00000 n 
-0000267356 00000 n 
-0000269718 00000 n 
-0000332900 00000 n 
-0000333258 00000 n 
-0000338829 00000 n 
-0000459235 00000 n 
-0000459607 00000 n 
-0000459758 00000 n 
-0000459911 00000 n 
-0000463834 00000 n 
-0000595466 00000 n 
-0000595760 00000 n 
-0000603575 00000 n 
-0000603869 00000 n 
-0000615853 00000 n 
-0000616147 00000 n 
-0000624037 00000 n 
-0000624395 00000 n 
-0000628312 00000 n 
-0000736363 00000 n 
-0000736721 00000 n 
-0000740464 00000 n 
-0000853779 00000 n 
-0000854151 00000 n 
-0000854299 00000 n 
-0000854449 00000 n 
-0000859696 00000 n 
-0000980909 00000 n 
-0000981316 00000 n 
-0000984220 00000 n 
-0001112080 00000 n 
-0001196112 00000 n 
-0001196470 00000 n 
-0001201124 00000 n 
-0001256931 00000 n 
-0001257289 00000 n 
-0001259627 00000 n 
-0001346268 00000 n 
-0001346626 00000 n 
-0001350418 00000 n 
-0001428387 00000 n 
-0001428745 00000 n 
-0001432925 00000 n 
-0001496875 00000 n 
-0001497247 00000 n 
-0001497401 00000 n 
-0001497557 00000 n 
-0001502888 00000 n 
-0001638304 00000 n 
-0001638711 00000 n 
-0001641653 00000 n 
-0001765285 00000 n 
-0001867266 00000 n 
-0001867624 00000 n 
-0001871950 00000 n 
-0001963655 00000 n 
-0001964013 00000 n 
-0001967765 00000 n 
-0002068973 00000 n 
-0002069331 00000 n 
-0002072935 00000 n 
-0002188071 00000 n 
-0002188429 00000 n 
-0002192159 00000 n 
-0002303039 00000 n 
-0002303400 00000 n 
-0002307146 00000 n 
-0002518134 00000 n 
-0002518495 00000 n 
-0002520851 00000 n 
-0002607402 00000 n 
-0002607813 00000 n 
-0002610732 00000 n 
-0002739413 00000 n 
-0002941715 00000 n 
-0002942076 00000 n 
-0002945046 00000 n 
-0003056488 00000 n 
-0003056899 00000 n 
-0003059816 00000 n 
-0003235384 00000 n 
-0003409503 00000 n 
-0003409864 00000 n 
-0003414178 00000 n 
-0003496859 00000 n 
-0003497220 00000 n 
-0003500723 00000 n 
-0003629755 00000 n 
-0003630124 00000 n 
-0003630273 00000 n 
-0003636479 00000 n 
-0003785645 00000 n 
-0003786006 00000 n 
-0003788363 00000 n 
-0003883878 00000 n 
-0003884289 00000 n 
-0003887229 00000 n 
-0003979219 00000 n 
-0004087462 00000 n 
-0004087823 00000 n 
-0004092313 00000 n 
-0004224815 00000 n 
-0004225111 00000 n 
-0004231436 00000 n 
-0004231847 00000 n 
-0004234815 00000 n 
-0004331915 00000 n 
-0004449834 00000 n 
-0004450170 00000 n 
-0004450321 00000 n 
-0004450470 00000 n 
-0004450621 00000 n 
-0004450776 00000 n 
-0004450933 00000 n 
-0004458678 00000 n 
-0004459039 00000 n 
-0004462531 00000 n 
-0004540583 00000 n 
-0004540960 00000 n 
-0004541112 00000 n 
-0004541262 00000 n 
-0004547203 00000 n 
-0004731580 00000 n 
-0004731949 00000 n 
-0004732098 00000 n 
-0004736769 00000 n 
-0004846542 00000 n 
-0004846903 00000 n 
-0004852378 00000 n 
-0004925729 00000 n 
-0004926025 00000 n 
-0004934726 00000 n 
-0004935022 00000 n 
-0004945745 00000 n 
-0004946041 00000 n 
-0004953723 00000 n 
-0004954051 00000 n 
-0004954206 00000 n 
-0004954363 00000 n 
-0004954513 00000 n 
-0004954665 00000 n 
-0004960830 00000 n 
-0004961241 00000 n 
-0004964168 00000 n 
-0005109720 00000 n 
-0005266309 00000 n 
-0005266670 00000 n 
-0005269659 00000 n 
-0005431931 00000 n 
-0005432342 00000 n 
-0005435271 00000 n 
-0005568774 00000 n 
-0005713418 00000 n 
-0005713811 00000 n 
-0005713961 00000 n 
-0005714113 00000 n 
-0005714263 00000 n 
-0005714415 00000 n 
-0005720708 00000 n 
-0005906375 00000 n 
-0005906786 00000 n 
-0005909698 00000 n 
-0005999406 00000 n 
-0006117295 00000 n 
-0006117656 00000 n 
-0006120630 00000 n 
-0006260172 00000 n 
-0006260549 00000 n 
-0006260701 00000 n 
-0006260851 00000 n 
-0006264280 00000 n 
-0006390387 00000 n 
-0006390764 00000 n 
-0006390914 00000 n 
-0006391062 00000 n 
-0006397339 00000 n 
-0006564400 00000 n 
-0006564811 00000 n 
-0006567763 00000 n 
-0006748392 00000 n 
-0006903778 00000 n 
-0006904139 00000 n 
-0006909268 00000 n 
-0007037714 00000 n 
-0007038034 00000 n 
-0007038186 00000 n 
-0007038336 00000 n 
-0007038487 00000 n 
-0007045303 00000 n 
-0007045720 00000 n 
-0007045872 00000 n 
-0007046022 00000 n 
-0007046173 00000 n 
-0007046322 00000 n 
-0007046474 00000 n 
-0007046624 00000 n 
-0007046776 00000 n 
-0007054672 00000 n 
-0007150182 00000 n 
-0007150593 00000 n 
-0007153503 00000 n 
-0007325302 00000 n 
-0007463124 00000 n 
-0007463493 00000 n 
-0007463643 00000 n 
-0007467741 00000 n 
-0007635232 00000 n 
-0007635641 00000 n 
-0007635793 00000 n 
-0007635943 00000 n 
-0007636095 00000 n 
-0007636245 00000 n 
-0007636397 00000 n 
-0007636547 00000 n 
-0007644241 00000 n 
-0007780007 00000 n 
-0007780416 00000 n 
-0007780567 00000 n 
-0007780716 00000 n 
-0007780867 00000 n 
-0007781016 00000 n 
-0007781167 00000 n 
-0007781316 00000 n 
-0007787950 00000 n 
-0007895539 00000 n 
-0007895950 00000 n 
-0007898862 00000 n 
-0008053999 00000 n 
-0008197023 00000 n 
-0008197384 00000 n 
-0008200371 00000 n 
-0008325825 00000 n 
-0008326236 00000 n 
-0008329142 00000 n 
-0008474133 00000 n 
-0008618999 00000 n 
-0008619360 00000 n 
-0008622357 00000 n 
-0008735475 00000 n 
-0008735886 00000 n 
-0008738805 00000 n 
-0008869112 00000 n 
-0008970463 00000 n 
-0008970759 00000 n 
-0008975825 00000 n 
-0008976236 00000 n 
-0008979164 00000 n 
-0009109596 00000 n 
-0009242360 00000 n 
-0009242721 00000 n 
-0009245709 00000 n 
-0009356342 00000 n 
-0009356753 00000 n 
-0009359675 00000 n 
-0009455843 00000 n 
-0009578312 00000 n 
-0009578673 00000 n 
-0009581661 00000 n 
-0009704334 00000 n 
-0009704745 00000 n 
-0009707650 00000 n 
-0009845192 00000 n 
-0009895548 00000 n 
-0009895917 00000 n 
-0009896066 00000 n 
-0009900146 00000 n 
-0009984477 00000 n 
-0009984888 00000 n 
-0009987811 00000 n 
-0010066549 00000 n 
-0010140004 00000 n 
-0010140324 00000 n 
-0010140476 00000 n 
-0010140623 00000 n 
-0010140774 00000 n 
-0010154406 00000 n 
-0010154702 00000 n 
-0010174984 00000 n 
-0010175345 00000 n 
-0010177743 00000 n 
-0010262485 00000 n 
-0010262896 00000 n 
-0010265855 00000 n 
-0010431511 00000 n 
-0010524352 00000 n 
-0010524713 00000 n 
-0010527715 00000 n 
-0010594638 00000 n 
-0010595049 00000 n 
-0010597960 00000 n 
-0010665503 00000 n 
-0010823105 00000 n 
-0010823466 00000 n 
-0010826473 00000 n 
-0010938905 00000 n 
-0010939316 00000 n 
-0010942235 00000 n 
-0011021921 00000 n 
-0011185293 00000 n 
-0011185654 00000 n 
-0011188640 00000 n 
-0011301533 00000 n 
-0011301944 00000 n 
-0011304866 00000 n 
-0011388108 00000 n 
-0011458433 00000 n 
-0011458794 00000 n 
-0011461797 00000 n 
-0011643643 00000 n 
-0011644054 00000 n 
-0011646973 00000 n 
-0011739289 00000 n 
-0011800090 00000 n 
-0011800451 00000 n 
-0011806121 00000 n 
-0011877076 00000 n 
-0011877437 00000 n 
-0011880192 00000 n 
-0011976212 00000 n 
-0011976581 00000 n 
-0011976732 00000 n 
-0011980054 00000 n 
-0012086407 00000 n 
-0012086818 00000 n 
-0012089717 00000 n 
-0012189368 00000 n 
-0012312894 00000 n 
-0012313271 00000 n 
-0012313421 00000 n 
-0012313570 00000 n 
-0012318739 00000 n 
-0012430785 00000 n 
-0012431196 00000 n 
-0012434128 00000 n 
-0012521861 00000 n 
-0012640785 00000 n 
-0012641154 00000 n 
-0012641304 00000 n 
-0012645394 00000 n 
-0012744006 00000 n 
-0012744417 00000 n 
-0012747341 00000 n 
-0012877765 00000 n 
-0013004332 00000 n 
-0013004701 00000 n 
-0013004852 00000 n 
-0013009048 00000 n 
-0013103286 00000 n 
-0013103582 00000 n 
-0013112263 00000 n 
-0013112575 00000 n 
-0013112727 00000 n 
-0013112877 00000 n 
-0013120064 00000 n 
-0013120441 00000 n 
-0013120598 00000 n 
-0013120753 00000 n 
-0013124329 00000 n 
-0013199495 00000 n 
-0013199791 00000 n 
-0013204352 00000 n 
-0013204763 00000 n 
-0013207728 00000 n 
-0013306788 00000 n 
-0013399051 00000 n 
-0013399412 00000 n 
-0013402471 00000 n 
-0013502419 00000 n 
-0013502812 00000 n 
-0013502964 00000 n 
-0013503114 00000 n 
-0013503266 00000 n 
-0013503416 00000 n 
-0013507955 00000 n 
-0013607951 00000 n 
-0013608312 00000 n 
-0013615454 00000 n 
-0013694996 00000 n 
-0013695292 00000 n 
-0013702837 00000 n 
-0013703133 00000 n 
-0013710987 00000 n 
-0013711283 00000 n 
-0013719772 00000 n 
-0013720068 00000 n 
-0013729128 00000 n 
-0013729489 00000 n 
-0013741288 00000 n 
-0013747661 00000 n 
-0013747957 00000 n 
+0000010052 00000 n 
+0000040087 00000 n 
+0000040194 00000 n 
+0000040301 00000 n 
+0000040413 00000 n 
+0000040526 00000 n 
+0000040636 00000 n 
+0000041951 00000 n 
+0000042218 00000 n 
+0000060584 00000 n 
+0000061344 00000 n 
+0000061422 00000 n 
+0000061506 00000 n 
+0000061800 00000 n 
+0000065994 00000 n 
+0000066352 00000 n 
+0000069539 00000 n 
+0000204901 00000 n 
+0000205195 00000 n 
+0000226351 00000 n 
+0000226645 00000 n 
+0000234364 00000 n 
+0000234658 00000 n 
+0000241739 00000 n 
+0000242033 00000 n 
+0000247969 00000 n 
+0000248263 00000 n 
+0000259612 00000 n 
+0000259906 00000 n 
+0000267022 00000 n 
+0000267380 00000 n 
+0000269742 00000 n 
+0000332924 00000 n 
+0000333282 00000 n 
+0000338853 00000 n 
+0000459259 00000 n 
+0000459631 00000 n 
+0000459782 00000 n 
+0000459935 00000 n 
+0000463858 00000 n 
+0000595490 00000 n 
+0000595784 00000 n 
+0000603599 00000 n 
+0000603893 00000 n 
+0000615877 00000 n 
+0000616171 00000 n 
+0000622258 00000 n 
+0000622616 00000 n 
+0000627068 00000 n 
+0000735119 00000 n 
+0000735477 00000 n 
+0000739221 00000 n 
+0000852536 00000 n 
+0000852908 00000 n 
+0000853056 00000 n 
+0000853206 00000 n 
+0000859800 00000 n 
+0000981013 00000 n 
+0000981420 00000 n 
+0000984324 00000 n 
+0001112184 00000 n 
+0001196216 00000 n 
+0001196574 00000 n 
+0001199597 00000 n 
+0001255404 00000 n 
+0001255762 00000 n 
+0001259755 00000 n 
+0001346396 00000 n 
+0001346754 00000 n 
+0001349035 00000 n 
+0001427004 00000 n 
+0001427362 00000 n 
+0001431546 00000 n 
+0001495496 00000 n 
+0001495868 00000 n 
+0001496022 00000 n 
+0001496178 00000 n 
+0001503072 00000 n 
+0001638488 00000 n 
+0001638895 00000 n 
+0001641837 00000 n 
+0001765469 00000 n 
+0001867450 00000 n 
+0001867808 00000 n 
+0001870861 00000 n 
+0001962566 00000 n 
+0001962924 00000 n 
+0001966625 00000 n 
+0002067833 00000 n 
+0002068191 00000 n 
+0002071965 00000 n 
+0002187101 00000 n 
+0002187459 00000 n 
+0002191087 00000 n 
+0002301967 00000 n 
+0002302328 00000 n 
+0002306090 00000 n 
+0002517078 00000 n 
+0002517439 00000 n 
+0002521139 00000 n 
+0002607690 00000 n 
+0002608101 00000 n 
+0002611020 00000 n 
+0002739701 00000 n 
+0002942003 00000 n 
+0002942364 00000 n 
+0002945334 00000 n 
+0003056776 00000 n 
+0003057187 00000 n 
+0003060104 00000 n 
+0003235672 00000 n 
+0003409791 00000 n 
+0003410152 00000 n 
+0003414492 00000 n 
+0003497173 00000 n 
+0003497534 00000 n 
+0003499809 00000 n 
+0003628841 00000 n 
+0003629210 00000 n 
+0003629359 00000 n 
+0003635486 00000 n 
+0003784652 00000 n 
+0003785013 00000 n 
+0003788747 00000 n 
+0003884262 00000 n 
+0003884673 00000 n 
+0003887613 00000 n 
+0003979603 00000 n 
+0004087846 00000 n 
+0004088207 00000 n 
+0004092723 00000 n 
+0004225225 00000 n 
+0004225521 00000 n 
+0004231846 00000 n 
+0004232257 00000 n 
+0004235225 00000 n 
+0004332325 00000 n 
+0004450244 00000 n 
+0004450580 00000 n 
+0004450731 00000 n 
+0004450880 00000 n 
+0004451031 00000 n 
+0004451186 00000 n 
+0004451343 00000 n 
+0004459088 00000 n 
+0004459449 00000 n 
+0004462941 00000 n 
+0004540993 00000 n 
+0004541370 00000 n 
+0004541522 00000 n 
+0004541672 00000 n 
+0004547613 00000 n 
+0004731990 00000 n 
+0004732359 00000 n 
+0004732508 00000 n 
+0004737179 00000 n 
+0004846952 00000 n 
+0004847313 00000 n 
+0004852788 00000 n 
+0004926139 00000 n 
+0004926435 00000 n 
+0004935136 00000 n 
+0004935432 00000 n 
+0004946155 00000 n 
+0004946451 00000 n 
+0004954133 00000 n 
+0004954461 00000 n 
+0004954616 00000 n 
+0004954773 00000 n 
+0004954923 00000 n 
+0004955075 00000 n 
+0004961240 00000 n 
+0004961651 00000 n 
+0004964578 00000 n 
+0005110130 00000 n 
+0005266719 00000 n 
+0005267080 00000 n 
+0005270069 00000 n 
+0005432341 00000 n 
+0005432752 00000 n 
+0005435681 00000 n 
+0005569184 00000 n 
+0005713828 00000 n 
+0005714221 00000 n 
+0005714371 00000 n 
+0005714523 00000 n 
+0005714673 00000 n 
+0005714825 00000 n 
+0005721118 00000 n 
+0005906785 00000 n 
+0005907196 00000 n 
+0005910108 00000 n 
+0005999816 00000 n 
+0006117705 00000 n 
+0006118066 00000 n 
+0006121040 00000 n 
+0006260582 00000 n 
+0006260959 00000 n 
+0006261111 00000 n 
+0006261261 00000 n 
+0006264690 00000 n 
+0006390797 00000 n 
+0006391174 00000 n 
+0006391324 00000 n 
+0006391472 00000 n 
+0006397749 00000 n 
+0006564810 00000 n 
+0006565221 00000 n 
+0006568173 00000 n 
+0006748802 00000 n 
+0006904188 00000 n 
+0006904549 00000 n 
+0006909678 00000 n 
+0007038124 00000 n 
+0007038444 00000 n 
+0007038596 00000 n 
+0007038746 00000 n 
+0007038897 00000 n 
+0007045713 00000 n 
+0007046130 00000 n 
+0007046282 00000 n 
+0007046432 00000 n 
+0007046583 00000 n 
+0007046732 00000 n 
+0007046884 00000 n 
+0007047034 00000 n 
+0007047186 00000 n 
+0007055082 00000 n 
+0007150592 00000 n 
+0007151003 00000 n 
+0007153913 00000 n 
+0007325712 00000 n 
+0007463534 00000 n 
+0007463903 00000 n 
+0007464053 00000 n 
+0007468151 00000 n 
+0007635642 00000 n 
+0007636051 00000 n 
+0007636203 00000 n 
+0007636353 00000 n 
+0007636505 00000 n 
+0007636655 00000 n 
+0007636807 00000 n 
+0007636957 00000 n 
+0007644651 00000 n 
+0007780417 00000 n 
+0007780826 00000 n 
+0007780977 00000 n 
+0007781126 00000 n 
+0007781277 00000 n 
+0007781426 00000 n 
+0007781577 00000 n 
+0007781726 00000 n 
+0007788360 00000 n 
+0007895949 00000 n 
+0007896360 00000 n 
+0007899272 00000 n 
+0008054409 00000 n 
+0008197433 00000 n 
+0008197794 00000 n 
+0008200781 00000 n 
+0008326235 00000 n 
+0008326646 00000 n 
+0008329552 00000 n 
+0008474543 00000 n 
+0008619409 00000 n 
+0008619770 00000 n 
+0008622767 00000 n 
+0008735885 00000 n 
+0008736296 00000 n 
+0008739215 00000 n 
+0008869522 00000 n 
+0008970873 00000 n 
+0008971169 00000 n 
+0008976235 00000 n 
+0008976646 00000 n 
+0008979574 00000 n 
+0009110006 00000 n 
+0009242770 00000 n 
+0009243131 00000 n 
+0009246119 00000 n 
+0009356752 00000 n 
+0009357163 00000 n 
+0009360085 00000 n 
+0009456253 00000 n 
+0009578722 00000 n 
+0009579083 00000 n 
+0009582071 00000 n 
+0009704744 00000 n 
+0009705155 00000 n 
+0009708060 00000 n 
+0009845602 00000 n 
+0009895958 00000 n 
+0009896327 00000 n 
+0009896476 00000 n 
+0009900556 00000 n 
+0009984887 00000 n 
+0009985298 00000 n 
+0009988221 00000 n 
+0010066959 00000 n 
+0010140414 00000 n 
+0010140734 00000 n 
+0010140886 00000 n 
+0010141033 00000 n 
+0010141184 00000 n 
+0010154816 00000 n 
+0010155112 00000 n 
+0010175394 00000 n 
+0010175755 00000 n 
+0010178153 00000 n 
+0010262895 00000 n 
+0010263306 00000 n 
+0010266265 00000 n 
+0010431921 00000 n 
+0010524762 00000 n 
+0010525123 00000 n 
+0010528125 00000 n 
+0010595048 00000 n 
+0010595459 00000 n 
+0010598370 00000 n 
+0010665913 00000 n 
+0010823515 00000 n 
+0010823876 00000 n 
+0010826883 00000 n 
+0010939315 00000 n 
+0010939726 00000 n 
+0010942645 00000 n 
+0011022331 00000 n 
+0011185703 00000 n 
+0011186064 00000 n 
+0011189050 00000 n 
+0011301943 00000 n 
+0011302354 00000 n 
+0011305276 00000 n 
+0011388518 00000 n 
+0011458843 00000 n 
+0011459204 00000 n 
+0011462207 00000 n 
+0011644053 00000 n 
+0011644464 00000 n 
+0011647383 00000 n 
+0011739699 00000 n 
+0011800500 00000 n 
+0011800861 00000 n 
+0011806531 00000 n 
+0011877486 00000 n 
+0011877847 00000 n 
+0011880602 00000 n 
+0011976622 00000 n 
+0011976991 00000 n 
+0011977142 00000 n 
+0011980464 00000 n 
+0012086817 00000 n 
+0012087228 00000 n 
+0012090127 00000 n 
+0012189778 00000 n 
+0012313304 00000 n 
+0012313681 00000 n 
+0012313831 00000 n 
+0012313980 00000 n 
+0012319149 00000 n 
+0012431195 00000 n 
+0012431606 00000 n 
+0012434538 00000 n 
+0012522271 00000 n 
+0012641195 00000 n 
+0012641564 00000 n 
+0012641714 00000 n 
+0012645804 00000 n 
+0012744416 00000 n 
+0012744827 00000 n 
+0012747751 00000 n 
+0012878175 00000 n 
+0013004742 00000 n 
+0013005111 00000 n 
+0013005262 00000 n 
+0013009458 00000 n 
+0013103696 00000 n 
+0013103992 00000 n 
+0013112673 00000 n 
+0013112985 00000 n 
+0013113137 00000 n 
+0013113287 00000 n 
+0013120474 00000 n 
+0013120851 00000 n 
+0013121008 00000 n 
+0013121163 00000 n 
+0013124739 00000 n 
+0013199905 00000 n 
+0013200201 00000 n 
+0013204762 00000 n 
+0013205173 00000 n 
+0013208138 00000 n 
+0013307198 00000 n 
+0013399461 00000 n 
+0013399822 00000 n 
+0013402881 00000 n 
+0013502829 00000 n 
+0013503222 00000 n 
+0013503374 00000 n 
+0013503524 00000 n 
+0013503676 00000 n 
+0013503826 00000 n 
+0013508365 00000 n 
+0013608361 00000 n 
+0013608722 00000 n 
+0013615864 00000 n 
+0013695406 00000 n 
+0013695702 00000 n 
+0013703247 00000 n 
+0013703543 00000 n 
+0013711397 00000 n 
+0013711693 00000 n 
+0013720182 00000 n 
+0013720478 00000 n 
+0013729538 00000 n 
+0013729899 00000 n 
+0013741698 00000 n 
+0013748071 00000 n 
+0013748367 00000 n 
 trailer
 <<
 /Size 426
@@ -37900,5 +37957,5 @@ trailer
 /Info 1 0 R
 >>
 startxref
-13749537
+13749947
 %%EOF
