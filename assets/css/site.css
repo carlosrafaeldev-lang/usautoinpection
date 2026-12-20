@@ -1469,3 +1469,17 @@ section[id]{scroll-margin-top:118px}
    and no-underline inside .site-footer only. */
 .site-footer a.hero-trust-card{display:inline-flex;color:var(--ink);text-decoration:none}
 .site-footer a.hero-trust-card:hover,.site-footer a.hero-trust-card:focus-visible{color:var(--ink);text-decoration:none}
+
+/* ===== Limitations / conditional-inclusion card icons — Dec 20, 2026 (Maikel, mockup v2 approved) =====
+   Home #limitations exclusions carry a soft-red circle with a red X (.ic-no);
+   #access-included conditional inclusions carry a soft-amber circle with an
+   amber check + clock badge (.ic-cond). Included-items cards elsewhere keep
+   the standard green check. */
+.card .ic.ic-cond{background:#fef3c7;color:#b45309}
+.card .ic.ic-cond svg{stroke:#b45309}
+.card .ic.ic-no{background:#fee2e2;color:#dc2626}
+.card .ic.ic-no svg{stroke:#dc2626}
+@media(max-width:959px){
+  .card .ic.ic-cond{background:#fef3c7}
+  .card .ic.ic-no{background:#fee2e2}
+}
