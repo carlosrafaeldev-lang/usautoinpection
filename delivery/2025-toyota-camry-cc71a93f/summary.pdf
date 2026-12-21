@@ -78,10 +78,10 @@ endobj
 9 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221145815\05300\04700\047)
+/CreationDate (D\07220261221150752\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221145815\05300\04700\047)
+/ModDate (D\07220261221150752\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -99,7 +99,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Length 7894
+/Length 13553
 >>
 stream
 q
@@ -160,232 +160,237 @@ q
 1 0 0 1 52.8 621 cm
 Q
 q
-1 0 0 1 46.8 563 cm
-q
-.788235 .635294 .152941 rg
-n 0 58 3.5 -58 re f*
-.984314 .976471 .956863 rg
-n 3.5 58 514.9 -58 re f*
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-BT 1 0 0 1 0 40 Tm  T* ET
-q
-1 0 0 1 15.5 8 cm
+1 0 0 1 47 575.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 31 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 2.5 Tm /F2 8.5 Tf 11 TL (INSPECTION SCHEDULED) Tj T* ET
-Q
-Q
 q
 1 0 0 1 0 0 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 18.7 Tm /F1 10.3 Tf 14.5 TL (Inspection scheduled This section is ready and waiting \227 its photos and results appear here as the) Tj T* (inspection progresses.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 52.8 557 cm
-Q
-q
-1 0 0 1 46.8 226 cm
-q
-.956863 .945098 .917647 rg
-n 0 331 110 -331 re f*
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.905882 .956863 .92549 rg
+n 0 45.5 168 -45.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 8 313.5 cm
+1 0 0 1 6 28 cm
 q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle) Tj T* ET
+.078431 .32549 .176471 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 35.332 0 Td (OVERALL CONDITION) Tj T* -35.332 0 Td ET
 Q
 Q
 q
-1 0 0 1 118 312.5 cm
+1 0 0 1 6 8 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (2025 Toyota Camry XLE Hybrid) Tj T* ET
+.078431 .32549 .176471 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 53.552 0 Td (GOOD) Tj T* -53.552 0 Td ET
 Q
 Q
 q
-1 0 0 1 8 291.5 cm
+1 J
+1 j
+.74902 .878431 .803922 RG
+.8 w
+Q
 q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (VIN) Tj T* ET
+1 J
+1 j
+.74902 .878431 .803922 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+Q
+BT 1 0 0 1 168 35.5 Tm  T* ET
+q
+1 0 0 1 175 0 cm
+q
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.905882 .956863 .92549 rg
+n 0 45.5 168 -45.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 28 cm
+q
+.078431 .32549 .176471 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 36.444 0 Td (BUYER CONFIDENCE) Tj T* -36.444 0 Td ET
 Q
 Q
 q
-1 0 0 1 118 290.5 cm
+1 0 0 1 6 8 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (4T1DAACK9SU568028) Tj T* ET
+.078431 .32549 .176471 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 13.552 0 Td (HIGH \227 LIMITED) Tj T* -13.552 0 Td ET
 Q
 Q
 q
-1 0 0 1 8 269.5 cm
+1 J
+1 j
+.74902 .878431 .803922 RG
+.8 w
+Q
 q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Color) Tj T* ET
+1 J
+1 j
+.74902 .878431 .803922 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+Q
+BT 1 0 0 1 343 35.5 Tm  T* ET
+q
+1 0 0 1 350 0 cm
+q
+%begin table rect clip
+n 7 0 m 161 0 l 164.8696 0 168 3.1304 168 7 c 168 38.5 l 168 42.3696 164.8696 45.5 161 45.5 c 7 45.5 l 3.1304 45.5 0 42.3696 0 38.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.976471 .913725 .905882 rg
+n 0 45.5 168 -45.5 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 28 cm
+q
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 2.5 Tm /F2 8 Tf 10.5 TL 41.776 0 Td (ATTENTION ITEMS) Tj T* -41.776 0 Td ET
 Q
 Q
 q
-1 0 0 1 118 268.5 cm
+1 0 0 1 6 8 cm
 q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Heavy Metal exterior / black interior) Tj T* ET
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 73.552 0 Td (6) Tj T* -73.552 0 Td ET
 Q
 Q
 q
-1 0 0 1 8 247.5 cm
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+Q
+q
+1 J
+1 j
+.890196 .701961 .682353 RG
+.8 w
+n 2.0489 43.4511 m 3.3152 44.7174 5.0652 45.5 7 45.5 c 161 45.5 l 162.9348 45.5 164.6848 44.7174 165.9511 43.4511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 161 0 l 162.9348 0 164.6848 .7826 165.9511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 38.5 l 0 40.4348 .7826 42.1848 2.0489 43.4511 c
+S
+n 165.9511 2.0489 m 167.2174 3.3152 168 5.0652 168 7 c 168 38.5 l 168 40.4348 167.2174 42.1848 165.9511 43.4511 c
+S
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 565.5 cm
+Q
+q
+1 0 0 1 47 382.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.956863 .945098 .917647 rg
+n 0 183 92 -183 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 8 165.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Mileage) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 231.5 cm
+1 0 0 1 100 134.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL -0.02 Tw (31,191 miles \(Measured \227 dashboard odometer photographed on site, December) Tj T* 0 Tw (21, 2026\)) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (31,191 miles \(Measured \227 dashboard) Tj T* (odometer photographed on site,) Tj T* (December 21, 2026\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 210.5 cm
+1 0 0 1 8 113.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Client) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 209.5 cm
+1 0 0 1 100 112.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Craig McShaffry) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (116 photos) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 188.5 cm
+1 0 0 1 8 77.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Dealer / seller) Tj T* ET
+BT 1 0 0 1 0 17.7 Tm /F2 10.3 Tf 14 TL (Diagnostic) Tj T* (scan) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 187.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (AutoNation Toyota Fort Myers) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 166.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Dealer address) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118 165.5 cm
+1 0 0 1 100 90.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (2555 Colonial Boulevard, Fort Myers, FL 33907) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 144.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Dealer contact) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118 143.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Daniel) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 122.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Inspection date) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118 121.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (December 21, 2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 100.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Arrival window) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118 99.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (9:00\2269:30 AM) Tj T* ET
-Q
-Q
-q
-1 0 0 1 8 78.5 cm
-q
-.541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Location) Tj T* ET
-Q
-Q
-q
-1 0 0 1 118 77.5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (AutoNation Toyota Fort Myers \227 2555 Colonial Boulevard, Fort Myers, FL 33907) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (33 systems \227 no fault codes) Tj T* ET
 Q
 Q
 q
 1 0 0 1 8 56.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Diagnostic scan) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Vehicle history) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 55.5 cm
+1 0 0 1 100 25.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Planned \227 will be performed if access allows) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (Reviewed \227 1 owner \(documented\),) Tj T* (11 service records \(documented\),) Tj T* (damage reported) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 34.5 cm
+1 0 0 1 8 4.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Road test) Tj T* ET
 Q
 Q
 q
-1 0 0 1 118 3.5 cm
+1 0 0 1 100 3.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (The road test was performed as an accompanied, dealer-authorized drive, with a) Tj T* (representative of the dealer riding along; our inspector never test-drives a vehicle) Tj T* (alone.) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Performed) Tj T* ET
 Q
 Q
 q
@@ -393,31 +398,220 @@ q
 1 j
 .866667 .835294 .760784 RG
 .5 w
-n 0 331 m 518.4 331 l S
-n 0 0 m 518.4 0 l S
-n 0 0 m 0 331 l S
-n 518.4 0 m 518.4 331 l S
-n 0 309 m 518.4 309 l S
-n 0 287 m 518.4 287 l S
-n 0 265 m 518.4 265 l S
-n 0 228 m 518.4 228 l S
-n 0 206 m 518.4 206 l S
-n 0 184 m 518.4 184 l S
-n 0 162 m 518.4 162 l S
-n 0 140 m 518.4 140 l S
-n 0 118 m 518.4 118 l S
-n 0 96 m 518.4 96 l S
-n 0 74 m 518.4 74 l S
-n 0 52 m 518.4 52 l S
-n 110 0 m 110 331 l S
+n 0 183 m 292 183 l S
+n 0 0 m 292 0 l S
+n 0 0 m 0 183 l S
+n 292 0 m 292 183 l S
+n 0 131 m 292 131 l S
+n 0 109 m 292 109 l S
+n 0 74 m 292 74 l S
+n 0 22 m 292 22 l S
+n 92 0 m 92 183 l S
 Q
 Q
 Q
 q
-1 0 0 1 52.8 214 cm
+1 0 0 1 300 167 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL 37.8 0 Td (Buyer Confidence Level) Tj T* -37.8 0 Td ET
+Q
 Q
 q
-1 0 0 1 46.8 84.5 cm
+1 0 0 1 300 165 cm
+Q
+q
+1 0 0 1 300 149 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL 56.636 0 Td (HIGH \227 LIMITED) Tj T* -56.636 0 Td ET
+Q
+Q
+q
+1 0 0 1 300 145 cm
+Q
+q
+1 0 0 1 300 70.24 cm
+q
+1 0 0 1 0 0 cm
+0 0 0 RG
+1 w
+0 J
+0 j
+[] 0 d
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+BT /F1 10 Tf 12 TL ET
+q
+.42 0 0 .42 0 0 cm
+q
+.690196 .164706 .12549 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 106 154.1718 l 60.20864 127.7341 32 78.87531 32 26 c h
+f*
+Q
+q
+.85098 .603922 .090196 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 254 154.1718 l 208.2086 180.6094 151.7914 180.6094 106 154.1718 c h
+f*
+Q
+q
+.117647 .490196 .27451 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 328 26 l 328 78.87531 299.7914 127.7341 254 154.1718 c h
+f*
+Q
+q
+1 1 1 rg
+1 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 281 26 l 281 81.78076 235.7808 127 180 127 c 124.2192 127 79 81.78076 79 26 c h
+f*
+Q
+q
+BT /F2 13 Tf 15.6 TL ET
+BT /F2 13 Tf 15.6 TL ET
+.690196 .164706 .12549 rg
+BT 1 0 0 1 -2.329 28 Tm (LOW) Tj T* ET
+Q
+q
+BT /F2 13 Tf 15.6 TL ET
+BT /F2 13 Tf 15.6 TL ET
+.117647 .490196 .27451 rg
+BT 1 0 0 1 332 28 Tm (HIGH) Tj T* ET
+Q
+q
+.062745 .094118 .152941 RG
+3 w
+0 J
+0 j
+[] 0 d
+n 180 26 m 307.7982 72.51474 l S
+Q
+q
+.062745 .094118 .152941 rg
+1 w
+0 J
+0 j
+[] 0 d
+n
+191 26 m
+191 32.07513 186.0751 37 180 37 c
+173.9249 37 169 32.07513 169 26 c
+169 19.92487 173.9249 15 180 15 c
+186.0751 15 191 19.92487 191 26 c
+f*
+Q
+q
+.85098 .603922 .090196 rg
+1 w
+0 J
+0 j
+[] 0 d
+n
+185 26 m
+185 28.76142 182.7614 31 180 31 c
+177.2386 31 175 28.76142 175 26 c
+175 23.23858 177.2386 21 180 21 c
+182.7614 21 185 23.23858 185 26 c
+f*
+Q
+Q
+Q
+Q
+q
+1 0 0 1 300 68.24 cm
+Q
+q
+1 0 0 1 300 56.24 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 62.2495 0 Td (BUYER CONFIDENCE) Tj T* -62.2495 0 Td ET
+Q
+Q
+q
+1 0 0 1 300 36.24 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 44.552 0 Td (HIGH \227 LIMITED) Tj T* -44.552 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 372.5 cm
+Q
+q
+1 0 0 1 52.8 372.5 cm
+Q
+q
+1 0 0 1 52.8 356.5 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS \227 5 OF 6 \(+1 MORE IN THE FULL REPORT\)) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 332.5 cm
+q
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 1 \227 Accident reported in the vehicle history \227 December 14, 2025.) Tj /F1 7.6 Tf ( Documented item from the vehicle history report \(source: vehicle history) Tj T* (report, reviewed for this VIN\): one accident reported on December 14, 2025 in...) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 329.5 cm
+Q
+q
+1 0 0 1 52.8 310.5 cm
+q
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 2 \227 Cosmetic details on the rear bumper.) Tj /F1 7.6 Tf ( Cosmetic details were noted on the rear bumper, as dictated by the inspector: a scratch and small) Tj T* (chip on the black lower rear bumper trim, a faint ho...) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 307.5 cm
+Q
+q
+1 0 0 1 52.8 288.5 cm
+q
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 3 \227 Light scratches on the front driver-side fender.) Tj /F1 7.6 Tf ( Light scratches were noted on the front driver-side fender, as dictated by the inspector) Tj T* (and shown in the evidence photograph.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 285.5 cm
+Q
+q
+1 0 0 1 52.8 266.5 cm
+q
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 4 \227 Cosmetic wear detail on the front driver seat.) Tj /F1 7.6 Tf ( A cosmetic wear detail was noted on the front driver seat, as dictated by the inspector: a) Tj T* (visible wear and scuff patch on the perforated seat cushion...) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 263.5 cm
+Q
+q
+1 0 0 1 52.8 244.5 cm
+q
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 5 \227 12V battery test FAILED \227 poor battery performance \(measured\).) Tj /F1 7.6 Tf ( The 12V battery was tested on site with a battery tester connected at) Tj T* (the battery in the right side of the trunk \(label 375LN2-MF, 563A CCA\), and the...) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 241.5 cm
+Q
+q
+1 0 0 1 46.8 112 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 122.5 l 518.4 126.3696 515.2696 129.5 511.4 129.5 c 7 129.5 l 3.1304 129.5 0 126.3696 0 122.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -427,14 +621,14 @@ n 0 129.5 518.4 -129.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 12 18.75 cm
+1 0 0 1 12 40.75 cm
 q
-92 0 0 92 0 0 cm
+48 0 0 48 0 0 cm
 /FormXob.2e3bf8ed0d25f650ea50c1d70ea31552 Do
 Q
 Q
 q
-1 0 0 1 126 10 cm
+1 0 0 1 82 10 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -449,7 +643,7 @@ q
 1 0 0 1 0 16.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 62.2 Tm /F1 10.3 Tf 14.5 TL -0.084707 Tw (Scan to open your inspection page: the full report, all photos and the vehicle history) Tj T* 0 Tw (report will appear there as the inspection is completed. U.S. Auto Inspection does) Tj T* (not recommend buying or not buying any vehicle and does not provide a purchase) Tj T* (recommendation; the decision to purchase is the buyer's alone, based on the) Tj T* (information observed and documented, with its limits.) Tj T* ET
+BT 1 0 0 1 0 62.2 Tm /F1 10.3 Tf 14.5 TL (Scan to open your inspection app: the full report, the diagnostic report, all photos) Tj T* (and the vehicle history report. U.S. Auto Inspection does not recommend buying or) Tj T* (not buying any vehicle and does not provide a purchase recommendation; the) Tj T* (decision to purchase is the buyer's alone, based on the information observed and) Tj T* (documented, with its limits.) Tj T* ET
 Q
 Q
 q
@@ -482,6 +676,16 @@ S
 n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 122.5 l 518.4 124.4348 517.6174 126.1848 516.3511 127.4511 c
 S
 Q
+Q
+Q
+q
+1 0 0 1 52.8 106 cm
+Q
+q
+1 0 0 1 52.8 49 cm
+q
+.352941 .4 .458824 rg
+BT 1 0 0 1 0 49.8 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
 Q
 Q
  
@@ -543,14 +747,14 @@ xref
 0000007030 00000 n 
 0000007372 00000 n 
 0000007480 00000 n 
-0000015427 00000 n 
+0000021087 00000 n 
 trailer
 <<
 /Size 13
 /Root 1 0 R
 /Info 9 0 R
-/ID [ <c7be2fcb66573f3e39cfac35c7e1c872> <c7be2fcb66573f3e39cfac35c7e1c872> ]
+/ID [ <42ca34676358264b0c0f21f1e34fd786> <42ca34676358264b0c0f21f1e34fd786> ]
 >>
 startxref
-15797
+21457
 %%EOF

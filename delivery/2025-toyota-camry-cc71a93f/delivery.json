@@ -1,16 +1,20 @@
 {
   "jobId": "craig-mcshaffry-camry",
   "slug": "2025-toyota-camry-cc71a93f",
-  "preInspection": true,
+  "preInspection": false,
   "counts": {
-    "photos": 109,
+    "photos": 116,
     "videos": 0,
-    "documents": 3,
-    "attentionItems": 5,
+    "documents": 4,
+    "attentionItems": 6,
     "codes": 0,
     "sections": 13
   },
-  "verdict": null,
+  "verdict": {
+    "overall": "GOOD",
+    "confidence": "HIGH",
+    "limited": true
+  },
   "sections": [
     "main",
     "documents",
@@ -42,19 +46,19 @@
     "video.html"
   ],
   "pieces": {
-    "app:main": "3d25af9eef99abdba20d93bc28eb06ba8df63f6efc60a52f02582b03a0e2b9c6",
-    "app:documents": "d72e48283a2f7c33c3552ad03dd76febaa61325e67da915ae64d75429ece7d5b",
-    "app:concerns": "bf963a6c6d17bae621b39d110260e93fcb3f94d66fb0096e670b7c261af62ca7",
-    "app:exterior": "056076a07556dedcbf3c54d8887df47d4472038c886bd5f001b73ad0ab993057",
-    "app:interior": "da3e0fe469fa4b7658bc149b5d3a3d7ed1a55a7e891c74f5b51bbdb2b11816b9",
-    "app:tires": "734d88ae6b50b0066ea0aedf324b09e88d53a32dd39a5b93e4f4b461e999a984",
-    "app:engine": "d248b0d66417d68227331a7eff27cb2e832575852c441f6cf1422c0c77da36a0",
-    "app:under": "bc5ce174fee6ad6ae935522748c566dd92eb813116522072f0890a2668589217",
-    "app:trunk": "975385dc214f52217d62e6833558a330989719989231d79fd782caf7a13b5ccc",
-    "app:scan": "6177ce717d18ea8682d8b7037297f91ce80b6a8ad1dc70f8d83d9e24643a65d1",
-    "app:road": "1e5870c813b09311594639c4e99158e6e4ded4d29e15d5c7b01230d1bf611915",
-    "app:video": "57d4a8cc36d52e679c12533a11435deefae3016c8bfa6886c063b0c3ec507dfa",
-    "app:vehicle-history": "4914320db805489811bc358312d88b50abf2d53b7754b7da553fbd72bf2cb5fa"
+    "app:main": "8cae20e1dc2450ef613c26fe23b222694c3d72d3231850208bb88842b3a5d3b1",
+    "app:documents": "5d8eae754f2494038e7832cac0e20ee4e1c1a0cec77d453443f816326bf0d119",
+    "app:concerns": "7e9467815b4f067b9587ca9ec2d3a0d6d1b276b1e85f29af0f3a8f3b8917585a",
+    "app:exterior": "57d0010e94c7eb3968ffb2ec2a392ddb2049e569ed17d8b9b5fe9fe6b2843390",
+    "app:interior": "91d75f930fad804483d804290457deb02d2e732502f2dbd7662d9acac88890f0",
+    "app:tires": "31a182a69ffa6bede2601f58673444d86e20954e563be301ac19bf51e325d1bc",
+    "app:engine": "3decb0e9afe69447f3c68400c7a6a72383e2a0e2907ae0d78e0612e95abbf772",
+    "app:under": "7e10ab0dd1f0fb476e23cd6d2f5a46faa156fd92f4c98c01c8ba7761830f1adf",
+    "app:trunk": "3ad3d8ab3708afec2ec11244a435b45a3002871bb5ca4655c60db3310733267d",
+    "app:scan": "8424efc64b10278e6c04f77cc8c9732bc70170af52fe056e6bc677dc752e6578",
+    "app:road": "ef0219960a186eaca8052c0ddf71a2c38318cf5c7889e16b3d687da662b7fb52",
+    "app:video": "de5403dd4374d1ab7c10d547cb938ce3d9cf8a67750fb4e1fb9e7d1f9243d294",
+    "app:vehicle-history": "8919adf490bf7e92de137cbf8d54d83a9375a7cac27d450ce114d189f48a0001"
   },
   "gallerySha256": [
     "658731e8477a4eb226770714334267c02f932a918304794419c9edafe87041f4",
@@ -168,9 +172,16 @@
     "711139c8aad83428e58db52e5547c8add087281ee494ec0cf27d320fc61e2058",
     "89f26493d47a30ec5aa4528f135262a5e3fb00359814dadaeeb62509de1c0679",
     "429749b521cbcd197419b424379933e84ef784aafcc5f68efd490b2ecd0db382",
-    "ef231e85d8ab67c4ad292f1e074184d697366bf8fa0038a04dccb4cb0c4f86b5"
+    "ef231e85d8ab67c4ad292f1e074184d697366bf8fa0038a04dccb4cb0c4f86b5",
+    "cf2f839e99d77303a05b77b5524b1a925322e08140888b7a945fe82675b693e6",
+    "866e46cd41b4537e05eab1750d5971c1b114bee2ba79603da6bb0cdb64ecbae4",
+    "4118598c46dc1f2e85559b301c20f482cdc50b6ca3bf702d34e4335e4f020574",
+    "07fecd289a82eb6f9f8367ca386ca5856a27371b9b66924490d048ef166165e5",
+    "ffd69b261a4c5d4e41be6e93c37d9c047fa15bb37cc7131938dc4e72d72db2a1",
+    "d3d783273be6ce20f0f463616f2484fafbb3a27b7a585c7db9c79bea7a67d999",
+    "ec048e4bcaa92e6bcedba314aee1924afe5a83071c8c27b0d9cd3601133cfa11"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-f3d86362ee5551cc"
+  "buildId": "BLD-ff43e8b042dfe1a1"
 }
