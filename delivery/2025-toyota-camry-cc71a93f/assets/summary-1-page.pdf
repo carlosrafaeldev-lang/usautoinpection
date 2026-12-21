@@ -78,10 +78,10 @@ endobj
 9 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221153116\05300\04700\047)
+/CreationDate (D\07220261221161016\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221153116\05300\04700\047)
+/ModDate (D\07220261221161016\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -99,7 +99,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Length 13597
+/Length 13727
 >>
 stream
 q
@@ -231,8 +231,7 @@ Q
 q
 1 0 0 1 6 8 cm
 q
-.078431 .32549 .176471 rg
-BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL 13.552 0 Td (HIGH \227 LIMITED) Tj T* -13.552 0 Td ET
+BT 1 0 0 1 0 3 Tm 13.552 0 Td 19 TL /F2 16 Tf .078431 .32549 .176471 rg (HIGH \227 ) Tj .690196 .490196 .062745 rg (LIMITED) Tj T* -13.552 0 Td ET
 Q
 Q
 q
@@ -348,7 +347,7 @@ q
 1 0 0 1 100 112.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (119 photos) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (119 photos, plus 2 videos) Tj T* ET
 Q
 Q
 q
@@ -376,7 +375,7 @@ q
 1 0 0 1 100 25.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (Reviewed \227 1 owner \(documented\),) Tj T* (11 service records \(documented\),) Tj T* (damage reported) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL -0.05392 Tw (Reviewed \227 1 owner \(documented\), 9) Tj T* 0 Tw (service records \(documented\),) Tj T* (damage reported) Tj T* ET
 Q
 Q
 q
@@ -423,8 +422,7 @@ Q
 q
 1 0 0 1 300 164 cm
 q
-.117647 .490196 .27451 rg
-BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL 56.636 0 Td (HIGH \227 LIMITED) Tj T* -56.636 0 Td ET
+BT 1 0 0 1 0 3 Tm 56.636 0 Td 16 TL /F2 13 Tf .117647 .490196 .27451 rg (HIGH \227 ) Tj .690196 .490196 .062745 rg (LIMITED) Tj T* -56.636 0 Td ET
 Q
 Q
 q
@@ -544,8 +542,7 @@ Q
 q
 1 0 0 1 300 51.24 cm
 q
-.117647 .490196 .27451 rg
-BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 44.552 0 Td (HIGH \227 LIMITED) Tj T* -44.552 0 Td ET
+BT 1 0 0 1 0 4 Tm 44.552 0 Td 20 TL /F2 16 Tf .117647 .490196 .27451 rg (HIGH \227 ) Tj .690196 .490196 .062745 rg (LIMITED) Tj T* -44.552 0 Td ET
 Q
 Q
 q
@@ -747,14 +744,14 @@ xref
 0000007030 00000 n 
 0000007372 00000 n 
 0000007480 00000 n 
-0000021131 00000 n 
+0000021261 00000 n 
 trailer
 <<
 /Size 13
 /Root 1 0 R
 /Info 9 0 R
-/ID [ <58792ab8c17b38d1e87e06c826c85339> <58792ab8c17b38d1e87e06c826c85339> ]
+/ID [ <acb1dc0a59be94a1592e3b22b719326f> <acb1dc0a59be94a1592e3b22b719326f> ]
 >>
 startxref
-21501
+21631
 %%EOF
