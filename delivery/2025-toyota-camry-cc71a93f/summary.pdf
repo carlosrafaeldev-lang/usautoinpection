@@ -78,10 +78,10 @@ endobj
 9 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221150752\05300\04700\047)
+/CreationDate (D\07220261221152428\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221150752\05300\04700\047)
+/ModDate (D\07220261221152428\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -348,7 +348,7 @@ q
 1 0 0 1 100 112.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (116 photos) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (119 photos) Tj T* ET
 Q
 Q
 q
@@ -577,7 +577,7 @@ Q
 q
 1 0 0 1 52.8 310.5 cm
 q
-BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 2 \227 Cosmetic details on the rear bumper.) Tj /F1 7.6 Tf ( Cosmetic details were noted on the rear bumper, as dictated by the inspector: a scratch and small) Tj T* (chip on the black lower rear bumper trim, a faint ho...) Tj T* ET
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 2 \227 12V battery test FAILED \227 poor battery performance \(measured\).) Tj /F1 7.6 Tf ( The 12V battery was tested on site with a battery tester connected at) Tj T* (the battery in the right side of the trunk \(label 375LN2-MF, 563A CCA\), and the...) Tj T* ET
 Q
 Q
 q
@@ -586,7 +586,7 @@ Q
 q
 1 0 0 1 52.8 288.5 cm
 q
-BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 3 \227 Light scratches on the front driver-side fender.) Tj /F1 7.6 Tf ( Light scratches were noted on the front driver-side fender, as dictated by the inspector) Tj T* (and shown in the evidence photograph.) Tj T* ET
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 3 \227 Cosmetic details on the rear bumper.) Tj /F1 7.6 Tf ( Cosmetic details were noted on the rear bumper, as dictated by the inspector: a scratch and small) Tj T* (chip on the black lower rear bumper trim, a faint ho...) Tj T* ET
 Q
 Q
 q
@@ -595,7 +595,7 @@ Q
 q
 1 0 0 1 52.8 266.5 cm
 q
-BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 4 \227 Cosmetic wear detail on the front driver seat.) Tj /F1 7.6 Tf ( A cosmetic wear detail was noted on the front driver seat, as dictated by the inspector: a) Tj T* (visible wear and scuff patch on the perforated seat cushion...) Tj T* ET
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 4 \227 Light scratches on the front driver-side fender.) Tj /F1 7.6 Tf ( Light scratches were noted on the front driver-side fender, as dictated by the inspector) Tj T* (and shown in the evidence photograph.) Tj T* ET
 Q
 Q
 q
@@ -604,7 +604,7 @@ Q
 q
 1 0 0 1 52.8 244.5 cm
 q
-BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 5 \227 12V battery test FAILED \227 poor battery performance \(measured\).) Tj /F1 7.6 Tf ( The 12V battery was tested on site with a battery tester connected at) Tj T* (the battery in the right side of the trunk \(label 375LN2-MF, 563A CCA\), and the...) Tj T* ET
+BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 5 \227 Cosmetic wear detail on the front driver seat.) Tj /F1 7.6 Tf ( A cosmetic wear detail was noted on the front driver seat, as dictated by the inspector: a) Tj T* (visible wear and scuff patch on the perforated seat cushion...) Tj T* ET
 Q
 Q
 q
@@ -753,7 +753,7 @@ trailer
 /Size 13
 /Root 1 0 R
 /Info 9 0 R
-/ID [ <42ca34676358264b0c0f21f1e34fd786> <42ca34676358264b0c0f21f1e34fd786> ]
+/ID [ <c856ac02049d00d93afad619c090b146> <c856ac02049d00d93afad619c090b146> ]
 >>
 startxref
 21457
