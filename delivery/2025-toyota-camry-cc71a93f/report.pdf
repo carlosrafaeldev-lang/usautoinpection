@@ -3874,10 +3874,10 @@ endobj
 305 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221152611\05300\04700\047)
+/CreationDate (D\07220261221153111\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221152611\05300\04700\047)
+/ModDate (D\07220261221153111\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -4151,7 +4151,7 @@ q
 1 0 0 1 4 3 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 21.95775 0 Td (31,191 mi) Tj T* -21.95775 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 21.95775 0 Td (31,194 mi) Tj T* -21.95775 0 Td ET
 Q
 Q
 q
@@ -4347,7 +4347,7 @@ endstream
 endobj
 310 0 obj
 <<
-/Length 5107
+/Length 5170
 >>
 stream
 q
@@ -4360,54 +4360,54 @@ BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Report Details) Tj T* ET
 Q
 Q
 q
-1 0 0 1 46.8 388 cm
+1 0 0 1 46.8 374 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 2 292.5 cm
+1 0 0 1 2 306.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.2 Tm /F2 8.8 Tf 12 TL (VEHICLE) Tj T* ET
 Q
 Q
 q
-1 0 0 1 139 262.5 cm
+1 0 0 1 139 276.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 31.2 Tm /F2 10.8 Tf 14 TL -0.124044 Tw (2025 Toyota Camry XLE Hybrid \(2.5L 4-cylinder A25A-FXS gasoline hybrid) Tj T* 0 Tw (\(Strong HEV\), lithium-ion hybrid battery, eCVT \(electronically controlled) Tj T* (continuously variable\), FWD\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 2 243.5 cm
+1 0 0 1 2 257.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.2 Tm /F2 8.8 Tf 12 TL (VIN) Tj T* ET
 Q
 Q
 q
-1 0 0 1 139 241.5 cm
+1 0 0 1 139 255.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 3.2 Tm /F2 10.8 Tf 14 TL (4T1DAACK9SU568028) Tj T* ET
 Q
 Q
 q
-1 0 0 1 2 222.5 cm
+1 0 0 1 2 236.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.2 Tm /F2 8.8 Tf 12 TL (COLOR) Tj T* ET
 Q
 Q
 q
-1 0 0 1 139 220.5 cm
+1 0 0 1 139 234.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 3.2 Tm /F2 10.8 Tf 14 TL (Heavy Metal exterior / black interior) Tj T* ET
 Q
 Q
 q
-1 0 0 1 2 201.5 cm
+1 0 0 1 2 215.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.2 Tm /F2 8.8 Tf 12 TL (MILEAGE) Tj T* ET
@@ -4417,7 +4417,7 @@ q
 1 0 0 1 139 185.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 17.2 Tm /F2 10.8 Tf 14 TL (31,191 miles on the dashboard at inspection \(Measured \227 dashboard) Tj T* (odometer photographed on site, December 21, 2026\)) Tj T* ET
+BT 1 0 0 1 0 31.2 Tm /F2 10.8 Tf 14 TL (31,194 miles on the dashboard at inspection \(Measured \227 dashboard) Tj T* -0.11164 Tw (odometer photographed on site after road test, December 21, 2026 \(31,191) Tj T* 0 Tw (at arrival\)\)) Tj T* ET
 Q
 Q
 q
@@ -4537,11 +4537,11 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 0 308 m 518.4 308 l S
+n 0 322 m 518.4 322 l S
 .4 w
-n 0 259 m 518.4 259 l S
-n 0 238 m 518.4 238 l S
-n 0 217 m 518.4 217 l S
+n 0 273 m 518.4 273 l S
+n 0 252 m 518.4 252 l S
+n 0 231 m 518.4 231 l S
 n 0 182 m 518.4 182 l S
 n 0 161 m 518.4 161 l S
 n 0 140 m 518.4 140 l S
@@ -4555,10 +4555,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 378 cm
+1 0 0 1 52.8 364 cm
 Q
 q
-1 0 0 1 52.8 270 cm
+1 0 0 1 52.8 256 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 99.5 Tm /F1 8.5 Tf 12 TL (About this report: this document records a visual, non-invasive pre-purchase inspection performed at one point in time, at the location) Tj T* (and under the access conditions stated inside. It summarizes what the inspector was able to observe, measure, scan or road-test on) Tj T* (that occasion; it does not disassemble the vehicle, does not test components that require removal or specialized shop equipment, and) Tj T* (does not certify the condition of any component beyond what was directly observed. The verdict and confidence shown on this cover) Tj T* (are derived only from the sections of this report, and each section states its own limits. Conditions can change after the inspection, and) Tj T* (no statement in this report should be read as a guarantee of the vehicle's present or future condition. How to read this report: start with) Tj T* (the verdict and the attention items, then use the section pages and photographs as the evidence behind each statement. A result) Tj T* (marked measured was taken on site, a result marked documented comes from the records shown, and anything that could not be) Tj T* (observed is stated as a limit rather than assumed.) Tj T* ET
@@ -4665,7 +4665,7 @@ endstream
 endobj
 312 0 obj
 <<
-/Length 16712
+/Length 17234
 >>
 stream
 q
@@ -4820,20 +4820,20 @@ BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Tires) Tj T* ET
 Q
 Q
 q
-1 0 0 1 143.2 0 cm
+1 0 0 1 172.4 0 cm
 q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
 .85098 .603922 .090196 rg
-n 0 15 85.2 -15 re f*
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.596 0 Td (REPLACE SOON) Tj T* -8.596 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
 Q
 Q
 q
@@ -4906,26 +4906,47 @@ n 0 103.5 228.4 -103.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 10 83.5 cm
+1 0 0 1 10 82.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 0 cm
+1 0 0 1 0 .5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL (Brakes) Tj T* ET
 Q
 Q
 q
+1 0 0 1 172.4 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.85098 .603922 .090196 rg
+n 0 15 56 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
 Q
 Q
 Q
 q
-1 0 0 1 10 59.5 cm
+Q
+Q
+Q
+q
+1 0 0 1 10 58.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Pads not measured at the front and not measured at) Tj T* (the rear \(measured\). Section 15.) Tj T* ET
+BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (Pads 8 mm at the front and 8 mm at the rear) Tj T* (\(measured\). Section 15.) Tj T* ET
 Q
 Q
 q
@@ -5044,7 +5065,7 @@ q
 1 0 0 1 52.8 429 cm
 Q
 q
-1 0 0 1 50.8 347.5 cm
+1 0 0 1 50.8 325.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -5052,14 +5073,14 @@ q
 1 0 0 1 0 2 cm
 q
 %begin table rect clip
-n 7 0 m 221.4 0 l 225.2696 0 228.4 3.1304 228.4 7 c 228.4 72.5 l 228.4 76.3696 225.2696 79.5 221.4 79.5 c 7 79.5 l 3.1304 79.5 0 76.3696 0 72.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 221.4 0 l 225.2696 0 228.4 3.1304 228.4 7 c 228.4 94.5 l 228.4 98.3696 225.2696 101.5 221.4 101.5 c 7 101.5 l 3.1304 101.5 0 98.3696 0 94.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .913725 .717647 rg
-n 0 79.5 228.4 -79.5 re f*
+n 0 101.5 228.4 -101.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 10 58.5 cm
+1 0 0 1 10 80.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -5099,7 +5120,7 @@ q
 1 0 0 1 10 23.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 24.4 Tm /F1 8.6 Tf 11 TL (Interior inspection in progress; no unusual odors and) Tj T* (no moisture were noted in the cabin as dictated by the) Tj T* (inspector. Section 13.) Tj T* ET
+BT 1 0 0 1 0 46.4 Tm /F1 8.6 Tf 11 TL (Interior documented with no unusual odors and no) Tj T* (moisture in the cabin; panoramic roof, heat, air) Tj T* (conditioning, horn, windows, seatbelts, wipers,) Tj T* (dashboard buttons, wireless charger and audio) Tj T* (confirmed working by the inspector. Section 13.) Tj T* ET
 Q
 Q
 q
@@ -5120,13 +5141,13 @@ q
 1 j
 .85098 .603922 .090196 RG
 1.2 w
-n 2.0489 77.4511 m 3.3152 78.7174 5.0652 79.5 7 79.5 c 221.4 79.5 l 223.3348 79.5 225.0848 78.7174 226.3511 77.4511 c
+n 2.0489 99.4511 m 3.3152 100.7174 5.0652 101.5 7 101.5 c 221.4 101.5 l 223.3348 101.5 225.0848 100.7174 226.3511 99.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 221.4 0 l 223.3348 0 225.0848 .7826 226.3511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 72.5 l 0 74.4348 .7826 76.1848 2.0489 77.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 94.5 l 0 96.4348 .7826 98.1848 2.0489 99.4511 c
 S
-n 226.3511 2.0489 m 227.6174 3.3152 228.4 5.0652 228.4 7 c 228.4 72.5 l 228.4 74.4348 227.6174 76.1848 226.3511 77.4511 c
+n 226.3511 2.0489 m 227.6174 3.3152 228.4 5.0652 228.4 7 c 228.4 94.5 l 228.4 96.4348 227.6174 98.1848 226.3511 99.4511 c
 S
 Q
 Q
@@ -5135,14 +5156,14 @@ q
 1 0 0 1 262 0 cm
 q
 %begin table rect clip
-n 7 0 m 221.4 0 l 225.2696 0 228.4 3.1304 228.4 7 c 228.4 74.5 l 228.4 78.3696 225.2696 81.5 221.4 81.5 c 7 81.5 l 3.1304 81.5 0 78.3696 0 74.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 221.4 0 l 225.2696 0 228.4 3.1304 228.4 7 c 228.4 96.5 l 228.4 100.3696 225.2696 103.5 221.4 103.5 c 7 103.5 l 3.1304 103.5 0 100.3696 0 96.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .913725 .717647 rg
-n 0 81.5 228.4 -81.5 re f*
+n 0 103.5 228.4 -103.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 10 60.5 cm
+1 0 0 1 10 82.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -5179,14 +5200,14 @@ Q
 Q
 Q
 q
-1 0 0 1 10 36.5 cm
+1 0 0 1 10 58.5 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 13.4 Tm /F1 8.6 Tf 11 TL (33 systems scanned \227 every system reported zero) Tj T* (fault codes. Section 17.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 10 19 cm
+1 0 0 1 10 41 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (\(1 attention items: #2\)) Tj T* ET
@@ -5206,13 +5227,13 @@ q
 1 j
 .85098 .603922 .090196 RG
 1.2 w
-n 2.0489 79.4511 m 3.3152 80.7174 5.0652 81.5 7 81.5 c 221.4 81.5 l 223.3348 81.5 225.0848 80.7174 226.3511 79.4511 c
+n 2.0489 101.4511 m 3.3152 102.7174 5.0652 103.5 7 103.5 c 221.4 103.5 l 223.3348 103.5 225.0848 102.7174 226.3511 101.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 221.4 0 l 223.3348 0 225.0848 .7826 226.3511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 74.5 l 0 76.4348 .7826 78.1848 2.0489 79.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 96.5 l 0 98.4348 .7826 100.1848 2.0489 101.4511 c
 S
-n 226.3511 2.0489 m 227.6174 3.3152 228.4 5.0652 228.4 7 c 228.4 74.5 l 228.4 76.4348 227.6174 78.1848 226.3511 79.4511 c
+n 226.3511 2.0489 m 227.6174 3.3152 228.4 5.0652 228.4 7 c 228.4 96.5 l 228.4 98.4348 227.6174 100.1848 226.3511 101.4511 c
 S
 Q
 Q
@@ -5222,10 +5243,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 343.5 cm
+1 0 0 1 52.8 321.5 cm
 Q
 q
-1 0 0 1 50.8 246.5 cm
+1 0 0 1 50.8 224.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -5389,13 +5410,13 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 242.5 cm
+1 0 0 1 52.8 220.5 cm
 Q
 q
-1 0 0 1 52.8 234.5 cm
+1 0 0 1 52.8 212.5 cm
 Q
 q
-1 0 0 1 52.8 172 cm
+1 0 0 1 52.8 150 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -5408,13 +5429,13 @@ BT 1 0 0 1 0 53.7 Tm /F1 8.8 Tf 12.5 TL (Framing note: each tile in this overvie
 Q
 Q
 q
-1 0 0 1 52.8 158 cm
+1 0 0 1 52.8 136 cm
 Q
 q
-1 0 0 1 52.8 158 cm
+1 0 0 1 52.8 136 cm
 Q
 q
-1 0 0 1 46.8 78 cm
+1 0 0 1 46.8 56 cm
 q
 .062745 .094118 .152941 rg
 n 0 80 518.4 -80 re f*
@@ -5449,9 +5470,6 @@ q
 n 0 0 m 518.4 0 l S
 Q
 Q
-Q
-q
-1 0 0 1 52.8 66 cm
 Q
  
 
@@ -5554,13 +5572,16 @@ endstream
 endobj
 314 0 obj
 <<
-/Length 6849
+/Length 6850
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 46.8 71 cm
+1 0 0 1 52.8 704 cm
+Q
+q
+1 0 0 1 46.8 59 cm
 q
 .984314 .976471 .956863 rg
 n 0 645 518.4 -645 re f*
@@ -5672,9 +5693,6 @@ n 0 0 m 0 645 l S
 Q
 Q
 Q
-q
-1 0 0 1 52.8 61 cm
-Q
  
 
 Q
@@ -5776,22 +5794,25 @@ endstream
 endobj
 316 0 obj
 <<
-/Length 8287
+/Length 8311
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 702 cm
+1 0 0 1 52.8 706 cm
 Q
 q
-1 0 0 1 52.8 702 cm
+1 0 0 1 52.8 692 cm
 Q
 q
-1 0 0 1 52.8 702 cm
+1 0 0 1 52.8 692 cm
 Q
 q
-1 0 0 1 46.8 634.5 cm
+1 0 0 1 52.8 692 cm
+Q
+q
+1 0 0 1 46.8 624.5 cm
 q
 .062745 .094118 .152941 rg
 n 0 67.5 518.4 -67.5 re f*
@@ -5828,10 +5849,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 628.5 cm
+1 0 0 1 52.8 618.5 cm
 Q
 q
-1 0 0 1 52.8 471.5 cm
+1 0 0 1 52.8 461.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -6000,16 +6021,16 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 457.5 cm
+1 0 0 1 52.8 447.5 cm
 Q
 q
-1 0 0 1 52.8 457.5 cm
+1 0 0 1 52.8 447.5 cm
 Q
 q
-1 0 0 1 52.8 457.5 cm
+1 0 0 1 52.8 447.5 cm
 Q
 q
-1 0 0 1 46.8 390 cm
+1 0 0 1 46.8 380 cm
 q
 .062745 .094118 .152941 rg
 n 0 67.5 518.4 -67.5 re f*
@@ -6046,10 +6067,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 380 cm
+1 0 0 1 52.8 370 cm
 Q
 q
-1 0 0 1 46.8 334.5 cm
+1 0 0 1 46.8 324.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -6151,13 +6172,13 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 322.5 cm
+1 0 0 1 52.8 312.5 cm
 Q
 q
-1 0 0 1 52.8 314.5 cm
+1 0 0 1 52.8 304.5 cm
 Q
 q
-1 0 0 1 52.8 214.5 cm
+1 0 0 1 52.8 204.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -6170,10 +6191,10 @@ BT 1 0 0 1 0 91.2 Tm /F1 8.8 Tf 12.5 TL (Framing note: this summary is a condens
 Q
 Q
 q
-1 0 0 1 52.8 200.5 cm
+1 0 0 1 52.8 190.5 cm
 Q
 q
-1 0 0 1 52.8 200.5 cm
+1 0 0 1 52.8 190.5 cm
 Q
  
 
@@ -6276,7 +6297,7 @@ endstream
 endobj
 318 0 obj
 <<
-/Length 5766
+/Length 5804
 >>
 stream
 q
@@ -6401,7 +6422,7 @@ q
 1 0 0 1 139 206.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 17.2 Tm /F2 10.8 Tf 14 TL (31,191 miles \(Measured \227 dashboard odometer photographed on site,) Tj T* (December 21, 2026\)) Tj T* ET
+BT 1 0 0 1 0 17.2 Tm /F2 10.8 Tf 14 TL (31,194 miles \(Measured \227 dashboard odometer photographed on site) Tj T* (after road test, December 21, 2026 \(31,191 at arrival\)\)) Tj T* ET
 Q
 Q
 q
@@ -7555,7 +7576,7 @@ endstream
 endobj
 328 0 obj
 <<
-/Length 6184
+/Length 6281
 >>
 stream
 q
@@ -7703,70 +7724,70 @@ q
 1 0 0 1 52.8 287 cm
 Q
 q
-1 0 0 1 46.8 72 cm
+1 0 0 1 46.8 57 cm
 q
 .956863 .945098 .917647 rg
-n 0 215 170 -215 re f*
+n 0 230 170 -230 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 8 197.5 cm
+1 0 0 1 8 212.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Engine \227 GOOD) Tj T* ET
 Q
 Q
 q
-1 0 0 1 178 166.5 cm
+1 0 0 1 178 181.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (Engine bay inspected with the hood open and the top cover removed;) Tj T* (fluids, reservoirs, hybrid high-voltage cabling and visible components) Tj T* (documented, with the engine result dictated good by the inspector.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 145.5 cm
+1 0 0 1 8 160.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Tires \227 Replace soon) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Tires \227 Good) Tj T* ET
 Q
 Q
 q
-1 0 0 1 178 144.5 cm
+1 0 0 1 178 159.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Front tires at 6 and 6/32 in; rear tires at 8 and 6/32 in \(measured\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 123.5 cm
+1 0 0 1 8 138.5 cm
 q
 .541176 .427451 .109804 rg
-BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Brakes \227) Tj T* ET
+BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Brakes \227 Good) Tj T* ET
 Q
 Q
 q
-1 0 0 1 178 107.5 cm
+1 0 0 1 178 137.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Pads not measured at the front and not measured at the rear) Tj T* (\(measured\).) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (Pads 8 mm at the front and 8 mm at the rear \(measured\).) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 86.5 cm
+1 0 0 1 8 116.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Exterior \227 ATTENTION) Tj T* ET
 Q
 Q
 q
-1 0 0 1 178 40.5 cm
+1 0 0 1 178 70.5 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (Exterior walkaround documented from all sides; the documented) Tj T* (accident area appears well repaired on visual inspection, with) Tj T* (separate cosmetic details noted on the rear bumper and light) Tj T* (scratches on the front driver-side fender.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 8 19.5 cm
+1 0 0 1 8 49.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Interior \227 ATTENTION) Tj T* ET
@@ -7776,7 +7797,7 @@ q
 1 0 0 1 178 3.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Interior inspection in progress; no unusual odors and no moisture) Tj T* (were noted in the cabin as dictated by the inspector.) Tj T* ET
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (Interior documented with no unusual odors and no moisture in the) Tj T* (cabin; panoramic roof, heat, air conditioning, horn, windows,) Tj T* (seatbelts, wipers, dashboard buttons, wireless charger and audio) Tj T* (confirmed working by the inspector.) Tj T* ET
 Q
 Q
 q
@@ -7784,15 +7805,15 @@ q
 1 j
 .866667 .835294 .760784 RG
 .5 w
-n 0 215 m 518.4 215 l S
-n 0 0 m 0 215 l S
-n 518.4 0 m 518.4 215 l S
+n 0 230 m 518.4 230 l S
+n 0 0 m 0 230 l S
+n 518.4 0 m 518.4 230 l S
 n 0 0 m 518.4 0 l S
-n 0 163 m 518.4 163 l S
-n 0 141 m 518.4 141 l S
-n 0 104 m 518.4 104 l S
-n 0 37 m 518.4 37 l S
-n 170 0 m 170 215 l S
+n 0 178 m 518.4 178 l S
+n 0 156 m 518.4 156 l S
+n 0 134 m 518.4 134 l S
+n 0 67 m 518.4 67 l S
+n 170 0 m 170 230 l S
 Q
 Q
 Q
@@ -12102,7 +12123,7 @@ endstream
 endobj
 362 0 obj
 <<
-/Length 8618
+/Length 8673
 >>
 stream
 q
@@ -12564,14 +12585,14 @@ q
 1 0 0 1 0 49 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL (31,191 mi) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F2 16 Tf 19 TL (31,194 mi) Tj T* ET
 Q
 Q
 q
 1 0 0 1 0 1 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 37.2 Tm /F1 8.8 Tf 11.5 TL (On the dashboard at inspection) Tj T* (\(measured, dashboard odometer) Tj T* (photographed on site, December 21,) Tj T* (2026\).) Tj T* ET
+BT 1 0 0 1 0 37.2 Tm /F1 8.8 Tf 11.5 TL (On the dashboard at inspection) Tj T* (\(measured, dashboard odometer) Tj T* (photographed on site after road test,) Tj T* -0.01232 Tw (December 21, 2026 \(31,191 at arrival\)\).) Tj T* 0 Tw ET
 Q
 Q
 q
@@ -14703,7 +14724,7 @@ endstream
 endobj
 380 0 obj
 <<
-/Length 5995
+/Length 5000
 >>
 stream
 q
@@ -14812,26 +14833,26 @@ q
 1 0 0 1 52.8 294 cm
 Q
 q
-1 0 0 1 52.8 264 cm
+1 0 0 1 52.8 249 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .984314 .976471 .956863 rg
-n -14 -9 534.4 48 re B*
+n -14 -9 534.4 63 re B*
 Q
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Interior inspection in progress; no unusual odors and no moisture were noted in the cabin as dictated by) Tj T* (the inspector.) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (Interior documented with no unusual odors and no moisture in the cabin; panoramic roof, heat, air) Tj T* (conditioning, horn, windows, seatbelts, wipers, dashboard buttons, wireless charger and audio confirmed) Tj T* (working by the inspector.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 256 cm
+1 0 0 1 52.8 241 cm
 Q
 q
-1 0 0 1 52.8 248 cm
+1 0 0 1 52.8 233 cm
 Q
 q
-1 0 0 1 52.8 123 cm
+1 0 0 1 52.8 108 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -14844,10 +14865,10 @@ BT 1 0 0 1 0 116.2 Tm /F1 8.8 Tf 12.5 TL (What was checked: the seats, trim, con
 Q
 Q
 q
-1 0 0 1 52.8 115 cm
+1 0 0 1 52.8 100 cm
 Q
 q
-1 0 0 1 46.8 95 cm
+1 0 0 1 46.8 80 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -14889,55 +14910,6 @@ q
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (No unusual odors were noted inside the cabin, as dictated by the inspector.) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 46.8 60 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 22 cm
-q
-%begin table rect clip
-n 2.5 0 m 10.5 0 l 11.882 0 13 1.118 13 2.5 c 13 10.5 l 13 11.882 11.882 13 10.5 13 c 2.5 13 l 1.118 13 0 11.882 0 10.5 c 0 2.5 l 0 1.118 1.118 0 2.5 0 c h W* n
-%end table rect clip
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 0 cm
-Q
-q
-1 J
-1 j
-.109804 .152941 .2 RG
-.9 w
-Q
-q
-1 J
-1 j
-.109804 .152941 .2 RG
-.9 w
-n .73175 12.26825 m 1.184 12.7205 1.809 13 2.5 13 c 10.5 13 l 11.191 13 11.816 12.7205 12.26825 12.26825 c
-S
-n .73175 .73175 m 1.184 .2795 1.809 0 2.5 0 c 10.5 0 l 11.191 0 11.816 .2795 12.26825 .73175 c
-S
-n .73175 .73175 m .2795 1.184 0 1.809 0 2.5 c 0 10.5 l 0 11.191 .2795 11.816 .73175 12.26825 c
-S
-n 12.26825 .73175 m 12.7205 1.184 13 1.809 13 2.5 c 13 10.5 l 13 11.191 12.7205 11.816 12.26825 12.26825 c
-S
-Q
-Q
-Q
-q
-1 0 0 1 21 5 cm
-q
-.109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (No moisture was noted inside the cabin, as dictated by the inspector. Flood-indicator documentation) Tj T* (continues in the trunk and underbody sections as that evidence is captured.) Tj T* ET
 Q
 Q
 q
@@ -15045,13 +15017,62 @@ endstream
 endobj
 382 0 obj
 <<
-/Length 7490
+/Length 8600
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
 1 0 0 1 46.8 681 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 22 cm
+q
+%begin table rect clip
+n 2.5 0 m 10.5 0 l 11.882 0 13 1.118 13 2.5 c 13 10.5 l 13 11.882 11.882 13 10.5 13 c 2.5 13 l 1.118 13 0 11.882 0 10.5 c 0 2.5 l 0 1.118 1.118 0 2.5 0 c h W* n
+%end table rect clip
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+Q
+q
+1 J
+1 j
+.109804 .152941 .2 RG
+.9 w
+Q
+q
+1 J
+1 j
+.109804 .152941 .2 RG
+.9 w
+n .73175 12.26825 m 1.184 12.7205 1.809 13 2.5 13 c 10.5 13 l 11.191 13 11.816 12.7205 12.26825 12.26825 c
+S
+n .73175 .73175 m 1.184 .2795 1.809 0 2.5 0 c 10.5 0 l 11.191 0 11.816 .2795 12.26825 .73175 c
+S
+n .73175 .73175 m .2795 1.184 0 1.809 0 2.5 c 0 10.5 l 0 11.191 .2795 11.816 .73175 12.26825 c
+S
+n 12.26825 .73175 m 12.7205 1.184 13 1.809 13 2.5 c 13 10.5 l 13 11.191 12.7205 11.816 12.26825 12.26825 c
+S
+Q
+Q
+Q
+q
+1 0 0 1 21 5 cm
+q
+.109804 .152941 .2 rg
+BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (No moisture was noted inside the cabin, as dictated by the inspector. Flood-indicator documentation) Tj T* (continues in the trunk and underbody sections as that evidence is captured.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 46.8 646 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -15100,7 +15121,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 631 cm
+1 0 0 1 46.8 596 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -15149,7 +15170,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 596 cm
+1 0 0 1 46.8 561 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -15198,7 +15219,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 546 cm
+1 0 0 1 46.8 511 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -15247,7 +15268,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 466 cm
+1 0 0 1 46.8 431 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -15296,17 +15317,17 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 466 cm
+1 0 0 1 52.8 431 cm
 Q
 q
-1 0 0 1 52.8 445 cm
+1 0 0 1 52.8 410 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 11.5 Tf 15 TL (Photo documentation) Tj T* ET
 Q
 Q
 q
-1 0 0 1 108 112 cm
+1 0 0 1 108 77 cm
 q
 1 0 0 1 0 0 cm
 q
@@ -15354,7 +15375,7 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 106 cm
+1 0 0 1 52.8 71 cm
 Q
  
 
@@ -20462,7 +20483,7 @@ endstream
 endobj
 428 0 obj
 <<
-/Length 14815
+/Length 14980
 >>
 stream
 q
@@ -20557,26 +20578,26 @@ q
 1 0 0 1 52.8 601.5 cm
 Q
 q
-1 0 0 1 52.8 571.5 cm
+1 0 0 1 52.8 556.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .984314 .976471 .956863 rg
-n -14 -9 534.4 48 re B*
+n -14 -9 534.4 63 re B*
 Q
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Tires and brakes documentation in progress; corner values close with the measured table confirmed by) Tj T* (the inspector at closing.) Tj T* ET
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (Tires measured Front Driver 6/32, Rear Driver 8/32, Rear Passenger 6/32, Front Passenger 6/32 in,) Tj T* (classified green as dictated by the inspector; brake pads estimated around 8 mm front and rear, green,) Tj T* (visual estimate due to caliper shape.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 563.5 cm
+1 0 0 1 52.8 548.5 cm
 Q
 q
-1 0 0 1 52.8 555.5 cm
+1 0 0 1 52.8 540.5 cm
 Q
 q
-1 0 0 1 52.8 430.5 cm
+1 0 0 1 52.8 415.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -20589,69 +20610,78 @@ BT 1 0 0 1 0 116.2 Tm /F1 8.8 Tf 12.5 TL (What was checked: each tire's tread de
 Q
 Q
 q
-1 0 0 1 52.8 422.5 cm
+1 0 0 1 52.8 407.5 cm
 Q
 q
-1 0 0 1 52.8 422.5 cm
+1 0 0 1 52.8 407.5 cm
 Q
 q
-1 0 0 1 52.8 406.5 cm
+1 0 0 1 52.8 391.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Tire tread depth \227 measured at the wear bars) Tj T* ET
 Q
 Q
 q
-1 0 0 1 47 187.5 cm
+1 0 0 1 47 188.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 107 cm
+1 0 0 1 0 111 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 100 l 146 103.8696 142.8696 107 139 107 c 7 107 l 3.1304 107 0 103.8696 0 100 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 80 l 146 83.8696 142.8696 87 139 87 c 7 87 l 3.1304 87 0 83.8696 0 80 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 107 146 -107 re f*
+n 0 87 146 -87 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 94.5 cm
+1 0 0 1 9 74.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (FRONT DRIVER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 77.5 cm
+1 0 0 1 9 57.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Brand / model not recorded) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 50.5 cm
+1 0 0 1 9 30.5 cm
 q
-.85098 .603922 .090196 rg
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (6/32) Tj /F3 19 Tf 22 TL (\262) Tj /F2 19 Tf 22 TL T* ET
 Q
 Q
 q
-1 0 0 1 9 30.5 cm
+1 0 0 1 74 3.5 cm
 q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.596 0 Td (REPLACE SOON) Tj T* -8.596 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -20676,19 +20706,19 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 104.9511 m 3.3152 106.2174 5.0652 107 7 107 c 139 107 l 140.9348 107 142.6848 106.2174 143.9511 104.9511 c
+n 2.0489 84.9511 m 3.3152 86.2174 5.0652 87 7 87 c 139 87 l 140.9348 87 142.6848 86.2174 143.9511 84.9511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 100 l 0 101.9348 .7826 103.6848 2.0489 104.9511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 80 l 0 81.9348 .7826 83.6848 2.0489 84.9511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 100 l 146 101.9348 145.2174 103.6848 143.9511 104.9511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 80 l 146 81.9348 145.2174 83.6848 143.9511 84.9511 c
 S
 Q
 Q
 Q
 q
-1 0 0 1 164 8 cm
+1 0 0 1 164 0 cm
 q
 1 0 0 1 0 0 cm
 0 0 0 RG
@@ -20738,7 +20768,7 @@ n 56 38 m 134 38 l 138.4184 38 142 41.5816 142 46 c 142 58 l 142 62.4184 138.418
 f*
 Q
 q
-.85098 .603922 .090196 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -20747,7 +20777,7 @@ n 23 182 m 27 182 l 30.3138 182 33 184.6862 33 188 c 33 220 l 33 223.3138 30.313
 f*
 Q
 q
-.85098 .603922 .090196 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -20765,7 +20795,7 @@ n 23 30 m 27 30 l 30.3138 30 33 32.6862 33 36 c 33 68 l 33 71.3138 30.3138 74 27
 f*
 Q
 q
-.85098 .603922 .090196 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -20777,51 +20807,60 @@ Q
 Q
 Q
 q
-1 0 0 1 356 107 cm
+1 0 0 1 356 111 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 100 l 146 103.8696 142.8696 107 139 107 c 7 107 l 3.1304 107 0 103.8696 0 100 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 80 l 146 83.8696 142.8696 87 139 87 c 7 87 l 3.1304 87 0 83.8696 0 80 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 107 146 -107 re f*
+n 0 87 146 -87 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 94.5 cm
+1 0 0 1 9 74.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (FRONT PASSENGER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 77.5 cm
+1 0 0 1 9 57.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Brand / model not recorded) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 50.5 cm
+1 0 0 1 9 30.5 cm
 q
-.85098 .603922 .090196 rg
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (6/32) Tj /F3 19 Tf 22 TL (\262) Tj /F2 19 Tf 22 TL T* ET
 Q
 Q
 q
-1 0 0 1 9 30.5 cm
+1 0 0 1 74 3.5 cm
 q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.596 0 Td (REPLACE SOON) Tj T* -8.596 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -20846,13 +20885,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 104.9511 m 3.3152 106.2174 5.0652 107 7 107 c 139 107 l 140.9348 107 142.6848 106.2174 143.9511 104.9511 c
+n 2.0489 84.9511 m 3.3152 86.2174 5.0652 87 7 87 c 139 87 l 140.9348 87 142.6848 86.2174 143.9511 84.9511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 100 l 0 101.9348 .7826 103.6848 2.0489 104.9511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 80 l 0 81.9348 .7826 83.6848 2.0489 84.9511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 100 l 146 101.9348 145.2174 103.6848 143.9511 104.9511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 80 l 146 81.9348 145.2174 83.6848 143.9511 84.9511 c
 S
 Q
 Q
@@ -20951,48 +20990,57 @@ q
 1 0 0 1 356 0 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 100 l 146 103.8696 142.8696 107 139 107 c 7 107 l 3.1304 107 0 103.8696 0 100 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 80 l 146 83.8696 142.8696 87 139 87 c 7 87 l 3.1304 87 0 83.8696 0 80 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 107 146 -107 re f*
+n 0 87 146 -87 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 94.5 cm
+1 0 0 1 9 74.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (REAR PASSENGER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 77.5 cm
+1 0 0 1 9 57.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 2.5 Tm /F2 9.5 Tf 12 TL (Brand / model not recorded) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 50.5 cm
+1 0 0 1 9 30.5 cm
 q
-.85098 .603922 .090196 rg
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (6/32) Tj /F3 19 Tf 22 TL (\262) Tj /F2 19 Tf 22 TL T* ET
 Q
 Q
 q
-1 0 0 1 9 30.5 cm
+1 0 0 1 74 3.5 cm
 q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.85098 .603922 .090196 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.596 0 Td (REPLACE SOON) Tj T* -8.596 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -21017,13 +21065,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 104.9511 m 3.3152 106.2174 5.0652 107 7 107 c 139 107 l 140.9348 107 142.6848 106.2174 143.9511 104.9511 c
+n 2.0489 84.9511 m 3.3152 86.2174 5.0652 87 7 87 c 139 87 l 140.9348 87 142.6848 86.2174 143.9511 84.9511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 100 l 0 101.9348 .7826 103.6848 2.0489 104.9511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 80 l 0 81.9348 .7826 83.6848 2.0489 84.9511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 100 l 146 101.9348 145.2174 103.6848 143.9511 104.9511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 80 l 146 81.9348 145.2174 83.6848 143.9511 84.9511 c
 S
 Q
 Q
@@ -21033,10 +21081,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 179.5 cm
+1 0 0 1 52.8 180.5 cm
 Q
 q
-1 0 0 1 32.85 164.5 cm
+1 0 0 1 54.9 165.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -21059,7 +21107,7 @@ q
 1 0 0 1 14 2 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (7/32) Tj /F3 8.8 Tf 11 TL (\262) Tj /F1 8.8 Tf 11 TL ( and up \227 good) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (6/32) Tj /F3 8.8 Tf 11 TL (\262) Tj /F1 8.8 Tf 11 TL ( and up \227 good) Tj T* ET
 Q
 Q
 q
@@ -21081,11 +21129,11 @@ q
 1 0 0 1 137.1 2 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (4 to under 7/32) Tj /F3 8.8 Tf 11 TL (\262) Tj /F1 8.8 Tf 11 TL ( \227 replace soon) Tj T* ET
+BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (4\2266/32) Tj /F3 8.8 Tf 11 TL (\262) Tj /F1 8.8 Tf 11 TL ( \227 replace soon) Tj T* ET
 Q
 Q
 q
-1 0 0 1 305 2.5 cm
+1 0 0 1 260.9 2.5 cm
 q
 %begin table rect clip
 n 2 0 m 8 0 l 9.1056 0 10 .8944 10 2 c 10 8 l 10 9.1056 9.1056 10 8 10 c 2 10 l .8944 10 0 9.1056 0 8 c 0 2 l 0 .8944 .8944 0 2 0 c h W* n
@@ -21100,14 +21148,14 @@ Q
 Q
 Q
 q
-1 0 0 1 319 2 cm
+1 0 0 1 274.9 2 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (Under 4/32) Tj /F3 8.8 Tf 11 TL (\262) Tj /F1 8.8 Tf 11 TL ( \227 replace now) Tj T* ET
 Q
 Q
 q
-1 0 0 1 457.5 2.5 cm
+1 0 0 1 413.4 2.5 cm
 q
 %begin table rect clip
 n 2 0 m 8 0 l 9.1056 0 10 .8944 10 2 c 10 8 l 10 9.1056 9.1056 10 8 10 c 2 10 l .8944 10 0 9.1056 0 8 c 0 2 l 0 .8944 .8944 0 2 0 c h W* n
@@ -21122,7 +21170,7 @@ Q
 Q
 Q
 q
-1 0 0 1 471.5 2 cm
+1 0 0 1 427.4 2 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 2.2 Tm /F1 8.8 Tf 11 TL (Not measured) Tj T* ET
@@ -21133,10 +21181,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 158.5 cm
+1 0 0 1 52.8 159.5 cm
 Q
 q
-1 0 0 1 52.8 158.5 cm
+1 0 0 1 52.8 159.5 cm
 Q
  
 
@@ -21239,7 +21287,7 @@ endstream
 endobj
 430 0 obj
 <<
-/Length 13625
+/Length 13889
 >>
 stream
 q
@@ -21257,44 +21305,53 @@ q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 119.5 cm
+1 0 0 1 0 139.5 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 71.5 l 146 75.3696 142.8696 78.5 139 78.5 c 7 78.5 l 3.1304 78.5 0 75.3696 0 71.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 51.5 l 146 55.3696 142.8696 58.5 139 58.5 c 7 58.5 l 3.1304 58.5 0 55.3696 0 51.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 78.5 146 -78.5 re f*
+n 0 58.5 146 -58.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 66 cm
+1 0 0 1 9 46 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (FRONT DRIVER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 39 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (\227) Tj T* ET
-Q
-Q
-q
 1 0 0 1 9 19 cm
 q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (8 mm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 3.5 cm
+q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.156 0 Td (NOT MEASURED) Tj T* -8.156 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -21305,7 +21362,7 @@ q
 1 0 0 1 9 2.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Not measured.) Tj T* ET
+BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Brake pad \227 good \267 Measured) Tj T* ET
 Q
 Q
 q
@@ -21319,13 +21376,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 76.4511 m 3.3152 77.7174 5.0652 78.5 7 78.5 c 139 78.5 l 140.9348 78.5 142.6848 77.7174 143.9511 76.4511 c
+n 2.0489 56.4511 m 3.3152 57.7174 5.0652 58.5 7 58.5 c 139 58.5 l 140.9348 58.5 142.6848 57.7174 143.9511 56.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 71.5 l 0 73.4348 .7826 75.1848 2.0489 76.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 51.5 l 0 53.4348 .7826 55.1848 2.0489 56.4511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 71.5 l 146 73.4348 145.2174 75.1848 143.9511 76.4511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 51.5 l 146 53.4348 145.2174 55.1848 143.9511 56.4511 c
 S
 Q
 Q
@@ -21390,7 +21447,7 @@ n 22 182 m 28 182 l 30.7615 182 33 184.2385 33 187 c 33 221 l 33 223.7615 30.761
 f*
 Q
 q
-.603922 .639216 .678431 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -21427,7 +21484,7 @@ n 162 182 m 168 182 l 170.7615 182 173 184.2385 173 187 c 173 221 l 173 223.7615
 f*
 Q
 q
-.603922 .639216 .678431 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -21464,7 +21521,7 @@ n 22 30 m 28 30 l 30.7615 30 33 32.2385 33 35 c 33 69 l 33 71.7615 30.7615 74 28
 f*
 Q
 q
-.603922 .639216 .678431 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -21501,7 +21558,7 @@ n 162 30 m 168 30 l 170.7615 30 173 32.2385 173 35 c 173 69 l 173 71.7615 170.76
 f*
 Q
 q
-.603922 .639216 .678431 rg
+.117647 .490196 .27451 rg
 1 w
 0 J
 0 j
@@ -21532,44 +21589,53 @@ Q
 Q
 Q
 q
-1 0 0 1 356 119.5 cm
+1 0 0 1 356 139.5 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 71.5 l 146 75.3696 142.8696 78.5 139 78.5 c 7 78.5 l 3.1304 78.5 0 75.3696 0 71.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 51.5 l 146 55.3696 142.8696 58.5 139 58.5 c 7 58.5 l 3.1304 58.5 0 55.3696 0 51.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 78.5 146 -78.5 re f*
+n 0 58.5 146 -58.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 66 cm
+1 0 0 1 9 46 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (FRONT PASSENGER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 39 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (\227) Tj T* ET
-Q
-Q
-q
 1 0 0 1 9 19 cm
 q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (8 mm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 3.5 cm
+q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.156 0 Td (NOT MEASURED) Tj T* -8.156 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -21580,7 +21646,7 @@ q
 1 0 0 1 9 2.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Not measured.) Tj T* ET
+BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Brake pad \227 good \267 Measured) Tj T* ET
 Q
 Q
 q
@@ -21594,13 +21660,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 76.4511 m 3.3152 77.7174 5.0652 78.5 7 78.5 c 139 78.5 l 140.9348 78.5 142.6848 77.7174 143.9511 76.4511 c
+n 2.0489 56.4511 m 3.3152 57.7174 5.0652 58.5 7 58.5 c 139 58.5 l 140.9348 58.5 142.6848 57.7174 143.9511 56.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 71.5 l 0 73.4348 .7826 75.1848 2.0489 76.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 51.5 l 0 53.4348 .7826 55.1848 2.0489 56.4511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 71.5 l 146 73.4348 145.2174 75.1848 143.9511 76.4511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 51.5 l 146 53.4348 145.2174 55.1848 143.9511 56.4511 c
 S
 Q
 Q
@@ -21609,41 +21675,50 @@ q
 1 0 0 1 0 0 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 71.5 l 146 75.3696 142.8696 78.5 139 78.5 c 7 78.5 l 3.1304 78.5 0 75.3696 0 71.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 51.5 l 146 55.3696 142.8696 58.5 139 58.5 c 7 58.5 l 3.1304 58.5 0 55.3696 0 51.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 78.5 146 -78.5 re f*
+n 0 58.5 146 -58.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 66 cm
+1 0 0 1 9 46 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (REAR DRIVER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 39 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (\227) Tj T* ET
-Q
-Q
-q
 1 0 0 1 9 19 cm
 q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (8 mm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 3.5 cm
+q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.156 0 Td (NOT MEASURED) Tj T* -8.156 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -21654,7 +21729,7 @@ q
 1 0 0 1 9 2.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Not measured.) Tj T* ET
+BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Brake pad \227 good \267 Measured) Tj T* ET
 Q
 Q
 q
@@ -21668,13 +21743,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 76.4511 m 3.3152 77.7174 5.0652 78.5 7 78.5 c 139 78.5 l 140.9348 78.5 142.6848 77.7174 143.9511 76.4511 c
+n 2.0489 56.4511 m 3.3152 57.7174 5.0652 58.5 7 58.5 c 139 58.5 l 140.9348 58.5 142.6848 57.7174 143.9511 56.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 71.5 l 0 73.4348 .7826 75.1848 2.0489 76.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 51.5 l 0 53.4348 .7826 55.1848 2.0489 56.4511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 71.5 l 146 73.4348 145.2174 75.1848 143.9511 76.4511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 51.5 l 146 53.4348 145.2174 55.1848 143.9511 56.4511 c
 S
 Q
 Q
@@ -21683,41 +21758,50 @@ q
 1 0 0 1 356 0 cm
 q
 %begin table rect clip
-n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 71.5 l 146 75.3696 142.8696 78.5 139 78.5 c 7 78.5 l 3.1304 78.5 0 75.3696 0 71.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+n 7 0 m 139 0 l 142.8696 0 146 3.1304 146 7 c 146 51.5 l 146 55.3696 142.8696 58.5 139 58.5 c 7 58.5 l 3.1304 58.5 0 55.3696 0 51.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
 %end table rect clip
 .984314 .976471 .956863 rg
-n 0 78.5 146 -78.5 re f*
+n 0 58.5 146 -58.5 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 9 66 cm
+1 0 0 1 9 46 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL (REAR PASSENGER) Tj T* ET
 Q
 Q
 q
-1 0 0 1 9 39 cm
-q
-.352941 .4 .458824 rg
-BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (\227) Tj T* ET
-Q
-Q
-q
 1 0 0 1 9 19 cm
 q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 0 cm
+q
+.117647 .490196 .27451 rg
+BT 1 0 0 1 0 3 Tm /F2 19 Tf 22 TL (8 mm) Tj T* ET
+Q
+Q
+q
+1 0 0 1 74 3.5 cm
+q
 %begin table rect clip
-n 7.5 0 m 77.7 0 l 81.846 0 85.2 3.354 85.2 7.5 c 85.2 7.5 l 85.2 11.646 81.846 15 77.7 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+n 7.5 0 m 48.5 0 l 52.646 0 56 3.354 56 7.5 c 56 7.5 l 56 11.646 52.646 15 48.5 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
 %end table rect clip
-.603922 .639216 .678431 rg
-n 0 15 85.2 -15 re f*
+.117647 .490196 .27451 rg
+n 0 15 56 -15 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 2 1.25 cm
 q
 1 1 1 rg
-BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 8.156 0 Td (NOT MEASURED) Tj T* -8.156 0 Td ET
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 13.776 0 Td (GOOD) Tj T* -13.776 0 Td ET
+Q
+Q
+q
+Q
 Q
 Q
 q
@@ -21728,7 +21812,7 @@ q
 1 0 0 1 9 2.5 cm
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Not measured.) Tj T* ET
+BT 1 0 0 1 0 2.7 Tm /F1 8.8 Tf 11.5 TL (Brake pad \227 good \267 Measured) Tj T* ET
 Q
 Q
 q
@@ -21742,13 +21826,13 @@ q
 1 j
 .866667 .835294 .760784 RG
 .7 w
-n 2.0489 76.4511 m 3.3152 77.7174 5.0652 78.5 7 78.5 c 139 78.5 l 140.9348 78.5 142.6848 77.7174 143.9511 76.4511 c
+n 2.0489 56.4511 m 3.3152 57.7174 5.0652 58.5 7 58.5 c 139 58.5 l 140.9348 58.5 142.6848 57.7174 143.9511 56.4511 c
 S
 n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 139 0 l 140.9348 0 142.6848 .7826 143.9511 2.0489 c
 S
-n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 71.5 l 0 73.4348 .7826 75.1848 2.0489 76.4511 c
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 51.5 l 0 53.4348 .7826 55.1848 2.0489 56.4511 c
 S
-n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 71.5 l 146 73.4348 145.2174 75.1848 143.9511 76.4511 c
+n 143.9511 2.0489 m 145.2174 3.3152 146 5.0652 146 7 c 146 51.5 l 146 53.4348 145.2174 55.1848 143.9511 56.4511 c
 S
 Q
 Q
@@ -23689,7 +23773,7 @@ endstream
 endobj
 448 0 obj
 <<
-/Length 9757
+/Length 10375
 >>
 stream
 q
@@ -23744,7 +23828,47 @@ q
 1 0 0 1 52.8 624.5 cm
 Q
 q
-1 0 0 1 52.8 594.5 cm
+1 0 0 1 215 609.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 1 cm
+q
+.062745 .094118 .152941 rg
+BT 1 0 0 1 0 3 Tm /F2 10 Tf 13 TL (Status:) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52 0 cm
+q
+%begin table rect clip
+n 7.5 0 m 32.9 0 l 37.046 0 40.4 3.354 40.4 7.5 c 40.4 7.5 l 40.4 11.646 37.046 15 32.9 15 c 7.5 15 l 3.354 15 0 11.646 0 7.5 c 0 7.5 l 0 3.354 3.354 0 7.5 0 c h W* n
+%end table rect clip
+.117647 .490196 .27451 rg
+n 0 15 40.4 -15 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 2 1.25 cm
+q
+1 1 1 rg
+BT 1 0 0 1 0 2 Tm /F2 8 Tf 10 TL 5.976 0 Td (GOOD) Tj T* -5.976 0 Td ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 52.8 601.5 cm
+Q
+q
+1 0 0 1 52.8 571.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -23757,13 +23881,13 @@ BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (Underbody documented from ground level o
 Q
 Q
 q
-1 0 0 1 52.8 586.5 cm
+1 0 0 1 52.8 563.5 cm
 Q
 q
-1 0 0 1 52.8 578.5 cm
+1 0 0 1 52.8 555.5 cm
 Q
 q
-1 0 0 1 52.8 428.5 cm
+1 0 0 1 52.8 405.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -23776,10 +23900,10 @@ BT 1 0 0 1 0 141.2 Tm /F1 8.8 Tf 12.5 TL (What was checked: the underside of the
 Q
 Q
 q
-1 0 0 1 52.8 420.5 cm
+1 0 0 1 52.8 397.5 cm
 Q
 q
-1 0 0 1 46.8 355.5 cm
+1 0 0 1 46.8 332.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -23828,7 +23952,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 320.5 cm
+1 0 0 1 46.8 297.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -23877,7 +24001,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 285.5 cm
+1 0 0 1 46.8 262.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -23926,7 +24050,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 250.5 cm
+1 0 0 1 46.8 227.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -23975,7 +24099,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 215.5 cm
+1 0 0 1 46.8 192.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -24024,7 +24148,7 @@ Q
 Q
 Q
 q
-1 0 0 1 46.8 165.5 cm
+1 0 0 1 46.8 142.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -24073,7 +24197,7 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 165.5 cm
+1 0 0 1 52.8 142.5 cm
 Q
  
 
@@ -29160,190 +29284,190 @@ xref
 0011544834 00000 n 
 0011553144 00000 n 
 0011553515 00000 n 
-0011558676 00000 n 
-0011559689 00000 n 
-0011576456 00000 n 
-0011577469 00000 n 
-0011584372 00000 n 
-0011585385 00000 n 
-0011593726 00000 n 
-0011594739 00000 n 
-0011600559 00000 n 
-0011601572 00000 n 
-0011604195 00000 n 
-0011605208 00000 n 
-0011609780 00000 n 
-0011610793 00000 n 
-0011613003 00000 n 
-0011614016 00000 n 
-0011616894 00000 n 
-0011617908 00000 n 
-0011624146 00000 n 
-0011625166 00000 n 
-0011634655 00000 n 
-0011635675 00000 n 
-0011639735 00000 n 
-0011640755 00000 n 
-0011645500 00000 n 
-0011646520 00000 n 
-0011650272 00000 n 
-0011651292 00000 n 
-0011653969 00000 n 
-0011654989 00000 n 
-0011658051 00000 n 
-0011659071 00000 n 
-0011660400 00000 n 
-0011661420 00000 n 
-0011662802 00000 n 
-0011663822 00000 n 
-0011665190 00000 n 
-0011666210 00000 n 
-0011668960 00000 n 
-0011669980 00000 n 
-0011672690 00000 n 
-0011673710 00000 n 
-0011676486 00000 n 
-0011677506 00000 n 
-0011681254 00000 n 
-0011682274 00000 n 
-0011687103 00000 n 
-0011688123 00000 n 
-0011691889 00000 n 
-0011692909 00000 n 
-0011701924 00000 n 
-0011702944 00000 n 
-0011711616 00000 n 
-0011712636 00000 n 
-0011723276 00000 n 
-0011724296 00000 n 
-0011726911 00000 n 
-0011727931 00000 n 
-0011730432 00000 n 
-0011731452 00000 n 
-0011733941 00000 n 
-0011734961 00000 n 
-0011737430 00000 n 
-0011738450 00000 n 
-0011740929 00000 n 
-0011741949 00000 n 
-0011744642 00000 n 
-0011745662 00000 n 
-0011748221 00000 n 
-0011749241 00000 n 
-0011755290 00000 n 
-0011756310 00000 n 
-0011763854 00000 n 
-0011764874 00000 n 
-0011767424 00000 n 
-0011768444 00000 n 
-0011770994 00000 n 
-0011772014 00000 n 
-0011774634 00000 n 
-0011775654 00000 n 
-0011778241 00000 n 
-0011779261 00000 n 
-0011781818 00000 n 
-0011782838 00000 n 
-0011785393 00000 n 
-0011786413 00000 n 
-0011789088 00000 n 
-0011790108 00000 n 
-0011792705 00000 n 
-0011793725 00000 n 
-0011796291 00000 n 
-0011797311 00000 n 
-0011799920 00000 n 
-0011800940 00000 n 
-0011803440 00000 n 
-0011804460 00000 n 
-0011806998 00000 n 
-0011808018 00000 n 
-0011810510 00000 n 
-0011811530 00000 n 
-0011814088 00000 n 
-0011815108 00000 n 
-0011827723 00000 n 
-0011828743 00000 n 
-0011831359 00000 n 
-0011832379 00000 n 
-0011834899 00000 n 
-0011835919 00000 n 
-0011838403 00000 n 
-0011839423 00000 n 
-0011841885 00000 n 
-0011842905 00000 n 
-0011845441 00000 n 
-0011846461 00000 n 
-0011848926 00000 n 
-0011849946 00000 n 
-0011852438 00000 n 
-0011853458 00000 n 
-0011868328 00000 n 
-0011869348 00000 n 
-0011883028 00000 n 
-0011884048 00000 n 
-0011886507 00000 n 
-0011887527 00000 n 
-0011890022 00000 n 
-0011891042 00000 n 
-0011893501 00000 n 
-0011894521 00000 n 
-0011896996 00000 n 
-0011898016 00000 n 
-0011900470 00000 n 
-0011901490 00000 n 
-0011903926 00000 n 
-0011904946 00000 n 
-0011907427 00000 n 
-0011908447 00000 n 
-0011910901 00000 n 
-0011911921 00000 n 
-0011921732 00000 n 
-0011922752 00000 n 
-0011925353 00000 n 
-0011926373 00000 n 
-0011928954 00000 n 
-0011929974 00000 n 
-0011932471 00000 n 
-0011933491 00000 n 
-0011935951 00000 n 
-0011936971 00000 n 
-0011939528 00000 n 
-0011940548 00000 n 
-0011943066 00000 n 
-0011944086 00000 n 
-0011946563 00000 n 
-0011947583 00000 n 
-0011952413 00000 n 
-0011953433 00000 n 
-0011954897 00000 n 
-0011955917 00000 n 
-0011960582 00000 n 
-0011961602 00000 n 
-0011963988 00000 n 
-0011965008 00000 n 
-0011967740 00000 n 
-0011968760 00000 n 
-0011973162 00000 n 
-0011974182 00000 n 
-0011978835 00000 n 
-0011979855 00000 n 
-0011986831 00000 n 
-0011987851 00000 n 
-0011994662 00000 n 
-0011995682 00000 n 
-0012003140 00000 n 
-0012004160 00000 n 
-0012013087 00000 n 
-0012014107 00000 n 
-0012014599 00000 n 
+0011558739 00000 n 
+0011559752 00000 n 
+0011577041 00000 n 
+0011578054 00000 n 
+0011584958 00000 n 
+0011585971 00000 n 
+0011594336 00000 n 
+0011595349 00000 n 
+0011601207 00000 n 
+0011602220 00000 n 
+0011604843 00000 n 
+0011605856 00000 n 
+0011610428 00000 n 
+0011611441 00000 n 
+0011613651 00000 n 
+0011614664 00000 n 
+0011617542 00000 n 
+0011618556 00000 n 
+0011624891 00000 n 
+0011625911 00000 n 
+0011635400 00000 n 
+0011636420 00000 n 
+0011640480 00000 n 
+0011641500 00000 n 
+0011646245 00000 n 
+0011647265 00000 n 
+0011651017 00000 n 
+0011652037 00000 n 
+0011654714 00000 n 
+0011655734 00000 n 
+0011658796 00000 n 
+0011659816 00000 n 
+0011661145 00000 n 
+0011662165 00000 n 
+0011663547 00000 n 
+0011664567 00000 n 
+0011665935 00000 n 
+0011666955 00000 n 
+0011669705 00000 n 
+0011670725 00000 n 
+0011673435 00000 n 
+0011674455 00000 n 
+0011677231 00000 n 
+0011678251 00000 n 
+0011681999 00000 n 
+0011683019 00000 n 
+0011687848 00000 n 
+0011688868 00000 n 
+0011692634 00000 n 
+0011693654 00000 n 
+0011702669 00000 n 
+0011703689 00000 n 
+0011712416 00000 n 
+0011713436 00000 n 
+0011724076 00000 n 
+0011725096 00000 n 
+0011727711 00000 n 
+0011728731 00000 n 
+0011731232 00000 n 
+0011732252 00000 n 
+0011734741 00000 n 
+0011735761 00000 n 
+0011738230 00000 n 
+0011739250 00000 n 
+0011741729 00000 n 
+0011742749 00000 n 
+0011745442 00000 n 
+0011746462 00000 n 
+0011749021 00000 n 
+0011750041 00000 n 
+0011755095 00000 n 
+0011756115 00000 n 
+0011764769 00000 n 
+0011765789 00000 n 
+0011768339 00000 n 
+0011769359 00000 n 
+0011771909 00000 n 
+0011772929 00000 n 
+0011775549 00000 n 
+0011776569 00000 n 
+0011779156 00000 n 
+0011780176 00000 n 
+0011782733 00000 n 
+0011783753 00000 n 
+0011786308 00000 n 
+0011787328 00000 n 
+0011790003 00000 n 
+0011791023 00000 n 
+0011793620 00000 n 
+0011794640 00000 n 
+0011797206 00000 n 
+0011798226 00000 n 
+0011800835 00000 n 
+0011801855 00000 n 
+0011804355 00000 n 
+0011805375 00000 n 
+0011807913 00000 n 
+0011808933 00000 n 
+0011811425 00000 n 
+0011812445 00000 n 
+0011815003 00000 n 
+0011816023 00000 n 
+0011828638 00000 n 
+0011829658 00000 n 
+0011832274 00000 n 
+0011833294 00000 n 
+0011835814 00000 n 
+0011836834 00000 n 
+0011839318 00000 n 
+0011840338 00000 n 
+0011842800 00000 n 
+0011843820 00000 n 
+0011846356 00000 n 
+0011847376 00000 n 
+0011849841 00000 n 
+0011850861 00000 n 
+0011853353 00000 n 
+0011854373 00000 n 
+0011869408 00000 n 
+0011870428 00000 n 
+0011884372 00000 n 
+0011885392 00000 n 
+0011887851 00000 n 
+0011888871 00000 n 
+0011891366 00000 n 
+0011892386 00000 n 
+0011894845 00000 n 
+0011895865 00000 n 
+0011898340 00000 n 
+0011899360 00000 n 
+0011901814 00000 n 
+0011902834 00000 n 
+0011905270 00000 n 
+0011906290 00000 n 
+0011908771 00000 n 
+0011909791 00000 n 
+0011912245 00000 n 
+0011913265 00000 n 
+0011923695 00000 n 
+0011924715 00000 n 
+0011927316 00000 n 
+0011928336 00000 n 
+0011930917 00000 n 
+0011931937 00000 n 
+0011934434 00000 n 
+0011935454 00000 n 
+0011937914 00000 n 
+0011938934 00000 n 
+0011941491 00000 n 
+0011942511 00000 n 
+0011945029 00000 n 
+0011946049 00000 n 
+0011948526 00000 n 
+0011949546 00000 n 
+0011954376 00000 n 
+0011955396 00000 n 
+0011956860 00000 n 
+0011957880 00000 n 
+0011962545 00000 n 
+0011963565 00000 n 
+0011965951 00000 n 
+0011966971 00000 n 
+0011969703 00000 n 
+0011970723 00000 n 
+0011975125 00000 n 
+0011976145 00000 n 
+0011980798 00000 n 
+0011981818 00000 n 
+0011988794 00000 n 
+0011989814 00000 n 
+0011996625 00000 n 
+0011997645 00000 n 
+0012005103 00000 n 
+0012006123 00000 n 
+0012015050 00000 n 
+0012016070 00000 n 
+0012016562 00000 n 
 trailer
 <<
 /Size 488
 /Root 1 0 R
 /Info 305 0 R
-/ID [ <5b0ead573d949fa417bbaafbf06bce2a> <5b0ead573d949fa417bbaafbf06bce2a> ]
+/ID [ <d76499d77e566a507ac8163c50e523f9> <d76499d77e566a507ac8163c50e523f9> ]
 >>
 startxref
-12015619
+12017582
 %%EOF

@@ -78,10 +78,10 @@ endobj
 9 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221152616\05300\04700\047)
+/CreationDate (D\07220261221153116\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221152616\05300\04700\047)
+/ModDate (D\07220261221153116\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -99,7 +99,7 @@ endobj
 endobj
 11 0 obj
 <<
-/Length 13553
+/Length 13597
 >>
 stream
 q
@@ -312,7 +312,7 @@ q
 1 0 0 1 52.8 565.5 cm
 Q
 q
-1 0 0 1 47 382.5 cm
+1 0 0 1 47 367.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -320,11 +320,11 @@ q
 1 0 0 1 0 0 cm
 q
 .956863 .945098 .917647 rg
-n 0 183 92 -183 re f*
+n 0 198 92 -198 re f*
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 8 165.5 cm
+1 0 0 1 8 180.5 cm
 q
 .541176 .427451 .109804 rg
 BT 1 0 0 1 0 3.7 Tm /F2 10.3 Tf 14 TL (Mileage) Tj T* ET
@@ -334,7 +334,7 @@ q
 1 0 0 1 100 134.5 cm
 q
 .109804 .152941 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (31,191 miles \(Measured \227 dashboard) Tj T* (odometer photographed on site,) Tj T* (December 21, 2026\)) Tj T* ET
+BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (31,194 miles \(Measured \227 dashboard) Tj T* (odometer photographed on site after) Tj T* (road test, December 21, 2026 \(31,191) Tj T* (at arrival\)\)) Tj T* ET
 Q
 Q
 q
@@ -398,40 +398,40 @@ q
 1 j
 .866667 .835294 .760784 RG
 .5 w
-n 0 183 m 292 183 l S
+n 0 198 m 292 198 l S
 n 0 0 m 292 0 l S
-n 0 0 m 0 183 l S
-n 292 0 m 292 183 l S
+n 0 0 m 0 198 l S
+n 292 0 m 292 198 l S
 n 0 131 m 292 131 l S
 n 0 109 m 292 109 l S
 n 0 74 m 292 74 l S
 n 0 22 m 292 22 l S
-n 92 0 m 92 183 l S
+n 92 0 m 92 198 l S
 Q
 Q
 Q
 q
-1 0 0 1 300 167 cm
+1 0 0 1 300 182 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL 37.8 0 Td (Buyer Confidence Level) Tj T* -37.8 0 Td ET
 Q
 Q
 q
-1 0 0 1 300 165 cm
+1 0 0 1 300 180 cm
 Q
 q
-1 0 0 1 300 149 cm
+1 0 0 1 300 164 cm
 q
 .117647 .490196 .27451 rg
 BT 1 0 0 1 0 3 Tm /F2 13 Tf 16 TL 56.636 0 Td (HIGH \227 LIMITED) Tj T* -56.636 0 Td ET
 Q
 Q
 q
-1 0 0 1 300 145 cm
+1 0 0 1 300 160 cm
 Q
 q
-1 0 0 1 300 70.24 cm
+1 0 0 1 300 85.24 cm
 q
 1 0 0 1 0 0 cm
 0 0 0 RG
@@ -532,17 +532,17 @@ Q
 Q
 Q
 q
-1 0 0 1 300 68.24 cm
+1 0 0 1 300 83.24 cm
 Q
 q
-1 0 0 1 300 56.24 cm
+1 0 0 1 300 71.24 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 3 Tm /F2 9 Tf 12 TL 62.2495 0 Td (BUYER CONFIDENCE) Tj T* -62.2495 0 Td ET
 Q
 Q
 q
-1 0 0 1 300 36.24 cm
+1 0 0 1 300 51.24 cm
 q
 .117647 .490196 .27451 rg
 BT 1 0 0 1 0 4 Tm /F2 16 Tf 20 TL 44.552 0 Td (HIGH \227 LIMITED) Tj T* -44.552 0 Td ET
@@ -553,65 +553,65 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 372.5 cm
+1 0 0 1 52.8 357.5 cm
 Q
 q
-1 0 0 1 52.8 372.5 cm
+1 0 0 1 52.8 357.5 cm
 Q
 q
-1 0 0 1 52.8 356.5 cm
+1 0 0 1 52.8 341.5 cm
 q
 .062745 .094118 .152941 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (TOP ATTENTION ITEMS \227 5 OF 6 \(+1 MORE IN THE FULL REPORT\)) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 332.5 cm
+1 0 0 1 52.8 317.5 cm
 q
 BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 1 \227 Accident reported in the vehicle history \227 December 14, 2025.) Tj /F1 7.6 Tf ( Documented item from the vehicle history report \(source: vehicle history) Tj T* (report, reviewed for this VIN\): one accident reported on December 14, 2025 in...) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 329.5 cm
+1 0 0 1 52.8 314.5 cm
 Q
 q
-1 0 0 1 52.8 310.5 cm
+1 0 0 1 52.8 295.5 cm
 q
 BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 2 \227 12V battery test FAILED \227 poor battery performance \(measured\).) Tj /F1 7.6 Tf ( The 12V battery was tested on site with a battery tester connected at) Tj T* (the battery in the right side of the trunk \(label 375LN2-MF, 563A CCA\), and the...) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 307.5 cm
+1 0 0 1 52.8 292.5 cm
 Q
 q
-1 0 0 1 52.8 288.5 cm
+1 0 0 1 52.8 273.5 cm
 q
 BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 3 \227 Cosmetic details on the rear bumper.) Tj /F1 7.6 Tf ( Cosmetic details were noted on the rear bumper, as dictated by the inspector: a scratch and small) Tj T* (chip on the black lower rear bumper trim, a faint ho...) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 285.5 cm
+1 0 0 1 52.8 270.5 cm
 Q
 q
-1 0 0 1 52.8 266.5 cm
+1 0 0 1 52.8 251.5 cm
 q
 BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 4 \227 Light scratches on the front driver-side fender.) Tj /F1 7.6 Tf ( Light scratches were noted on the front driver-side fender, as dictated by the inspector) Tj T* (and shown in the evidence photograph.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 263.5 cm
+1 0 0 1 52.8 248.5 cm
 Q
 q
-1 0 0 1 52.8 244.5 cm
+1 0 0 1 52.8 229.5 cm
 q
 BT 1 0 0 1 0 11.4 Tm 9.5 TL /F2 7.6 Tf .109804 .152941 .2 rg (Item 5 \227 Cosmetic wear detail on the front driver seat.) Tj /F1 7.6 Tf ( A cosmetic wear detail was noted on the front driver seat, as dictated by the inspector: a) Tj T* (visible wear and scuff patch on the perforated seat cushion...) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 241.5 cm
+1 0 0 1 52.8 226.5 cm
 Q
 q
-1 0 0 1 46.8 112 cm
+1 0 0 1 46.8 97 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 122.5 l 518.4 126.3696 515.2696 129.5 511.4 129.5 c 7 129.5 l 3.1304 129.5 0 126.3696 0 122.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -679,10 +679,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 106 cm
+1 0 0 1 52.8 91 cm
 Q
 q
-1 0 0 1 52.8 49 cm
+1 0 0 1 52.8 34 cm
 q
 .352941 .4 .458824 rg
 BT 1 0 0 1 0 49.8 Tm /F1 7.2 Tf 9.5 TL (This summary reflects the vehicle's condition on the inspection date and condenses the full report; where this summary and the full report differ, the full report) Tj T* (governs over this summary. Framing note: this summary is a condensed restatement of the individual sections of this report. It adds no new checks of its own:) Tj T* -0.064364 Tw (nothing was inspected for the summary alone, nothing outside the underlying sections was examined, and every limit, access restriction and method limit stated) Tj T* 0 Tw (in those sections applies to this summary in full. Where a section was limited \227 for example by ground-level access, a test that could not be performed, or a) Tj T* -0.070246 Tw (component that could not be reached without disassembly \227 the summary inherits that limit. It reflects only what was observed at the time of the inspection and) Tj T* 0 Tw (offers no certainty about anything that was not observed.) Tj T* ET
@@ -747,14 +747,14 @@ xref
 0000007030 00000 n 
 0000007372 00000 n 
 0000007480 00000 n 
-0000021087 00000 n 
+0000021131 00000 n 
 trailer
 <<
 /Size 13
 /Root 1 0 R
 /Info 9 0 R
-/ID [ <5dc79bb77252500aae1507dc0d06bd06> <5dc79bb77252500aae1507dc0d06bd06> ]
+/ID [ <58792ab8c17b38d1e87e06c826c85339> <58792ab8c17b38d1e87e06c826c85339> ]
 >>
 startxref
-21457
+21501
 %%EOF
