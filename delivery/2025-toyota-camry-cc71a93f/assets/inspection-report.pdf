@@ -549,10 +549,10 @@ endobj
 53 0 obj
 <<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261221144039\05300\04700\047)
+/CreationDate (D\07220261221145815\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261221144039\05300\04700\047)
+/ModDate (D\07220261221145815\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
@@ -579,7 +579,7 @@ endobj
 endobj
 56 0 obj
 <<
-/Length 6008
+/Length 6009
 >>
 stream
 q
@@ -737,7 +737,7 @@ q
 1 0 0 1 107.7 3 cm
 q
 .062745 .094118 .152941 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (62) Tj T* -41.456 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 38.259 0 Td (109) Tj T* -38.259 0 Td ET
 Q
 Q
 q
@@ -7173,7 +7173,7 @@ endstream
 endobj
 94 0 obj
 <<
-/Length 7487
+/Length 7542
 >>
 stream
 q
@@ -7284,19 +7284,34 @@ q
 1 0 0 1 52.8 273.8 cm
 Q
 q
-1 0 0 1 52.8 265.8 cm
-Q
-q
-1 0 0 1 52.8 53.3 cm
+1 0 0 1 52.8 246.2 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .984314 .976471 .956863 rg
-n -12 -8 530.4 228.5 re B*
+n -12 -7 530.4 41.6 re B*
+Q
+q
+BT 1 0 0 1 0 17.8 Tm 13.8 TL /F2 9.8 Tf .109804 .152941 .2 rg (NO LIFT:) Tj /F1 9.8 Tf ( the underbody will be inspected from ground level only because no lift will be provided or used. Areas) Tj T* (requiring raised access and components hidden by underbody covers left in place could not be fully viewed.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 240.2 cm
+Q
+q
+1 0 0 1 52.8 232.2 cm
+Q
+q
+1 0 0 1 52.8 57.2 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.984314 .976471 .956863 rg
+n -12 -8 530.4 191 re B*
 Q
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 203.7 Tm /F1 8.8 Tf 12.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is scheduled to be a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component will be removed, opened or disassembled, and no repair,) Tj T* (adjustment or diagnosis to root cause will be performed. \(2\) What will be checked: the systems and areas recorded in the sections) Tj T* -0.100452 Tw (of this report, to the extent they can be observed, operated, measured or scanned under the conditions on site. \(3\) What will not be) Tj T* 0 Tw (checked: internal engine, transmission and differential components; components concealed by covers, shields, trim or other parts;) Tj T* (systems requiring manufacturer-level access that the scanner cannot obtain; and any test the seller does not authorize or the) Tj T* (location does not allow. Anything not checked will remain unevaluated. \(4\) Access limits: Lift access will depend on the seller: the) Tj T* (underside will be inspected on a lift only if the seller places the vehicle on one; if no lift is provided, it will be inspected from ground) Tj T* -0.016 Tw (level only, which restricts viewing angles and reach. A diagnostic scan is scheduled to be performed during this inspection, subject) Tj T* 0 Tw (to the vehicle's connector, protocols and gateway permissions, and the systems and codes it returns will be recorded in the) Tj T* (Diagnostic Scan section. A road test is scheduled to be performed during this inspection, subject to seller authorization and route;) Tj T* (if it is not authorized or not possible, it will not be performed and that will be documented in this report. The inspection will take) Tj T* -0.001179 Tw (place at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits: measurements will be) Tj T* 0 Tw (point measurements; a diagnostic scan will record system state at one moment; a road test will be a short observation drive on an) Tj T* (authorized route; photographs will show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions that cannot be reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report will be labeled with its class \227) Tj T* ET
+BT 1 0 0 1 0 166.2 Tm /F1 8.8 Tf 12.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is scheduled to be a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component will be removed, opened or disassembled, and no repair,) Tj T* (adjustment or diagnosis to root cause will be performed. \(2\) What will be checked: the systems and areas recorded in the sections) Tj T* -0.100452 Tw (of this report, to the extent they can be observed, operated, measured or scanned under the conditions on site. \(3\) What will not be) Tj T* 0 Tw (checked: internal engine, transmission and differential components; components concealed by covers, shields, trim or other parts;) Tj T* (systems requiring manufacturer-level access that the scanner cannot obtain; and any test the seller does not authorize or the) Tj T* (location does not allow. Anything not checked will remain unevaluated. \(4\) Access limits: Lift access will depend on the seller: the) Tj T* (underside will be inspected on a lift only if the seller places the vehicle on one; if no lift is provided, it will be inspected from ground) Tj T* -0.016 Tw (level only, which restricts viewing angles and reach. A diagnostic scan is scheduled to be performed during this inspection, subject) Tj T* 0 Tw (to the vehicle's connector, protocols and gateway permissions, and the systems and codes it returns will be recorded in the) Tj T* (Diagnostic Scan section. A road test is scheduled to be performed during this inspection, subject to seller authorization and route;) Tj T* (if it is not authorized or not possible, it will not be performed and that will be documented in this report. The inspection will take) Tj T* -0.001179 Tw (place at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits: measurements will be) Tj T* 0 Tw (point measurements; a diagnostic scan will record system state at one moment; a road test will be a short observation drive on an) Tj T* ET
 Q
 Q
  
@@ -7400,35 +7415,35 @@ endstream
 endobj
 96 0 obj
 <<
-/Length 6501
+/Length 6894
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 553.5 cm
+1 0 0 1 52.8 516 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .984314 .976471 .956863 rg
-n -12 -8 530.4 178.5 re B*
+n -12 -8 530.4 216 re B*
 Q
 q
 .352941 .4 .458824 rg
-BT 1 0 0 1 0 153.7 Tm /F1 8.8 Tf 12.5 TL (measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its basis. An estimate is) Tj T* (an approximation, not a measurement. \(7\) No certainty: nothing in this report will be a guarantee, warranty or certification of the) Tj T* (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision. \(9\) Purchase decision: U.S. Auto Inspection does not recommend) Tj T* (buying or not buying any vehicle and does not provide a purchase recommendation. This report will present the information) Tj T* (observed during the inspection and the documented history, with their limits, so the buyer can decide; no conclusion in this report) Tj T* -0.120211 Tw (will be a purchase recommendation or a guarantee of safety, condition or future performance. The decision to purchase the vehicle) Tj T* 0 Tw (is the buyer's alone. These limitations are part of the findings, not fine print: they mark exactly where observation stopped and) Tj T* (uncertainty begins. A buyer who needs certainty beyond these limits should arrange the additional access, testing or shop) Tj T* (evaluation named here before completing the purchase.) Tj T* ET
+BT 1 0 0 1 0 191.2 Tm /F1 8.8 Tf 12.5 TL (authorized route; photographs will show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions that cannot be reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report will be labeled with its class \227) Tj T* (measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its basis. An estimate is) Tj T* (an approximation, not a measurement. \(7\) No certainty: nothing in this report will be a guarantee, warranty or certification of the) Tj T* (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision. \(9\) Purchase decision: U.S. Auto Inspection does not recommend) Tj T* (buying or not buying any vehicle and does not provide a purchase recommendation. This report will present the information) Tj T* (observed during the inspection and the documented history, with their limits, so the buyer can decide; no conclusion in this report) Tj T* -0.120211 Tw (will be a purchase recommendation or a guarantee of safety, condition or future performance. The decision to purchase the vehicle) Tj T* 0 Tw (is the buyer's alone. These limitations are part of the findings, not fine print: they mark exactly where observation stopped and) Tj T* (uncertainty begins. A buyer who needs certainty beyond these limits should arrange the additional access, testing or shop) Tj T* (evaluation named here before completing the purchase.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 539.5 cm
+1 0 0 1 52.8 502 cm
 Q
 q
-1 0 0 1 52.8 539.5 cm
+1 0 0 1 52.8 502 cm
 Q
 q
-1 0 0 1 52.8 539.5 cm
+1 0 0 1 52.8 502 cm
 Q
 q
-1 0 0 1 46.8 459.5 cm
+1 0 0 1 46.8 422 cm
 q
 .062745 .094118 .152941 rg
 n 0 80 518.4 -80 re f*
@@ -7465,20 +7480,20 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 455.5 cm
+1 0 0 1 52.8 418 cm
 Q
 q
-1 0 0 1 52.8 440.5 cm
+1 0 0 1 52.8 403 cm
 q
 .109804 .152941 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 436.5 cm
+1 0 0 1 52.8 399 cm
 Q
 q
-1 0 0 1 46.8 307 cm
+1 0 0 1 46.8 269.5 cm
 q
 %begin table rect clip
 n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 122.5 l 518.4 126.3696 515.2696 129.5 511.4 129.5 c 7 129.5 l 3.1304 129.5 0 126.3696 0 122.5 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
@@ -7546,10 +7561,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 299 cm
+1 0 0 1 52.8 261.5 cm
 Q
 q
-1 0 0 1 52.8 174 cm
+1 0 0 1 52.8 136.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -7719,54 +7734,54 @@ xref
 0000709875 00000 n 
 0000709983 00000 n 
 0000710096 00000 n 
-0000716157 00000 n 
-0000716527 00000 n 
-0000721792 00000 n 
-0000722804 00000 n 
-0000736910 00000 n 
-0000737922 00000 n 
-0000744259 00000 n 
-0000745271 00000 n 
-0000751005 00000 n 
-0000752017 00000 n 
-0000758781 00000 n 
-0000759793 00000 n 
-0000766577 00000 n 
-0000767589 00000 n 
-0000771843 00000 n 
-0000772855 00000 n 
-0000775383 00000 n 
-0000776395 00000 n 
-0000782652 00000 n 
-0000783665 00000 n 
-0000793477 00000 n 
-0000794496 00000 n 
-0000799687 00000 n 
-0000800706 00000 n 
-0000804186 00000 n 
-0000805205 00000 n 
-0000810252 00000 n 
-0000811271 00000 n 
-0000816484 00000 n 
-0000817503 00000 n 
-0000823381 00000 n 
-0000824400 00000 n 
-0000829954 00000 n 
-0000830973 00000 n 
-0000837631 00000 n 
-0000838650 00000 n 
-0000845566 00000 n 
-0000846585 00000 n 
-0000854125 00000 n 
-0000855144 00000 n 
-0000861698 00000 n 
+0000716158 00000 n 
+0000716528 00000 n 
+0000721793 00000 n 
+0000722805 00000 n 
+0000736911 00000 n 
+0000737923 00000 n 
+0000744260 00000 n 
+0000745272 00000 n 
+0000751006 00000 n 
+0000752018 00000 n 
+0000758782 00000 n 
+0000759794 00000 n 
+0000766578 00000 n 
+0000767590 00000 n 
+0000771844 00000 n 
+0000772856 00000 n 
+0000775384 00000 n 
+0000776396 00000 n 
+0000782653 00000 n 
+0000783666 00000 n 
+0000793478 00000 n 
+0000794497 00000 n 
+0000799688 00000 n 
+0000800707 00000 n 
+0000804187 00000 n 
+0000805206 00000 n 
+0000810253 00000 n 
+0000811272 00000 n 
+0000816485 00000 n 
+0000817504 00000 n 
+0000823382 00000 n 
+0000824401 00000 n 
+0000829955 00000 n 
+0000830974 00000 n 
+0000837632 00000 n 
+0000838651 00000 n 
+0000845567 00000 n 
+0000846586 00000 n 
+0000854181 00000 n 
+0000855200 00000 n 
+0000862147 00000 n 
 trailer
 <<
 /Size 98
 /Root 1 0 R
 /Info 53 0 R
-/ID [ <55725ee1b9ba30572d396d27b4837de7> <55725ee1b9ba30572d396d27b4837de7> ]
+/ID [ <fb1b27c4c5a687ecfd6779ac41f1948b> <fb1b27c4c5a687ecfd6779ac41f1948b> ]
 >>
 startxref
-862717
+863166
 %%EOF
