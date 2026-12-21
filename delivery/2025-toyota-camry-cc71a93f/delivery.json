@@ -3,7 +3,7 @@
   "slug": "2025-toyota-camry-cc71a93f",
   "preInspection": true,
   "counts": {
-    "photos": 19,
+    "photos": 33,
     "videos": 0,
     "documents": 3,
     "attentionItems": 0,
@@ -42,19 +42,19 @@
     "video.html"
   ],
   "pieces": {
-    "app:main": "27fd5b40596780b92d1cc6b3c4b19301c758e3e390875ba532eee6b5bf4ea234",
-    "app:documents": "62ca1bd96b115b6cdb495cb5f8650761d53c7ada0a5b95d2225edbcc0cc8a5a8",
-    "app:concerns": "d94aded3dd04d4b7c9a064890ffc17f306aa5356b2f786bd9c21f5ccb0bc65ef",
-    "app:exterior": "89ed7c971c9d252b166feb8ae142301099736b347a2fff68efcc283cdfa3705a",
-    "app:interior": "db18d1a7d38c5a9db1293431e7435d46c436dc189673434bc4d2e70d13653f00",
-    "app:tires": "24add0e7fbd7a36d9abdbb82ad486be54d83cab8dc1e7466c4114b41fdb71054",
-    "app:engine": "510030f7a4caec74e8684b81913c8c33df333888163611a8530f0bdaade06f0a",
-    "app:under": "4a5685f1002598f3492543ab2da8992a4d1bba1d3ce673e798d1f0ed295abaa7",
-    "app:trunk": "dda3801e74e242c03b1c5f680b1e87dd8bd59bf66fe628abef15705dbb8f2630",
-    "app:scan": "1ad395e6f743a1c0027136fb168f8cb82e5a82dcc199d84fdf9acd29c0d316fe",
-    "app:road": "3f9be6c363ac256cd44dd9feecb4009638bb78e73284df158d952b88ec4aeb59",
-    "app:video": "7cccc2f6f1db02fce590b509e991588438f55c88401de2104e96d88e5b8f67aa",
-    "app:vehicle-history": "f549a0e3e33ac97a97194141984c8297f3715ed2282238c944afb9e384fea935"
+    "app:main": "2769f8d424b93959b953d504fd9b9b6f0131ada04dbf539bec868393cee0a4fb",
+    "app:documents": "47fb8618a566e374a012659e483fb5e9b6841acaa856eff3df0f4a4f019e0a81",
+    "app:concerns": "8e44ba545493f9eefcbaa521668949b7a894a3cfd424941dba0151102b9c6f68",
+    "app:exterior": "c974c014fd07d079528f310e5b123e2ebc5d266120db3d34198483ee2b67b929",
+    "app:interior": "a1f952878c04fcf8a411421412f4fa76212f2b9fdf112c5a8bfcc54ca8d73ba0",
+    "app:tires": "12abddf8a4f8524748e11a150257e122f108783563b13240a31b7cb5e683e65a",
+    "app:engine": "6195f3bac94015d9f7aab857f4c1a337be041dd5a6b3b8137b883262ed49ec93",
+    "app:under": "0a04e7b7ef72c48d2d5a1deb9246cbdd21eccd86e794bfc5c334aa86395775e8",
+    "app:trunk": "6b862c3b6eb25d1076d7226cc1a367d48c288b9e89a9e3c67b2f399d89f06b6d",
+    "app:scan": "6f35befdff1c502b801e70e884e2debe4ce674a0c80ec47cca94ce3666575571",
+    "app:road": "60e529d5e19fc2ceb24ef1f8dc77b1366e52c620eff3062bd8c77e2aa95c1dd5",
+    "app:video": "abfbe0b1bcfdb93ec29a2f3bd1ad3245d271be0a23a95afa572c63ee2db8080f",
+    "app:vehicle-history": "3689a95746fbccc51a165db02a999ba096fbf02e12bb6ec8d4639c28c576cbe8"
   },
   "gallerySha256": [
     "658731e8477a4eb226770714334267c02f932a918304794419c9edafe87041f4",
@@ -78,9 +78,23 @@
     "39a48d7d75c905b8e502952d10745f2d1a8ce1e050c507ede1aca8bbed77ded1",
     "3c2cde56f35e2a33d9049c4900f0fee0939b3159af06642211c644f13ac9d56f",
     "4b7a5698e67367188673f58a0c5dde817db8282e50bcbcce5704740a5bc49b61",
-    "abaccb368e8d6cb519bb69558c0686886694832958db83e61ea6788db472a9d1"
+    "abaccb368e8d6cb519bb69558c0686886694832958db83e61ea6788db472a9d1",
+    "883bd40a759bbaf2038fe4465c5861ada2db5c7c7cb7740efc58e02fa4773d2f",
+    "ac134c3aebcfea3ba95dfb31fcd386f8ce847d57383cce06bd645b1a80889720",
+    "822e399de7fabdb15d3b6f965def31517d9af47ea690f6ddbfc6c9a44f59d9b0",
+    "d30612c705775c61a694f88d25969cd4c8bb615c0d2ca805e5cbc9e917c46d9d",
+    "bde2c4f505a0b8a3a851cdc7a20bdeaa47daa6c8a5172aa063848f1422acee39",
+    "6fcc682a8c12da996eb4f2a651ed5d0ae7558ebc2277529159b7059e6d3de575",
+    "4cdba31eafeac743ee7e0d4e2f00d274112759a340bdb1722bec4fb8d61af872",
+    "0196f86cd20c04ba0c84b540eeb4bc568c6f89cdd8d1dd4786559e20214cdc12",
+    "e1ae9e6d0f5baffa1bfc49784cfa1369068266a351d98f3231a986718fde37a0",
+    "6f7c484eb299a453e41f0645a027211008cf6a100e53d47d399e99a1d1fa2111",
+    "0892ca2b4b321a6936d6f93151c1029cdc7d0e0cbae6e31e1c4951b67fd38157",
+    "f90d6432f2d66755b1243fa1a8e2f30c5a597dbf8e54c07ab44f6aa7f779de30",
+    "952f99678eb2a77e6861d0eee8c4b4ba6c97a658b159a92ef5be46f7e3ead844",
+    "198e34e527740e9ac85d6c1abb17cbdccef0e754c4ff5b79a5095032f4285c83"
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-ddbf0479f5cb568d"
+  "buildId": "BLD-8ef2fd2e017f99f8"
 }
