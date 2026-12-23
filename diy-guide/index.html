@@ -138,6 +138,19 @@
     .soc a{width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.38);color:#fff;display:flex;align-items:center;justify-content:center;text-decoration:none;transition:background .18s}
     .soc a:hover{background:rgba(255,255,255,.16)}
     .soc svg{width:17px;height:17px;display:block}.home-btn{width:34px;height:34px;border-radius:999px;border:1px solid rgba(255,255,255,.38);color:#fff;display:inline-flex;align-items:center;justify-content:center;text-decoration:none;flex:none}.home-btn svg{width:18px;height:18px;display:block}
+
+/* Quick-actions bar: standalone copy of the site's designed sticky bar (site.css is not loaded on this page) */
+.sticky-bar.top-bar{position:fixed;left:0;right:0;bottom:0;z-index:9990;background:rgba(255,255,255,.97);border-top:1px solid #e5e7eb;box-shadow:0 -6px 24px rgba(15,23,42,.12);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+.sticky-bar.top-bar a{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:.62rem 0;min-height:0;box-shadow:none;font-weight:800;font-size:.98rem;text-decoration:none}
+.sticky-bar.top-bar a.call{background:#2563eb;color:#fff}
+.sticky-bar.top-bar a.book{background:#e11d2e;color:#fff;position:relative;animation:barNudge 4.8s ease-in-out infinite}
+.sticky-bar.top-bar a.text{background:#fff;color:#0f172a;border:1px solid #e5e7eb}
+@keyframes barNudge{0%,70%,100%{transform:translateY(0) scale(1)}76%{transform:translateY(-3px) scale(1.035)}82%{transform:translateY(0) scale(.995)}88%{transform:translateY(-2px) scale(1.02)}}
+@media(min-width:960px){.sticky-bar.top-bar{display:none}}
+@media(prefers-reduced-motion:reduce){.sticky-bar.top-bar a.book{animation:none}}
+body{padding-bottom:76px}
+@media(min-width:960px){body{padding-bottom:0}}
+@media(max-width:959px){.float{bottom:92px}}
 </style>
    <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=AW-16919642557"></script>
