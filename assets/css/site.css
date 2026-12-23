@@ -990,7 +990,7 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
    dimmed under a navy overlay; the booking widget remains the
    bright white card and its CTA remains red. Homepage only. */
 .hero.hero-home{color:#fff;background-color:#050a14;
-  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");.price-note{font-weight:800}.check{font-weight:700}
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");;background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/proof-fort-myers-svr-dealer.webp") type("image/webp"), url("../img/proof-fort-myers-svr-dealer.jpg") type("image/jpeg")).price-note{font-weight:800}.check{font-weight:700}
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
 .hero-home .eyebrow-loc{color:#fff}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
@@ -1216,7 +1216,7 @@ section[id]{scroll-margin-top:88px}
    freeze the Book buttons' color transitions and break the measured
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg")}}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/proof-fort-myers-svr-dealer.webp") type("image/webp"), url("../img/proof-fort-myers-svr-dealer.jpg") type("image/jpeg"))}}
 /* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
 Footer links were rendering as default browser blue/underlined on pages whose
 footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
@@ -1344,14 +1344,14 @@ footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
 .author-box p{margin:0;color:#5b6b82;font-size:15px}
 /* Related cards. */
 .related h2{margin:0 0 16px}
-.related-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
 .related-card{background:#fff;border:1px solid #dbe1e8;border-radius:12px;overflow:hidden}
 .related-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
 .related-card h3{font-size:17px;padding:14px 16px 0;margin:0}
 .related-card h3 a{color:#101827;text-decoration:none}
 .related-card h3 a:hover,.related-card h3 a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
 .related-card p{padding:8px 16px 16px;margin:0;color:#5b6b82;font-size:14px}
-@media(max-width:720px){.related-grid{grid-template-columns:1fr}}
+@media(max-width:1020px){.related-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.related-grid{grid-template-columns:1fr}}
 /* ===== Blog redesign, Dec 7 2026 — blog index components ===== */
 /* Featured card: SAME vertical format as every blog card — photo on top at full
    card width, text below (permanent uniformity rule, Dec 13 2026; the old
@@ -1475,7 +1475,7 @@ section[id]{scroll-margin-top:118px}
 .faq details summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .faq details.reveal{opacity:1!important;transform:none!important}
 }
-.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");background-size:cover;background-position:center;color:#fff}
+.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),image-set(url("../img/cover-jaguar-ftype-svr.webp") type("image/webp"), url("../img/cover-jaguar-ftype-svr.jpg") type("image/jpeg"))background-size:cover;background-position:center;color:#fff}
 .pricing-hero .eyebrow{color:#f5c044}
 .pricing-hero h1{color:#fff}
 .pricing-hero .lede{color:#e8eef7}
