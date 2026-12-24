@@ -1654,7 +1654,8 @@ function inspToggleReview(btn) {
         carStreet: val('carStreet'), carState: 'FL', carZip: val('carZip'),
         carAddress: (val('carStreet') + ', ' + citySel.value + ', FL ' + val('carZip')).trim(),
         stockNumber: val('stockNumber'), askingPrice: val('askingPrice'),
-        notes: val('notes'), gclid: readGclid(), fieldRef: ''
+        notes: val('notes'), gclid: readGclid(), fieldRef: '',
+        termsAccepted: document.getElementById('terms').checked === true, termsVersion: '2026-12'
       };
       var or = await fetch(WORKER + '/inspection/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }).then(function (r) { return r.json(); });
       if (!or.ok) throw new Error(or.error || 'Unable to start checkout. Please try again.');
