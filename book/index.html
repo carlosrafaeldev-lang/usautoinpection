@@ -1679,6 +1679,56 @@ function inspToggleReview(btn) {
     root.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('.review-toggle')) setTimeout(setH, 60); });
   })();
 
+  // Rail sync (owner, Dec 24, 2026): on desktop the rail is taller than
+  // the viewport and sticks at the top, so at the Card Payment step the
+  // client still faced the reviews while the product card (vehicle,
+  // city, total) sat below the rail's own scroll area. When the payment
+  // section comes into view, the rail's inner column scrolls so the
+  // PRODUCT CARD faces the client beside the card form; when the
+  // payment section leaves view (back up at the form steps), the rail
+  // returns to the top (reviews). Rail ORDER and content are unchanged.
+  // Manual-interaction rule: any wheel / touch / pointer interaction
+  // with the rail itself suspends the auto-positioning; the suspension
+  // is consumed by the next visibility transition of the payment
+  // section (which then keeps the client's chosen rail position), and
+  // auto-positioning re-arms on the transition after that — it never
+  // fights the client mid-read. prefers-reduced-motion: instant jumps.
+  (function () {
+    var rail = document.getElementById('bookRail');
+    var cardEl = document.getElementById('card-container');
+    if (!rail || !cardEl || !('IntersectionObserver' in window)) return;
+    var scroller = rail.querySelector('.rail-scroll');
+    var product = rail.querySelector('.product-card');
+    var paySection = cardEl.closest ? cardEl.closest('.form-section') : null;
+    if (!scroller || !product || !paySection) return;
+    var behavior = window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    var manualHold = false, payVisible = false;
+    function railScrollable() {
+      return window.matchMedia('(min-width: 1024px)').matches && scroller.scrollHeight > scroller.clientHeight;
+    }
+    function toProduct() {
+      if (!railScrollable()) return;
+      var delta = product.getBoundingClientRect().top - scroller.getBoundingClientRect().top + scroller.scrollTop;
+      scroller.scrollTo({ top: Math.max(0, delta), behavior: behavior });
+    }
+    function toTop() {
+      if (!railScrollable()) return;
+      scroller.scrollTo({ top: 0, behavior: behavior });
+    }
+    ['wheel', 'touchmove', 'pointerdown'].forEach(function (ev) {
+      scroller.addEventListener(ev, function () { manualHold = true; }, { passive: true });
+    });
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (en) {
+        if (en.isIntersecting === payVisible) return;
+        payVisible = en.isIntersecting;
+        if (manualHold) { manualHold = false; return; }
+        if (payVisible) toProduct(); else toTop();
+      });
+    }, { threshold: 0.2 });
+    io.observe(paySection);
+  })();
+
   // Turnstile watchdog: if the challenge API never loads, the pay
   // request goes out on the worker's flagged fallback path.
   setTimeout(function () { if (!inspTsToken && !inspTsStatus && !window.turnstile) inspTsStatus = 'unavailable'; }, 6000);
