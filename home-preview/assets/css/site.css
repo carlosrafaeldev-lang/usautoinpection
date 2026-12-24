@@ -1,0 +1,1635 @@
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/plusjakartasans-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/plusjakartasans-400.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/plusjakartasans-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/plusjakartasans-500.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/plusjakartasans-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/plusjakartasans-600.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/plusjakartasans-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/plusjakartasans-700.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/plusjakartasans-800-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/plusjakartasans-800.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+/* Self-hosted Roboto (Apache-2.0) — replaces the Google Fonts stylesheet chain.
+   Files are the same woff2 Google serves for css2?family=Roboto:wght@400;500;700;900
+   (one variable font per subset; per-weight files mirror Google's delivery). */
+/* roboto latin-ext 400 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/roboto-400-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* roboto latin 400 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/roboto-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* roboto latin-ext 500 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/roboto-500-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* roboto latin 500 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/roboto-500.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* roboto latin-ext 700 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/roboto-700-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* roboto latin 700 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/roboto-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* roboto latin-ext 900 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../fonts/roboto-900-latin-ext.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* roboto latin 900 */
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url('../fonts/roboto-900.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* U.S. Auto Inspection — site.css (GRAFT 2026-12)
+   ============================================================
+   OWNER FORMULA (final): "la identidad visual de U.S. Auto
+   Inspection va con el color patriotico del pais y el diseno
+   grafico de Google" — PATRIOTIC colors (vivid red primary,
+   bright blue secondary, white) rendered through GOOGLE'S
+   GRAPHIC DESIGN grammar (white/#f8f9fa surfaces, Plus Jakarta Sans,
+   pill buttons, 24px cards, Material shadows, clean type
+   scale) — never Google blue as the identity color.
+   Earlier formula: "mismo estilo actualizado con la estructura
+   de la pagina nueva" — the STRUCTURE is the 2026 rebuild's
+   (hero + widget + carousel, trust strip, services, how it
+   works, comparison, reviews, sample report, FAQ, form,
+   footer, fixed Call/Book/Text bar). The VISUAL STYLE is the
+   LIVE site's, UPDATED: patriotic red / blue / white —
+             red    #E11D2E  primary CTA (Book), eyebrows,
+                    accents, carousel active dot
+             red-dk #B81524  CTA hover, small red text (AA)
+             blue   #2563EB  secondary buttons, focus
+             ink    #0f172a  headings; body slate #475569
+             bg     white + light blue-gray #EEF4FF bands
+             gold   #FBBF24  review stars / brand signature
+             green  #16A34A  functional (report traffic light)
+   Dark rhythm: near-black navy bands #0B1220, footer #050A14.
+   Shapes: pill buttons (999px), white cards 24px radius,
+   soft slate shadows. Font: Inter (the live site's font).
+   Motion: live site's signature CTA animation (ctaNudge /
+   ctaRing / ctaBubble) + rebuild reveal / carousel —
+   nothing ships static; prefers-reduced-motion respected.
+   ============================================================ */
+:root{
+  --blue:#2563eb; --blue-2:#e11d2e; --blue-dark:#b81524; --blue-soft:#eff6ff;
+  --orange:#e11d2e; --orange-cta:#e11d2e; --orange-hover:#b81524; --orange-dark:#b81524; --orange-soft:#fff1f2;
+  --green:#16a34a; --green-2:#16a34a; --green-soft:#ecfdf5;
+  --yellow:#fbbf24; --amber-text:#b45309;
+  --red:#e11d2e; --red-2:#e11d2e; --red-soft:#fff1f2;
+  --brand-gold:#fbbf24; --brand-gold-text:#5f6368;
+  --navy-brand:#0b1220; --navy-panel:#111827;
+  --band-text:#e2e8f0; --band-muted:#94a3b8;
+  --footer-text:#cbd5e1; --footer-faint:#94a3b8; --link-on-dark:#bfdbfe;
+  --ink:#202124; --muted:#5f6368; --faint:#80868b; --line:#dadce0; --line-soft:#e8eaed; --line-ctl:#80868b;
+  --bg:#ffffff; --bg-soft:#f8f9fa;
+  --navy:#0b1220; --navy-2:#111827; --navy-3:#475569;
+  --gold:#fbbf24; --gold-2:#fbbf24;
+  --radius:24px;
+  --shadow:0 1px 2px rgba(15,23,42,.20),0 1px 3px 1px rgba(15,23,42,.10);
+  --shadow-lg:0 1px 3px rgba(15,23,42,.20),0 4px 8px 3px rgba(15,23,42,.12);
+  --shadow-search:0 1px 6px rgba(32,33,36,.28);
+  --bar-h:64px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  color:var(--ink); background:var(--bg); line-height:1.6; font-size:16px;
+  padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px));
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;display:block}
+/* Base links: site ink with a gold underline - never browser blue. Plain element selector, so .btn, menu, footer, crumbs, chips and all other classed links keep their own styling. Hover matches the in-content links already styled on the site (.blog-toc a, .related-card h3 a). */ a{color:var(--ink);text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:2px} a:hover,a:focus-visible{color:#b78f1d;text-decoration-color:#b78f1d} a:focus-visible{outline:2px solid var(--red);outline-offset:2px}
+.skip-link{position:absolute;left:16px;top:-100px;z-index:300;background:var(--navy);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-weight:700;text-decoration:none;transition:top .15s ease}
+.skip-link:focus{top:12px;color:#fff;outline:3px solid var(--blue);outline-offset:2px}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{line-height:1.2;color:var(--ink);letter-spacing:-.01em;font-weight:700}
+h2{font-size:clamp(1.65rem,4.5vw,2.35rem);margin-bottom:.5rem}
+h3{font-size:1.12rem;font-weight:600}
+.eyebrow{color:var(--red);font-weight:700;font-size:.78rem;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.6rem}
+.lede{color:var(--muted);font-size:1.05rem;max-width:62ch}
+.section{padding:56px 0}@media(max-width:760px){.section{padding:40px 0}}
+.section.soft{background:var(--bg-soft)}
+/* Navy brand band — the bold deep movement in the page rhythm
+   (Lemon-inspired pass). White headings, VIVID ORANGE eyebrow,
+   light body text; white cards and orange pills pop on navy. */
+.section.band-navy{background:var(--navy-brand);color:var(--band-text)}
+.section.band-navy h2,.section.band-navy h3{color:#fff}
+.section.band-navy .lede{color:var(--band-muted)}
+.section.band-navy .eyebrow{color:var(--orange)}
+.section.band-navy a:not(.btn){color:var(--link-on-dark)}
+.section.band-navy .check-list span{color:var(--band-text)}
+.section.band-navy [style*="--muted"]{color:var(--band-muted)!important}
+/* legacy .section.navy is retired — degrades to the calm wash */
+.section.navy{background:var(--bg-soft);color:var(--ink)}
+
+/* ---------- Buttons (Google pill shapes, ORANGE action color) ---------- */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;
+  font-weight:500;letter-spacing:.01em;font-size:.98rem;border-radius:999px;padding:.8rem 1.7rem;
+  text-decoration:none;border:1px solid transparent;cursor:pointer;
+  transition:background .18s,box-shadow .18s,border-color .18s;font-family:inherit}
+.btn-gold{background:var(--orange-cta);color:#fff;box-shadow:0 12px 26px rgba(225,29,46,.28)}
+.btn-gold:hover{background:var(--orange-hover);box-shadow:0 16px 32px rgba(184,21,36,.32)}
+.btn-navy{background:var(--blue);color:#fff;border-color:transparent;box-shadow:0 12px 26px rgba(37,99,235,.25)}
+.btn-navy:hover{background:#1d4ed8;border-color:transparent}
+.btn-outline{background:#fff;border-color:var(--line-ctl);color:var(--ink)}
+.btn-outline:hover{background:var(--orange-soft)}
+.btn-outline-dark{border-color:var(--line-ctl);color:var(--ink);background:#fff}
+.btn-outline-dark:hover{background:var(--blue-soft);border-color:#bfdbfe}
+.btn-block{width:100%}
+.btn small{font-weight:400;opacity:.85}
+
+/* ---------- Header (white, clean; shield leads) ---------- */
+.site-header{position:sticky;top:0;z-index:60;background:#fff;border-bottom:1px solid var(--line-soft);
+  box-shadow:0 1px 6px rgba(15,23,42,.08)}
+.header-in{display:flex;align-items:center;gap:14px;padding:10px 0}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--ink);min-width:0}
+.brand img{width:52px;height:52px;border-radius:14px;object-fit:cover;background:#fff;
+  box-shadow:0 1px 4px rgba(15,23,42,.25)}
+.brand .b-name{font-weight:700;font-size:1.08rem;line-height:1.15;color:var(--ink)}
+.brand .b-tag{color:var(--brand-gold-text);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.header-cta{display:none;margin-left:26px;align-items:center;gap:14px}
+.menu-btn{margin-left:auto;background:#fff;border:1px solid var(--line-ctl);border-radius:999px;
+  width:46px;height:46px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;cursor:pointer}
+.menu-btn i{display:block;width:20px;height:2px;background:var(--muted)}.home-btn{background:#fff;border:1px solid var(--line-ctl);border-radius:999px;width:46px;height:46px;display:inline-flex;align-items:center;justify-content:center;color:var(--ink);text-decoration:none;flex:none}.home-btn svg{width:22px;height:22px;display:block}.home-btn:hover{border-color:var(--gold)}.home-btn:focus-visible{outline:2px solid var(--blue);outline-offset:2px}.hp-header .home-btn{width:48px;height:48px}
+.mobile-menu{position:fixed;inset:0;background:#fff;z-index:80;padding:22px;
+  display:flex;flex-direction:column;gap:4px;transform:translateY(-102%);transition:transform .28s ease;overflow-y:auto;overscroll-behavior:contain}
+.mobile-menu.open{transform:translateY(0)}
+.mobile-menu .mm-head{display:flex;justify-content:space-between;align-items:center;color:var(--ink);font-weight:700;margin-bottom:14px}
+.mobile-menu .mm-close{background:#fff;border:1px solid var(--line-ctl);color:var(--muted);border-radius:999px;width:44px;height:44px;font-size:1.2rem;cursor:pointer}
+.mobile-menu a.mm-link{color:var(--ink);text-decoration:none;font-size:1.25rem;font-weight:500;padding:13px 6px;border-bottom:1px solid var(--line-soft)}
+.mobile-menu .btn{margin-top:18px}
+@media(min-width:960px){
+  .header-cta{display:flex}
+}
+
+/* ---------- Hero (Google-home composition, OUR brand) ---------- */
+.hero{position:relative;background:linear-gradient(180deg,#ffffff 0%,#f8f9fa 100%);color:var(--ink);overflow:hidden}
+.hero-media{position:absolute;inset:0;z-index:0}
+.hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 38%}
+.hero-in{position:relative;z-index:2;padding:52px 0 60px;text-align:center}
+
+.hero .eyebrow{text-align:center}
+.hero h1{color:var(--ink);font-size:clamp(2rem,6.4vw,3.3rem);font-weight:700;letter-spacing:-.01em;max-width:22ch;margin-inline:auto}
+.hero h1 .gold{color:var(--orange-dark)}
+.hero .sub{margin:16px auto 6px;font-size:1.08rem;color:var(--muted);max-width:56ch}
+.hero-points{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 24px;justify-content:center}
+.chip{display:inline-flex;align-items:center;gap:.45rem;background:#fff;
+  border:1px solid var(--line);color:#334155;border-radius:999px;
+  padding:.42rem .85rem;font-size:.88rem;font-weight:500;box-shadow:0 1px 2px rgba(15,23,42,.12)}
+.chip svg{flex:none;stroke:var(--orange-dark)}
+.hero-points .chip:nth-child(2) svg{stroke:var(--green)}
+.chip.price{background:var(--orange-soft);border-color:var(--orange-soft);color:var(--orange-dark);font-weight:700}
+
+.hero-note{margin-top:16px;color:var(--muted);font-size:.92rem}
+.hero-note strong{color:var(--ink)}
+
+/* ---------- Trust strip ---------- */
+.trust{background:#fff;border-bottom:1px solid var(--line-soft)}
+.trust-in{display:flex;flex-wrap:wrap;gap:14px 34px;align-items:center;padding:16px 0}
+.trust .t-item{display:flex;align-items:center;gap:10px;font-weight:500;color:var(--ink);text-decoration:none}
+.trust .t-item small{display:block;font-weight:400;color:var(--muted);font-size:.8rem}
+.stars{color:var(--yellow);letter-spacing:2px;font-size:1.05rem}
+.g-logo{width:24px;height:24px}
+
+/* ---------- Cards & grids ---------- */
+.grid{display:grid;gap:18px}
+@media(min-width:760px){.grid.c2{grid-template-columns:1fr 1fr}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c4{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1020px){.grid.c4{grid-template-columns:repeat(4,1fr)}}
+.card{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.card .ic{width:44px;height:44px;border-radius:50%;background:var(--orange-soft);display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.card .ic svg{stroke:var(--orange-dark)}
+.card p{color:var(--muted);font-size:.96rem;margin-top:6px}
+
+/* ---------- Process ---------- */
+.process-step{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);padding:26px;position:relative;box-shadow:var(--shadow)}
+.process-step .num{width:40px;height:40px;border-radius:50%;background:var(--orange-cta);color:#fff;
+  font-weight:700;display:flex;align-items:center;justify-content:center;margin-bottom:12px}
+.process-step:nth-child(2) .num{background:var(--green-2)}
+.process-step:nth-child(3) .num{background:var(--yellow);color:var(--ink)}
+.process-step p{color:var(--muted);font-size:.96rem;margin-top:6px}
+
+/* ---------- Gallery ---------- */
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.gallery figure{border-radius:24px;overflow:hidden;position:relative;box-shadow:var(--shadow);height:auto;background:#fff;display:flex;flex-direction:column}
+.gallery img{width:100%;height:auto;object-fit:cover;aspect-ratio:4/3;flex:none}
+.gallery figcaption{position:static;padding:10px 12px 14px;flex:none;color:var(--muted);font-size:.9rem;line-height:1.4;font-weight:500;
+  background:none}
+@media(min-width:900px){.gallery{grid-template-columns:repeat(3,1fr)}}
+
+/* ---------- Pricing (product cards — VIN/DIY pages) ---------- */
+
+
+
+
+.risk-bar{margin-top:22px;background:#fffbeb;border:1px solid #fde68a;border-radius:16px;padding:16px 20px;
+  display:flex;flex-wrap:wrap;gap:10px 30px;font-size:.95rem;color:#334155}
+.risk-bar strong{color:var(--ink)}
+
+/* ---------- Sample report ---------- */
+.sample-card{background:#fff;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-lg);border:1px solid var(--line-soft)}
+.sample-media{display:grid;grid-template-columns:1fr 1fr}
+.sample-media img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3}
+.sample-body{padding:26px}
+.verdict{display:flex;align-items:center;gap:16px;background:var(--bg-soft);border:1px solid var(--line-soft);
+  border-radius:16px;padding:14px 18px;margin:14px 0}
+.verdict .gauge{flex:none;width:58px;height:58px;border-radius:50%;
+  background:conic-gradient(var(--green-2) 0 78%, #e8eaed 78% 100%);
+  display:flex;align-items:center;justify-content:center}
+.verdict .gauge b{background:#fff;width:44px;height:44px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:.8rem;color:var(--ink)}
+.verdict .v-label{font-size:.75rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.verdict .v-value{font-weight:700;color:var(--green);font-size:1.25rem;line-height:1.2}
+.snap{display:grid;grid-template-columns:1fr 1fr;gap:10px 22px;font-size:.94rem;margin:8px 0 4px}
+.snap div{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-bottom:1px dashed var(--line);padding:6px 0}
+.snap span{color:var(--muted);min-width:0}
+.snap b{color:var(--ink);white-space:nowrap;text-align:right}
+.pill-good{color:var(--green);font-weight:700}
+.pill-warn{color:var(--amber-text);font-weight:700}
+.snap b.pill-good{color:var(--green)}
+.snap b.pill-warn{color:var(--amber-text)}
+@media(max-width:560px){.snap{grid-template-columns:1fr}}
+
+/* ---------- Reviews (Google review cards) ---------- */
+.reviews-box{background:transparent;border:none;padding:0}
+.review-card{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
+  padding:22px;box-shadow:var(--shadow);position:relative}
+.review-card .who{display:flex;align-items:center;gap:8px;font-weight:500;color:var(--ink);
+  padding-left:52px;min-height:40px}
+.review-card .who::before{content:attr(data-initial);position:absolute;left:22px;top:20px;
+  width:40px;height:40px;border-radius:50%;background:var(--blue);
+  color:#fff;font-weight:500;font-size:1.05rem;display:flex;align-items:center;justify-content:center}
+.review-grid .review-card:nth-child(6n+2) .who::before{background:var(--red-2)}
+.review-grid .review-card:nth-child(6n+3) .who::before{background:var(--yellow);color:var(--ink)}
+.review-grid .review-card:nth-child(6n+4) .who::before{background:var(--green-2)}
+.review-grid .review-card:nth-child(6n+5) .who::before{background:#123b7a}
+.review-grid .review-card:nth-child(6n+6) .who::before{background:#b45309}
+.review-card .who .stars{margin-left:auto;font-size:.95rem}
+.review-card .meta{color:var(--muted);font-size:.85rem;padding-left:52px;margin-top:1px}
+.review-card p{margin-top:10px;color:#334155;font-size:.97rem}
+
+.review-card.featured{grid-column:1/-1}
+.review-text.is-clamped{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:5;overflow:hidden}
+.review-toggle{display:inline-flex;align-items:center;gap:6px;margin-top:10px;padding:6px 12px;border:1px solid var(--line-soft);border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;text-decoration:none}.review-toggle::after{content:"▾";font-size:.75rem;line-height:1;transition:transform .2s ease}.review-toggle[aria-expanded="true"]::after{transform:rotate(180deg)}
+.review-toggle:hover{border-color:var(--gold);color:#b78f1d}.review-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.review-glink{display:flex;width:fit-content;align-items:center;gap:6px;margin-top:12px;
+  color:var(--ink);font-size:.88rem;font-weight:500;text-decoration:none}
+.review-glink::after{content:"↗";font-size:.8rem}
+
+
+/* ---------- FAQ ---------- */
+details{background:#fff;border:1px solid var(--line-soft);border-radius:16px;padding:0 20px;margin-bottom:10px;box-shadow:0 1px 2px rgba(15,23,42,.08)}
+details summary{cursor:pointer;font-weight:500;color:var(--ink);padding:16px 0;list-style:none;display:flex;justify-content:space-between;gap:12px}
+details summary::-webkit-details-marker{display:none}
+details summary::after{content:"+";color:var(--orange);font-weight:500;font-size:1.3rem;line-height:1}
+details[open ] summary::after{content:"–"}
+details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
+
+/* ---------- Form ---------- */
+.form-card{background:#fff;border-radius:var(--radius);box-shadow:var(--shadow-lg);padding:28px;border:1px solid var(--line-soft)}
+.form-grid{display:grid;gap:16px}
+@media(min-width:720px){.form-grid{grid-template-columns:1fr 1fr}.form-field.full{grid-column:1/-1}}
+.form-field label{display:block;font-weight:500;font-size:.9rem;color:var(--ink);margin-bottom:6px}
+.form-field input,.form-field textarea,.form-field select{width:100%;border:1px solid var(--line-ctl);border-radius:12px;
+  padding:.85rem 1rem;font:inherit;font-size:1rem;background:#fff;color:var(--ink)}
+.form-field input:focus,.form-field textarea:focus,.form-field select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.14);background:#fff}
+/* Fix 10 — seller-type pill radios (Google-style pills, red selected) */
+.seller-type-label{display:block;font-weight:500;font-size:.9rem;color:var(--ink);margin-bottom:6px}
+.seller-type{display:flex;flex-wrap:wrap;gap:10px}
+.form-field label.seller-pill{display:inline-flex;align-items:center;gap:8px;margin:0;padding:.6rem 1.1rem;
+  border:1px solid var(--line-ctl);border-radius:999px;background:#fff;color:var(--ink);
+  font-size:.95rem;font-weight:500;cursor:pointer;
+  transition:border-color .15s ease,background .15s ease,color .15s ease,box-shadow .15s ease}
+.form-field label.seller-pill::before{content:"";width:16px;height:16px;flex:none;border-radius:50%;
+  border:2px solid var(--line-ctl);background:#fff}
+.form-field label.seller-pill:hover{border-color:var(--red)} /* Fix — "Who is Selling the Vehicle?" fieldset radios: no fieldset border, legend as a normal label, radios left-aligned one per line */ fieldset.form-field,.form-field fieldset{border:0;padding:0;margin:0;min-width:0} fieldset.form-field>legend,.form-field fieldset legend{display:block;float:left;width:100%;padding:0;margin-bottom:6px;font-weight:500;font-size:.9rem;color:var(--ink)} fieldset.form-field>legend.required-label::after,.form-field fieldset legend.required-label::after{content:" *";color:var(--red);font-weight:700} .form-field .radio-inline{display:flex;flex-direction:column;align-items:flex-start;gap:8px;clear:both} .form-field .radio-inline label{display:inline-flex;align-items:center;gap:8px;margin:0;font-weight:400} .form-field .radio-inline input[type="radio"]{width:16px;height:16px;margin:0;padding:0;flex:none;accent-color:var(--red)}
+.form-field label.seller-pill input{position:absolute;opacity:0;width:1px;height:1px;padding:0;border:0}
+.form-field label.seller-pill:has(input:checked){background:var(--red);border-color:var(--red);color:#fff;
+  box-shadow:0 4px 14px rgba(225,29,46,.28)}
+.form-field label.seller-pill:has(input:checked)::before{border-color:#fff;background:#fff;
+  box-shadow:inset 0 0 0 3px var(--red)}
+.form-field label.seller-pill:has(input:focus-visible){box-shadow:0 0 0 4px rgba(37,99,235,.25)}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.turnstile-wrap{margin:18px 0 6px}
+.turnstile-status{font-size:.9rem;font-weight:500;color:var(--muted);margin-top:8px}
+.turnstile-status.ok{color:var(--green)}
+.turnstile-status.error{color:var(--red)}
+#bookingSubmit[disabled]{opacity:.55;cursor:not-allowed}
+.form-note{font-size:.88rem;color:var(--muted);margin-top:12px}
+.booking-success{display:none;background:var(--green-soft);border:1px solid #bbf7d0;border-radius:16px;padding:26px;text-align:center}
+.booking-success.show{display:block}
+.booking-success h3{color:#15803d;margin-bottom:6px}
+
+/* ---------- Sticky bottom bar — the LIVE pattern, updated:
+   white bar, blue Call pill, RED Book pill (carries the live
+   ctaNudge/ctaRing/ctaBubble signature animation), outline
+   Text pill. Present on EVERY page. ---------- */
+.sticky-bar{position:fixed;left:0;right:0;bottom:0;z-index:70;height:calc(var(--bar-h) + env(safe-area-inset-bottom,0px));
+  padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));background:rgba(255,255,255,.97);
+  border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;
+  box-shadow:0 -6px 24px rgba(15,23,42,.12);align-items:center;backdrop-filter:blur(8px)}
+.sticky-bar a{display:flex;align-items:center;justify-content:center;gap:7px;text-decoration:none;
+  font-weight:800;font-size:.98rem;border-radius:999px;padding:.62rem 0;transition:transform .18s ease,background .18s ease}
+.sticky-bar a.call{background:var(--blue);color:#fff;box-shadow:0 8px 20px rgba(37,99,235,.28)}
+.sticky-bar a.call:hover{background:#1d4ed8}
+.sticky-bar a.book{background:var(--orange-cta);color:#fff;box-shadow:0 8px 20px rgba(225,29,46,.3)}
+.sticky-bar a.text{background:#fff;color:var(--ink);border:1px solid var(--line-ctl)}
+@media(min-width:960px){.sticky-bar{display:none} body{padding-bottom:0}} .sticky-bar.top-bar{position:static;left:auto;right:auto;bottom:auto;z-index:5;height:auto;padding:8px 10px;box-shadow:none;border-top:0;border-bottom:1px solid var(--line)} .sticky-bar.top-bar a.book{animation:none} .sticky-bar.top-bar a.book::before,.sticky-bar.top-bar a.book::after{display:none} #services .card .ic{display:none} .card .ic{background:#dcfce7;color:#16a34a} .card .ic svg{stroke:#16a34a} body{padding-bottom:0}}
+
+/* ---------- Footer (navy; shield signs the page) ---------- */
+.site-footer{background:#050a14;color:var(--footer-text);padding:52px 0 34px;font-size:.95rem;border-top:1px solid var(--navy-brand)}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer a{color:var(--footer-text);text-decoration:none}
+.site-footer a:hover{color:var(--link-on-dark)}
+.site-footer .f-tag{color:var(--brand-gold)}
+.site-footer .f-name{color:#fff;font-weight:700}
+.site-footer ul{list-style:none;display:grid;gap:8px}
+.footer-brand{display:flex;align-items:center;gap:14px;margin-bottom:14px}
+.footer-brand img{width:56px;height:56px;border-radius:16px;object-fit:cover;background:#fff;box-shadow:var(--shadow)}
+.footer-brand .f-tag{color:var(--brand-gold);font-size:.72rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.footer-grid{display:grid;gap:30px}
+@media(min-width:860px){.footer-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:36px;padding-top:20px;font-size:.84rem;color:var(--footer-faint)}
+/* ---------- Footer social row (Fix 19) ----------
+   The sample-report footer's "Follow Us" row: four network glyphs plus
+   the Google mark. The brand SVGs carry a viewBox but no width/height,
+   so without an explicit rule they default to the full column width
+   (measured 350x350 each, stacked). Same geometry as the header pills
+   (38px circles, 19px glyphs), restyled for the dark footer: translucent
+   white ring, white glyph, soft white hover wash. */
+.social-row{display:flex;align-items:center;gap:10px;margin:2px 0 12px}
+.social-row a{width:38px;height:38px;border-radius:999px;border:1px solid rgba(255,255,255,.5);
+  color:#fff;display:flex;align-items:center;justify-content:center;flex:none;
+  text-decoration:none;transition:background .18s,transform .18s ease}
+.social-row a:hover{background:rgba(255,255,255,.12);color:#fff;transform:translateY(-1px)}
+.social-row a:focus-visible{outline:2px solid var(--link-on-dark);outline-offset:2px}
+.social-row svg{width:19px;height:19px;display:block}
+.social-row img{width:19px;height:19px;display:block}
+.area-chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.area-chips a{border:1px solid var(--line-ctl);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  text-decoration:none;font-weight:500;font-size:.9rem;color:var(--ink)}
+.area-chips a:hover{border-color:var(--orange);color:var(--orange-dark);background:var(--orange-soft)}
+.check-list{list-style:none;display:grid;gap:10px;margin-top:14px}#inspection .card>ul{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:12px}@media(min-width:760px){#inspection .card>ul{grid-template-columns:1fr 1fr}}#inspection .card>ul>li{position:relative;padding:16px 16px 16px 50px;background:#f8fafc;border:1px solid var(--line-soft);border-radius:16px;box-shadow:var(--shadow);color:#334155}#inspection .card>ul>li::before{content:"✓";position:absolute;left:14px;top:14px;width:24px;height:24px;border-radius:50%;background:#16a34a;color:#fff;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:900;line-height:1}#inspection .card>ul>li strong{color:var(--navy)}#inspection .card>ul:last-of-type>li::before{content:"$";background:#2563eb}#services .card h3::before{content:"✓";display:inline-flex;align-items:center;justify-content:center;width:22px;height:22px;border-radius:50%;background:#16a34a;color:#fff;font-size:12px;font-weight:900;margin-right:10px;vertical-align:3px}
+.check-list li{display:flex;gap:10px;align-items:flex-start}
+.check-list svg{flex:none;margin-top:4px;stroke:var(--green)}
+.check-list span{color:#334155}
+
+/* ---------- Reveal animation (driven by preserved site JS) ---------- */
+html.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .55s ease,transform .55s ease}
+html.js .reveal.is-visible{opacity:1;transform:none}.reveal.reveal--left{transform:translateX(-24px)}.reveal.reveal--right{transform:translateX(24px)}.reveal.reveal--zoom{transform:scale(.96)}.reveal-stagger>.reveal:nth-child(2){transition-delay:.08s}.reveal-stagger>.reveal:nth-child(3){transition-delay:.16s}.reveal-stagger>.reveal:nth-child(4){transition-delay:.24s}.reveal-stagger>.reveal:nth-child(5){transition-delay:.32s}.reveal-stagger>.reveal:nth-child(6){transition-delay:.4s}.review-card{transition:transform .25s ease}html.js .review-card:hover{transform:translateY(-3px)}.card{transition:transform .25s ease}html.js .card:hover{transform:translateY(-3px)}
+@media(prefers-reduced-motion:reduce){.reveal{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* ---------- 2026 photo layer: covers + gallery micro-interactions ---------- */
+.gallery figure{box-shadow:var(--shadow)}
+.gallery figure img{transition:transform .6s cubic-bezier(.2,.6,.2,1)}
+.gallery figure:hover img{transform:scale(1.045)}
+@media(prefers-reduced-motion:reduce){.gallery figure img{transition:none}}
+
+/* ---------- Hero vehicle widget — the Google-style search box ---------- */
+.hero-widget{margin:26px auto 0;background:#fff;border:1px solid var(--line-soft);border-radius:24px;
+  padding:18px;box-shadow:var(--shadow-search);max-width:880px;text-align:left}/* Hero trust card: Google rating badge in the homepage hero (replaces the old text trust line). White card, same 24px radius and soft shadow family as .hero-widget. */.hero-trust-card{display:inline-flex;align-items:center;gap:7px;margin:10px 0 0;padding:5px 12px;background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow);color:var(--ink);font-size:.82rem;font-weight:700;line-height:1;text-decoration:none;white-space:nowrap}.hero-trust-card img{width:16px;height:16px;display:block;flex:none}.hero-trust-card .hero-trust-stars{color:var(--yellow);font-size:.75rem;letter-spacing:.08em}.hero-trust-card:hover{border-color:var(--line);box-shadow:var(--shadow-lg)}.hero-trust-card:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.hw-fields{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:14px}
+.hw-fields input{width:100%;padding:13px 14px;border-radius:999px;border:1px solid var(--line-ctl);background:#fff;color:var(--ink);font:inherit;font-size:.95rem}
+.hw-fields input::placeholder{color:var(--faint)}
+.hw-fields input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.14)}
+.hw-fields select{width:100%;padding:13px 36px 13px 16px;border-radius:999px;border:1px solid var(--line-ctl);background-color:#fff;background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%235f6368' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;color:var(--ink);font:inherit;font-size:.95rem;appearance:none;-webkit-appearance:none;cursor:pointer}
+.hw-fields select:disabled{opacity:.55;cursor:not-allowed;background-color:var(--bg-soft)}
+.hw-fields select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(37,99,235,.14)}
+.hw-fields select option{background:#fff;color:var(--ink)}
+.hw-fields select.hw-missing{border-color:var(--red-2);animation:hwShake .35s ease}
+@keyframes hwShake{0%,100%{transform:translateX(0)}25%{transform:translateX(-5px)}75%{transform:translateX(5px)}}
+.hero-widget .btn{width:100%}
+@media(min-width:760px){
+  .hw-fields{grid-template-columns:.7fr 1fr 1fr 1.3fr}
+  .hero-widget .btn{width:auto;min-width:300px;margin-inline:auto;display:flex}
+}
+
+/* ---------- Comparison — "What Others Don't Do" (functional red/green) ---------- */
+.compare{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);box-shadow:var(--shadow-lg);overflow:hidden}
+.compare-row{display:grid;grid-template-columns:1.05fr 1fr 1fr;border-top:1px solid var(--line-soft)}
+.compare-row:first-child{border-top:none}
+.compare-row>span{padding:14px 18px;display:flex;gap:9px;align-items:flex-start;font-size:.95rem;line-height:1.45}
+.compare-row .feat{font-weight:700;color:var(--ink)}
+.compare-row .them{color:var(--muted);background:#fff1f2}
+.compare-row .us{font-weight:500;color:var(--ink);background:var(--green-soft)}
+.compare-head>span{font-weight:700;font-size:.8rem;letter-spacing:.09em;text-transform:uppercase;padding:12px 18px;align-items:center}
+.compare-head .them{color:#a50e0e}
+.compare-head .us{color:var(--green)}
+.cmp-x,.cmp-c{flex:none;width:20px;height:20px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;
+  font-size:.72rem;font-weight:700;font-style:normal;margin-top:2px}
+.cmp-x{background:#fecdd3;color:var(--red)}
+.cmp-c{background:#dcfce7;color:var(--green)}
+@media(max-width:700px){
+  .compare-head{display:none}
+  .compare-row{grid-template-columns:1fr}
+  .compare-row>span{padding:7px 16px}
+  .compare-row .feat{padding-top:14px}
+  .compare-row .them::before,.compare-row .us::before{content:"";display:none}
+  .compare-row .us{padding-bottom:14px}
+  .compare-row .them,.compare-row .us{padding-left:44px}
+}
+
+/* Comparison panel ON the navy band: lifted navy panel, white feature
+   labels, red/green semantics as translucent tints with light text —
+   the ✓ / ✗ chips keep their light circles so they read on navy. */
+.section.band-navy .compare{background:var(--navy-panel);border-color:rgba(255,255,255,.14)}
+.section.band-navy .compare-row{border-top-color:rgba(255,255,255,.12)}
+.section.band-navy .compare-row .feat{color:#fff}
+.section.band-navy .compare-row .them{color:#f3c1bd;background:rgba(234,67,53,.16)}
+.section.band-navy .compare-row .us{color:#c2e6cc;background:rgba(52,168,83,.18)}
+
+/* Closing CTA panels (Become-an-Inspector apply band, Gallery close):
+   page-local blue-soft cards become the page's one navy panel. */
+.section .i-apply,.section .g-close{background:var(--navy-brand);color:var(--band-text)}
+.section .i-apply h2,.section .g-close h2{color:#fff}
+.section .i-apply p,.section .g-close p{color:var(--band-muted)}
+.section .i-apply a:not(.btn),.section .g-close a:not(.btn){color:var(--link-on-dark)}
+
+/* ---------- Location pages (structural additions, Dec 3, 2026) ----------
+   New selectors only — no existing rule is touched. Breadcrumb bar and
+   neighborhood chips for the 11 location pages, in the Google-style palette. */
+.crumbs{background:#fff;border-bottom:1px solid var(--line);font-size:.88rem;color:var(--muted)}
+.crumbs .wrap{padding-top:10px;padding-bottom:10px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.crumbs a{color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--gold);text-underline-offset:3px}
+.crumbs a:hover{color:#b78f1d;text-decoration-color:#b78f1d}
+.area-chips span{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.45rem .95rem;
+  font-size:.92rem;font-weight:600;color:var(--ink)}
+
+/* ---------- Hero carousel (Dec 3, 2026) ----------
+   The hero carousel shows the High-Value Cars
+   cover photos. Component colors live in the --hc-* variables
+   below so the site-wide color pass can retune the carousel
+   from this one block; everything else reuses system variables. The carousel has no card or frame: photos fill the area edge to edge and captions sit on the section background. */
+.hero-carousel{
+  --hc-arrow-bg:var(--bg);
+  --hc-arrow-fg:var(--orange-dark);
+  --hc-arrow-hover-bg:var(--orange-soft);
+  --hc-dot:rgba(255,255,255,.55);
+  --hc-dot-active:var(--orange);
+  --hc-caption-shade:rgba(15,23,42,.88);
+  margin:38px auto 0;max-width:880px;border-radius:var(--radius);overflow:hidden;position:relative;
+  height:auto;background:transparent;scroll-margin-top:96px}
+.hc-slide{position:absolute;inset:0;margin:0;opacity:0;visibility:hidden;background:transparent;
+  transition:opacity .6s ease,visibility 0s linear .6s}
+.hc-slide.is-active{position:relative;opacity:1;visibility:visible;z-index:1;transition:opacity .6s ease}
+.hc-slide img{width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;display:block}
+.hc-slide figcaption{position:static;padding:8px 16px 0;
+  min-height:0;box-sizing:border-box;
+  color:var(--muted);font-size:.85rem;font-weight:500;text-align:left;
+  background:none}
+  /* Dark-hero caption: muted-on-dark tone. */
+  .hero-home .hc-slide figcaption{color:var(--band-muted)}
+.hc-arrow{position:absolute;top:50%;transform:translateY(-50%);z-index:2;width:40px;height:40px;
+  border-radius:50%;border:0;padding:0;background:var(--hc-arrow-bg);color:var(--hc-arrow-fg);
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.hc-arrow svg{fill:currentColor;display:block}
+.hc-arrow:hover{background:var(--hc-arrow-hover-bg)}
+.hc-arrow:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.hc-prev{left:12px}
+.hc-next{right:12px}
+.hc-dots{position:absolute;right:14px;bottom:98px;z-index:2;display:flex;gap:0}
+.hc-dot{width:24px;height:24px;border-radius:50%;border:0;padding:0;background:transparent;position:relative;
+  cursor:pointer}
+.hc-dot::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;
+  border-radius:50%;background:var(--hc-dot);transition:background .3s ease,transform .3s ease}
+.hc-dot.is-active::after{background:var(--hc-dot-active);transform:scale(1.25)}
+.hc-dot:focus-visible{outline:2px solid #fff;outline-offset:2px}
+@media(min-width:720px){.hero-carousel .hc-slide img{aspect-ratio:16/8}}
+@media(max-width:560px){.hc-arrow{width:36px;height:36px}}
+@media (prefers-reduced-motion: reduce){.hc-slide,.hc-dot,.hc-dot::after{transition:none}}
+
+/* ================================================================
+   GRAFT LAYER — live signature animation + motion life.
+   The live site's Book CTA animation, ported verbatim in spirit:
+   ctaNudge (periodic lift), ctaRing (pulsing halo), ctaBubble
+   (the little "Start here" / "Book now" bubble). Applied to
+   .book-attention elements and to the sticky bar's Book pill.
+   ================================================================ */
+.book-attention{position:relative;animation:ctaNudge 4.8s ease-in-out infinite;isolation:isolate}
+.book-attention::before{content:'';position:absolute;inset:-6px;border-radius:inherit;
+  background:rgba(225,29,46,.18);z-index:-1;opacity:0;transform:scale(.96);
+  animation:ctaRing 4.8s ease-in-out infinite;pointer-events:none}
+.book-attention::after{content:'Start here';position:absolute;left:50%;top:-38px;
+  transform:translateX(-50%) translateY(8px) scale(.96);padding:7px 11px;border-radius:999px;
+  background:#0b1220;color:#fff;font-size:.76rem;font-weight:900;white-space:nowrap;
+  box-shadow:0 12px 30px rgba(2,6,23,.18);opacity:0;animation:ctaBubble 4.8s ease-in-out infinite;pointer-events:none}
+.sticky-bar a.book{position:relative;animation:ctaNudge 4.8s ease-in-out infinite;isolation:isolate}
+.sticky-bar a.book::before{content:'';position:absolute;inset:-5px;border-radius:inherit;
+  background:rgba(225,29,46,.18);z-index:-1;opacity:0;transform:scale(.96);
+  animation:ctaRing 4.8s ease-in-out infinite;pointer-events:none}
+.sticky-bar a.book::after{content:'Book now';position:absolute;left:50%;top:-36px;
+  transform:translateX(-50%) translateY(8px) scale(.96);padding:6px 10px;border-radius:999px;
+  background:#0b1220;color:#fff;font-size:.72rem;font-weight:900;white-space:nowrap;
+  box-shadow:0 12px 30px rgba(2,6,23,.18);opacity:0;animation:ctaBubble 4.8s ease-in-out infinite;pointer-events:none}
+@keyframes ctaNudge{0%,70%,100%{transform:translateY(0) scale(1)}76%{transform:translateY(-3px) scale(1.035)}82%{transform:translateY(0) scale(.995)}88%{transform:translateY(-2px) scale(1.02)}}
+@keyframes ctaRing{0%,68%,100%{opacity:0;transform:scale(.96)}76%{opacity:1;transform:scale(1.08)}88%{opacity:.35;transform:scale(1.14)}}
+@keyframes ctaBubble{0%,62%,100%{opacity:0;transform:translateX(-50%) translateY(8px) scale(.96)}70%,88%{opacity:1;transform:translateX(-50%) translateY(0) scale(1)}}
+@media(prefers-reduced-motion:reduce){
+  .book-attention,.sticky-bar a.book{animation:none}
+  .book-attention::before,.book-attention::after,.sticky-bar a.book::before,.sticky-bar a.book::after{animation:none;opacity:0}
+}
+
+/* ---------- Motion polish (added under owner discretion) ---------- */
+.btn{transition:background .18s,box-shadow .18s,border-color .18s,transform .18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(0) scale(.99)}
+.card,.process-step,.review-card,.price-card{transition:transform .25s ease,box-shadow .25s ease}
+.card:hover,.process-step:hover,.review-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-lg)}.reviews-rating{background:#fff;border:1px solid var(--line-soft);border-radius:16px;padding:14px 18px;box-shadow:var(--shadow)}.review-card::after{content:"”";position:absolute;right:16px;bottom:8px;font-family:Georgia,'Times New Roman',serif;font-size:3.2rem;line-height:1;color:var(--gold);opacity:.22;pointer-events:none}
+details .a{animation:graftFadeSlide .3s ease}
+@keyframes graftFadeSlide{from{opacity:0;transform:translateY(-4px)}to{opacity:1;transform:none}}
+.area-chips a,.area-chips span{transition:border-color .18s,background .18s,color .18s,transform .18s}
+.area-chips a:hover{transform:translateY(-1px)}
+.site-header{transition:box-shadow .25s ease}
+@media(prefers-reduced-motion:reduce){
+  .card:hover,.process-step:hover,.review-card:hover,.btn:hover{transform:none}
+  details .a{animation:none}
+}
+
+/* ================================================================
+   OWNER REVIEW FIXES (Dec 3, 2026) — fixes 1–5 layer.
+   1) Reviews become a dedicated Google reviews carousel.
+   2) No client-picked time anywhere; the form states that we
+      confirm the exact arrival window (see .field-note).
+   3) The booking form fits a 390px phone: min-width guards,
+      unified date/select styling (no blank box, no stray
+      native chevron).
+   4) A SMALL Google reviews pill lives in the header of every
+      page (removed by Fix 20, restored under the slogan by
+      Fix 21 — both owner calls, Dec 4).
+   5) Findings gallery cards (see .finding-card).
+   ================================================================ */
+
+@media(max-width:560px){
+  .header-in{gap:8px}
+  .brand img{width:44px;height:44px}
+}
+
+/* ---------- Fix 1 · Reviews carousel ---------- */
+.reviews-carousel{position:relative}
+.rc-viewport{overflow:hidden}
+.rc-track{display:flex;transition:transform .55s ease}
+.rc-slide{flex:0 0 100%;min-width:0;padding:4px 2px}
+.rc-slide .review-card{max-width:780px;margin:0 auto;height:100%}
+.rc-slide .review-card:hover{transform:none}
+.rc-arrow{position:absolute;top:42%;transform:translateY(-50%);z-index:2;width:40px;height:40px;
+  border-radius:50%;border:1px solid var(--line-ctl);padding:0;background:#fff;color:var(--orange-dark);
+  box-shadow:var(--shadow);display:flex;align-items:center;justify-content:center;cursor:pointer}
+.rc-arrow svg{fill:currentColor;display:block}
+.rc-arrow:hover{background:var(--orange-soft)}
+.rc-arrow:focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+.rc-prev{left:-6px}
+.rc-next{right:-6px}
+.rc-dots{display:flex;gap:0;justify-content:center;margin-top:14px;flex-wrap:wrap}
+.rc-dot{width:24px;height:24px;border-radius:50%;border:0;padding:0;background:transparent;position:relative;
+  cursor:pointer}
+.rc-dot::after{content:"";position:absolute;left:50%;top:50%;width:8px;height:8px;margin:-4px 0 0 -4px;
+  border-radius:50%;background:#c9ced6;transition:background .3s ease,transform .3s ease}
+.rc-dot.is-active::after{background:var(--red);transform:scale(1.3)}
+.rc-dot:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:560px){.rc-arrow{width:36px;height:36px}.rc-prev{left:2px}.rc-next{right:2px}}
+@media(prefers-reduced-motion:reduce){.rc-track{transition:none}.rc-dot::after{transition:none}}
+
+/* ---------- Fixes 2+3 · Booking form ---------- */
+.form-grid>*{min-width:0}
+.form-field input,.form-field select,.form-field textarea{max-width:100%}
+.form-card{max-width:100%}
+.form-field select{appearance:none;-webkit-appearance:none;min-height:54px;
+  background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%235f6368' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 14px center;padding-right:42px}
+.field-note{grid-column:1/-1;background:var(--blue-soft);border:1px solid #bfdbfe;border-radius:12px;
+  padding:11px 14px;font-size:.9rem;line-height:1.5;color:#1e3a5f}
+.field-note strong{color:var(--ink)}
+
+/* ---------- Fix 5 · Findings gallery ---------- */
+.findings-grid{display:grid;gap:18px}
+@media(min-width:760px){.findings-grid{grid-template-columns:1fr 1fr}}
+.finding-card{background:#fff;border:1px solid var(--line-soft);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column}
+.finding-card figure{position:relative;margin:0;overflow:hidden}
+.finding-card figure img{width:100%;height:100%;object-fit:cover;aspect-ratio:4/3;display:block;
+  transition:transform .6s cubic-bezier(.2,.6,.2,1)}
+.finding-card:hover figure img{transform:scale(1.045)}
+.finding-cat{position:absolute;top:12px;left:12px;z-index:1;background:rgba(11,18,32,.88);color:#fff;
+  font-size:.7rem;font-weight:700;letter-spacing:.11em;text-transform:uppercase;
+  padding:6px 11px;border-radius:999px;display:inline-flex;align-items:center;gap:7px}
+.finding-cat::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--red);flex:none}
+.finding-body{padding:16px 20px 18px}
+.finding-cap{font-weight:700;color:var(--ink);font-size:1rem;line-height:1.35}
+.finding-note{color:var(--muted);font-size:.85rem;line-height:1.55;margin-top:5px}
+@media(prefers-reduced-motion:reduce){.finding-card figure img{transition:none}}
+
+/* Fix 8 mid-width tightening (the header-strip it introduced was
+   removed again by Fix 20 — see the Fix 20 block at the end). */
+@media(max-width:1199px) and (min-width:960px){
+  .header-cta{margin-left:14px;padding:.68rem 1.15rem}
+}
+.header-cta{flex:none;white-space:nowrap}
+@media(max-width:1199px) and (min-width:561px){.header-in{gap:10px}.brand img{width:48px;height:48px}}
+
+@media(max-width:1199px){.header-in{flex-wrap:nowrap}}
+
+/* ---------- Header social icons (owner directive, Dec 3 2026) ----------
+   Facebook / Instagram / YouTube / TikTok icon links in the header brand
+   row, right side, beside the hamburger — restoring the live site's
+   header social links inside the graft design. Round pill buttons in the
+   header's own language (white, 1px line border, soft shadow, blue hover).
+   At phone widths the reviews pill takes its own row and the icons stay
+   on the brand row next to the hamburger: nothing overflows. */
+.hdr-social{display:flex;align-items:center;gap:8px;flex:none}
+.hdr-social a{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;
+  text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.08);
+  transition:background .18s,color .18s,box-shadow .18s,transform .18s ease}
+.hdr-social a:hover{background:var(--blue-soft);color:var(--ink);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hdr-social a:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.hdr-social svg{width:19px;height:19px;display:block}
+@media(max-width:959px){
+  .hdr-social{margin-left:auto}
+  .menu-btn{margin-left:8px}
+}
+@media(max-width:560px){
+  .hdr-social{gap:6px}
+  .hdr-social a{width:34px;height:34px}
+  .hdr-social svg{width:17px;height:17px}
+}
+
+/* ===== Fix 12 — homepage hero eyebrow as a structured pair =====
+   Service name on top (the standard red eyebrow, tightened bottom margin),
+   location line directly beneath it in the patriotic blue — two stacked
+   lines, never one run-on paragraph. */
+
+.eyebrow-loc{color:var(--ink);font-weight:600;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;line-height:1.5;margin:0 0 .95rem}
+.hero .eyebrow-loc{text-align:center}
+
+/* Fix 18 — booking form validation: required markers, inline errors,
+   summary and Turnstile help. No submit attempt may fail silently. */
+.required-legend{font-size:.88rem;color:var(--muted);margin:0 0 14px}
+.required-legend span{color:var(--red);font-weight:700}
+.form-field label.required-label::after{content:" *";color:var(--red);font-weight:700}
+.form-field input.field-invalid,.form-field textarea.field-invalid,.form-field select.field-invalid{border-color:var(--red);background:#FFF7F7;box-shadow:0 0 0 4px rgba(225,29,46,.12)}
+.field-error{color:#B81524;font-size:.88rem;font-weight:500;margin-top:6px}
+.form-summary{background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:.95rem;font-weight:500;padding:12px 14px;margin:14px 0 4px}
+
+/* Fix 18 — Turnstile error-state prominence (live-test follow-up).
+   Fix 37 — TURNSTILE SINGLE-STATE PRESENTATION: this block is the
+   one consolidated presentation every Turnstile error state renders
+   in (see setTurnstileState in the form script). Banner restored
+   Dec 4, 2026 — the rule never left; its Fix 37 header had. */
+.turnstile-status.error{display:block;background:#FEF2F2;border:1px solid #FECACA;border-radius:12px;color:#991B1B;font-size:1rem;font-weight:700;padding:10px 12px}
+
+/* ===== Fix 20 — CLEAN HEADER (owner, Dec 4, 2026) =====
+   The header is now only: LEFT the logo with the company name and the
+   slogan under it; RIGHT the four social pills and the hamburger. The
+   desktop nav row, the phone/website strip and the Google rating pill
+   are removed from the markup, and the hamburger menu panel is the
+   only navigation at EVERY width (its Fix 15 mechanism — internal
+   scroll, clean close, body scroll lock — is unchanged). At >=960 the
+   social group takes the auto margin so pills + hamburger sit grouped
+   at the right, mirroring the <=959 arrangement. At <=560 the header
+   wrap narrows its inset and the brand type steps down so logo +
+   name/slogan + pills + hamburger share one row with nothing wrapped
+   or clipped. */
+@media(min-width:960px){
+  .hdr-social{margin-left:auto}
+  .menu-btn{margin-left:8px}
+}
+@media(max-width:1199px) and (min-width:561px){
+  .brand .b-tag{font-size:.64rem;letter-spacing:.09em}
+}
+@media(max-width:560px){
+  .site-header .wrap{width:min(1160px,100% - 16px)}
+  .header-in{gap:6px}
+  .brand{gap:6px}
+  .brand img{width:36px;height:36px}
+  .brand>span{min-width:0}
+  .brand .b-name{font-size:.86rem;white-space:nowrap}
+  .brand .b-tag{font-size:.53rem;letter-spacing:.05em;white-space:nowrap}
+  .hdr-social{gap:4px}
+  .hdr-social a{width:30px;height:30px}
+  .menu-btn{width:42px;height:42px;margin-left:0}
+}
+
+/* ===== Fix 21 — GOOGLE CARD BACK, UNDER THE SLOGAN (owner, Dec 4, 2026) =====
+   Supersedes the pill-removal half of Fix 20: the owner reversed his
+   7:25 AM call at 7:38 AM — "La tarjeta de Google la quiero en la
+   línea debajo del slogan". The .hdr-reviews pill (the exact element
+   Fix 4 built and Fix 20 removed: Google G, gold stars, 5.0, "188
+   Google reviews", linking to the Google Business Profile) returns
+   INSIDE the header brand block, stacked as the third line of the
+   brand text column — logo left, then name, slogan, and the card
+   directly beneath the slogan. Links cannot nest, so the old single
+   .brand anchor is now a .brand div holding a logo link and a text
+   column (name link + pill). The pill's img carries resets because
+   .brand img (the logo rule) now also matches it. Everything else
+   from Fix 20 stands: no nav row, no phone/website strip, the
+   hamburger the only navigation at every width. At <=700 the pill
+   steps down a touch so the single header row survives the narrow
+   tablets; at <=560 the brand type and pill step down further and
+   the four social buttons fold into a compact 2x2 grid, so logo +
+   name/slogan/card + socials + hamburger still share ONE row with
+   the card's full text inside the brand block (measured — see the
+   Fix 21 entry in GRAFT.md). */
+.brand-logo{display:flex;flex:none;text-decoration:none}
+.brand-col{display:flex;flex-direction:column;align-items:flex-start;gap:5px;min-width:0}
+.brand-name{text-decoration:none;color:var(--ink)}
+
+@media(max-width:700px){
+  
+  
+  
+  
+  
+  .hdr-social a{width:32px;height:32px}
+}
+@media(max-width:560px){
+  .site-header .wrap{width:min(1160px,100% - 8px)}
+  .header-in{gap:5px}
+  .brand{gap:5px}
+  .brand img{width:32px;height:32px}
+  .brand .b-name{font-size:.84rem;white-space:nowrap}
+  .brand .b-tag{font-size:.52rem;letter-spacing:.05em;white-space:nowrap}
+  .brand-col{gap:4px}
+  
+  
+  
+  
+  
+  .hdr-social{display:grid;grid-template-columns:repeat(2,28px);gap:3px}
+  .hdr-social a{width:28px;height:28px}
+  .hdr-social svg{width:17px;height:17px}
+  .menu-btn{width:40px;height:40px;margin-left:0}
+}
+
+/* ===== Fix 23 — GOOGLE CARD UNDER THE HEADLINE, HERO BRAND BLOCK GONE =====
+   Owner corrections (Dec 4, 2026): the Google rating card does NOT
+   belong in the header (8:27 AM, superseding Fix 21's placement), the
+   homepage hero's repeated brand block (big logo + name + slogan) is
+   deleted entirely — "ya está arriba en el header — no repetitivo"
+   (8:32 AM) — and the card sits directly below the headline, "debajo
+   de Today." (8:39 AM), between the headline and the subcopy. The
+   .hdr-reviews pill styling above stays as the card's base; the rules
+   below adapt it to the hero context: centered on its own line (the
+   hero column is text-align:center), sized as a deliberate trust line
+   at every width — the <=700/<=560 header-fit shrinks in the Fix 21
+   block no longer reach it, because the hero-scoped selectors below
+   override them. The .hero-brand* rules stay: the Locations hero
+   still carries its brand block. */
+
+/* ===== Fix 24 — TONALITY: LIGHT TINTED BANDS THAT DIVIDE THE SECTIONS + HERO ADVANTAGE ROW (owner, Dec 4, 2026) =====
+   Palette (patriotic family, all light): hero blue-steel gradient
+   #E6EDF7 -> #EEF3F9 -> #F7FAFC; steel tint #EDF1F7 (every .section.soft);
+   trust-strip steel divider #E4EAF2; warm red-tinted neutral #FAF2EF
+   (homepage #reviews and #limitations). Adjacent bands always differ.
+   Contrast measured in tools/verify-fix24.js (WCAG ratios printed). */
+.hero{background:linear-gradient(180deg,#e6edf7 0%,#eef3f9 52%,#f7fafc 100%)}
+.hero .eyebrow-svc{color:#c8102e}
+.hero .eyebrow-loc{color:#fff}
+.section.soft{background:#edf1f7}
+.trust{background:#e4eaf2}
+#reviews{background:#faf2ef}
+#limitations{background:#faf2ef}
+/* Hero advantage row (Fix 24's three cards) — SUPERSEDED by Fix 27:
+   one "Why Choose Us" card; its rules live in the Fix 27 block below. */
+
+/* ===== Fix 26 — HOME BUTTON + SEAMLESS HEADER + LEGIBILITY (owner, Dec 4, 2026) =====
+   The header gains an explicit HOME button (a house glyph in the
+   social pills' own circular language) in the right-side group, so
+   "back to the start" is one tap from anywhere. The bar itself is
+   unified: at <=560 the socials leave the Fix 21 2x2 grid (a leftover
+   of the header-pill era) and return to ONE row beside the brand,
+   home button and hamburger; at 960–1199 the stray padding on the
+   .header-cta container (which inflated the bar to 95px there while
+   it is 74px at desktop) is removed, so the bar is one clean line at
+   a constant height at every width. Legibility corrections, all in
+   the palette's own AA tokens: small red text uses --orange-dark
+   (the token the system designates for small red text) instead of
+   the bright CTA red — the bright red measured 4.19–4.30 on the
+   steel/warm/hero-tint bands, under the 4.5 body-text floor; the
+   navy-band eyebrow takes a light red that holds 6.9 on navy; the
+   green step badge, verdict pills and compare symbols take the deep
+   green #166534 (white/green pairings measured 3.3 before). */
+.hdr-home{width:38px;height:38px;border-radius:999px;border:1px solid var(--line);
+  background:#fff;color:var(--ink);display:flex;align-items:center;justify-content:center;
+  text-decoration:none;box-shadow:0 1px 2px rgba(15,23,42,.08);flex:none;margin-left:8px;
+  transition:background .18s,color .18s,box-shadow .18s,transform .18s ease}
+.hdr-home:hover{background:var(--blue-soft);color:var(--ink);box-shadow:var(--shadow);transform:translateY(-1px)}
+.hdr-home:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+.hdr-home svg{width:19px;height:19px;display:block}
+@media(max-width:1199px) and (min-width:960px){
+  .header-cta{padding:0}
+}
+@media(max-width:700px){
+  .hdr-home{width:32px;height:32px}
+  .hdr-home svg{width:17px;height:17px}
+}
+@media(max-width:560px){
+  .hdr-social{display:flex;grid-template-columns:none;gap:3px}
+  .hdr-home{width:28px;height:28px;margin-left:0}
+  .hdr-home svg{width:16px;height:16px}
+}
+.eyebrow{color:var(--orange-dark)}
+.section.band-navy .eyebrow{color:#f87171}
+.process-step:nth-child(2) .num{background:#166534}
+.pill-good{color:#166534}
+.snap b.pill-good{color:#166534}
+.cmp-x{color:var(--orange-dark)}
+.cmp-c{color:#166534}
+.verdict .v-value{color:#166534}
+
+/* ===== Fix 27 — ONE "WHY CHOOSE US" CARD (owner, Dec 4, 2026) =====
+   The hero's three separate advantage cards (and their small-print
+   sub-lines, which the owner rejected) become ONE wide card titled
+   "Why Choose Us": the same three advantages as clean title items
+   with their icons, no small print. The container keeps the
+   .hero-points hook (hero order: subcopy -> points -> widget); the
+   rules below restyle that hook into the single card. */
+.hero-why{display:block;max-width:1040px;margin:18px auto 24px;background:#fff;
+  border:1px solid var(--line);border-radius:24px;box-shadow:var(--shadow);
+  padding:16px 22px 18px;text-align:center}
+.why-title{margin:0 0 12px;font-size:.8rem;font-weight:800;letter-spacing:.13em;
+  text-transform:uppercase;color:var(--orange-dark)}
+.why-items{display:flex;gap:14px}
+.why-item{flex:1 1 0;display:flex;align-items:center;justify-content:center;gap:10px;text-align:left}
+.why-item svg{flex:none}
+.why-item strong{font-size:.97rem;font-weight:700;color:var(--ink);line-height:1.3}
+@media(max-width:760px){
+  .hero-why{padding:14px 16px 16px}
+  .why-items{flex-direction:column;gap:10px}
+  .why-item{justify-content:flex-start}
+}
+
+/* ===== Fix 29 — FORM IN THE FIRST MOBILE SCREEN (owner, Dec 4, 2026) =====
+   The hero order is now subcopy -> booking widget -> "Why Choose Us"
+   card (Fix 29 markup move, all widths). On mobile the hero spacing
+   tightens so the widget starts inside the first 390x844 screen:
+   hero top padding, the subcopy's margins and the widget's own
+   spacing compress; the H1, the Google card and the subcopy text
+   are untouched. */
+@media(max-width:760px){
+  .hero-in{padding:22px 0 40px}
+  .hero .eyebrow{margin-bottom:6px}
+  .hero .sub{margin:12px auto 4px;line-height:1.5}
+  .hero-widget{margin-top:14px;padding:14px}
+  .hw-fields{gap:8px;margin-bottom:10px}
+  .hw-fields select{padding-top:10px;padding-bottom:10px}
+  .hero-why{margin:16px auto 20px}
+}
+
+/* ===== Fix 31 — WIDGET STEP FEEDBACK (owner, Dec 4, 2026) =====
+   Each hero-widget field is wrapped in .hw-field: a numbered step disc
+   (.hw-badge, 1-2-3-4) sits inside the pill's left edge; on a valid
+   selection the wrapper gains .is-done — the disc turns functional
+   green, a green circle-check (.hw-check) fades in before the chevron,
+   and the pill takes a green border + light green tint. With all four
+   done, the submit gains .hw-ready: a continuous gentle pulse (scale +
+   expanding brand-red halo) layered over the idle signature animation.
+   prefers-reduced-motion: no pulse/transitions; the ready state still
+   reads via a static halo. */
+.hw-field{position:relative}
+.hw-badge{position:absolute;left:8px;top:50%;transform:translateY(-50%);z-index:2;
+  width:23px;height:23px;border-radius:50%;background:var(--bg-soft);
+  border:1.5px solid var(--line);color:var(--muted);
+  font-size:.72rem;font-weight:700;line-height:1;
+  display:flex;align-items:center;justify-content:center;pointer-events:none;
+  transition:background .25s ease,border-color .25s ease,color .25s ease}
+.hw-fields select{padding-left:40px;padding-right:56px}
+.hw-check{position:absolute;right:34px;top:50%;z-index:2;pointer-events:none;
+  opacity:0;transform:translateY(-50%) scale(.5);
+  transition:opacity .25s ease,transform .25s ease}
+.hw-field.is-done select{border-color:var(--green);background-color:rgba(22,163,74,.06)}
+.hw-field.is-done .hw-badge{background:var(--green);border-color:var(--green);color:#fff}
+.hw-field.is-done .hw-check{opacity:1;transform:translateY(-50%) scale(1)}
+.hw-field.is-done select:focus{border-color:var(--blue)}
+@keyframes hwReadyPulse{
+  0%{transform:scale(1);box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 0 rgba(225,29,46,.35)}
+  50%{transform:scale(1.025)}
+  70%{box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 12px rgba(225,29,46,0)}
+  100%{transform:scale(1);box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 0 rgba(225,29,46,0)}}
+.hero-widget .btn.hw-ready{animation:hwReadyPulse 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){
+  .hw-badge,.hw-check{transition:none}
+  .hero-widget .btn.hw-ready{animation:none;box-shadow:0 12px 26px rgba(225,29,46,.28),0 0 0 4px rgba(225,29,46,.35)}
+}
+
+/* ===== Fix 32 — ALL BOOK BUTTONS TURN GREEN AT 4/4 (owner, Dec 4, 2026) =====
+   hwSync() toggles body.hw-all-done when the hero widget reaches 4/4.
+   Every primary Book CTA — the .btn-gold family (header, mobile menu,
+   widget submit, section CTAs, booking prompt, booking-form submit) and
+   the sticky bar's Book — switches from brand red to green; dropping
+   below 4/4 restores red. Shade: white on the functional green #16A34A
+   measures 3.30:1, below this site's 4.5:1 text floor, so the button
+   face uses the same hue's darker scale step #15803D (white: 5.02:1);
+   hover #166534 (5.94:1). The widget submit keeps its Fix 31 pulse —
+   only its face color changes. */
+.btn-gold{transition:background .25s ease,box-shadow .25s ease,border-color .25s ease,transform .18s ease}
+.sticky-bar a.book{transition:background .25s ease,box-shadow .25s ease,transform .18s ease}
+body.hw-all-done .btn-gold{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+body.hw-all-done .btn-gold:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+body.hw-all-done .sticky-bar a.book{background:#15803d;box-shadow:0 8px 20px rgba(21,128,61,.3)}
+body.hw-all-done .sticky-bar a.book:hover{background:#166534}
+body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::before{background:rgba(21,128,61,.18)}
+@media(prefers-reduced-motion:reduce){
+  .btn-gold,.sticky-bar a.book{transition:none}
+}
+
+/* ===== Fix 44 — HOMEPAGE HERO: LEMON SQUAD ELEMENT COUNT (owner, Dec 4, 2026) =====
+   The owner compared the two mobile first screens and found ours
+   "muy cargada": the homepage hero now carries the SAME 8 element
+   blocks as Lemon Squad's first screen — header (brand + hamburger
+   only) · ONE badge line ("Serving Cape Coral · Fort Myers and Surrounding Areas
+   ") · H1 (text unchanged) · ONE short paragraph · ONE
+   lead-in line · the widget · ONE CTA · ONE trust line. This
+   SUPERSEDES the Fix 23 hero Google card, the Fix 27 Why Choose Us
+   card placement and the Fix 35 first-screen SET (the Google
+   Reviews SECTION still follows the hero; the Why points live on
+   in the trust line; the request note + sample-report link moved
+   directly above the booking form). City heroes are untouched.
+   Widget step states (homepage script only): the first incomplete
+   step is .is-active — fully lit, ink border, its "Step X of 4"
+   tag showing; steps after it that are not done are .is-waiting
+   (muted to 50%); completed steps keep the Fix 31 green .is-done.
+   Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
+   takes Lemon Squad's dark photographic background treatment. The
+   photo is the existing real inspection asset
+   assets/img/carousel-mclaren-750s.jpg (2017 Jaguar F-TYPE SVR
+   at Porsche Fort Myers — dealer lettering and the
+   Fort Myers sign in frame, hood open; full-build curation swap,
+   Dec 4, 2026),
+   dimmed under a navy overlay; the booking widget remains the
+   bright white card and its CTA remains red. Homepage only. */
+.hero.hero-home{color:#fff;background-color:#050a14;
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s.jpg");;background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s.webp") type("image/webp"), url("../img/carousel-mclaren-750s.jpg") type("image/jpeg")).price-note{font-weight:800}.check{font-weight:700}
+  background-position:center 38%;background-repeat:no-repeat;background-size:cover}
+.hero-home .eyebrow-loc{color:#fff}
+.hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
+.hero-home h1 .gold{color:#fbbf24}
+.hero-home .sub,.hero-home .hw-lead{color:#fff}
+.hero-home .hero-trust{color:#e8eaed}
+.hero-home .hero-widget{background:#fff;border-color:rgba(255,255,255,.72);
+  box-shadow:0 24px 60px rgba(0,0,0,.42),var(--shadow-search)}
+.hero-home .hero-widget .btn-gold{background:var(--orange-cta);color:#fff}
+/* FULL BUILD (Dec 4, 2026): Fix 32 completion on the dark hero — the rule
+   above (specificity 0-3-0) outranked body.hw-all-done .btn-gold (0-2-1),
+   so the hero widget CTA never joined the green sweep at 4/4. These
+   selectors restore the owner's Fix 32 behavior on the homepage hero. */
+body.hw-all-done .hero-home .hero-widget .btn-gold{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+body.hw-all-done .hero-home .hero-widget .btn-gold:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+/* WIDGET-CTA-GREEN (Dec 4, 2026 — owner's live desktop test, 7:55 PM):
+   the second half of the same defect. At 4/4 the widget CTA gains
+   .hw-ready and its hwReadyPulse animation animates box-shadow in
+   brand red; a running CSS animation overrides EVERY normal
+   declaration for the animated property, so the button kept a red
+   shadow and red halo pulse over its face no matter what the face
+   rules said. The pulse itself is kept (owner: it may continue) —
+   under body.hw-all-done it simply runs green, on every widget page. */
+@keyframes hwReadyPulseGreen{
+  0%{transform:scale(1);box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 0 rgba(21,128,61,.35)}
+  50%{transform:scale(1.025)}
+  70%{box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 12px rgba(21,128,61,0)}
+  100%{transform:scale(1);box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 0 rgba(21,128,61,0)}}
+body.hw-all-done .hero-widget .btn.hw-ready{animation:hwReadyPulseGreen 1.6s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){
+  body.hw-all-done .hero-widget .btn.hw-ready{animation:none;box-shadow:0 12px 26px rgba(21,128,61,.28),0 0 0 4px rgba(21,128,61,.35)}}
+.hw-lead{text-align:center;color:var(--muted);font-size:1rem;margin:18px auto 0}
+.hero-trust{text-align:center;color:var(--muted);font-size:.92rem;line-height:1.5;margin:14px auto 0;max-width:62ch}
+.pre-form-note{text-align:center;margin:28px auto 4px}
+.mm-social{display:flex;gap:10px;margin-top:18px}
+.mm-social a{width:38px;height:38px;border-radius:50%;background:var(--bg-soft);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink)}
+.mm-social svg{width:19px;height:19px}
+.hw-field{transition:opacity .25s ease}
+.hw-field.is-waiting{opacity:.5}
+.hw-field.is-active select{border-color:var(--ink)}
+.hw-steptag{position:absolute;top:-9px;left:14px;z-index:3;pointer-events:none;white-space:nowrap;
+  background:var(--navy-brand);color:#fff;font-size:.6rem;font-weight:700;
+  letter-spacing:.08em;text-transform:uppercase;padding:2px 8px;border-radius:999px;
+  opacity:0;transform:translateY(2px);transition:opacity .25s ease,transform .25s ease}
+.hw-field.is-active .hw-steptag{opacity:1;transform:translateY(0)}
+.hero-home .hw-fields{row-gap:18px}
+@media(prefers-reduced-motion:reduce){
+  .hw-field,.hw-steptag{transition:none}
+}
+@media(max-width:760px){
+  .hero-home .hero-in{padding-top:2px}
+  .hero-home .eyebrow-loc{margin-bottom:8px;line-height:1.3;font-size:.68rem;letter-spacing:.06em}
+  .hero-home h1{font-size:1.875rem;line-height:1.07}
+  .hero-home .sub{margin:8px auto 0;font-size:15px;line-height:1.4}
+  .hero-home .hw-lead{margin-top:10px;font-size:15px}
+  .hero-home .hero-widget{margin-top:8px;padding:10px}
+  .hero-home .hw-fields{gap:16px 8px;margin-bottom:8px}
+  .hero-home .hw-fields select{padding-top:9px;padding-bottom:9px}
+  .hero-home .hero-widget .btn{padding-top:8px;padding-bottom:8px}
+  .hero-home .hero-trust{margin-top:10px;font-size:.85rem;line-height:1.45}
+}
+
+/* ===== Fixes 40-42 — BOOKING FORM: TRAP, DONE STATES, EASY RULES (owner, Dec 4, 2026) =====
+   Fix 40 is markup/JS only (the trap field renamed to the
+   non-semantic fieldRef; the .hp rule above is unchanged).
+   Fix 42 changed only the JS validation rules — no CSS.
+   Fix 41: a required field whose value currently validates takes
+   the widget's done language — green border, light green tint and
+   the green circle-check at the input's right edge (the .hw-check
+   disc rendered as a background, so no markup changes) — driven by
+   the .field-done class syncBookingDoneStates() toggles on the
+   .form-field wrapper. The submit button turns the Fix 32 green
+   (#15803D face / #166534 hover) only while EVERY required field
+   is valid (.form-ready). The two #bookingSubmit rules below take
+   this one button out of Fix 32's body.hw-all-done sweep: its color
+   is governed by the FORM's readiness, so a completed widget alone
+   no longer greens it (the owner's Fix 41 order supersedes that
+   single inclusion — every other Book CTA keeps Fix 32 behavior). */
+.form-field.field-done input:not(.field-invalid){border-color:var(--green);background-color:rgba(22,163,74,.06);
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Ccircle cx='12' cy='12' r='11' fill='%2316A34A'/%3E%3Cpath d='M8.2 12.6l2.5 2.5 5.1-5.6' fill='none' stroke='%23fff' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat:no-repeat;background-position:right 13px center;background-size:19px 19px;padding-right:2.7rem}
+.form-field.field-done input:focus{border-color:var(--blue);background-color:#fff}
+#bookingSubmit.form-ready{background:#15803d;box-shadow:0 12px 26px rgba(21,128,61,.28)}
+#bookingSubmit.form-ready:hover{background:#166534;box-shadow:0 16px 32px rgba(22,101,52,.32)}
+body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0 12px 26px rgba(225,29,46,.28)}
+/* Fix 43 (owner, Dec 4, 2026): the moment a valid send begins, the
+   submit drops .form-ready and gains .form-sending — the RED face for
+   the whole flight. The done-state sync is gated on bookingSubmitting,
+   so green cannot re-light mid-flight; on failure the class is removed
+   and the sync restores green only if the form is still fully valid;
+   after success + reset the button stays red (fields empty again). */
+#bookingSubmit.form-sending{background:#E11D2E;box-shadow:0 12px 26px rgba(225,29,46,.28)}
+
+/* ===== Fix 46 — HOMEPAGE HEADER REDESIGN + HERO AIR (owner, Dec 4, 2026) =====
+   Owner, reviewing the LIVE homepage on his phone: "Esto no me
+   gusta — todo apretado", then "Tienes vía libre para el diseño
+   del header" and the full professional-craft standard. HOMEPAGE
+   ONLY: every header rule is scoped under .hp-header (the class
+   exists only on the homepage's <header>); the other pages keep
+   their Fix 20/21/26 headers untouched. Composition: ONE dominant
+   brand element (logo mark + wordmark, the slogan demoted to a
+   quiet letterspaced bronze line under the name — set as live
+   text in the site type system, never raster), a clean red Book
+   pill from 720px up (below that the sticky Call/Book/Text bar
+   already keeps booking one tap away, so the phone bar stays
+   uncluttered), and the hamburger — brand + hamburger remain the
+   only navigation, the drawer model is unchanged. Craft applied:
+   professional bar height and padding rhythm (14px mobile /
+   16px desktop vertical, 20px side insets aligned to the page
+   grid), sticky with elevation ONLY once scrolled (.is-scrolled,
+   toggled by the homepage script — at rest the bar is flat with
+   a hairline, and being in-flow sticky it can never cover the
+   hero), >=44px tap targets (48px menu button, ~45px Book pill),
+   safe-area inset on top, focus-visible rings, and anchor
+   targets offset by scroll-margin so jumps never hide a section
+   top under the bar. The closed drawer also leaves the focus
+   order entirely (visibility), not just the visual order.
+   Hero air (the "todo apretado" half): the Fix 44 mobile
+   compaction (hero top padding 2px, 8-10px gaps) is replaced by
+   a generous, consistent rhythm — every gap below is a single
+   margin owned by the following block, nothing touches. The
+   widget's "Step X of 4" tag now floats fully in the field-row
+   gap above its field (26px row gap, ~4px clear above the tag
+   and ~6px below it) instead of straddling the pill, and the signature "Start
+   here" bubble no longer fires on the widget CTA (it floated
+   38px above the button, straight over the Model/City row) —
+   the nudge + ring stay, and the bubble keeps working on the
+   sticky bar's Book, where the space above it is open. */
+.hp-header{box-shadow:none;padding-top:env(safe-area-inset-top,0px);
+  transition:box-shadow .25s ease}
+.hp-header.is-scrolled{box-shadow:0 6px 24px rgba(15,23,42,.13)}
+.hp-header .wrap{width:min(1160px,100% - 40px)}
+.hp-header .header-in{gap:16px;padding:14px 0}
+.hp-header .brand{gap:13px}
+.hp-header .brand img{width:46px;height:46px;border-radius:12px;
+  box-shadow:0 1px 3px rgba(15,23,42,.28),0 0 0 1px rgba(15,23,42,.06)}
+.hp-header .brand-col{gap:0}
+.hp-header .brand-name{display:flex;flex-direction:column;align-items:flex-start;gap:2px}
+.hp-header .b-name{font-size:1.06rem;font-weight:700;letter-spacing:-.01em;line-height:1.15;white-space:nowrap}
+.hp-header .b-tag{font-size:.68rem;font-weight:600;letter-spacing:.14em;line-height:1.25;color:var(--amber-text);white-space:nowrap}
+.hp-header .hp-book{display:none}
+.hp-header .menu-btn{width:48px;height:48px;margin-left:auto;gap:5px}
+.hp-header .menu-btn i{width:21px}
+.hp-header .menu-btn:focus-visible,.hp-header .hp-book:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(min-width:720px){
+  .hp-header .header-in{padding:16px 0}
+  .hp-header .brand{gap:14px}
+  .hp-header .brand img{width:50px;height:50px;border-radius:13px}
+  .hp-header .b-name{font-size:1.14rem}
+  .hp-header .b-tag{font-size:.7rem}
+  .hp-header .hp-book{display:inline-flex;margin-left:auto;padding:.78rem 1.4rem;font-size:.93rem}
+  .hp-header .menu-btn{margin-left:14px}
+}
+@media(max-width:360px){
+  .hp-header .header-in{gap:12px}
+  .hp-header .brand{gap:10px}
+  .hp-header .brand img{width:42px;height:42px}
+  .hp-header .b-name{font-size:.97rem}
+  .hp-header .b-tag{font-size:.61rem;letter-spacing:.11em}
+  .hp-header .menu-btn{width:46px;height:46px}
+}
+@media(max-width:560px){
+.hp-header .header-in{gap:6px}
+.hp-header .brand{gap:6px}
+.hp-header .brand img{width:32px;height:32px}
+.hp-header .b-name{font-size:.86rem}
+.hp-header .b-tag{font-size:.5rem;letter-spacing:.05em}
+.hp-header .home-btn{width:44px;height:44px}
+.hp-header .menu-btn{width:44px;height:44px}
+}
+.mobile-menu{visibility:hidden;transition:transform .28s ease,visibility 0s linear .28s}
+.mobile-menu.open{visibility:visible;transition:transform .28s ease}
+section[id]{scroll-margin-top:88px}
+/* Hero rhythm — desktop values; the <=760 block below owns mobile. */
+.hero-home .hero-in{padding:64px 0 72px}
+.hero-home .eyebrow-loc{margin-bottom:16px}
+.hero-home h1{line-height:1.12}
+.hero-home .sub{margin:18px auto 0}
+.hero-home .hw-lead{margin-top:16px}
+.hero-home .hero-widget{margin-top:22px;padding:28px 22px 22px}
+.hero-home .hw-fields{row-gap:26px;margin-bottom:18px}
+.hero-home .hero-trust{margin-top:20px}
+.hero-home .hero-carousel{margin-top:44px}
+.hw-steptag{top:-22px;left:16px;line-height:1.2}
+.hero-widget .book-attention::after{display:none}
+@media(max-width:760px){
+  .hero-home .hero-in{padding:36px 0 52px}
+  .hero-home .eyebrow-loc{margin-bottom:14px}
+  .hero-home h1{font-size:2rem;line-height:1.12}
+  .hero-home .sub{margin:16px auto 0;font-size:.97rem;line-height:1.55}
+  .hero-home .hw-lead{margin-top:14px}
+  .hero-home .hero-widget{margin-top:18px;padding:26px 16px 18px}
+  .hero-home .hw-fields{gap:26px 10px;margin-bottom:16px}
+  .hero-home .hw-fields select{padding-top:12px;padding-bottom:12px}
+  .hero-home .hero-trust{margin-top:18px;line-height:1.5}
+  .hero-home .hero-carousel{margin-top:30px}
+}
+
+/* ===== Fix 48 — DARK PHOTO HEROES ON EVERY MAIN PAGE (owner, Dec 5, 2026) =====
+   Every main page hero now carries a real-inspection cover photo as its
+   background — the treatment the homepage has had since Fix 44 (and that
+   the live site had with the AMG G 63 at Kia of Cape Coral): the city's
+   .hero-media photo goes full-bleed under the same navy overlay gradient,
+   content on top in the homepage's proven light palette. Every page's
+   photo is different (see GRAFT.md Fix 48 for the assignment table).
+   Homepage (.hero-home) is untouched — it already has the treatment. */
+.hero:not(.hero-home){background-color:#050a14;color:#fff}
+.hero:not(.hero-home)::before{content:"";position:absolute;inset:0;z-index:1;
+  background:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%)}
+.hero:not(.hero-home) .eyebrow{color:#fff}
+.hero:not(.hero-home) h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
+.hero:not(.hero-home) h1 .gold{color:#fbbf24}
+.hero:not(.hero-home) .sub{color:#fff}
+.hero:not(.hero-home) .hero-note{color:#e8eaed}
+.hero:not(.hero-home) .hero-note strong{color:#fff}
+
+/* ===== Fix 49 — PERFORMANCE & ACCESSIBILITY PASS (Dec 5, 2026) =====
+   Footer legal links are underlined so they are distinguishable in the
+   text block without relying on color alone (WAVE/Lighthouse
+   link-in-text-block). The homepage hero swaps to its right-sized mobile
+   photo under 721px. (A content-visibility experiment for below-fold
+   sections was tried and reverted in this same pass: skipped subtrees
+   freeze the Book buttons' color transitions and break the measured
+   anchor landing on #contact — the Fix 32/47 gates caught both.) */
+.footer-bottom a{text-decoration:underline;text-underline-offset:2px}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s.webp") type("image/webp"), url("../img/carousel-mclaren-750s.jpg") type("image/jpeg"))}}
+/* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
+Footer links were rendering as default browser blue/underlined on pages whose
+footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
+styles EVERY footer the same way, turns footer social links into navy circle icon
+buttons, makes headings on navy/dark bands white, and gives blog pages the site's
+steel-tint background (#edf1f7, the .section.soft tint in this file). */
+/* Every footer, classed or plain: navy footer, light-grey links, no blue, no resting underline. */
+footer,.site-footer{background:#050a14;color:#cbd5e1}
+footer a,.site-footer a{color:#cbd5e1;text-decoration:none}
+footer a:hover,footer a:focus-visible,.site-footer a:hover,.site-footer a:focus-visible{color:#c9a227;text-decoration:underline;text-underline-offset:2px}
+footer h3,.site-footer h3{color:#fff}
+footer .footer-bottom,.site-footer .footer-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
+footer .footer-bottom a,.site-footer .footer-bottom a{color:#cbd5e1;text-decoration:none}
+footer .footer-bottom a:hover,footer .footer-bottom a:focus-visible,.site-footer .footer-bottom a:hover,.site-footer .footer-bottom a:focus-visible{color:#c9a227;text-decoration:underline;text-underline-offset:2px}
+/* Footer social links as navy circle icon buttons with white/gold glyphs. */
+footer .footer-social,footer .social,.site-footer .footer-social,.site-footer .social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer .footer-social a,footer .social a,.site-footer .footer-social a,.site-footer .social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#101827;border:1px solid rgba(201,162,39,.45);color:#fff;text-decoration:none;flex:0 0 auto}
+footer .footer-social a svg,footer .social a svg,.site-footer .footer-social a svg,.site-footer .social a svg{width:20px;height:20px;fill:currentColor;display:block}
+footer .footer-social a:hover,footer .footer-social a:focus-visible,footer .social a:hover,footer .social a:focus-visible,.site-footer .footer-social a:hover,.site-footer .footer-social a:focus-visible,.site-footer .social a:hover,.site-footer .social a:focus-visible{background:#c9a227;border-color:#c9a227;color:#101827;text-decoration:none}
+/* Headings inside navy/dark bands must be white (site h1/h2 default is navy #101827). */
+.cta h1,.cta h2,.cta h3,.cta h4,.cta-band h1,.cta-band h2,.cta-band h3,.cta-band h4,.page-hero h1,.page-hero h2,.page-hero h3,.hero h1,.hero h2,.dark-band h1,.dark-band h2,.dark-band h3{color:#fff}
+.cta,.cta-band{color:#fff}
+.cta p,.cta-band p{color:#e8eaed}
+[style*="#101827"] h1,[style*="#101827"] h2,[style*="#101827"] h3,[style*="050a14"] h1,[style*="050a14"] h2,[style*="050a14"] h3{color:#fff}
+/* Blog pages: same tinted background as the site's soft sections, not flat white. */
+body:has(.article),body:has(.post-card){background:#edf1f7}
+/* ===== Fix 51 — FOOTER SOCIAL TEXT LINKS BECOME ICON BUTTONS (owner, Dec 7, 2026) =====
+The blog (and sample-report) footers link the socials as plain text ("Facebook", ...).
+This block renders those links as navy circle icon buttons: the text is kept in the DOM
+for screen readers but hidden visually, and the glyph is the site's own SVG path for
+that network (same paths as the header/mobile-menu icons), shown white on the navy
+circle, gold circle on hover/focus. No link destination changes. */
+footer .social a,footer .footer-social a,.social-row a{font-size:0;line-height:0}
+.social-row a{width:40px;height:40px;border-radius:50%;padding:0;display:inline-flex;align-items:center;justify-content:center}
+/* ===== Fix 52 — do not double the glyph where a social link already has inline SVG =====
+The sample-report page's .social-row links already contain inline SVG glyphs (Fix 19).
+Fix 51's ::before glyph is only for text-only social links (blog footers, homepage
+footer-social); where a link already carries an <svg>, hide the ::before glyph. */
+footer a:has(>svg)::before,.social-row a::before{display:none}
+/* ===== Blog redesign, Dec 7 2026 — article components + foot-social + shared tinted body =====
+The site's tinted background is #edf1f7 (the .section.soft steel tint). The shared body
+was flat white, so blog pages could never match the main site; the body is now that
+same tint site-wide. Homepage and service pages are unchanged visually: their
+sections are full-width and carry their own white/tinted backgrounds. */
+body{background:#edf1f7}
+/* Blog footers use .foot-social (not .footer-social): same navy circle icon buttons. */
+footer .foot-social{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
+footer .foot-social a{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;background:#101827;border:1px solid rgba(201,162,39,.45);color:#fff;text-decoration:none;flex:0 0 auto}
+footer .foot-social a svg{width:20px;height:20px;fill:currentColor;display:block}
+footer .foot-social a:hover,footer .foot-social a:focus-visible{background:#c9a227;border-color:#c9a227;color:#101827;text-decoration:none}
+footer .foot-social a{font-size:0;line-height:0}
+footer .foot-bottom{border-top:1px solid rgba(255,255,255,.12);color:#94a3b8}
+/* Reading progress bar (gold, 3px, fixed at the very top; width set by inline JS). */
+.blog-progress{position:fixed;top:0;left:0;height:3px;width:0;background:#c9a227;z-index:9999}
+/* Article breadcrumb on the tinted background: navy links, never default blue. */
+.blog-crumbs{padding:14px 0 0;font-size:14px;color:#5b6b82}
+.blog-crumbs a{color:#101827;text-decoration:none;font-weight:600}
+.blog-crumbs a:hover,.blog-crumbs a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+.blog-crumbs span{color:#5b6b82}
+/* Gold uppercase kicker above the article H1. */
+.blog-kicker{color:#c9a227;text-transform:uppercase;letter-spacing:.12em;font-weight:700;font-size:13px;margin:0 0 10px}
+/* Trust row: round logo avatar + byline, thin navy rule below. */
+.blog-trust{display:flex;gap:14px;align-items:center;margin:8px 0 0}
+.blog-trust-avatar{width:56px;height:56px;border-radius:50%;object-fit:cover;border:2px solid #c9a227;flex:0 0 auto}
+.blog-trust-meta strong{display:block;color:#101827;font-size:15px}
+.blog-trust-meta span{color:#5b6b82;font-size:14px}
+.blog-trust-rule{border:0;border-top:1px solid #101827;margin:18px 0 0;opacity:.25}
+/* Hero figure: 16:9 own photo + teaching caption. */
+.blog-hero-figure{margin:28px 0}
+.blog-hero-figure img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;display:block}
+.blog-hero-figure figcaption{font-size:14px;color:#5b6b82;margin-top:8px;line-height:1.5}
+/* Short Answer box: navy, white text, gold heading. */
+.short-answer{background:#101827;color:#fff;border-radius:12px;padding:24px;margin:28px 0}
+.short-answer h2{color:#c9a227;text-transform:uppercase;font-size:16px;letter-spacing:.1em;margin:0 0 12px}
+.short-answer p{color:#fff}
+.short-answer ul{margin:12px 0 0;padding-left:20px}
+.short-answer li{margin:8px 0;color:#e8eaed}
+.short-answer li strong{color:#fff}
+.short-answer a{color:#c9a227}
+/* On-this-page TOC: light-grey details box, numbered links. */
+.blog-toc{background:#f1f3f5;border:1px solid #dbe1e8;border-radius:12px;padding:16px 20px;margin:28px 0}
+.blog-toc summary{font-weight:700;color:#101827;cursor:pointer;font-size:16px}
+.blog-toc ol{margin:12px 0 0;padding-left:22px}
+.blog-toc li{margin:6px 0}
+.blog-toc a{color:#101827;text-decoration:none}
+.blog-toc a:hover,.blog-toc a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+/* Checklist: gold check marks instead of numbers. */
+.checklist{list-style:none;padding-left:0}
+.checklist li{position:relative;padding-left:30px;margin:12px 0}
+.checklist li::before{content:"\2713";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
+/* Gold-bordered warning callout. */
+.callout{border:2px solid #c9a227;border-left-width:6px;background:#fffdf5;border-radius:8px;padding:16px 18px;margin:24px 0}
+.callout p{margin:0}
+/* Stat row: three big gold numbers on a navy band. */
+.stat-row{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;background:#101827;border-radius:12px;padding:22px;margin:28px 0;text-align:center}
+.stat strong{display:block;color:#c9a227;font-size:34px;line-height:1.1}
+.stat span{color:#e8eaed;font-size:14px}
+@media(max-width:640px){.stat-row{grid-template-columns:1fr;gap:18px}.stat strong{font-size:30px}}
+/* Mid-article / final CTA bands: navy, white headline, gold button with navy text. */
+.blog-cta{background:#101827;color:#fff;border-radius:12px;padding:32px 24px;text-align:center;margin:32px 0}
+.blog-cta h2{color:#fff;font-size:28px;margin:0 0 10px}
+.blog-cta p{color:#e8eaed}
+.blog-cta .btn-gold{display:inline-block;margin-top:6px}
+.blog-final-cta{padding:40px 24px}
+.blog-final-cta h2{font-size:32px}
+.blog-cta-rating{color:#c9a227;font-weight:700;margin-top:14px}
+/* How-we-inspect mini-block (white card on the tint). */
+.how-inspect{background:#fff;border:1px solid #dbe1e8;border-radius:12px;padding:22px;margin:28px 0}
+.how-inspect h2{margin-top:0}
+.how-inspect ul{margin:10px 0;padding-left:20px}
+.how-inspect li{margin:8px 0}
+.how-inspect a{color:#b78f1d}
+/* FAQ accordion. */
+.blog-faq-item{border:1px solid #dbe1e8;border-radius:10px;background:#fff;margin:10px 0}
+.blog-faq-item summary{padding:16px 18px;font-weight:700;color:#101827;cursor:pointer;list-style:none}
+.blog-faq-item summary::-webkit-details-marker{display:none}
+.blog-faq-item p{padding:0 18px 16px;margin:0}
+/* Verdict box: light background, gold edge. */
+.verdict{background:#f8f9fa;border-left:4px solid #c9a227;border-radius:8px;padding:20px;margin:28px 0}
+.verdict p{margin:0}
+/* Author box: round logo avatar. */
+.author-box{display:flex;gap:16px;align-items:center;background:#fff;border:1px solid #dbe1e8;border-radius:12px;padding:20px;margin:32px 0}
+.author-box img{width:72px;height:72px;border-radius:50%;object-fit:cover;border:2px solid #c9a227;flex:0 0 auto}
+.author-box h3{margin:0 0 4px;color:#101827;font-size:18px}
+.author-box p{margin:0;color:#5b6b82;font-size:15px}
+/* Related cards. */
+.related h2{margin:0 0 16px}
+.related-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.related-card{background:#fff;border:1px solid #dbe1e8;border-radius:12px;overflow:hidden}
+.related-card img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block}
+.related-card h3{font-size:17px;padding:14px 16px 0;margin:0}
+.related-card h3 a{color:#101827;text-decoration:none}
+.related-card h3 a:hover,.related-card h3 a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+.related-card p{padding:8px 16px 16px;margin:0;color:#5b6b82;font-size:14px}
+@media(max-width:1020px){.related-grid{grid-template-columns:repeat(2,1fr)}}@media(max-width:720px){.related-grid{grid-template-columns:1fr}}
+/* ===== Blog redesign, Dec 7 2026 — blog index components ===== */
+/* Featured card: SAME vertical format as every blog card — photo on top at full
+   card width, text below (permanent uniformity rule, Dec 13 2026; the old
+   two-column featured rules are removed in the uniformity fix block below). */
+.post-featured .post-kicker{color:#b78f1d}
+/* Category pills: plain labels, except Buying Guides which links to the one guide. */
+.blog-pills{display:flex;gap:10px;flex-wrap:wrap;margin:28px 0}
+.blog-pills .pill{display:inline-block;background:#fff;border:1px solid #dbe1e8;border-radius:999px;padding:8px 16px;font-weight:600;color:#101827;font-size:14px}
+.blog-pills a.pill{text-decoration:none}
+.blog-pills a.pill:hover,.blog-pills a.pill:focus-visible{border-color:#c9a227;color:#b78f1d}
+/* Trust strip: navy band with the site's proof points. */
+.blog-trust-strip{background:#101827;color:#fff;padding:18px 0;margin:0}
+.blog-trust-strip .wrap{display:flex;gap:24px;flex-wrap:wrap;justify-content:center}
+.blog-trust-strip span{color:#fff;font-weight:600;font-size:15px}
+/* Start-here 3-step path. */
+.start-here{background:#fff;border:1px solid #e3e8ef;border-radius:14px;padding:24px;margin:28px 0}
+.start-here h2{margin:0}
+.start-here ol{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;list-style:none;padding:0;margin:16px 0 0}
+.start-here li strong{display:block;color:#c9a227;font-size:22px;margin-bottom:4px}
+.start-here li a{color:#101827;font-weight:700;text-decoration:none}
+.start-here li a:hover,.start-here li a:focus-visible{color:#b78f1d;text-decoration:underline;text-underline-offset:2px}
+@media(max-width:720px){.start-here ol{grid-template-columns:1fr}}
+/* ===== Blog redesign, Dec 7 2026 — gold blog button + checklist areas + callout list =====
+The site's .btn-gold is the red Book button; the blog template's CTA button is genuinely
+gold #c9a227 with navy #101827 text, so it gets its own class. .checklist-areas is the
+includes section: its area paragraphs get gold check marks without any wording change. */
+.btn-blog-gold{background:#c9a227;color:#101827;border:1px solid #c9a227}
+.btn-blog-gold:hover,.btn-blog-gold:focus-visible{background:#b78f1d;border-color:#b78f1d;color:#101827}
+.content a.btn-blog-gold{color:#101827;text-decoration:none}
+.content a.btn-blog-gold:hover,.content a.btn-blog-gold:focus-visible{background:#b78f1d;border-color:#b78f1d;color:#101827;text-decoration:none}
+.checklist-areas p{position:relative;padding-left:30px;margin:12px 0}
+.checklist-areas p::before{content:"✓";position:absolute;left:0;top:0;color:#c9a227;font-weight:700}
+.callout ul{margin:0;padding-left:20px}
+.callout li{margin:6px 0}
+/* ===== Blog index fix, Dec 7 2026 — kicker + start-here width =====
+   The kicker gets the same gold uppercase treatment as .post-meta. The
+   start-here block is centred at the blog content width. (This block originally
+   also made the featured card a two-column flex row; that layout was removed
+   Dec 13 2026 by the uniformity fix below — do not reintroduce it.) */
+/* ===== Blog card uniformity fix, Dec 13 2026 =====
+   ALL blog cards share ONE format (Maikel's permanent uniformity rule): photo on
+   top at full card width in the uniform 16:9 cover format, text below, no dead
+   space inside the card. The featured card's old two-column flex row (420px
+   thumb beside a taller text column) left a large white gap under its photo and
+   made it look different from every other card — it is now a plain block,
+   structurally identical to a standard .post-card at every width. */
+.post-featured{display:block}
+.post-featured .post-thumb{display:block;margin-bottom:16px}
+.post-featured .post-thumb img{width:100%;height:auto;display:block;border-radius:10px}
+/* ===== Blog card image format fix, Dec 12 2026 =====
+   A card thumb whose img carries width/height attributes but whose CSS sets no
+   height or aspect-ratio renders at the attribute height while max-width squeezes
+   the width — on the blog index a 1200x900 engine photo showed as a stretched
+   277x900 tower, and related-card thumbs rendered 450px tall instead of their
+   declared 16/9. Pin every post-card thumb to the featured card's 16/9 cover
+   format (the height:auto on .related-card img above does the same there). */
+.post-card .post-thumb img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;border-radius:10px}
+.post-kicker{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:#b78f1d;font-weight:700;margin:0 0 8px}
+.start-here{max-width:820px;margin-left:auto;margin-right:auto}
+@media(max-width:720px){.post-featured{display:block}.post-featured .post-thumb{margin-bottom:16px}}
+/* ===== Blog footer layout + blog carousel frame, Dec 7 2026 =====
+   Plain <footer> stacked lists: the homepage footer stacks its links
+   because it uses <ul> grids (.site-footer ul{display:grid;gap:8px}).
+   The blog/location footers use .foot-col with bare links and had no
+   layout rules, so the links ran on as one continuous string. Give them
+   the same stacked-list layout (brand column excluded so the social
+   icon buttons keep their flex row; the Book button keeps its styling).
+   Blog carousel frame: the article carousel reuses the homepage
+   .hero-carousel component, but the owner requires the blog frame to
+   sit inside the ~700px reading column at a strict 16:9 on all
+   viewports, never a full-bleed billboard. */
+.foot-grid{display:grid;gap:30px}
+@media(min-width:860px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr 1fr}}
+.foot-col:not(.foot-brand) a:not(.btn){display:block;padding:6px 0}
+#blogCarousel{max-width:700px}
+/* Keep the blog carousel photos cropped to fill (object-fit:cover) on
+   every viewport: the homepage carousel also uses object-fit:cover, so
+   the blog's 4:3 photos fill the 16:9 frame with no letterboxing. */
+#blogCarousel .hc-slide img{aspect-ratio:16/9;object-fit:cover}
+/* ===== Navy-component text inside .content, Dec 7 2026 =====
+   The article's inline <style> sets .content p / .content strong to
+   dark slate. Those rules have the same specificity as the component
+   rules in this file but the inline sheet comes later in the document,
+   so they were winning inside every navy component: the stat numbers
+   rendered navy-on-navy (invisible) and the Short Answer / mid-CTA
+   paragraphs rendered dark on navy. These .content-scoped rules
+   outrank them. */
+.content .stat strong{color:#c9a227}
+.content .short-answer p{color:#fff}
+.content .short-answer a{color:#c9a227}
+.content .blog-cta p{color:#e8eaed}
+.content .blog-cta h2{color:#fff}
+
+/* ===== 2026-12-09 follow-up: desktop header trio, mobile header social, top trio removed, FAQ phone hardening, pricing hero ===== */
+.sticky-bar.top-bar{display:none!important}
+.hdr-call,.hdr-text{display:none}
+@media (min-width:721px){
+.site-header .wrap{flex-wrap:nowrap}
+.hdr-call,.hdr-text{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Plus Jakarta Sans,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.hdr-call{background:#2563eb;color:#fff}
+.hdr-text{background:#fff;color:#0b1220;border:1px solid #cbd5e1}
+.hdr-social{display:none!important}
+}
+.hdr-social{display:none}
+@media (max-width:720px){
+.hdr-social{display:inline-flex;align-items:center;gap:3px;margin-left:4px}
+.hdr-social a{flex:none;width:22px;height:22px;border-radius:50%;background:#101827;border:1px solid #c9a227;display:inline-flex;align-items:center;justify-content:center}
+.hdr-social a svg{width:13px;height:13px;display:block}
+.hdr-social a img{width:13px;height:13px;display:block}
+.brand-logo img{width:28px;height:28px}
+.brand .b-name{font-size:.68rem}.brand .b-tag{font-size:.46rem;letter-spacing:.03em}.brand{gap:4px}.header-in{gap:3px}.brand{min-width:auto}
+.site-header .home-btn{width:32px;height:32px}
+.site-header .home-btn svg{width:18px;height:18px}
+.menu-btn{width:34px;height:34px}@media (max-width:560px){.brand-logo img{width:28px;height:28px}.brand .b-name{font-size:.66rem}.brand .b-tag{font-size:.45rem}.site-header .home-btn{width:32px;height:32px}.menu-btn{width:34px;height:34px}.site-header .wrap{padding-left:6px;padding-right:6px}}
+.site-header .wrap{padding-left:6px;padding-right:6px}
+}
+@media (max-width:720px){
+section[id]{scroll-margin-top:118px}
+.mobile-menu{pointer-events:none}
+.mobile-menu.open{pointer-events:auto}
+.faq details summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.faq details.reveal{opacity:1!important;transform:none!important}
+}
+.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),image-set(url("../img/cover-jaguar-ftype-svr.webp") type("image/webp"), url("../img/cover-jaguar-ftype-svr.jpg") type("image/jpeg"))background-size:cover;background-position:center;color:#fff}
+.pricing-hero .eyebrow{color:#f5c044}
+.pricing-hero h1{color:#fff}
+.pricing-hero .lede{color:#e8eef7}
+.pricing-hero h2{color:#fff}
+.pricing-hero .price-note{color:#f5c044}
+#inspection{padding-top:28px}.site-header .home-btn{display:none!important}.hdr-social a:visited,.hdr-social a:hover,.hdr-social a:active,.hdr-social a:focus,.hdr-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}.hdr-social a:visited svg,.hdr-social a:hover svg,.hdr-social a:active svg,.hdr-social a:focus svg,.hdr-social a:focus-visible svg{fill:#fff}footer .footer-social a:visited,footer .footer-social a:hover,footer .footer-social a:active,footer .footer-social a:focus,footer .footer-social a:focus-visible,footer .foot-social a:visited,footer .foot-social a:hover,footer .foot-social a:active,footer .foot-social a:focus,footer .foot-social a:focus-visible,footer .social a:visited,footer .social a:hover,footer .social a:active,footer .social a:focus,footer .social a:focus-visible,.site-footer .footer-social a:visited,.site-footer .footer-social a:hover,.site-footer .footer-social a:active,.site-footer .footer-social a:focus,.site-footer .footer-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}footer .footer-social a:visited svg,footer .footer-social a:hover svg,footer .footer-social a:active svg,footer .footer-social a:focus svg,footer .footer-social a:focus-visible svg,footer .foot-social a:visited svg,footer .foot-social a:hover svg,footer .foot-social a:active svg,footer .foot-social a:focus svg,footer .foot-social a:focus-visible svg,footer .social a:visited svg,footer .social a:hover svg,footer .social a:active svg,footer .social a:focus svg,footer .social a:focus-visible svg,.site-footer .footer-social a:visited svg,.site-footer .footer-social a:hover svg,.site-footer .footer-social a:active svg,.site-footer .footer-social a:focus svg,.site-footer .footer-social a:focus-visible svg{fill:#fff}@media (min-width:721px){.hdr-call,.hdr-text,.site-header .hp-book{height:42px;padding:0 20px;border-radius:999px;font-size:.95rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.header-in{gap:10px}.site-header{border-bottom:1px solid #c9a227}}@media (max-width:380px){.brand-logo img{width:26px;height:26px}.brand .b-name{font-size:.64rem}.brand .b-tag{font-size:.42rem}.menu-btn{width:32px;height:32px}.site-header .wrap{padding-left:4px;padding-right:4px}.hdr-social{gap:2px}}
+@media (min-width:721px){.hp-header .hp-book{height:42px;padding:0 20px;border-radius:999px;font-size:.95rem;font-weight:700;margin-left:0}.hdr-call{margin-left:auto}.hp-header .menu-btn{margin-left:0}}
+/* === MENU RESTYLE — Dec 12, 2026 (Maikel): navy gradient panel (no plain white),
+   numbered items 01..N in gold, staggered cascade on open. Appended last so it
+   wins over the base .mobile-menu rules above at equal specificity. === */
+.mobile-menu{
+  background:linear-gradient(165deg,#0b1220 0%,#111827 52%,#0d1526 100%);
+  border-top:3px solid #c9a227;
+  padding:22px 22px 30px;
+}
+@media(min-width:960px){
+  .mobile-menu{padding-left:max(22px,calc((100vw - 760px)/2));padding-right:max(22px,calc((100vw - 760px)/2))}
+}
+.mobile-menu .mm-head{color:#fff;border-bottom:1px solid rgba(201,162,39,.45);padding-bottom:14px}
+.mobile-menu .mm-close{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.35);color:#fff}
+.mobile-menu .mm-close:hover,.mobile-menu .mm-close:focus-visible{border-color:var(--gold);color:var(--gold)}
+.mobile-menu a.mm-link{
+  display:flex;align-items:baseline;gap:14px;
+  color:#eef1f5;font-size:1.22rem;font-weight:600;
+  padding:13px 10px;border-bottom:1px solid rgba(255,255,255,.10);border-radius:8px;
+  transition:background .18s ease,color .18s ease,padding-left .18s ease;
+}
+.mobile-menu a.mm-link:hover{background:rgba(251,191,36,.10);color:#fff;padding-left:16px}
+.mobile-menu a.mm-link:focus-visible{background:rgba(251,191,36,.10);color:#fff;box-shadow:inset 0 0 0 2px var(--gold);outline:none}
+.mobile-menu .mm-num{
+  color:var(--gold);font-size:.78rem;font-weight:800;letter-spacing:.14em;
+  min-width:2.2ch;flex:none;font-variant-numeric:tabular-nums;
+}
+.mobile-menu .btn-outline{background:transparent;border-color:rgba(255,255,255,.55);color:#fff}
+.mobile-menu .mm-social a{background:rgba(255,255,255,.07);border-color:rgba(255,255,255,.22);color:#fff}
+.mobile-menu .mm-social a:hover{border-color:var(--gold);color:var(--gold)}
+@keyframes mmCascade{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.mobile-menu.open a.mm-link,
+.mobile-menu.open .btn,
+.mobile-menu.open .mm-social{
+  animation:mmCascade .30s cubic-bezier(.22,.8,.36,1) both;
+  animation-delay:calc(var(--i,1)*55ms);
+}
+@media (prefers-reduced-motion: reduce){
+  .mobile-menu.open a.mm-link,
+  .mobile-menu.open .btn,
+  .mobile-menu.open .mm-social{animation:none}
+  .mobile-menu{transition:none}
+  .mobile-menu a.mm-link{transition:none}
+}
+
+/* ===== Footer Google-rating button — Dec 12, 2026 (Maikel) =====
+   The blog footers' plain-text "Rated 5.0 on Google" line is now the
+   site's standard .hero-trust-card (Google logo + 5.0 + gold stars +
+   190 reviews, same share.google destination as every hero badge).
+   The .foot-col stacked-link rule above would force it to
+   display:block with 6px 0 padding; this equal-specificity rule,
+   appended later, restores the pill layout inside the footer column. */
+.foot-col:not(.foot-brand) a.hero-trust-card{display:inline-flex;padding:5px 12px;margin-top:10px}
+
+/* ===== Footer Google-rating badge, main (.site-footer) variant — Dec 12, 2026 =====
+   The main footer's Contact column now ends with the same standard
+   .hero-trust-card badge as the heroes and blog footers. The generic
+   footer link rules (.site-footer a color, footer a:hover underline)
+   outrank the badge's own ink color, so restore the pill's ink text
+   and no-underline inside .site-footer only. */
+.site-footer a.hero-trust-card{display:inline-flex;color:var(--ink);text-decoration:none}
+.site-footer a.hero-trust-card:hover,.site-footer a.hero-trust-card:focus-visible{color:var(--ink);text-decoration:none}
+
+/* ===== Limitations / conditional-inclusion card icons — Dec 20, 2026 (Maikel, mockup v2 approved) =====
+   Home #limitations exclusions carry a soft-red circle with a red X (.ic-no);
+   #access-included conditional inclusions carry a soft-amber circle with an
+   amber check + clock badge (.ic-cond). Included-items cards elsewhere keep
+   the standard green check. */
+.card .ic.ic-cond{background:#fef3c7;color:#b45309}
+.card .ic.ic-cond svg{stroke:#b45309}
+.card .ic.ic-no{background:#fee2e2;color:#dc2626}
+.card .ic.ic-no svg{stroke:#dc2626}
+@media(max-width:959px){
+  .card .ic.ic-cond{background:#fef3c7}
+  .card .ic.ic-no{background:#fee2e2}
+}
+
+/* ===== MOCKUP DESIGN LAYER — adopted type scale (NOTES §9) ===== */
+body{line-height:1.625}
+h2{font-size:24px;line-height:1.25;font-weight:700;letter-spacing:-.025em}
+@media(min-width:640px){h2{font-size:28px}}
+.btn{font-size:16px;font-weight:600}
+.hero h1{font-size:36px;line-height:1.08;font-weight:800;letter-spacing:-.035em}
+@media(min-width:640px){.hero h1{font-size:48px}}
+@media(min-width:1024px){.hero h1{font-size:54px}}
+.hero .sub{font-size:15px;line-height:1.625}
+@media(min-width:640px){.hero .sub{font-size:17px}}
+.eyebrow-loc{font-size:13px;font-weight:600}
+form label,.bk-field label,.field label{font-size:13px;font-weight:600}
+
+/* ===== MOCKUP DESIGN LAYER — desktop header quick links + brand fix (§8) ===== */
+.hq-nav{display:none}
+@media(min-width:1024px){
+  .hq-nav{display:flex;align-items:center;gap:15px;margin:0 auto 0 34px}
+  .hq-nav a{font-size:14px;font-weight:600;color:#1f2937;text-decoration:none;white-space:nowrap}
+  .hq-nav a:hover{color:#b8860b}
+}
+@media(min-width:1024px) and (max-width:1279px){
+  .hq-nav a:nth-child(n+5){display:none}
+  .hq-nav{gap:14px;margin-left:16px}
+}
+@media(min-width:1024px){
+  header .brand .b-name{font-size:1rem}
+  header .brand .b-tag{font-size:.52rem;letter-spacing:.05em}
+  .hq-nav{margin-left:40px}
+}
+@media(min-width:1024px) and (max-width:1279px){
+  .hq-nav{margin-left:26px}
+}
+
+/* ===== MOCKUP DESIGN LAYER — §8 text-color tokens + contrast fixes (Dec 24, 2026) =====
+   Token values per competitor-code-analysis ANALYSIS.md §8.1. --ink/--muted/--gold
+   are redefined to the token values (later :root wins); offenders measured in the
+   live contrast audit (evidence/contrast-audit-live.txt) are repointed below. */
+:root{--ink:#101827;--muted:#5B6B82;--gold:#C9A227;--gold-2:#C9A227;
+--navy:#101827;--navy-deep:#0B1220;--gold-token:#C9A227;--gold-hover-token:#B78F1D;
+--slate-token:#5B6B82;--slate-dark-token:#3D4B61;--border-token:#DBE1E8;--page-token:#F4F6F9}
+.stars,.hero-trust-card .hero-trust-stars{color:#B78F1D}
+p.hw-benefits{color:#3D4B61}
+.hero p.hw-benefits{color:#E8EDF3}
+.hw-field.is-done .hw-badge{background:#15803d;border-color:#15803d}
+.review-toggle:hover{color:#101827}
+.trust .t-item small{color:#3D4B61}
+
+/* ===== MOCKUP DESIGN LAYER — header buttons, Jakarta scale step (Dec 24, 2026) =====
+   Quick links sit at 14px/600; the header buttons take the same scale step:
+   14px/600, padding 9px 16px (from 15.2px/700, 11-12.5px x 18-22px, 42px tall). */
+header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16px}
+.hp-header .hp-book{font-size:14px;font-weight:600;padding:9px 16px}
+
+/* ===== MOCKUP DESIGN LAYER — home reviews carousel (Dec 24, 2026) =====
+   One fixed, smaller card size (was 332px desktop / 357px phone, track-driven);
+   text clamps at 3 lines with Read more (toggle-only, per the /book/ standard);
+   "Read on Google" pinned to the card bottom via the flex column. */
+.rc-slide .review-card{display:flex;flex-direction:column;height:272px}
+.rc-slide .review-card>*{flex-shrink:0}
+.rc-slide .review-glink{padding:9px 18px}
+.rc-slide .review-card .review-glink{margin-top:auto}
+.review-text.is-clamped{-webkit-line-clamp:2}
+.rc-slide .review-card:has(> .review-text:not(.is-clamped)):has(> .review-toggle){height:auto}
+@media(max-width:760px){.rc-slide .review-card{height:292px}}
