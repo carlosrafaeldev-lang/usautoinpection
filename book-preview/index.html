@@ -332,7 +332,8 @@ window.dataLayer = window.dataLayer || [];
 /* --- Hero: compact, left-aligned, no dead space --- */
 .hero-book{background:linear-gradient(180deg,#0b1220 0%,#182c49 100%);color:#fff}
 .hero-book .hero-in{padding:26px 0 24px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
-.hero-book h1{color:#fff;font-size:clamp(1.75rem,4.2vw,2.05rem);line-height:1.15;margin:0 0 8px;max-width:26ch}
+.hero-book h1{color:#fff;font-size:clamp(1.75rem,4.2vw,2.05rem);line-height:1.15;margin:0 0 8px;max-width:26ch;letter-spacing:-.01em}
+.hero-book h1 .gold{color:var(--gold,#c9a227)}
 .hero-book .sub{margin:0 0 14px;color:#c3cedd;max-width:60ch;font-size:1.03rem}
 .hero-book .book-trust{margin:0 0 14px}
 .hero-book .book-points{display:flex;flex-wrap:wrap;gap:8px 30px;margin:0 0 12px}
@@ -341,10 +342,21 @@ window.dataLayer = window.dataLayer || [];
 .hero-book .book-price-line{margin:0}
 /* --- Value section (What's Included / What You Receive / Book With Confidence):
        moved out of the rail into the left column, with room --- */
+.form-section{box-shadow:0 1px 3px rgba(15,23,42,.05),0 12px 32px -20px rgba(15,23,42,.22)}
 .value-title{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
+.value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold,#c9a227);margin-top:7px}
 .value-section .value-sub{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line-soft,#e2e8f0)}
 .value-section .check-list{margin-top:12px}
-@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:10px 28px}}
+.value-section .check-list li{line-height:1.45}
+@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:12px 28px}}
+/* --- Premium finish: deep navy product card, gold keyline, soft depth --- */
+.product-card{background:linear-gradient(180deg,#13294e 0%,#0b1220 100%);box-shadow:inset 0 3px 0 var(--gold,#c9a227),0 20px 36px -20px rgba(11,18,32,.6)}
+.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
+.pay-btn{box-shadow:0 14px 26px -14px rgba(11,18,32,.55);letter-spacing:.01em}
+.sample-modal{animation:pvFade .22s ease}
+.sample-modal-card{animation:pvUp .26s ease}
+@keyframes pvFade{from{opacity:0}}
+@keyframes pvUp{from{opacity:0;transform:translateY(10px)}}
 /* --- Product card: vehicle echo readable on navy; sample button inside the card --- */
 .product-card .rail-vehicle{color:#fff}
 .product-card .rail-sample{margin:14px 0 0}
@@ -393,7 +405,7 @@ window.dataLayer = window.dataLayer || [];
 </div></header>
 <main>
 <section class="hero hero-book"><div class="wrap hero-in">
-<h1>Peace of Mind, Before You Buy</h1>
+<h1>Peace of Mind, <span class="gold">Before You Buy</span></h1>
 <p class="sub">An independent inspector checks the car before your money does — so you buy knowing, not hoping.</p>
 <span class="hero-trust-card book-trust"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="Google">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>190 reviews</span>
 <ul class="check-list book-points"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Same-day or next-day inspection, by availability</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full report in about 2 hours</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report included</span></li></ul>
