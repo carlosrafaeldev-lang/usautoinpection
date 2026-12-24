@@ -322,9 +322,135 @@ window.dataLayer = window.dataLayer || [];
   .sample-modal-head h2{margin:0;font-size:1.08rem;flex:1}
   .sample-pill{background:var(--gold,#c9a227);color:#101827;font-size:.68rem;font-weight:800;letter-spacing:.08em;padding:4px 9px;border-radius:999px}
   .sample-x{background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;padding:4px 8px;color:var(--ink,#101827)}
-  .sample-modal-body{flex:1;min-height:0}
+  .sample-modal-body{flex:1;min-height:0;position:relative}
   .sample-modal-body iframe{width:100%;height:100%;border:0;display:block}
   .sample-modal-foot{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line-soft,#e2e8f0);background:#fff}
+</style>
+<style id="book-redesign-css">
+/* ============================================================
+   BOOK REDESIGN — live presentation layer (approved redesign, ported to live Dec 24, 2026).
+   Aligned to the adoption spec (competitor-code-analysis §8):
+   LS checkout geometry + Rizq trust-row pattern, our navy/gold.
+   Tokens first (spec §8.1) — the navy product card's text is
+   white BY TOKEN, closing the Dec 24 contrast defect by
+   construction, not by patch.
+   ============================================================ */
+:root{
+  --pv-navy:#101827; --pv-deep:#0B1220; --pv-gold:#C9A227; --pv-gold-hover:#B78F1D;
+  --pv-slate:#5B6B82; --pv-label:#3D4B61; --pv-border:#DBE1E8; --pv-page:#F4F6F9;
+  --pv-shadow-sm:0 1px 2px rgb(0 0 0/.05);
+  --pv-shadow-lg:0 10px 15px -3px rgb(16 24 39/.18),0 4px 6px -4px rgb(16 24 39/.12);
+  --pv-ease:cubic-bezier(.4,0,.2,1);
+}
+/* --- Page frame: one 1120px grid line for header, hero and form (spec §8.7) --- */
+.book-header{border-bottom:1px solid rgba(255,255,255,.08)}
+.book-header-in,.hero-book .wrap,.book-main .wrap{max-width:1120px}
+.book-main{background:var(--pv-page)!important;padding:32px 0 64px}
+/* --- Hero: ONE focal point (spec §8.2/§8.5 transposed to the checkout):
+       eyebrow pill -> 54px headline -> subline -> quiet trust line -> price line --- */
+.hero-book{background:radial-gradient(920px 430px at 16% -60px,rgba(201,162,39,.16),rgba(201,162,39,0) 62%),linear-gradient(180deg,#0B1220 0%,#17293F 100%);color:#fff}
+.hero-book .hero-in{padding:36px 0 32px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
+.hero-book .book-trust{order:-1;margin:0}
+.hero-book h1{color:#fff;font-size:clamp(2.25rem,5.2vw,3.375rem);font-weight:800;line-height:1.08;letter-spacing:-.035em;margin:18px 0 10px;max-width:none}
+.hero-book h1 .gold{color:var(--pv-gold);display:block}
+.hero-book .sub{margin:0 0 28px;color:#C9D4E6;max-width:580px;font-size:17px;line-height:1.625}
+.hero-book .book-points{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 16px;font-size:14px;color:rgba(255,255,255,.78)}
+.hero-book .book-points li{align-items:center}
+.hero-book .book-points svg{margin-top:0;width:16px;height:16px}
+.hero-book .book-price-line{margin:0;font-size:14px;font-weight:600;color:#fff}
+/* --- Layout: LS geometry — flex/grid gap 24, rail 340 (spec §8.7) --- */
+#payForm{grid-template-columns:minmax(0,1fr) 340px;gap:24px}
+.form-col{gap:16px}
+#payForm>.book-rail{top:8px;height:calc(100vh - 16px);max-height:calc(100vh - 16px);gap:14px}
+.book-rail .rail-scroll{gap:14px;padding-right:2px;overflow-x:hidden}
+/* --- Section cards: radius 16, border token, shadow-sm, padding 20/24 (spec §8.7) --- */
+.form-section{background:#fff;border:1px solid var(--pv-border);border-radius:16px;box-shadow:var(--pv-shadow-sm);padding:20px 24px}
+.form-step-head{margin-bottom:14px}
+.form-step-name{font-size:17px;font-weight:700;color:var(--pv-navy)}
+/* --- Form fields: labels 13/600, inputs radius 8, padding 10x14 (spec §8.2) --- */
+.field label{font-size:13px;font-weight:600;color:var(--pv-label);margin-bottom:6px}
+.field input,.field select,.field textarea{border-radius:8px;padding:10px 14px}
+@media(min-width:761px){.field input,.field select,.field textarea{font-size:14px}}
+/* --- Notes textarea: FIXED template (owner rule, Dec 24, 2026) — one fixed
+       height at every width; never draggable, never auto-grows or shrinks --- */
+#payForm .form-field textarea{width:100%;height:120px;min-height:120px;max-height:120px;resize:none}
+/* --- Value section (What's Included / What You Receive) — left column, with room --- */
+.value-title{margin:0;font-size:17px;font-weight:700;letter-spacing:-.025em;color:var(--pv-navy)}
+.value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--pv-gold);margin-top:7px}
+.value-section .value-sub{margin:24px 0 0;padding-top:20px;border-top:1px solid var(--pv-border)}
+.value-section .check-list{margin-top:12px}
+.value-section .check-list li{line-height:1.45}
+@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:12px 24px}}
+/* --- What Happens Next: full-width horizontal rows in the left column --- */
+.next-section .next-grid{display:flex;flex-direction:column;gap:12px;margin-top:14px;max-width:none}
+.next-section .next-step{display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px 18px}
+.next-section .next-step p{max-width:none}
+/* --- Rail: reviews carousel with COMPACT slides that fit the 340px rail --- */
+.book-rail .pay-reviews{padding:18px 20px 12px;border-radius:12px}
+.book-rail .pay-reviews-head{flex-wrap:nowrap;gap:7px;margin-bottom:8px;white-space:nowrap}
+.book-rail .pay-reviews-head .g-logo{width:24px;height:24px}
+.book-rail .pay-reviews-score{font-size:1.3rem}
+.book-rail .pay-reviews-head .stars{font-size:.95rem!important;letter-spacing:1px}
+.book-rail .pay-reviews-count{font-size:.8rem}
+.book-rail .rc-slide{padding:4px 38px}
+.book-rail .rc-viewport{border-radius:12px}
+.book-rail .review-card{padding:14px 15px;border-radius:12px}
+/* --- Review cards: ONE uniform size (owner rule, Dec 24, 2026) — every card the
+       same fixed height by default; long texts clamp and carry Read more; ONLY the
+       Read more control expands a card (the one sanctioned exception) and Read less
+       restores the uniform size. Nothing else opens a card. --- */
+#payForm .book-rail .review-card{display:flex;flex-direction:column;height:256px}
+#payForm .book-rail .review-card .review-toggle{margin-top:auto;align-self:flex-start}
+#payForm .book-rail .review-card:has(>p.review-text:not(.is-clamped)){height:auto}
+@media(max-width:760px){#payForm .book-rail .review-card{height:278px}}
+.book-rail .rc-arrow{width:34px;height:34px;box-shadow:0 4px 14px rgba(15,23,42,.16)}
+.book-rail .rc-prev{left:0}
+.book-rail .rc-next{right:0}
+/* --- Rail: navy product card — white text BY TOKEN, gold keyline (spec §8.7) --- */
+.product-card{border-radius:12px;padding:20px 24px;background:linear-gradient(180deg,#13294E 0%,var(--pv-deep) 100%);color:#fff;box-shadow:inset 0 3px 0 var(--pv-gold),0 20px 36px -20px rgba(11,18,32,.6)}
+.product-card h3{font-size:14px;font-weight:700;color:#fff}
+.product-card .rail-vehicle{color:#fff}
+.book-rail .rail-sample{margin:14px 0 0}
+.book-rail .sample-btn{background:#fff;color:var(--pv-navy);border:0;border-radius:8px;font-weight:700;box-shadow:0 6px 16px -6px rgba(0,0,0,.35);transition:background-color 200ms var(--pv-ease)}
+.book-rail .sample-btn:hover{background:#EDF1F7}
+.rail-help{border-radius:12px}
+/* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
+.btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
+.pay-btn{background:var(--pv-gold);color:var(--pv-navy);font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
+.pay-btn:hover:not(:disabled){background:var(--pv-gold-hover)}
+.trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
+.trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
+.trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
+/* --- Terms: 6px custom scrollbar (spec §8.7) --- */
+.terms-box{scrollbar-width:thin}
+.terms-box::-webkit-scrollbar{width:6px}
+.terms-box::-webkit-scrollbar-thumb{background:#C3CCD9;border-radius:3px}
+/* --- Modals: radius 16 + shadow-lg tokens (spec §8.7), gentle entrance (§8.8) --- */
+.sample-modal-card,.leave-card{border-radius:16px;box-shadow:var(--pv-shadow-lg)}
+.sample-modal{animation:pvFade .22s var(--pv-ease)}
+.sample-modal-card{animation:pvUp .26s var(--pv-ease)}
+@keyframes pvFade{from{opacity:0}}
+@keyframes pvUp{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion: reduce){
+  .sample-modal,.sample-modal-card{animation:none}
+  .book-rail .rc-track{transition:none}
+  .btn,.book-rail .sample-btn{transition:none}
+}
+/* --- Mobile: single column, everything full width --- */
+@media(max-width:760px){
+  .hero-book .hero-in{padding:28px 0 24px}
+  .hero-book .sub{margin-bottom:22px}
+  .hero-book .book-points{gap:8px 18px}
+  .form-section{padding:18px}
+  .trust-row{gap:8px 16px}
+}
+/* --- Sample modal loading/failure overlays (resilient loader) --- */
+  .sample-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:#fff;color:var(--ink,#101827);font-size:.95rem;font-weight:600;text-align:center;padding:24px}
+  .sample-overlay[hidden]{display:none}
+  .sample-spinner{width:36px;height:36px;border-radius:50%;border:3px solid #e2e8f0;border-top-color:var(--gold,#c9a227);animation:sampleSpin .8s linear infinite}
+  @keyframes sampleSpin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.sample-spinner{animation:none}}
+  .sample-overlay p{margin:0;max-width:420px;line-height:1.5;font-weight:500;color:#475569}
 </style>
 </head>
 <body>
@@ -335,7 +461,7 @@ window.dataLayer = window.dataLayer || [];
 </div></header>
 <main>
 <section class="hero hero-book"><div class="wrap hero-in">
-<h1>Peace of Mind, Before You Buy</h1>
+<h1>Peace of Mind, <span class="gold">Before You Buy</span></h1>
 <p class="sub">An independent inspector checks the car before your money does — so you buy knowing, not hoping.</p>
 <span class="hero-trust-card book-trust"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="Google">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>190 reviews</span>
 <ul class="check-list book-points"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Same-day or next-day inspection, by availability</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full report in about 2 hours</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report included</span></li></ul>
@@ -599,7 +725,19 @@ window.dataLayer = window.dataLayer || [];
             <label for="notes">Notes or Focus Areas (optional)</label>
             <textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
           </div>
-        </div></div><!-- ===== Google reviews carousel (same 7 reviews + same sliding carousel as the live home page) ===== -->
+        </div></div><div class="form-section value-section" id="includedSection"><h3 class="value-title">What&rsquo;s Included</h3>
+          <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>177-point inspection — engine, transmission &amp; drivetrain</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan — engine, transmission, ABS &amp; airbag codes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Steering, suspension &amp; brakes — pads measured</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Underbody check on a lift, when the dealer provides one</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Accident &amp; flood damage check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Tires measured, all four corners</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Fluid levels &amp; battery check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Road test when the seller authorizes it</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos &amp; videos taken during the inspection</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Independent, third-party — we don't sell or repair cars</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Text updates during the inspection</span></li></ul>
+          <h3 class="value-title value-sub">What You Receive</h3>
+          <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full inspection report (30+ pages) with diagnostic results</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>1-page summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Short audio summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report — included</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your personal report link, delivered by text and email</span></li></ul>
+        </div>
+        <div class="form-section next-section" id="nextSection"><h3 class="value-title">What Happens Next</h3>
+          <div class="next-grid">
+            <div class="process-step"><div class="num">1</div><p>We contact your seller to schedule — within 2 business days of your payment.</p></div>
+            <div class="process-step"><div class="num">2</div><p>We inspect the vehicle — with text updates while we work.</p></div>
+            <div class="process-step"><div class="num">3</div><p>Your report is delivered — your personal link arrives by text and email.</p></div>
+          </div>
+        </div>
+        <!-- ===== Google reviews carousel (same 7 reviews + same sliding carousel as the live home page) ===== -->
         <div class="book-rail" id="bookRail">
 <div class="rail-scroll">
 <div class="pay-reviews">
@@ -615,7 +753,8 @@ window.dataLayer = window.dataLayer || [];
 <div class="rc-slide"><div class="review-card featured">
           <div class="who" data-initial="I">Ian Broudy <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Google review · Today</div>
-          <p>Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <p class="review-text is-clamped">Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Ian Broudy’s review" data-more=" of Ian Broudy’s review">Read more</button>
         </div></div>
 <div class="rc-slide"><div class="review-card featured">
           <div class="who" data-initial="J">Jordan Rickett <span class="stars" aria-hidden="true">★★★★★</span></div>
@@ -631,7 +770,8 @@ window.dataLayer = window.dataLayer || [];
 <div class="rc-slide"><div class="review-card">
           <div class="who" data-initial="R">Rob &amp; Cindy Martindale <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Google review · 5 weeks ago</div>
-          <p>YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <p class="review-text is-clamped">YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Rob & Cindy Martindale’s review" data-more=" of Rob & Cindy Martindale’s review">Read more</button>
         </div></div>
 <div class="rc-slide"><div class="review-card">
           <div class="who" data-initial="D">Diego Pabon <span class="stars" aria-hidden="true">★★★★★</span></div>
@@ -660,29 +800,12 @@ window.dataLayer = window.dataLayer || [];
 <div class="price-summary product-card" aria-live="polite">
           <h3>Pre-Purchase Inspection</h3>
           <p class="rail-vehicle" id="railVehicle" hidden></p>
-          <h4 class="product-inc-title">What&rsquo;s Included</h4>
-          <ul class="check-list included-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>177-point inspection — engine, transmission &amp; drivetrain</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan — engine, transmission, ABS &amp; airbag codes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Steering, suspension &amp; brakes — pads measured</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Underbody check on a lift, when the dealer provides one</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Accident &amp; flood damage check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Tires measured, all four corners</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Fluid levels &amp; battery check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Road test when the seller authorizes it</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos &amp; videos taken during the inspection</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Independent, third-party — we don't sell or repair cars</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Text updates during the inspection</span></li></ul>
           <div class="price-row"><span>Pre-Purchase Inspection</span><b>$280</b></div>
           <div class="price-row" id="travelRow" hidden><span id="travelLabel">Travel fee</span><b id="travelAmount">+$0</b></div>
           <p class="price-breakdown" id="priceBreakdown">Pick the city where the car is — your total will appear here.</p>
           <div class="price-total"><span>Total due today</span><b id="priceTotal">—</b></div>
+          <p class="rail-sample"><button type="button" class="btn btn-outline btn-block sample-btn" id="sampleOpen">See a Sample Report</button></p>
         </div>
-<p class="rail-sample"><button type="button" class="btn btn-outline btn-block sample-btn" id="sampleOpen">See a Sample Report</button></p>
-<div class="included-card receive-card">
-<div class="included-col">
-              <h3 class="included-sub">What You Receive</h3>
-          <ul class="check-list included-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full inspection report (30+ pages) with diagnostic results</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>1-page summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Short audio summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report — included</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your personal report link, delivered by text and email</span></li></ul>
-            </div>
-        </div>
-<div class="next-card">
-          <h3>What Happens Next</h3>
-          <div class="next-grid">
-            <div class="process-step"><div class="num">1</div><p>We contact your seller to schedule — within 2 business days of your payment.</p></div>
-            <div class="process-step"><div class="num">2</div><p>We inspect the vehicle — with text updates while we work.</p></div>
-            <div class="process-step"><div class="num">3</div><p>Your report is delivered — your personal link arrives by text and email.</p></div>
-          </div>
-        </div>
-<div class="rail-checks"><h3>Book With Confidence</h3><ul class="check-list rail-check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul></div>
 </div>
 <div class="rail-help">Need help? Call us <a href="tel:+12396725543">(239) 672-5543</a></div>
         </div>
@@ -815,6 +938,7 @@ window.dataLayer = window.dataLayer || [];
         </div>
         <div class="pay-btn-wrap" id="payBtnWrap"><button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button></div>
         <p id="payStatus" class="pay-status" role="alert"></p>
+          <ul class="trust-row" aria-label="Why book with us"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul>
         <div id="gateHint" class="gate-hint" hidden role="alert"></div></div>
 
         
@@ -838,7 +962,7 @@ window.dataLayer = window.dataLayer || [];
 <div class="sample-modal" id="sampleModal" hidden role="dialog" aria-modal="true" aria-labelledby="sampleTitle">
   <div class="sample-modal-card">
     <div class="sample-modal-head"><h2 id="sampleTitle">Sample Inspection Report</h2><span class="sample-pill">SAMPLE</span><button type="button" class="sample-x" id="sampleClose" aria-label="Close sample report">&times;</button></div>
-    <div class="sample-modal-body"><iframe id="sampleFrame" title="Sample Inspection Report" data-src="https://www.usautoinspection.com/delivery/sample-gallardo-modal/"></iframe></div>
+    <div class="sample-modal-body"><iframe id="sampleFrame" title="Sample Inspection Report" data-src="https://www.usautoinspection.com/delivery/sample-gallardo-modal/"></iframe><div class="sample-overlay" id="sampleLoading" hidden role="status"><span class="sample-spinner" aria-hidden="true"></span><span>Loading sample&hellip;</span></div><div class="sample-overlay" id="sampleFailed" hidden role="alert"><p>The sample report is taking a moment to load. Please close this window and tap &ldquo;See a Sample Report&rdquo; again in a few seconds.</p></div></div>
     <div class="sample-modal-foot"><button type="button" class="btn btn-navy btn-block" id="sampleContinue">Continue your order</button></div>
   </div>
 </div>
@@ -1729,14 +1853,79 @@ function inspToggleReview(btn) {
   var modal = document.getElementById('sampleModal'), frame = document.getElementById('sampleFrame'),
       openBtn = document.getElementById('sampleOpen'), lastFocus = null;
   if(!modal || !openBtn) return;
+  /* Resilient sample loader (Dec 24, 2026): the sample URL intermittently
+     serves a GitHub Pages 404. The iframe is same-origin, so each load is
+     inspected: a real sample carries #app; the GitHub 404 carries the
+     "Page not found" title / "File not found" body. Chain on a 404:
+     primary -> primary + cache-bust retry -> standalone sample fallback.
+     A "Loading sample..." overlay covers the frame until a real sample is
+     confirmed, so the raw 404 is never left on screen. */
+  var PRIMARY = frame.getAttribute('data-src'),
+      FALLBACK = 'https://www.usautoinspection.com/delivery/sample-gallardo/',
+      loading = document.getElementById('sampleLoading'),
+      failed = document.getElementById('sampleFailed');
+  var attempt = 0, done = false, started = false, loadToken = 0;
+  function showLoading(){ if(failed) failed.hidden = true; if(loading) loading.hidden = false; }
+  function hideLoading(){ if(loading) loading.hidden = true; }
+  function showFailed(){ hideLoading(); if(failed) failed.hidden = false; }
+  function classify(){
+    var doc = null;
+    try{ doc = frame.contentDocument; }catch(e){ doc = null; }
+    if(!doc) return 'unknown';
+    if(doc.querySelector && doc.querySelector('#app')) return 'sample';
+    var t = doc.title || '', b = doc.body ? (doc.body.textContent || '') : '';
+    if(/page not found/i.test(t) || /file not found/i.test(b)) return '404';
+    if(doc.body && doc.body.children.length) return 'sample';
+    return 'unknown';
+  }
+  function armWatchdog(){
+    var t = ++loadToken;
+    setTimeout(function(){ if(!done && t === loadToken && !modal.hidden) recover(); }, 20000);
+  }
+  function recover(){
+    if(done) return;
+    attempt++;
+    showLoading();
+    if(attempt === 1){
+      frame.setAttribute('src', PRIMARY + '?pv=' + Date.now());
+    } else if(attempt === 2){
+      frame.setAttribute('src', FALLBACK);
+    } else {
+      showFailed();
+      return;
+    }
+    armWatchdog();
+  }
+  frame.addEventListener('load', function(){
+    var src = frame.getAttribute('src') || '';
+    if(!src || src === 'about:blank') return;
+    var c = classify();
+    if(c === 'sample'){ done = true; loadToken++; hideLoading(); if(failed) failed.hidden = true; return; }
+    if(c === '404'){ recover(); }
+    /* 'unknown' (empty/intermediate document): leave the watchdog armed;
+       it advances the chain only if nothing readable ever arrives. */
+  });
   function open(){
     lastFocus = document.activeElement;
-    if(frame && !frame.getAttribute('src')) frame.setAttribute('src', frame.getAttribute('data-src'));
+    if(frame && !done){
+      if(!started){
+        started = true;
+        showLoading();
+        frame.setAttribute('src', PRIMARY);
+        armWatchdog();
+      } else {
+        attempt = 0;
+        showLoading();
+        frame.setAttribute('src', PRIMARY + '?pv=' + Date.now());
+        armWatchdog();
+      }
+    }
     modal.hidden = false; document.body.style.overflow = 'hidden';
     var c = document.getElementById('sampleContinue'); if(c) c.focus();
   }
   function close(){
     modal.hidden = true; document.body.style.overflow = '';
+    loadToken++;
     if(lastFocus && lastFocus.focus) lastFocus.focus();
   }
   openBtn.addEventListener('click', open);
