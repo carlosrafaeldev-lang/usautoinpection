@@ -396,8 +396,14 @@ window.dataLayer = window.dataLayer || [];
 .book-rail .rc-slide{padding:4px 38px}
 .book-rail .rc-viewport{border-radius:12px}
 .book-rail .review-card{padding:14px 15px;border-radius:12px}
-/* A review with no Read-more toggle is NEVER cut mid-text (the Ian Broudy defect) */
-#payForm .review-card:not(:has(.review-toggle)) p{display:block;overflow:visible;-webkit-line-clamp:unset;line-clamp:unset;max-height:none}
+/* --- Review cards: ONE uniform size (owner rule, Dec 24, 2026) — every card the
+       same fixed height by default; long texts clamp and carry Read more; ONLY the
+       Read more control expands a card (the one sanctioned exception) and Read less
+       restores the uniform size. Nothing else opens a card. --- */
+#payForm .book-rail .review-card{display:flex;flex-direction:column;height:256px}
+#payForm .book-rail .review-card .review-toggle{margin-top:auto;align-self:flex-start}
+#payForm .book-rail .review-card:has(>p.review-text:not(.is-clamped)){height:auto}
+@media(max-width:760px){#payForm .book-rail .review-card{height:278px}}
 .book-rail .rc-arrow{width:34px;height:34px;box-shadow:0 4px 14px rgba(15,23,42,.16)}
 .book-rail .rc-prev{left:0}
 .book-rail .rc-next{right:0}
@@ -748,7 +754,8 @@ window.dataLayer = window.dataLayer || [];
 <div class="rc-slide"><div class="review-card featured">
           <div class="who" data-initial="I">Ian Broudy <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Google review · Today</div>
-          <p>Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <p class="review-text is-clamped">Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Ian Broudy’s review" data-more=" of Ian Broudy’s review">Read more</button>
         </div></div>
 <div class="rc-slide"><div class="review-card featured">
           <div class="who" data-initial="J">Jordan Rickett <span class="stars" aria-hidden="true">★★★★★</span></div>
@@ -764,7 +771,8 @@ window.dataLayer = window.dataLayer || [];
 <div class="rc-slide"><div class="review-card">
           <div class="who" data-initial="R">Rob &amp; Cindy Martindale <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Google review · 5 weeks ago</div>
-          <p>YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <p class="review-text is-clamped">YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Rob & Cindy Martindale’s review" data-more=" of Rob & Cindy Martindale’s review">Read more</button>
         </div></div>
 <div class="rc-slide"><div class="review-card">
           <div class="who" data-initial="D">Diego Pabon <span class="stars" aria-hidden="true">★★★★★</span></div>
