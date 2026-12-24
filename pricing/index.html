@@ -47,152 +47,7 @@ window.dataLayer = window.dataLayer || [];
 })();
 </script>
 <!-- End Google Tag Manager -->
-<style id="payform-css">
-  /* ===== Mockup-only additions (new pay-at-form components) ===== */
-  
-  [hidden]{display:none!important}
-  .form-field select{width:100%;padding:14px;border:1px solid var(--line-ctl,#cbd5e1);border-radius:12px;font:inherit;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%235f6368' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
-  .form-field select:focus{outline:3px solid #bfdbfe;border-color:var(--blue,#2563eb)}
-  .field-hint{font-size:.82rem;color:var(--muted);margin-top:6px}
-  .vin-field input{border:2px solid var(--navy);background:#f8fafc;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
-  /* Price summary */
-  .price-summary{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:26px}
-  .price-summary h3{margin:0 0 12px;font-size:1rem;letter-spacing:.02em;color:#fff}
-  .price-row{display:flex;justify-content:space-between;gap:14px;padding:5px 0;font-size:.98rem;color:#dbeafe}
-  .price-row b{color:#fff;white-space:nowrap}
-  .price-breakdown{font-size:.85rem;color:#93c5fd;margin-top:2px}
-  .price-total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid #334155;margin-top:12px;padding-top:12px}
-  .price-total span{font-weight:700}
-  .price-total b{font-size:1.7rem;color:var(--gold);white-space:nowrap}
-  /* Terms checkbox */
-  .terms-row{display:flex;gap:12px;align-items:flex-start;margin-top:22px;background:#f8fafc;border:1px solid var(--line,#dbe3ee);border-radius:12px;padding:14px 16px}
-  .terms-row input{width:22px;height:22px;flex:none;margin-top:2px;accent-color:var(--navy)}
-  .terms-row label{font-size:.95rem;font-weight:600;cursor:pointer}
-  /* Square card block (visual mock, mirrors the /diy-guide/ checkout pattern) */
-  .pay-card{margin-top:18px;border:1px solid var(--line,#dbe3ee);border-radius:13px;padding:15px;background:#fff}
-  .pay-card .sq-label{font-size:.8rem;font-weight:700;color:var(--muted);margin-bottom:10px;display:flex;justify-content:space-between;gap:10px;align-items:center}
-  .sq-powered{display:inline-flex;align-items:center;gap:6px;color:#1a1a1a}
-  .sq-fields{display:grid;grid-template-columns:1fr 84px 68px 108px;gap:0;border:1px solid #cbd5e1;border-radius:10px;overflow:hidden;box-shadow:inset 0 1px 2px rgba(15,23,42,.05)}
-  .sq-fields span{padding:14px 12px;font-size:.95rem;color:#8a94a6;border-right:1px solid #e2e8f0;background:#fff;white-space:nowrap;overflow:hidden}
-  .sq-fields span:last-child{border-right:0}
-  .sq-num{display:flex;align-items:center;justify-content:space-between;gap:8px}
-  .sq-cardicon{width:24px;height:17px;flex:none;border:1.6px solid #9aa3af;border-radius:3px;background:linear-gradient(to bottom,#9aa3af 0 4px,transparent 4px)}
-  @media(max-width:560px){.sq-fields{grid-template-columns:1fr 1fr 1fr}.sq-fields span{padding:12px 10px;font-size:.88rem}.sq-fields .sq-num{grid-column:1/-1;border-right:0;border-bottom:1px solid #e2e8f0}}
-  .pay-btn{margin-top:18px;font-size:1.15rem;padding:17px 24px}
-  .pay-btn:disabled{background:#94a3b8;box-shadow:none;cursor:not-allowed}
-  /* What's Included / What You Receive card (at the payment point) */
-  .included-card{background:#fff;border:1px solid var(--line,#dbe3ee);border-radius:16px;padding:20px 22px;margin-top:26px}
-  .included-card h3{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
-  .included-card .check-list{margin-top:12px}
-  @media(min-width:760px){.included-list{grid-template-columns:1fr 1fr}}
-  .included-sub{margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft,#e8eaed)}
-  .sample-btn{margin-top:20px}
-  /* Terms preview box (document preview above the Terms checkbox) */
-  .terms-preview{margin-top:22px;border:1px solid var(--line,#dbe3ee);border-radius:12px;background:#fff;padding:16px 18px 4px}
-  .terms-preview h4{margin:0;font-size:1rem;color:var(--navy)}
-  .terms-preview .tp-updated{font-size:.82rem;color:var(--muted);margin-top:2px}
-  .terms-preview .tp-body{position:relative;margin-top:10px;max-height:112px;overflow:hidden}
-  .terms-preview .tp-body::after{content:"";position:absolute;left:0;right:0;bottom:0;height:58px;background:linear-gradient(to bottom,rgba(255,255,255,0),#fff)}
-  .terms-preview .tp-body p{margin:0 0 8px;font-size:.9rem;color:#334155}
-  .terms-preview .tp-sec{font-weight:700;color:var(--ink)}
-  .tp-btn{margin-top:12px}
-  .tp-note{margin-top:12px;font-size:.9rem;color:var(--muted)}
-  /* Sticky mobile pay bar — mirrors the in-form Pay button (mobile only) */
-  .sticky-pay{display:none}
-  @media(max-width:760px){
-    .sticky-pay{display:flex;align-items:center;justify-content:space-between;gap:14px;position:fixed;left:0;right:0;bottom:0;z-index:80;background:var(--navy);color:#fff;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));box-shadow:0 -6px 24px rgba(15,23,42,.28)}
-    .sticky-pay-total span{display:block;font-size:.72rem;color:#cbd5e1;letter-spacing:.03em;text-transform:uppercase}
-    .sticky-pay-total b{font-size:1.3rem;color:var(--gold);line-height:1.15;white-space:nowrap}
-    .sticky-pay-btn{background:var(--blue);color:#fff;border:0;border-radius:999px;font:inherit;font-weight:700;font-size:1.05rem;padding:13px 30px;cursor:pointer;box-shadow:0 8px 20px rgba(37,99,235,.35);white-space:nowrap}
-    .sticky-pay-btn:disabled{background:#94a3b8;box-shadow:none;cursor:not-allowed}
-    body{padding-bottom:88px}
-  }
-  .secure-line{margin-top:6px;text-align:center;font-size:.82rem;color:var(--muted)}
-  /* Google reviews carousel in the payment area (same carousel + reviews as the live home page) */
-  .pay-reviews{margin-top:26px}
-  .pay-reviews-head{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
-  .pay-reviews-score{font-size:1.6rem;font-weight:900;color:var(--navy)}
-  .pay-reviews-count{color:var(--muted);font-weight:600}
-  /* What Happens Next (3 steps, site process-step cards) */
-  .next-card{background:#fff;border:1px solid var(--line,#dbe3ee);border-radius:16px;padding:20px 22px;margin-top:26px}
-  .next-card h3{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
-  .next-grid{display:grid;gap:14px;margin-top:14px}
-  @media(min-width:760px){.next-grid{grid-template-columns:repeat(3,1fr)}}
-  .next-grid .process-step{padding:20px}
-  .next-grid .process-step p{margin:0}
-  
 
-  #card-container{min-height:92px}
-  .pay-status{display:none;margin-top:14px;border-radius:12px;padding:13px 16px;font-size:.95rem;font-weight:600}
-  .pay-status.show{display:block}
-  .pay-status.error{background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
-  .pay-status.info{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a}
-
-  /* ===== Compaction pass (Dec 24, 2026): carousel height follows the
-     visible slide; tighter vertical rhythm on phone AND desktop;
-     Included / Receive side by side on desktop. Nothing removed. ===== */
-  #payReviewsCarousel .rc-viewport{transition:height .55s ease}
-  #payForm .rc-track{align-items:flex-start}
-  #payForm .rc-slide .review-card{height:auto}
-  /* Compact review cards in the pay-form carousel — BOTH widths
-     (owner, Dec 24, 2026): padding ~half, 36px avatar, tight rows,
-     text clamped (3 lines desktop / 4 phone) with the Read-on-Google
-     button as the full-text path; an expanded Read-more text unclamps. */
-  #payForm .rc-slide .review-card{padding:12px 14px}
-  #payForm .review-card .who{padding-left:46px;min-height:36px;font-size:.95rem}
-  #payForm .review-card .who::before{left:14px;top:12px;width:36px;height:36px;font-size:.95rem}
-  #payForm .review-card .meta{padding-left:46px;font-size:.8rem;margin-top:0}
-  #payForm .review-card p{margin-top:6px;font-size:.93rem;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
-  #payForm .review-card p.review-text:not(.is-clamped){display:block;overflow:visible}
-  #payForm .review-card::after{font-size:2.1rem;right:10px;bottom:2px}
-  #payForm .review-toggle{margin-top:8px;padding:4px 10px;font-size:.8rem}
-  #payForm .review-glink{margin-top:8px}
-  @media(max-width:760px){#payForm .review-card p{-webkit-line-clamp:4}}
-  @media(prefers-reduced-motion:reduce){#payReviewsCarousel .rc-viewport{transition:none}}
-  @media(min-width:761px){
-    .form-card:has(#payForm){padding:24px}
-    #payForm .form-grid{gap:14px}
-    .included-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
-    .included-cols .included-list{grid-template-columns:1fr}
-    .included-col .included-sub{margin-top:0;padding-top:0;border-top:0}
-    .included-card,.next-card{padding:18px 20px;margin-top:20px}
-    .included-card .check-list{margin-top:10px}
-    #payForm .check-list{gap:8px}
-    .sample-btn{margin-top:16px}
-    .next-grid{gap:12px;margin-top:12px}
-    .next-grid .process-step{padding:16px}
-    .price-summary{padding:18px 20px;margin-top:20px}
-    .pay-reviews{margin-top:20px}
-    .pay-reviews-head{margin-bottom:10px}
-    .terms-preview{margin-top:18px}
-    .terms-row{margin-top:18px}
-    .pay-card{margin-top:16px}
-    .pay-btn{margin-top:16px}
-  }
-  @media(max-width:760px){
-    .form-card:has(#payForm){padding:18px 14px}
-    #payForm .form-grid{gap:11px}
-    #payForm .form-field label{margin-bottom:4px}
-    #payForm .form-field input,#payForm .form-field select,#payForm .form-field textarea{padding:.72rem .9rem}
-    .pay-reviews{margin-top:18px}
-    .pay-reviews-head{margin-bottom:8px}
-    #payReviewsCarousel .rc-dots{margin-top:8px}
-    .included-card,.next-card{padding:16px;margin-top:18px}
-    .included-card .check-list{margin-top:10px}
-    #payForm .check-list{gap:8px}
-    .included-sub{margin-top:16px;padding-top:14px}
-    .sample-btn{margin-top:16px}
-    .next-grid{gap:10px;margin-top:12px}
-    .next-grid .process-step{padding:14px 16px}
-    .price-summary{padding:16px 18px;margin-top:18px}
-    .terms-preview{margin-top:16px;padding:14px 14px 2px}
-    .tp-btn{margin-top:10px}
-    .tp-note{margin-top:10px}
-    .terms-row{margin-top:16px;padding:12px 14px}
-    .pay-card{margin-top:14px;padding:12px}
-    .pay-btn{margin-top:14px;padding:15px 20px}
-  }
-</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -205,7 +60,7 @@ window.dataLayer = window.dataLayer || [];
 <a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><span class="b-tag">Inspect Before You Invest!</span></a>
 </div>
 </div>
-<a class="hdr-call" href="tel:+12396725543" onclick="trackCallClick('header')">Call</a><a class="hdr-text" href="sms:+12396725543" onclick="trackTextClick('header')">Text</a><a class="btn btn-gold hp-book" href="#contact" onclick="trackBookClick('header')">Book My Inspection</a>
+<a class="hdr-call" href="tel:+12396725543" onclick="trackCallClick('header')">Call</a><a class="hdr-text" href="sms:+12396725543" onclick="trackTextClick('header')">Text</a><a class="btn btn-gold hp-book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('header')">Book My Inspection</a>
 <a class="home-btn" href="/" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></a><nav class="hdr-social" aria-label="Social media"><a class="hdr-soc" href="https://www.facebook.com/usautoinspection" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M13.5 21v-7h2.41l.36-2.8H13.5V9.4c0-.81.23-1.36 1.39-1.36h1.5V5.56c-.26-.03-1.15-.11-2.18-.11-2.16 0-3.64 1.32-3.64 3.74v2.01H8.3V14h2.27v7h2.93z"/></svg></a><a class="hdr-soc" href="https://www.instagram.com/usautoinspection" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0 5.3a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zm4.1-6.6a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0zM12 5.2c-1.9 0-2.1 0-2.9.1-.7 0-1.1.1-1.5.3-.4.2-.7.4-1 .7-.3.3-.5.6-.7 1-.1.4-.2.8-.3 1.5-.1.7-.1 1-.1 2.9s0 2.1.1 2.9c0 .7.1 1.1.3 1.5.2.4.4.7.7 1 .3.3.6.5 1 .7.4.1.8.2 1.5.3.7.1 1 .1 2.9.1s2.1 0 2.9-.1c.7 0 1.1-.1 1.5-.3.4-.2.7-.4 1-.7.3-.3.5-.6.7-1 .1-.4.2-.8.3-1.5.1-.7.1-1 .1-2.9s0-2.1-.1-2.9c0-.7-.1-1.1-.3-1.5a2.5 2.5 0 0 0-.7-1 2.5 2.5 0 0 0-1-.7c-.4-.1-.8-.2-1.5-.3-.8-.1-1-.1-2.9-.1zM12 4c1.9 0 2.1 0 2.9.1.8 0 1.3.2 1.8.4.5.2.9.4 1.3.8.4.4.6.8.8 1.3.2.5.4 1 .4 1.8.1.8.1 1 .1 2.9s0 2.1-.1 2.9c0 .8-.2 1.3-.4 1.8-.2.5.4-.9.8-1.3.4.4.8.6 1.3.8.5.2 1 .4 1.8.4.8.1 1 .1 2.9.1s2.1 0 2.9-.1c-.8 0-1.3-.2-1.8-.4a3.6 3.6 0 0 1-1.3-.8 3.6 3.6 0 0 1-.8-1.3c-.2-.5-.4-1-.4-1.8C4 14.1 4 13.9 4 12s0-2.1.1-2.9c0-.8.2-1.3.4-1.8.2-.5.4-.9.8-1.3.4-.4.8-.6 1.3-.8.5-.2 1-.4 1.8-.4C9.2 4 9.4 4 11.3 4h.7z"/></svg></a><a class="hdr-soc" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" aria-label="Google Business Profile"><img src="/assets/img/google-logo.svg" alt="Google" width="13" height="13"></a><a class="hdr-soc" href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M21.6 8.2a2.8 2.8 0 0 0-2-2C17.9 5.8 12 5.8 12 5.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 3.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-3.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a class="hdr-soc" href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.2-2.6 5.8-5.8 5.8S5 17.9 5 14.7s2.6-5.8 5.8-5.8c.3 0 .7 0 1 .1v3.1c-.3-.1-.6-.2-1-.2-1.5 0-2.8 1.3-2.8 2.8s1.3 2.8 2.8 2.8 2.8-1.2 2.8-2.8V3h3z"/></svg></a></nav><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
 </div>
 </header>
@@ -224,17 +79,122 @@ window.dataLayer = window.dataLayer || [];
 <a class="mm-link" href="https://app.usautoinspection.com/" onclick="toggleMobileMenu(false)" style="--i:12"><span class="mm-num" aria-hidden="true">12</span>Free Buyer Tools</a>
 <a class="mm-link" href="/become-an-inspector/" onclick="toggleMobileMenu(false)" style="--i:13"><span class="mm-num" aria-hidden="true">13</span>Become an Inspector</a>
  <div class="mm-actions">
-  <a class="btn btn-gold" href="#contact" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')" style="--i:14">Book My Inspection</a>
+  <a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')" style="--i:14">Book My Inspection</a>
   <a class="btn btn-navy" href="tel:+12396725543" onclick="toggleMobileMenu(false)" style="--i:15">Call / Text</a>
  </div>
 </div>
-<nav class="sticky-bar top-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_top','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="#contact" onclick="trackBookClick('top')">Book</a><a class="text" href="sms:+12396725543?&body=Hi,%20I%20would%20like%20to%20book%20an%20inspection." onclick="trackAction('text_click_top','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav><main id="main">
+<nav class="sticky-bar top-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_top','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('top')">Book</a><a class="text" href="sms:+12396725543?&body=Hi,%20I%20would%20like%20to%20book%20an%20inspection." onclick="trackAction('text_click_top','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav><main id="main">
 <section class="section pricing-hero">
 <div class="wrap">
 <p class="eyebrow">Serving Cape Coral · Fort Myers and surrounding areas</p>
 <h1>Pre-Purchase Inspection Prices — Cape Coral &amp; Fort Myers</h1>
 </div>
 </section>
+<div class="wrap" style="padding-bottom:28px"><form class="hero-widget" onsubmit="event.preventDefault(); return heroVehicleGo();">
+      <div class="hw-fields">
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">1</span><select id="hwYear" aria-label="Vehicle year">
+          <option value="" disabled selected>Year</option>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hw-steptag" aria-hidden="true">Step 1 of 4</span></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">2</span><select id="hwMake" aria-label="Vehicle make">
+          <option value="" disabled selected>Make</option>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hw-steptag" aria-hidden="true">Step 2 of 4</span></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">3</span><select id="hwModel" aria-label="Vehicle model" disabled>
+          <option value="" disabled selected>Model</option>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hw-steptag" aria-hidden="true">Step 3 of 4</span></div>
+        <div class="hw-field"><span class="hw-badge" aria-hidden="true">4</span><select id="hwCity" aria-label="City where the car is">
+          <option value="" disabled selected>City</option>
+          <option value="Cape Coral">Cape Coral</option>
+          <option value="Fort Myers">Fort Myers</option>
+          <option value="Naples">Naples</option>
+          <option value="Lehigh Acres">Lehigh Acres</option>
+          <option value="Bonita Springs">Bonita Springs</option>
+          <option value="Estero">Estero</option>
+          <option value="Punta Gorda">Punta Gorda</option>
+          <option value="Port Charlotte">Port Charlotte</option>
+          <option value="North Fort Myers">North Fort Myers</option>
+          <option value="Sanibel">Sanibel</option>
+          <option value="Fort Myers Beach">Fort Myers Beach</option>
+          <option value="Other / Not listed">Other / Not listed</option>
+        </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hw-steptag" aria-hidden="true">Step 4 of 4</span></div>
+      </div>
+      <button class="btn btn-gold book-attention" type="submit" onclick="trackBookClick('hero_widget')">Book My Inspection</button>
+    </form>
+<p class="hw-benefits">Report in about 2 hours &middot; Vehicle history report included &middot; No hidden fees</p>
+<style>
+.hero-widget .hw-field{position:relative}
+.hero-widget .hw-field.hw-ok select{border-color:#22c55e}
+.hero-widget .hw-field.hw-ok::after{content:"\2713";position:absolute;right:30px;bottom:10px;color:#16a34a;font-size:15px;font-weight:800;pointer-events:none;line-height:1}
+.hw-benefits{margin:8px 2px 0;font-size:.8rem;color:#94a3b8;text-align:center}
+</style></div>
+<script>
+    var HW_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","RDX","RL","RLX","RSX","SLX","TL","TLX","TSX","Vigor","ZDX"],"Alfa Romeo":["164","4C","8C","Giulia","GTV6","Milano","Spider","Stelvio","Tonale"],"Audi":["100","200","4000","5000","80","90","A3","A4","A4 allroad","A5","A6","A6 allroad","A7","A8","A8 L","allroad","Cabriolet","Coupe","e-tron","e-tron GT","e-tron Sportback","Q3","Q4","Q5","Q5 e","Q6","Q7","Q8","R8","RS 3","RS 4","RS 5","RS 6","RS 6 Avant","RS 7","RS e-tron GT","RS Q8","S e-tron GT","S3","S4","S5","S6","S7","S8","SQ5","SQ6","SQ7","SQ8","TT","TT RS","TTS","V8"],"BMW":["1 Series","2 Series","2002","3 Series","4 Series","5 Series","6 Series","7 Series","8 Series","i3","i4","i5","i7","i8","iX","iX1","iX3","M2","M3","M4","M5","M6","M8","X1","X2","X3","X4","X5","X6","X7","XM","Z3","Z4","Z8"],"Buick":["Allure","Cascada","Century","Electra","Enclave","Encore","Encore GX","Envision","Envista","LaCrosse","LeSabre","Lucerne","Park Avenue","Rainier","Reatta","Regal","Regal TourX","Rendezvous","Riviera","Roadmaster","Skyhawk","Skylark","Somerset","Terraza","Verano"],"Cadillac":["60 Special","Allante","ATS","Brougham","Catera","Celestiq","Cimarron","CT4","CT5","CT6","CTS","Deville","DTS","Eldorado","ELR","Escalade","Escalade ESV","Escalade IQ","Escalade IQL","Fleetwood","Lyriq","Optiq","Seville","SRX","STS","Vistiq","XLR","XT4","XT5","XT6","XTS"],"Chevrolet":["Astro","Avalanche","Aveo","Beretta","Blazer","Bolt EUV","Bolt EV","Camaro","Caprice","Cavalier","Chevette","Citation","Cobalt","Colorado","Corvette","Cruze","El Camino","Equinox","HHR","Impala","Lumina","Malibu","Metro","Monte Carlo","Nova","Prizm","S-10","Silverado 1500","Silverado 2500HD","Silverado 3500HD","Silverado EV","Sonic","Spark","Spectrum","SSR","Suburban","Tahoe","Tracker","Trailblazer","Traverse","Trax","Vega","Volt"],"Chrysler":["200","300","300C","Aspen","Caravan","Cirrus","Concorde","Conquest","Cordoba","Crossfire","Daytona","Dynasty","FIFTH AVENUE","Grand Caravan","Grand Voyager","Imperial","Intrepid","Laser","LeBaron","LHS","Neon","New Yorker","NEWPORT","Pacifica","Prowler","PT Cruiser","Sebring","Shadow","Stratus","TC","Town and Country","Viper","Vision","Voyager"],"Dodge":["400","600","ARIES","Avenger","Caliber","Caravan","Challenger","Charger","Colt","Conquest","D-Series","D50","Dakota","Dart","Daytona","DIPLOMAT","Durango","Dynasty","Grand Caravan","Hornet","Intrepid","Journey","LANCER","Magnum","Mini Ram","Mirada","Monaco","Neon","Nitro","OMNI","Raider","Ram","RAM 50","Ramcharger","Rampage","Shadow","Shelby Charger","Spirit","ST.REGIS","Stealth","Stratus","Viper","W-Series"],"Ford":["Aerostar","Aspire","Bronco","Bronco Sport","Contour","Crown Victoria","Edge","Escape","Escort","Excursion","Expedition","Explorer","F-150","F-250 Super Duty","F-350 Super Duty","Fiesta","Five Hundred","Flex","Focus","Freestar","Freestyle","Fusion","GT","Maverick","Mustang","Mustang Mach-E","Probe","Ranger","Taurus","Taurus X","Tempo","Thunderbird","Transit Connect","Windstar"],"Genesis":["G70","G80","G90","GV60","GV70","GV80","GV90"],"GMC":["Acadia","Canyon","Envoy","Hummer EV","Jimmy","Sierra 1500","Sierra 2500HD","Sierra 3500HD","Sonoma","Syclone","Terrain","Typhoon","Yukon","Yukon XL"],"Honda":["Accord","Civic","Clarity","CR-V","CR-Z","Crosstour","Del Sol","Element","Fit","HR-V","Insight","Odyssey","Passport","Pilot","Prelude","Prologue","Ridgeline","S2000"],"Hyundai":["Accent","Azera","Elantra","Elantra GT","Elantra N","Elantra Touring","Entourage","Equus","Excel","Genesis","Genesis Coupe","Ioniq","Ioniq 5","Ioniq 5 N","Ioniq 6","Ioniq 6 N","Ioniq 9","Kona","Kona N","Nexo","Palisade","Santa Cruz","Santa Fe","Santa Fe Sport","Santa Fe XL","Scoupe","Sonata","Stellar","Tiburon","Tucson","Veloster","Veloster N","Venue","Veracruz","XG300","XG350"],"Infiniti":["EX35","FX35","FX37","FX45","FX50","G20","G25","G35","G37","I30","I35","J30","JX35","M30","M35","M35h","M37","M45","M56","Q40","Q45","Q50","Q60","Q70","Q70L","QX30","QX4","QX50","QX55","QX56","QX60","QX65","QX70","QX80"],"Jaguar":["E-PACE","F-PACE","F-TYPE","I-PACE","S-Type","X-Type","XE","XF","XJ","XK"],"Jeep":["Cherokee","CJ-5","CJ-6","CJ-7","CJ-8 Scrambler","Comanche","Commander","Compass","Gladiator","Grand Cherokee","Grand Cherokee L","Grand Wagoneer","Grand Wagoneer L","J-10","J-20","Liberty","Patriot","Recon","Renegade","Wagoneer","Wagoneer L","Wagoneer S","Wrangler"],"Kia":["Amanti","Borrego","Cadenza","Carnival","EV3","EV6","EV9","Forte","Forte Koup","K4","K5","K900","Niro","Optima","Rio","Rondo","Sedona","Seltos","Sephia","Sorento","Soul","Spectra","Sportage","Stinger","Telluride"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","LR2","LR3","LR4","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","GS","GX","HS","IS","LC","LFA","LS","LX","NX","RC","RX","RZ","SC","TX","TZ","UX"],"Lincoln":["Aviator","Blackwood","Continental","Corsair","LS","Mark","Mark LT","MKC","MKS","MKT","MKX","MKZ","Nautilus","Navigator","Navigator L","Town Car","Zephyr"],"Mazda":["323","626","929","B-Series","CX-3","CX-30","CX-5","CX-50","CX-7","CX-70","CX-9","CX-90","GLC","Mazda2","Mazda3","Mazda5","Mazda6","Millenia","MPV","MX-3","MX-30","MX-5","MX-6","Navajo","Protege","RX-7","RX-8","Tribute"],"Mercedes-Benz":["190","240","260","280","300","350","380","400","420","500","560","600","A-Class","AMG GT","B-Class","C-Class","CL-Class","CLA-Class","CLE","CLK-Class","CLS-Class","E-Class","EQB-Class","EQC-Class","EQE-Class","EQS-Class","G-Class","GL-Class","GLA-Class","GLB-Class","GLC-Class","GLE-Class","GLK-Class","GLS-Class","M-Class","ML-Class","R-Class","S-Class","SL-Class","SLC-Class","SLK-Class","SLR McLaren","SLS-Class"],"MINI":["Clubman","Convertible","Cooper","Cooper Convertible","Cooper Coupe","Cooper Roadster","Countryman","Hardtop","Paceman"],"Mitsubishi":["3000GT","Cordia","Diamante","Eclipse","Eclipse Cross","Endeavor","Expo","Galant","i-MiEV","Lancer","Lancer Evolution","Mighty Max","Mirage","Mirage G4","Montero","Montero Sport","Outlander","Outlander PHEV","Outlander Sport","Precis","Raider","Sigma","Starion","Tredia"],"Nissan":["200SX","240SX","300ZX","350Z","370Z","Altima","Ariya","Armada","Axxess","Cube","Frontier","GT-R","Juke","Kicks","Kicks Play","Leaf","Maxima","Micra","Murano","Nissan Z","NX","Pathfinder","Pickup","PULSAR","Quest","Rogue","Rogue Select","Rogue Sport","Sentra","Sentra Classic","Stanza","Stanza Wagon","Titan","Versa","Versa Note","X-Trail","Xterra"],"Porsche":["718 Boxster","718 Cayman","718 Spyder","911","918","924","928","944","968","Boxster","Cayenne","Cayman","Macan","Panamera","Taycan"],"Ram":["1500","2500","3500","Dakota"],"Subaru":["Ascent","B9 Tribeca","Baja","Brat","BRZ","Crosstrek","Forester","Impreza","Justy","Legacy","Loyale","Outback","Solterra","SVX","Trailseeker","Uncharted","WRX","XT","XT6","XV CrossTrek"],"Tesla":["Cybertruck","Model 3","Model S","Model X","Model Y","Roadster"],"Toyota":["4Runner","86","Avalon","bZ","bZ Woodland","bZ4X","C-HR","Camry","Camry Solara","Celica","Corolla","Corolla Cross","Corolla iM","Corolla Matrix","Corona","Cressida","Crown","Crown Signia","Echo","FJ Cruiser","GR Corolla","GR86","Grand Highlander","Highlander","Land Cruiser","Mirai","MR2","Paseo","Previa","Prius","Prius C","Prius Prime","Prius V","RAV4","RAV4 Prime","Sequoia","Sienna","Starlet","Supra","T100","Tacoma","Tercel","Tundra","Venza","Yaris","Yaris iA"],"Volkswagen":["Arteon","Atlas","Atlas Cross Sport","Beetle","Cabrio","CABRIOLET","CC","Corrado","Dasher","e-Golf","Eos","EuroVan","FOX","Golf","Golf Alltrack","Golf GTI","Golf R","Golf SportWagen","GTI","ID. Buzz","ID.4","Jetta","Jetta GLI","Jetta SportWagen","Jetta Wagon","Passat","Phaeton","Quantum","R32","Rabbit","Routan","Scirocco","Taos","Tiguan","Tiguan Limited","Touareg","Vanagon"],"Volvo":["240","740","760","850","940","960","C30","C40","C70","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Fiat":["124 Spider","500","500e","500L","500X","Brava","Spider 2000","X 1/9"],"Maserati":["Biturbo","Coupe","Ghibli","Grancabrio","Granturismo","Grecale","Levante","MC20","MCPura","Merak","Quattroporte","Spyder"],"Bentley":["Arnage","Azure","Bentayga","Brooklands","Continental","Continental Flying Spur","Continental GT","Flying Spur","Mulsanne"],"Ferrari":["12Cilindri","296","308","328","348","355","360","430","456","458","488","512 TR","550 Maranello","575M Maranello","599","612 Scaglietti","812","California","California T","Daytona SP3","Enzo","F12","F40","F430","F50","F8","FF","GTC4Lusso","LaFerrari","Mondial","Portofino","Portofino M","Purosangue","Roma","SF90","Testarossa"],"Lamborghini":["Aventador","Countach","Diablo","Gallardo","Huracan","Murcielago","Revuelto","Roadster","Temerario","URUS"],"McLaren":["540C","570GT","570S","600LT","620R","625C","650S","675LT","720S","750S","765LT","Artura","ELVA","GT","GTS","MP4-12C","P1","SENNA","SENNA GTR"],"Rivian":["R1S","R1T","R2"],"Lucid":["Air","Gravity"],"Scion":["FR-S","iA","iM","iQ","tC","xA","xB","xD"],"Pontiac":["6000","Aztek","Bonneville","Catalina","Fiero","Firebird","G3","G5","G6","G8","Grand AM","Grand Lemans","Grand Prix","GTO","J2000","Lemans","Montana","Montana SV6","Parisienne","Phoenix","Safari","Solstice","Sunbird","Sunfire","T1000","Tempest","Torrent","Trans Sport","Vibe"],"Saturn":["Astra","Aura","Ion","L200","L300","LS","LS1","LS2","LW1","LW2","LW200","LW300","Outlook","Relay","SC1","SC2","Sky","SL","SL1","SL2","SW1","SW2","Vue"],"Hummer":["H1","H2","H3","H3T"]};
+    (function(){
+      var yearSel = document.getElementById('hwYear');
+      for (var y = 2027; y >= 1980; y--) {
+        var yo = document.createElement('option'); yo.value = y; yo.textContent = y; yearSel.appendChild(yo);
+      }
+      var makeSel = document.getElementById('hwMake');
+      Object.keys(HW_MODELS).forEach(function(mk){
+        var o = document.createElement('option'); o.value = mk; o.textContent = mk; makeSel.appendChild(o);
+      });
+      var modelSel = document.getElementById('hwModel');
+      makeSel.addEventListener('change', function(){
+        modelSel.innerHTML = '';
+        var ph = document.createElement('option'); ph.value = ''; ph.disabled = true; ph.selected = true; ph.textContent = 'Model'; modelSel.appendChild(ph);
+        (HW_MODELS[makeSel.value] || []).forEach(function(md){
+          var o = document.createElement('option'); o.value = md; o.textContent = md; modelSel.appendChild(o);
+        });
+        var other = document.createElement('option'); other.value = 'Other model'; other.textContent = 'Other model'; modelSel.appendChild(other);
+        modelSel.disabled = false;
+      });
+      var hwBtn = document.querySelector('.hero-widget .btn');
+      function hwSync(){
+        // Fix 44: Lemon-Squad step states — the first incomplete step
+        // is ACTIVE (full light + its "Step X of 4" tag), steps after
+        // it that are not done yet render WAITING (muted), completed
+        // steps keep the Fix 31 green done state. Fix 31/32 behavior
+        // (ready pulse + body.hw-all-done sweep) is unchanged.
+        var ids = ['hwYear','hwMake','hwModel','hwCity'];
+        var states = ids.map(function(id){ return !!document.getElementById(id).value; });
+        var done = states.filter(Boolean).length;
+        var activeIdx = states.indexOf(false);
+        ids.forEach(function(id, i){
+          var w = document.getElementById(id).closest('.hw-field');
+          w.classList.toggle('is-done', states[i]);
+          w.classList.toggle('is-active', i === activeIdx);
+          w.classList.toggle('is-waiting', !states[i] && activeIdx !== -1 && i > activeIdx);
+        });
+        if (hwBtn) hwBtn.classList.toggle('hw-ready', done === 4);
+        document.body.classList.toggle('hw-all-done', done === 4);
+      }
+      ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
+        document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); hwSync(); });
+      });
+      var hwPresetCity = '';
+      var hwFormEl = document.querySelector('.hero-widget');
+      if (hwFormEl) hwPresetCity = hwFormEl.getAttribute('data-city') || '';
+      if (hwPresetCity) { var hwCitySel = document.getElementById('hwCity'); if (hwCitySel) hwCitySel.value = hwPresetCity; }
+      hwSync();
+      // Addition 22 (Dec 24, 2026): green check on each completed field.
+      function hwMark(){ document.querySelectorAll('.hero-widget .hw-field').forEach(function(w){ var s = w.querySelector('select'); if (s) w.classList.toggle('hw-ok', !!s.value); }); }
+      if (hwFormEl) hwFormEl.addEventListener('change', function(){ setTimeout(hwMark, 0); });
+      hwMark();
+    })();
+    function heroVehicleGo(){
+      // Dedicated /book/ handoff (Dec 24, 2026): whatever is selected
+      // rides along as query params; /book/ validates and prefills.
+      var qs = [];
+      var y = document.getElementById('hwYear').value, mk = document.getElementById('hwMake').value,
+          md = document.getElementById('hwModel').value, ct = document.getElementById('hwCity').value;
+      if (y) qs.push('year=' + encodeURIComponent(y));
+      if (mk) qs.push('make=' + encodeURIComponent(mk));
+      if (md && md !== 'Other model') qs.push('model=' + encodeURIComponent(md));
+      if (ct && ct !== 'Other / Not listed') qs.push('city=' + encodeURIComponent(ct));
+      window.location.href = 'https://www.usautoinspection.com/book/' + (qs.length ? '?' + qs.join('&') : '');
+      return false;
+    }
+</script>
+
 
 <!-- ================= HERO CARD (solid, off the photo) ================= -->
 <section class="section" style="padding:34px 0 6px">
@@ -245,7 +205,7 @@ window.dataLayer = window.dataLayer || [];
 <h2 style="font-size:1.45rem;margin-bottom:14px">$280 Flat — Everything Included</h2>
 <ul class="check-list"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>An independent, in-person inspection of the used car you are thinking of buying</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Carried out at the seller's location in Cape Coral, Fort Myers and surrounding areas</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>The full findings in writing, with photos and video</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#E11D2E" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Decide with the facts in front of you</span></li></ul>
 <p style="margin-top:16px;font-weight:700;color:#B45309">$280 before you sign — versus buying a used car with hidden issues that could cost you thousands of dollars.</p>
-<p style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-gold" href="https://www.usautoinspection.com/delivery/sample-gallardo/">See exactly what you receive</a><a class="btn btn-navy" href="#contact" onclick="trackBookClick('hero_card')">Book My Inspection</a></p>
+<p style="margin-top:18px;display:flex;flex-wrap:wrap;gap:10px"><a class="btn btn-gold" href="https://www.usautoinspection.com/delivery/sample-gallardo/">See exactly what you receive</a><a class="btn btn-navy" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('hero_card')">Book My Inspection</a></p>
 </div>
 </div>
 </section>
@@ -276,7 +236,7 @@ window.dataLayer = window.dataLayer || [];
 <li><strong>Naples / Port Charlotte</strong> — +$80 travel fee</li>
 </ul>
 <p>You pay online when you book — we contact the seller and schedule within 2 business days.</p>
-<p><a class="btn btn-gold" href="#contact" onclick="trackBookClick('pricing-inspection')">Book My Inspection</a></p>
+<p><a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('pricing-inspection')">Book My Inspection</a></p>
 </div>
 </div>
 </section>
@@ -312,405 +272,12 @@ window.dataLayer = window.dataLayer || [];
 </section>
 <div class="wrap"><p class="hero-note pre-form-note"><strong>Book and pay online in minutes.</strong> You pay online when you book — we contact the seller and schedule within 2 business days.</p></div>
 <section class="section soft" id="contact">
-<div class="wrap">
-<p class="eyebrow">Book Your Inspection</p>
-<h2>Ready to Inspect the Vehicle Before You Buy?</h2>
-<div class="form-card" style="margin-top:28px">
-<form id="payForm" novalidate>
-        <div class="hp" aria-hidden="true">
-          <label for="fieldRef">Leave this field blank</label>
-          <input id="fieldRef" type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true">
-        </div>
-        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
-        <div class="form-grid">
-
-          <!-- ===== 1 · Client information ===== -->
-          <div class="form-field full">
-            <label for="name" class="required-label">Your Name</label>
-            <input id="name" type="text" name="name" placeholder="John Doe" autocomplete="name" required aria-required="true">
-          </div>
-          <div class="form-field">
-            <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true">
-          </div>
-          <div class="form-field">
-            <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true">
-          </div>
-
-          <!-- ===== 2 · Vehicle information (with VIN) ===== -->
-          <div class="form-field">
-            <label for="year" class="required-label">Year</label>
-            <select id="year" name="year" required aria-required="true">
-              <option value="" selected disabled>Select year</option>
-              <option value="2027">2027</option>
-              <option value="2026">2026</option>
-              <option value="2025">2025</option>
-              <option value="2024">2024</option>
-              <option value="2023">2023</option>
-              <option value="2022">2022</option>
-              <option value="2021">2021</option>
-              <option value="2020">2020</option>
-              <option value="2019">2019</option>
-              <option value="2018">2018</option>
-              <option value="2017">2017</option>
-              <option value="2016">2016</option>
-              <option value="2015">2015</option>
-              <option value="2014">2014</option>
-              <option value="2013">2013</option>
-              <option value="2012">2012</option>
-              <option value="2011">2011</option>
-              <option value="2010">2010</option>
-              <option value="2009">2009</option>
-              <option value="2008">2008</option>
-              <option value="2007">2007</option>
-              <option value="2006">2006</option>
-              <option value="2005">2005</option>
-              <option value="2004">2004</option>
-              <option value="2003">2003</option>
-              <option value="2002">2002</option>
-              <option value="2001">2001</option>
-              <option value="2000">2000</option>
-              <option value="1999">1999</option>
-              <option value="1998">1998</option>
-              <option value="1997">1997</option>
-              <option value="1996">1996</option>
-              <option value="1995">1995</option>
-              <option value="1994">1994</option>
-              <option value="1993">1993</option>
-              <option value="1992">1992</option>
-              <option value="1991">1991</option>
-              <option value="1990">1990</option>
-              <option value="1989">1989</option>
-              <option value="1988">1988</option>
-              <option value="1987">1987</option>
-              <option value="1986">1986</option>
-              <option value="1985">1985</option>
-              <option value="1984">1984</option>
-              <option value="1983">1983</option>
-              <option value="1982">1982</option>
-              <option value="1981">1981</option>
-              <option value="1980">1980</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="make" class="required-label">Make</label>
-            <select id="make" name="make" required aria-required="true">
-              <option value="" selected disabled>Select make</option>
-              <option value="Acura">Acura</option>
-              <option value="Alfa Romeo">Alfa Romeo</option>
-              <option value="Audi">Audi</option>
-              <option value="BMW">BMW</option>
-              <option value="Buick">Buick</option>
-              <option value="Cadillac">Cadillac</option>
-              <option value="Chevrolet">Chevrolet</option>
-              <option value="Chrysler">Chrysler</option>
-              <option value="Dodge">Dodge</option>
-              <option value="Ford">Ford</option>
-              <option value="Genesis">Genesis</option>
-              <option value="GMC">GMC</option>
-              <option value="Honda">Honda</option>
-              <option value="Hyundai">Hyundai</option>
-              <option value="Infiniti">Infiniti</option>
-              <option value="Jaguar">Jaguar</option>
-              <option value="Jeep">Jeep</option>
-              <option value="Kia">Kia</option>
-              <option value="Land Rover">Land Rover</option>
-              <option value="Lexus">Lexus</option>
-              <option value="Lincoln">Lincoln</option>
-              <option value="Mazda">Mazda</option>
-              <option value="Mercedes-Benz">Mercedes-Benz</option>
-              <option value="MINI">MINI</option>
-              <option value="Mitsubishi">Mitsubishi</option>
-              <option value="Nissan">Nissan</option>
-              <option value="Porsche">Porsche</option>
-              <option value="Ram">Ram</option>
-              <option value="Subaru">Subaru</option>
-              <option value="Tesla">Tesla</option>
-              <option value="Toyota">Toyota</option>
-              <option value="Volkswagen">Volkswagen</option>
-              <option value="Volvo">Volvo</option>
-              <option value="Fiat">Fiat</option>
-              <option value="Maserati">Maserati</option>
-              <option value="Bentley">Bentley</option>
-              <option value="Ferrari">Ferrari</option>
-              <option value="Lamborghini">Lamborghini</option>
-              <option value="McLaren">McLaren</option>
-              <option value="Rivian">Rivian</option>
-              <option value="Lucid">Lucid</option>
-              <option value="Scion">Scion</option>
-              <option value="Pontiac">Pontiac</option>
-              <option value="Saturn">Saturn</option>
-              <option value="Hummer">Hummer</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="model" class="required-label">Model</label>
-            <select id="model" name="model" required aria-required="true" disabled>
-              <option value="" selected disabled>Select a make first</option>
-            </select>
-          </div>
-          <div class="form-field" id="modelOtherField" hidden>
-            <label for="modelOther" class="required-label">Model</label>
-            <input id="modelOther" type="text" name="modelOther" placeholder="Type the model">
-          </div>
-          <div class="form-field">
-            <label for="mileage" class="required-label">Vehicle Mileage</label>
-            <input id="mileage" type="text" name="mileage" placeholder="Example: 62500" required aria-required="true">
-          </div>
-          <div class="form-field">
-            <label for="trim">Trim / Version (optional)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
-          </div>
-          <div class="form-field">
-            <label for="listing">Listing Link (optional)</label>
-            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it">
-          </div>
-          <div class="form-field full vin-field">
-            <label for="vin">VIN — Vehicle Identification Number</label>
-            <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it">
-            <p class="field-hint">It’s on the listing, the driver’s door sticker, and the plate at the bottom of the windshield. No VIN handy? Leave it blank — pay now and we’ll get it from you after. Nothing stops your payment.</p>
-          </div>
-          <div class="form-field full">
-            <p class="field-hint" style="margin-top:0">This service covers cars, SUVs and pickup trucks — we do not inspect RVs, motorcycles or commercial vehicles.</p>
-          </div>
-
-          <!-- ===== 3 · City (drives the price) ===== -->
-          <div class="form-field full">
-            <label for="city" class="required-label">City Where the Car Is</label>
-            <select id="city" name="city" required aria-required="true">
-              <option value="" selected disabled>Select the city where the car is</option>
-              <optgroup label="$280 — No travel fee">
-                <option value="Cape Coral" data-travel="0">Cape Coral</option>
-                <option value="Fort Myers" data-travel="0">Fort Myers</option>
-                <option value="North Fort Myers" data-travel="0">North Fort Myers</option>
-              </optgroup>
-              <optgroup label="$330 — $280 + $50 travel fee">
-                <option value="Estero" data-travel="50">Estero</option>
-                <option value="Punta Gorda" data-travel="50">Punta Gorda</option>
-                <option value="Lehigh Acres" data-travel="50">Lehigh Acres</option>
-                <option value="Fort Myers Beach" data-travel="50">Fort Myers Beach</option>
-                <option value="Pine Island" data-travel="50">Pine Island</option>
-              </optgroup>
-              <optgroup label="$360 — $280 + $80 travel fee">
-                <option value="Bonita Springs" data-travel="80">Bonita Springs</option>
-                <option value="Naples" data-travel="80">Naples</option>
-                <option value="Port Charlotte" data-travel="80">Port Charlotte</option>
-                <option value="Sanibel" data-travel="80">Sanibel</option>
-                <option value="North Port" data-travel="80">North Port</option>
-                <option value="Captiva Island" data-travel="80">Captiva Island</option>
-              </optgroup>
-            </select>
-          </div>
-
-          <!-- ===== 4 · Seller block ===== -->
-          <div class="form-field full">
-            <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
-            <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Dealership" checked>
-                <span>Dealership</span>
-              </label>
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Private seller">
-                <span>Private seller</span>
-              </label>
-            </div>
-          </div>
-          <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
-            <div class="form-field">
-              <label for="dealer">Dealership name</label>
-              <input id="dealer" type="text" name="dealer" placeholder="Dealership name">
-            </div>
-            <div class="form-field">
-              <label for="dealerAddress">Dealership address</label>
-              <input id="dealerAddress" type="text" name="dealerAddress" placeholder="Dealership address">
-            </div>
-            <div class="form-field full">
-              <p class="field-hint" style="margin-top:0">Name or address — one is required.</p>
-            </div>
-            <div class="form-field">
-              <label for="salesperson" class="required-label">Salesperson name</label>
-              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" required aria-required="true">
-            </div>
-            <div class="form-field">
-              <label for="salespersonPhone" class="required-label">Salesperson direct phone</label>
-              <input id="salespersonPhone" type="tel" name="salespersonPhone" placeholder="e.g. 239-999-1416" required aria-required="true">
-            </div>
-          </div>
-          <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
-            <div class="form-field">
-              <label for="sellerName" class="required-label">Seller name</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" required aria-required="true">
-            </div>
-            <div class="form-field">
-              <label for="sellerPhone" class="required-label">Seller phone number</label>
-              <input id="sellerPhone" type="tel" name="sellerPhone" placeholder="Seller's phone number" required aria-required="true">
-            </div>
-            <div class="form-field full">
-              <label for="carAddress" class="required-label">Address where the car is located</label>
-              <input id="carAddress" type="text" name="carAddress" placeholder="Street address where we'll inspect the car" autocomplete="street-address" required aria-required="true">
-            </div>
-          </div>
-
-          <!-- ===== 5 · Notes ===== -->
-          <div class="form-field full">
-            <label for="notes">Notes or Focus Areas (optional)</label>
-            <textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
-          </div>
-        </div>
-
-        <!-- ===== Google reviews carousel (same 7 reviews + same sliding carousel as the live home page) ===== -->
-        <div class="pay-reviews">
-          <div class="pay-reviews-head">
-            <img class="g-logo" src="../assets/img/google-logo.svg" alt="Google" width="28" height="28">
-            <span class="pay-reviews-score">5.0</span>
-            <span class="stars" style="font-size:1.3rem" aria-hidden="true">★★★★★</span>
-            <span class="pay-reviews-count">190 reviews on Google</span>
-          </div>
-          <div class="reviews-carousel" id="payReviewsCarousel">
-            <div class="rc-viewport">
-              <div class="rc-track">
-<div class="rc-slide"><div class="review-card featured">
-          <div class="who" data-initial="I">Ian Broudy <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · Today</div>
-          <p>Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card featured">
-          <div class="who" data-initial="J">Jordan Rickett <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · a week ago</div>
-          <p class="review-text is-clamped">Maikel and the team were fantastic to work with! They were very flexible in setting up a PPI appointment for a truck at a local dealership. The inspection was very thorough, including many photos, videos, and a comprehensive report of every aspect of the vehicle. Highly recommend them for any future vehicle purchases!</p>
-          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Jordan Rickett’s review" data-more=" of Jordan Rickett’s review">Read more</button>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card featured">
-          <div class="who" data-initial="J">Josh Roth <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · a week ago</div>
-          <p>Professional experience. Saved me from buying the wrong car.</p>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card">
-          <div class="who" data-initial="R">Rob &amp; Cindy Martindale <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · 5 weeks ago</div>
-          <p>YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card">
-          <div class="who" data-initial="D">Diego Pabon <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · 6 weeks ago</div>
-          <p>Very professional and efficient. Highly recommended</p>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card">
-          <div class="who" data-initial="F">Francois Payot <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · 7 weeks ago</div>
-          <p class="review-text is-clamped">Very quick to respond and flexible given the local constraints (no access to dealer's lift). Thorough inspection and very detailed report / pictures obtained within a few hours. Very pleasant staff. Dealer's sales person was also very impressed with the inspector thoroughness. Cannot be more happy with the experience. Highly recommended.</p>
-          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Francois Payot’s review" data-more=" of Francois Payot’s review">Read more</button>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-<div class="rc-slide"><div class="review-card">
-          <div class="who" data-initial="L">Luiz Giovanini <span class="stars" aria-hidden="true">★★★★★</span></div>
-          <div class="meta">Google review · 7 weeks ago</div>
-          <p class="review-text is-clamped">I had a great experience with U.S. Auto Inspection! They did a very thorough inspection of a used car I was interested in buying. The report was detailed, with lots of photos and clear explanations of everything they found. The team was professional, honest, and super helpful throughout the process. Highly recommend!</p>
-          <button type="button" class="review-toggle" onclick="inspToggleReview(this)" aria-expanded="false" aria-label="Read more of Luiz Giovanini’s review" data-more=" of Luiz Giovanini’s review">Read more</button>
-          <a class="review-glink btn btn-outline" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener">Read on Google</a>
-        </div></div>
-              </div>
-            </div>
-            <button class="rc-arrow rc-prev" type="button" aria-label="Previous review"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M15.41 7.41 14 6l-6 6 6 6 1.41-1.41L10.83 12z"/></svg></button>
-            <button class="rc-arrow rc-next" type="button" aria-label="Next review"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M8.59 16.59 10 18l6-6-6-6-1.41 1.41L13.17 12z"/></svg></button>
-            <div class="rc-dots" aria-label="Choose a review"></div>
-          </div>
-        </div>
-
-        <!-- ===== What's Included + What You Receive (at the payment point) ===== -->
-        <div class="included-card">
-          <div class="included-cols">
-            <div class="included-col">
-              <h3>What&rsquo;s Included</h3>
-          <ul class="check-list included-list">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>177-point inspection checklist</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Video documentation</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>30+ page report + 1-page summary</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history review</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Road test when the seller authorizes it</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Text updates during the inspection</span></li>
-          </ul>
-            </div>
-            <div class="included-col">
-              <h3 class="included-sub">What You Receive</h3>
-          <ul class="check-list included-list">
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full inspection report (30+ pages)</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>1-page summary</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan report</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Inspection videos</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Short audio summary</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report — included</span></li>
-            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your personal report link, delivered by text and email</span></li>
-          </ul>
-            </div>
-          </div>
-          <a class="btn btn-outline btn-block sample-btn" href="https://www.usautoinspection.com/delivery/sample-gallardo/" target="_blank" rel="noopener">See a Sample Report</a>
-        </div>
-
-        <!-- ===== What Happens Next (replaces the one-line scheduling note that was under the Pay button) ===== -->
-        <div class="next-card">
-          <h3>What Happens Next</h3>
-          <div class="next-grid">
-            <div class="process-step"><div class="num">1</div><p>We contact your seller to schedule — within 2 business days of your payment.</p></div>
-            <div class="process-step"><div class="num">2</div><p>We inspect the vehicle — with text updates while we work.</p></div>
-            <div class="process-step"><div class="num">3</div><p>Your report is delivered — your personal link arrives by text and email.</p></div>
-          </div>
-        </div>
-
-        <!-- ===== Price summary (live from the city) ===== -->
-        <div class="price-summary" aria-live="polite">
-          <h3>Your Inspection</h3>
-          <div class="price-row"><span>Pre-Purchase Inspection</span><b>$280</b></div>
-          <div class="price-row" id="travelRow" hidden><span id="travelLabel">Travel fee</span><b id="travelAmount">+$0</b></div>
-          <p class="price-breakdown" id="priceBreakdown">Pick the city where the car is — your total will appear here.</p>
-          <div class="price-total"><span>Total due today</span><b id="priceTotal">—</b></div>
-        </div>
-
-        <!-- ===== Turnstile (visible) ===== -->
-        <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="inspection_pay" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError"></div>
-          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
-        </div>
-
-        <!-- ===== Terms preview box (document preview above the Terms checkbox) ===== -->
-        <div class="terms-preview" aria-label="Terms and Conditions preview">
-          <h4>U.S. Auto Inspection Terms &amp; Conditions</h4>
-          <p class="tp-updated">Last Updated: December 2026</p>
-          <div class="tp-body" aria-hidden="true">
-            <p class="tp-sec">1. Your agreement</p>
-            <p>By completing the booking form, checking &ldquo;I agree to the Terms &amp; Conditions,&rdquo; and paying, you enter into this agreement with U.S. Auto Inspection (&ldquo;we,&rdquo; &ldquo;us,&rdquo; &ldquo;our&rdquo;) for the inspection described in your order. No signature is required: your click and your payment are your acceptance. You must be at least 18 years old to place an order. If any part of these Terms is found unenforceable, the rest still applies.</p>
-          </div>
-        </div>
-        <a class="btn btn-outline btn-block tp-btn" href="https://www.usautoinspection.com/terms/" target="_blank" rel="noopener">Read Full Terms</a>
-        <p class="tp-note">Please read the Terms and Conditions before accepting them.</p>
-
-        <!-- ===== Terms & Conditions checkbox (one of the Pay-button gates: city + required fields + this checkbox) ===== -->
-        <div class="terms-row">
-          <input type="checkbox" id="terms" name="terms">
-          <label for="terms">I agree to the <a href="https://www.usautoinspection.com/terms/" target="_blank" rel="noopener">Terms &amp; Conditions</a> of U.S. Auto Inspection.</label>
-        </div>
-
-        <!-- ===== Square card payment (faithful visual replica of the live /diy-guide/ Square block; non-functional) ===== -->
-        <div class="pay-card" aria-label="Secure Square card payment">
-          <div class="sq-label"><span>Card payment</span><span class="sq-powered"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5" fill="none" stroke="#1a1a1a" stroke-width="2.4"/><rect x="9.2" y="9.2" width="5.6" height="5.6" fill="#1a1a1a"/></svg>Powered by Square</span></div>
-          <div id="card-container"></div>
-        </div>
-
-        <button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button>
-        <p class="secure-line">Secure payment processed by Square. We never receive or store your card details.</p>
-        <p id="payStatus" class="pay-status" role="alert"></p>
-      </form>
-</div>
+<div class="book-cta">
+  <p class="eyebrow">Book Your Inspection</p>
+  <h2>Ready to Inspect the Vehicle Before You Buy?</h2>
+  <ul class="check-list" style="max-width:560px;margin-top:18px"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Price from $280, set by the city where the car is</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Same-day or next-day inspection, by availability</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your report link arrives by text and email</span></li></ul>
+  <p style="margin-top:22px"><a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('contact_block')">Book My Inspection</a></p>
+  <p style="margin-top:16px;color:var(--muted)">Prefer to text? <a href="sms:+12396725543" style="font-weight:700" onclick="trackAction('sms_click_contact','sms')">Text (239) 672-5543</a> &middot; Mon&ndash;Fri, 8 AM&ndash;4 PM</p>
 </div>
 </section>
 </main>
@@ -762,7 +329,7 @@ window.dataLayer = window.dataLayer || [];
 <div class="footer-bottom"><span>© 2026 MFL Automotive Group LLC · U.S. Auto Inspection</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div>
 </div>
 </footer>
-<script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script>
+
 <script>
 var BOOKING_WORKER_URL = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
 var turnstileToken = '';
@@ -878,285 +445,7 @@ function submitBookingRequest(){
 }
 updateDealerLabels();
 </script>
-<script>(function(){document.documentElement.classList.add('js');var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e);});})();</script><div class="sticky-pay" id="stickyPay">
-  <div class="sticky-pay-total"><span>Total due today</span><b id="stickyTotal">—</b></div>
-  <button class="sticky-pay-btn" id="stickyPayButton" type="button" disabled>Pay</button>
-</div>
-<script>
-// Pay-at-form logic (Dec 24, 2026): gate + price + seller toggle +
-// reviews carousel (from the approved mockup) + Turnstile state +
-// Square Web Payments + worker /inspection/order + /inspection/pay.
-var inspTsToken = '', inspTsStatus = '';
-function inspTsSuccess(token) {
-  inspTsToken = token || ''; inspTsStatus = '';
-  if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
-  var s = document.getElementById('turnstileStatus');
-  if (s) { s.textContent = '✓ Secure verification complete'; s.className = 'turnstile-status ok'; }
-}
-function inspTsExpired() {
-  inspTsToken = ''; inspTsStatus = 'expired';
-  if (typeof onTurnstileExpired === 'function') { try { onTurnstileExpired(); } catch (e) {} }
-}
-function inspTsError() {
-  inspTsToken = ''; inspTsStatus = 'unavailable';
-  if (typeof onTurnstileError === 'function') { try { onTurnstileError(); } catch (e) {} }
-}
-function inspToggleReview(btn) {
-  var p = btn.previousElementSibling;
-  var expanded = p.classList.toggle('is-clamped') === false;
-  btn.textContent = expanded ? 'Read less' : 'Read more';
-  btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
-  if (btn.hasAttribute('data-more')) { btn.setAttribute('aria-label', (expanded ? 'Read less' : 'Read more') + btn.getAttribute('data-more')); }
-}
-(function () {
-  var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
-  var form = document.getElementById('payForm');
-  if (!form) return;
-  var citySel = document.getElementById('city');
-  var travelRow = document.getElementById('travelRow');
-  var travelLabel = document.getElementById('travelLabel');
-  var travelAmount = document.getElementById('travelAmount');
-  var breakdown = document.getElementById('priceBreakdown');
-  var totalEl = document.getElementById('priceTotal');
-  var payBtn = document.getElementById('payButton');
-  var stickyTotal = document.getElementById('stickyTotal');
-  var stickyBtn = document.getElementById('stickyPayButton');
-  var terms = document.getElementById('terms');
-  var statusEl = document.getElementById('payStatus');
-  // Vehicle selects (Dec 24, 2026): models by make (NHTSA vPIC, curated),
-  // dynamic trim examples, and the "Other" model free-text escape hatch.
-  var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","RDX","RL","RLX","RSX","SLX","TL","TLX","TSX","Vigor","ZDX"],"Alfa Romeo":["164","4C","8C","Giulia","GTV6","Milano","Spider","Stelvio","Tonale"],"Audi":["100","200","4000","5000","80","90","A3","A4","A4 allroad","A5","A6","A6 allroad","A7","A8","A8 L","allroad","Cabriolet","Coupe","e-tron","e-tron GT","e-tron Sportback","Q3","Q4","Q5","Q5 e","Q6","Q7","Q8","R8","RS 3","RS 4","RS 5","RS 6","RS 6 Avant","RS 7","RS e-tron GT","RS Q8","S e-tron GT","S3","S4","S5","S6","S7","S8","SQ5","SQ6","SQ7","SQ8","TT","TT RS","TTS","V8"],"BMW":["1 Series","2 Series","2002","3 Series","4 Series","5 Series","6 Series","7 Series","8 Series","i3","i4","i5","i7","i8","iX","iX1","iX3","M2","M3","M4","M5","M6","M8","X1","X2","X3","X4","X5","X6","X7","XM","Z3","Z4","Z8"],"Buick":["Allure","Cascada","Century","Electra","Enclave","Encore","Encore GX","Envision","Envista","LaCrosse","LeSabre","Lucerne","Park Avenue","Rainier","Reatta","Regal","Regal TourX","Rendezvous","Riviera","Roadmaster","Skyhawk","Skylark","Somerset","Terraza","Verano"],"Cadillac":["60 Special","Allante","ATS","Brougham","Catera","Celestiq","Cimarron","CT4","CT5","CT6","CTS","Deville","DTS","Eldorado","ELR","Escalade","Escalade ESV","Escalade IQ","Escalade IQL","Fleetwood","Lyriq","Optiq","Seville","SRX","STS","Vistiq","XLR","XT4","XT5","XT6","XTS"],"Chevrolet":["Astro","Avalanche","Aveo","Beretta","Blazer","Bolt EUV","Bolt EV","Camaro","Caprice","Cavalier","Chevette","Citation","Cobalt","Colorado","Corvette","Cruze","El Camino","Equinox","HHR","Impala","Lumina","Malibu","Metro","Monte Carlo","Nova","Prizm","S-10","Silverado 1500","Silverado 2500HD","Silverado 3500HD","Silverado EV","Sonic","Spark","Spectrum","SSR","Suburban","Tahoe","Tracker","Trailblazer","Traverse","Trax","Vega","Volt"],"Chrysler":["200","300","300C","Aspen","Caravan","Cirrus","Concorde","Conquest","Cordoba","Crossfire","Daytona","Dynasty","FIFTH AVENUE","Grand Caravan","Grand Voyager","Imperial","Intrepid","Laser","LeBaron","LHS","Neon","New Yorker","NEWPORT","Pacifica","Prowler","PT Cruiser","Sebring","Shadow","Stratus","TC","Town and Country","Viper","Vision","Voyager"],"Dodge":["400","600","ARIES","Avenger","Caliber","Caravan","Challenger","Charger","Colt","Conquest","D-Series","D50","Dakota","Dart","Daytona","DIPLOMAT","Durango","Dynasty","Grand Caravan","Hornet","Intrepid","Journey","LANCER","Magnum","Mini Ram","Mirada","Monaco","Neon","Nitro","OMNI","Raider","Ram","RAM 50","Ramcharger","Rampage","Shadow","Shelby Charger","Spirit","ST.REGIS","Stealth","Stratus","Viper","W-Series"],"Ford":["Aerostar","Aspire","Bronco","Bronco Sport","Contour","Crown Victoria","Edge","Escape","Escort","Excursion","Expedition","Explorer","F-150","F-250 Super Duty","F-350 Super Duty","Fiesta","Five Hundred","Flex","Focus","Freestar","Freestyle","Fusion","GT","Maverick","Mustang","Mustang Mach-E","Probe","Ranger","Taurus","Taurus X","Tempo","Thunderbird","Transit Connect","Windstar"],"Genesis":["G70","G80","G90","GV60","GV70","GV80","GV90"],"GMC":["Acadia","Canyon","Envoy","Hummer EV","Jimmy","Sierra 1500","Sierra 2500HD","Sierra 3500HD","Sonoma","Syclone","Terrain","Typhoon","Yukon","Yukon XL"],"Honda":["Accord","Civic","Clarity","CR-V","CR-Z","Crosstour","Del Sol","Element","Fit","HR-V","Insight","Odyssey","Passport","Pilot","Prelude","Prologue","Ridgeline","S2000"],"Hyundai":["Accent","Azera","Elantra","Elantra GT","Elantra N","Elantra Touring","Entourage","Equus","Excel","Genesis","Genesis Coupe","Ioniq","Ioniq 5","Ioniq 5 N","Ioniq 6","Ioniq 6 N","Ioniq 9","Kona","Kona N","Nexo","Palisade","Santa Cruz","Santa Fe","Santa Fe Sport","Santa Fe XL","Scoupe","Sonata","Stellar","Tiburon","Tucson","Veloster","Veloster N","Venue","Veracruz","XG300","XG350"],"Infiniti":["EX35","FX35","FX37","FX45","FX50","G20","G25","G35","G37","I30","I35","J30","JX35","M30","M35","M35h","M37","M45","M56","Q40","Q45","Q50","Q60","Q70","Q70L","QX30","QX4","QX50","QX55","QX56","QX60","QX65","QX70","QX80"],"Jaguar":["E-PACE","F-PACE","F-TYPE","I-PACE","S-Type","X-Type","XE","XF","XJ","XK"],"Jeep":["Cherokee","CJ-5","CJ-6","CJ-7","CJ-8 Scrambler","Comanche","Commander","Compass","Gladiator","Grand Cherokee","Grand Cherokee L","Grand Wagoneer","Grand Wagoneer L","J-10","J-20","Liberty","Patriot","Recon","Renegade","Wagoneer","Wagoneer L","Wagoneer S","Wrangler"],"Kia":["Amanti","Borrego","Cadenza","Carnival","EV3","EV6","EV9","Forte","Forte Koup","K4","K5","K900","Niro","Optima","Rio","Rondo","Sedona","Seltos","Sephia","Sorento","Soul","Spectra","Sportage","Stinger","Telluride"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","LR2","LR3","LR4","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","GS","GX","HS","IS","LC","LFA","LS","LX","NX","RC","RX","RZ","SC","TX","TZ","UX"],"Lincoln":["Aviator","Blackwood","Continental","Corsair","LS","Mark","Mark LT","MKC","MKS","MKT","MKX","MKZ","Nautilus","Navigator","Navigator L","Town Car","Zephyr"],"Mazda":["323","626","929","B-Series","CX-3","CX-30","CX-5","CX-50","CX-7","CX-70","CX-9","CX-90","GLC","Mazda2","Mazda3","Mazda5","Mazda6","Millenia","MPV","MX-3","MX-30","MX-5","MX-6","Navajo","Protege","RX-7","RX-8","Tribute"],"Mercedes-Benz":["190","240","260","280","300","350","380","400","420","500","560","600","A-Class","AMG GT","B-Class","C-Class","CL-Class","CLA-Class","CLE","CLK-Class","CLS-Class","E-Class","EQB-Class","EQC-Class","EQE-Class","EQS-Class","G-Class","GL-Class","GLA-Class","GLB-Class","GLC-Class","GLE-Class","GLK-Class","GLS-Class","M-Class","ML-Class","R-Class","S-Class","SL-Class","SLC-Class","SLK-Class","SLR McLaren","SLS-Class"],"MINI":["Clubman","Convertible","Cooper","Cooper Convertible","Cooper Coupe","Cooper Roadster","Countryman","Hardtop","Paceman"],"Mitsubishi":["3000GT","Cordia","Diamante","Eclipse","Eclipse Cross","Endeavor","Expo","Galant","i-MiEV","Lancer","Lancer Evolution","Mighty Max","Mirage","Mirage G4","Montero","Montero Sport","Outlander","Outlander PHEV","Outlander Sport","Precis","Raider","Sigma","Starion","Tredia"],"Nissan":["200SX","240SX","300ZX","350Z","370Z","Altima","Ariya","Armada","Axxess","Cube","Frontier","GT-R","Juke","Kicks","Kicks Play","Leaf","Maxima","Micra","Murano","Nissan Z","NX","Pathfinder","Pickup","PULSAR","Quest","Rogue","Rogue Select","Rogue Sport","Sentra","Sentra Classic","Stanza","Stanza Wagon","Titan","Versa","Versa Note","X-Trail","Xterra"],"Porsche":["718 Boxster","718 Cayman","718 Spyder","911","918","924","928","944","968","Boxster","Cayenne","Cayman","Macan","Panamera","Taycan"],"Ram":["1500","2500","3500","Dakota"],"Subaru":["Ascent","B9 Tribeca","Baja","Brat","BRZ","Crosstrek","Forester","Impreza","Justy","Legacy","Loyale","Outback","Solterra","SVX","Trailseeker","Uncharted","WRX","XT","XT6","XV CrossTrek"],"Tesla":["Cybertruck","Model 3","Model S","Model X","Model Y","Roadster"],"Toyota":["4Runner","86","Avalon","bZ","bZ Woodland","bZ4X","C-HR","Camry","Camry Solara","Celica","Corolla","Corolla Cross","Corolla iM","Corolla Matrix","Corona","Cressida","Crown","Crown Signia","Echo","FJ Cruiser","GR Corolla","GR86","Grand Highlander","Highlander","Land Cruiser","Mirai","MR2","Paseo","Previa","Prius","Prius C","Prius Prime","Prius V","RAV4","RAV4 Prime","Sequoia","Sienna","Starlet","Supra","T100","Tacoma","Tercel","Tundra","Venza","Yaris","Yaris iA"],"Volkswagen":["Arteon","Atlas","Atlas Cross Sport","Beetle","Cabrio","CABRIOLET","CC","Corrado","Dasher","e-Golf","Eos","EuroVan","FOX","Golf","Golf Alltrack","Golf GTI","Golf R","Golf SportWagen","GTI","ID. Buzz","ID.4","Jetta","Jetta GLI","Jetta SportWagen","Jetta Wagon","Passat","Phaeton","Quantum","R32","Rabbit","Routan","Scirocco","Taos","Tiguan","Tiguan Limited","Touareg","Vanagon"],"Volvo":["240","740","760","850","940","960","C30","C40","C70","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Fiat":["124 Spider","500","500e","500L","500X","Brava","Spider 2000","X 1/9"],"Maserati":["Biturbo","Coupe","Ghibli","Grancabrio","Granturismo","Grecale","Levante","MC20","MCPura","Merak","Quattroporte","Spyder"],"Bentley":["Arnage","Azure","Bentayga","Brooklands","Continental","Continental Flying Spur","Continental GT","Flying Spur","Mulsanne"],"Ferrari":["12Cilindri","296","308","328","348","355","360","430","456","458","488","512 TR","550 Maranello","575M Maranello","599","612 Scaglietti","812","California","California T","Daytona SP3","Enzo","F12","F40","F430","F50","F8","FF","GTC4Lusso","LaFerrari","Mondial","Portofino","Portofino M","Purosangue","Roma","SF90","Testarossa"],"Lamborghini":["Aventador","Countach","Diablo","Gallardo","Huracan","Murcielago","Revuelto","Roadster","Temerario","URUS"],"McLaren":["540C","570GT","570S","600LT","620R","625C","650S","675LT","720S","750S","765LT","Artura","ELVA","GT","GTS","MP4-12C","P1","SENNA","SENNA GTR"],"Rivian":["R1S","R1T","R2"],"Lucid":["Air","Gravity"],"Scion":["FR-S","iA","iM","iQ","tC","xA","xB","xD"],"Pontiac":["6000","Aztek","Bonneville","Catalina","Fiero","Firebird","G3","G5","G6","G8","Grand AM","Grand Lemans","Grand Prix","GTO","J2000","Lemans","Montana","Montana SV6","Parisienne","Phoenix","Safari","Solstice","Sunbird","Sunfire","T1000","Tempest","Torrent","Trans Sport","Vibe"],"Saturn":["Astra","Aura","Ion","L200","L300","LS","LS1","LS2","LW1","LW2","LW200","LW300","Outlook","Relay","SC1","SC2","Sky","SL","SL1","SL2","SW1","SW2","Vue"],"Hummer":["H1","H2","H3","H3T"]};
-  var TRIM_BY_MODEL = {"Toyota|Camry":"Example: SE, XLE, XSE, TRD","Toyota|Corolla":"Example: L, LE, SE, XSE","Toyota|RAV4":"Example: LE, XLE, Adventure, Limited","Toyota|Tacoma":"Example: SR, SR5, TRD Sport, TRD Off-Road","Toyota|Tundra":"Example: SR, SR5, Limited, Platinum","Toyota|Highlander":"Example: LE, XLE, Limited, Platinum","Toyota|4Runner":"Example: SR5, TRD Off-Road, Limited, TRD Pro","Ford|F-150":"Example: XL, XLT, Lariat, King Ranch, Platinum","Ford|F-250 Super Duty":"Example: XL, XLT, Lariat, King Ranch, Platinum","Ford|Mustang":"Example: EcoBoost, GT, Dark Horse","Ford|Explorer":"Example: XLT, ST, Limited, Platinum","Ford|Escape":"Example: S, SE, Titanium","Ford|Bronco":"Example: Big Bend, Black Diamond, Badlands","Chevrolet|Silverado 1500":"Example: WT, LT, RST, LTZ, High Country","Chevrolet|Colorado":"Example: WT, LT, Z71, ZR2","Chevrolet|Equinox":"Example: LS, LT, RS, Premier","Chevrolet|Tahoe":"Example: LS, LT, RST, Premier, High Country","Chevrolet|Corvette":"Example: Stingray, Z06, E-Ray","Chevrolet|Malibu":"Example: LS, RS, LT, Premier","Honda|Civic":"Example: LX, Sport, EX, Touring","Honda|Accord":"Example: LX, Sport, EX-L, Touring","Honda|CR-V":"Example: LX, EX, Sport, Touring","Honda|Pilot":"Example: LX, EX-L, Touring, Elite","Honda|Ridgeline":"Example: Sport, RTL, TrailSport, Black Edition","Tesla|Model 3":"Example: Standard Range, Long Range, Performance","Tesla|Model Y":"Example: Long Range, Performance","Tesla|Model S":"Example: Long Range, Plaid","Tesla|Model X":"Example: Long Range, Plaid","Jeep|Wrangler":"Example: Sport, Sahara, Rubicon","Jeep|Grand Cherokee":"Example: Laredo, Limited, Overland, Summit","Jeep|Compass":"Example: Sport, Latitude, Limited, Trailhawk","Ram|1500":"Example: Tradesman, Big Horn, Laramie, Limited","GMC|Sierra 1500":"Example: Pro, SLE, SLT, AT4, Denali","Nissan|Altima":"Example: S, SV, SR, SL","Nissan|Rogue":"Example: S, SV, SL, Platinum","Hyundai|Elantra":"Example: SE, SEL, Limited","Hyundai|Tucson":"Example: SE, SEL, Limited","Kia|Telluride":"Example: LX, S, EX, SX","Kia|Sorento":"Example: LX, S, EX, SX","BMW|3 Series":"Example: 330i, M340i, M3","Subaru|Outback":"Example: Base, Premium, Limited, Touring","Subaru|Forester":"Example: Base, Premium, Sport, Limited","Volkswagen|Jetta":"Example: S, Sport, SE, SEL","Volkswagen|Tiguan":"Example: S, SE, SEL","Mazda|CX-5":"Example: Select, Preferred, Premium, Turbo","Mazda|Mazda3":"Example: Select, Preferred, Premium","Lexus|RX":"Example: 350, 350h, F Sport","Lexus|ES":"Example: 250, 350, F Sport","Dodge|Charger":"Example: SXT, GT, R/T, Scat Pack","Dodge|Durango":"Example: SXT, GT, R/T, Citadel","Porsche|911":"Example: Carrera, Carrera S, Turbo, GT3","Mercedes-Benz|C-Class":"Example: C 300, AMG C 43","Mercedes-Benz|E-Class":"Example: E 350, E 450, AMG E 53","Mercedes-Benz|GLE-Class":"Example: GLE 350, GLE 450, AMG GLE 53","Mercedes-Benz|S-Class":"Example: S 500, S 580"};
-  var TRIM_BY_MAKE = {"Toyota":"Example: LE, SE, XLE, Limited, SR5","Ford":"Example: XL, XLT, Lariat, Platinum","Chevrolet":"Example: LT, RS, LTZ, Premier","Honda":"Example: LX, Sport, EX-L, Touring","Jeep":"Example: Sport, Latitude, Limited, Rubicon","Tesla":"Example: Long Range, Performance, Plaid","BMW":"Example: 330i, M340i, xDrive40","Mercedes-Benz":"Example: 350, 450, AMG 53","Nissan":"Example: S, SV, SR, Platinum","Hyundai":"Example: SE, SEL, Limited","Kia":"Example: LX, S, EX, SX","Ram":"Example: Tradesman, Big Horn, Laramie, Limited","GMC":"Example: SLE, SLT, AT4, Denali","Dodge":"Example: SXT, GT, R/T","Subaru":"Example: Base, Premium, Limited","Volkswagen":"Example: S, SE, SEL","Mazda":"Example: Select, Preferred, Premium","Lexus":"Example: F Sport, Luxury","Audi":"Example: Premium, Premium Plus, Prestige","Cadillac":"Example: Luxury, Premium Luxury, Platinum","Acura":"Example: Base, A-Spec, Advance","Lincoln":"Example: Standard, Reserve, Black Label"};
-  var TRIM_GENERIC = 'Example: XLE, Limited, Sport, SR5, 4WD';
-  var makeSel = document.getElementById('make');
-  var modelSel = document.getElementById('model');
-  var modelOtherField = document.getElementById('modelOtherField');
-  var modelOtherInput = document.getElementById('modelOther');
-  var trimInput = document.getElementById('trim');
-  function effectiveModel() {
-    if (!modelSel) return '';
-    if (modelSel.value === 'Other') return modelOtherInput ? modelOtherInput.value.trim() : '';
-    return (modelSel.value || '').trim();
-  }
-  function updateTrimHint() {
-    if (!trimInput) return;
-    var mk = makeSel ? makeSel.value : '';
-    var md = modelSel ? modelSel.value : '';
-    trimInput.placeholder = TRIM_BY_MODEL[mk + '|' + md] || TRIM_BY_MAKE[mk] || TRIM_GENERIC;
-  }
-  function populateModels() {
-    var mk = makeSel.value;
-    modelOtherField.hidden = true;
-    if (modelOtherInput) modelOtherInput.value = '';
-    if (!mk) {
-      modelSel.innerHTML = '<option value="" selected disabled>Select a make first</option>';
-      modelSel.disabled = true;
-    } else {
-      var list = VEHICLE_MODELS[mk] || [];
-      var opts = '<option value="" selected disabled>Select model</option>';
-      for (var k = 0; k < list.length; k++) opts += '<option value="' + list[k] + '">' + list[k] + '</option>';
-      opts += '<option value="Other">Other</option>';
-      modelSel.innerHTML = opts;
-      modelSel.disabled = false;
-    }
-    updateTrimHint();
-    validateGate();
-  }
-  makeSel.addEventListener('change', populateModels);
-  modelSel.addEventListener('change', function () {
-    var isOther = modelSel.value === 'Other';
-    modelOtherField.hidden = !isOther;
-    if (!isOther && modelOtherInput) modelOtherInput.value = '';
-    if (isOther && modelOtherInput) modelOtherInput.focus();
-    updateTrimHint();
-    validateGate();
-  });
-  updateTrimHint();
-  function updatePrice() {
-    var opt = citySel.options[citySel.selectedIndex];
-    var hasCity = !!(opt && opt.value);
-    var travel = hasCity ? parseInt(opt.getAttribute('data-travel') || '0', 10) : 0;
-    var city = hasCity ? opt.value : '';
-    if (hasCity && travel > 0) {
-      travelRow.hidden = false;
-      travelLabel.textContent = 'Travel fee — ' + city;
-      travelAmount.textContent = '+$' + travel;
-      breakdown.textContent = '$280 + $' + travel + ' travel fee';
-    } else if (hasCity) {
-      travelRow.hidden = true;
-      breakdown.textContent = '$280 flat in ' + city + ' — no travel fee';
-    } else {
-      travelRow.hidden = true;
-      breakdown.textContent = 'Pick the city where the car is — your total will appear here.';
-    }
-    var totalText = hasCity ? '$' + (280 + travel) : '—';
-    totalEl.textContent = totalText;
-    payBtn.textContent = hasCity ? 'Pay ' + totalText : 'Pay';
-    if (stickyTotal) stickyTotal.textContent = totalText;
-    if (stickyBtn) stickyBtn.textContent = hasCity ? 'Pay ' + totalText : 'Pay';
-  }
-  function fieldFilled(id) { var el = document.getElementById(id); return !!el && el.value.trim() !== ''; }
-  function gateOk() {
-    var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
-    var requiredIds = ['name', 'phone', 'email', 'year', 'make', 'mileage']
-      .concat(isDealer ? ['salesperson', 'salespersonPhone'] : ['sellerName', 'sellerPhone', 'carAddress']);
-    var dealerAnchor = !isDealer || fieldFilled('dealer') || fieldFilled('dealerAddress');
-    return !!citySel.value && terms.checked && effectiveModel() !== '' && dealerAnchor && requiredIds.every(fieldFilled);
-  }
-  function validateGate() {
-    var ok = gateOk();
-    payBtn.disabled = !ok;
-    if (stickyBtn) stickyBtn.disabled = !ok;
-    return ok;
-  }
-  form.addEventListener('input', validateGate);
-  form.addEventListener('change', validateGate);
-  citySel.addEventListener('change', function () { updatePrice(); validateGate(); });
-  if (stickyBtn) stickyBtn.addEventListener('click', function () { if (!stickyBtn.disabled) { payBtn.click(); } });
-  var dealerFields = document.getElementById('dealerFields');
-  var privateFields = document.getElementById('privateFields');
-  document.querySelectorAll('input[name="sellerType"]').forEach(function (r) {
-    r.addEventListener('change', function () {
-      var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
-      dealerFields.hidden = !isDealer;
-      privateFields.hidden = isDealer;
-      validateGate();
-    });
-  });
-  updatePrice();
-  validateGate();
+<script>(function(){document.documentElement.classList.add('js');var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e);});})();</script>
 
-  // Reviews carousel (same behavior as the live home page carousel)
-  (function () {
-    var root = document.getElementById('payReviewsCarousel');
-    if (!root) return;
-    var track = root.querySelector('.rc-track');
-    var count = track.children.length;
-    var dotsWrap = root.querySelector('.rc-dots');
-    var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var i = 0, timer = null, dots = [];
-    for (var d = 0; d < count; d++) {
-      var b = document.createElement('button');
-      b.type = 'button'; b.className = 'rc-dot';
-      b.setAttribute('aria-label', 'Go to review ' + (d + 1));
-      (function (n) { b.addEventListener('click', function () { go(n); restart(); }); })(d);
-      dotsWrap.appendChild(b); dots.push(b);
-    }
-    var vp = root.querySelector('.rc-viewport');
-    function setH() { var s = track.children[i]; if (vp && s) vp.style.height = s.offsetHeight + 'px'; }
-    function go(n) { i = ((n % count) + count) % count; track.style.transform = 'translateX(' + (-i * 100) + '%)'; dots.forEach(function (dt, k) { dt.classList.toggle('is-active', k === i); }); setH(); }
-    function play() { if (reduce || timer) return; timer = setInterval(function () { go(i + 1); }, 6000); }
-    function stop() { if (timer) { clearInterval(timer); timer = null; } }
-    function restart() { stop(); play(); }
-    root.querySelector('.rc-prev').addEventListener('click', function () { go(i - 1); restart(); });
-    root.querySelector('.rc-next').addEventListener('click', function () { go(i + 1); restart(); });
-    root.addEventListener('mouseenter', stop);
-    root.addEventListener('mouseleave', play);
-    var sx = null;
-    root.addEventListener('pointerdown', function (e) { sx = e.clientX; stop(); });
-    root.addEventListener('pointerup', function (e) { if (sx === null) return; var dx = e.clientX - sx; sx = null; if (Math.abs(dx) > 42) go(dx < 0 ? i + 1 : i - 1); play(); });
-    document.addEventListener('visibilitychange', function () { if (document.hidden) stop(); else play(); });
-    go(0); play();
-    window.addEventListener('resize', setH);
-    window.addEventListener('load', setH);
-    root.addEventListener('click', function (e) { if (e.target && e.target.closest && e.target.closest('.review-toggle')) setTimeout(setH, 60); });
-  })();
-
-  // Turnstile watchdog: if the challenge API never loads, the pay
-  // request goes out on the worker's flagged fallback path.
-  setTimeout(function () { if (!inspTsToken && !inspTsStatus && !window.turnstile) inspTsStatus = 'unavailable'; }, 6000);
-
-  // Square Web Payments setup
-  var cfg = null, card = null;
-  function loadSquareSdk() {
-    return new Promise(function (resolve, reject) {
-      if (window.Square) return resolve();
-      var sc = document.createElement('script');
-      sc.src = 'https://web.squarecdn.com/v1/square.js';
-      sc.onload = resolve; sc.onerror = reject;
-      document.head.appendChild(sc);
-    });
-  }
-  fetch(WORKER + '/inspection/config').then(function (r) { return r.json(); }).then(function (c) {
-    if (!c.ok) return;
-    cfg = c;
-    return loadSquareSdk().then(function () {
-      var payments = window.Square.payments(cfg.applicationId, cfg.locationId);
-      return payments.card().then(function (cd) { card = cd; return card.attach('#card-container'); });
-    });
-  }).catch(function () { /* card setup failed; the pay click surfaces the error */ });
-
-  function showStatus(msg, kind) {
-    statusEl.textContent = msg;
-    statusEl.className = 'pay-status show ' + (kind || 'error');
-    statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
-  }
-  function readGclid() {
-    try {
-      var raw = window.localStorage.getItem('usai_gclid');
-      if (!raw) return '';
-      var parsed = JSON.parse(raw);
-      return parsed && parsed.value ? String(parsed.value) : '';
-    } catch (e) { return ''; }
-  }
-  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
-  var paying = false;
-  form.addEventListener('submit', async function (e) {
-    e.preventDefault();
-    if (paying) return;
-    if (!validateGate()) { showStatus('Please complete the required fields, pick the city where the car is, and accept the Terms & Conditions.'); return; }
-    paying = true;
-    payBtn.disabled = true; if (stickyBtn) stickyBtn.disabled = true;
-    var label = payBtn.textContent;
-    payBtn.textContent = 'Processing…'; if (stickyBtn) stickyBtn.textContent = 'Processing…';
-    try {
-      var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
-      var payload = {
-        name: val('name'), phone: val('phone'), email: val('email'),
-        year: val('year'), make: val('make'), model: effectiveModel(), mileage: val('mileage'),
-        trim: val('trim'), listing: val('listing'), vin: val('vin'), city: citySel.value,
-        sellerType: isDealer ? 'Dealership' : 'Private seller',
-        dealer: val('dealer'), dealerAddress: val('dealerAddress'), salesperson: val('salesperson'), salespersonPhone: val('salespersonPhone'),
-        sellerName: val('sellerName'), sellerPhone: val('sellerPhone'), carAddress: val('carAddress'),
-        notes: val('notes'), gclid: readGclid(), fieldRef: ''
-      };
-      var or = await fetch(WORKER + '/inspection/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) }).then(function (r) { return r.json(); });
-      if (!or.ok) throw new Error(or.error || 'Unable to start checkout. Please try again.');
-      if (!card) throw new Error('The secure card form is still loading — please wait a moment and try again.');
-      var tok = await card.tokenize();
-      if (tok.status !== 'OK') throw new Error((tok.errors && tok.errors[0] && tok.errors[0].message) || 'Please check your card details.');
-      var pr = await fetch(WORKER + '/inspection/pay', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ orderId: or.orderId, accessToken: or.accessToken, sourceId: tok.token, turnstileToken: inspTsToken, turnstileStatus: inspTsStatus }) }).then(function (r) { return r.json(); });
-      if (!pr.ok) throw new Error(pr.error || 'Payment could not be completed.');
-      if (pr.state === 'paid') {
-        try {
-          window.dataLayer = window.dataLayer || [];
-          window.dataLayer.push({ event: 'inspection_paid', value: pr.amount / 100, currency: 'USD', order_id: pr.orderId });
-          if (typeof trackAction === 'function') trackAction('inspection_paid', 'payment', { value: pr.amount / 100 });
-        } catch (e2) {}
-        try {
-          sessionStorage.setItem('inspConfirmation', JSON.stringify({
-            name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
-            city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId
-          }));
-        } catch (e3) {}
-        window.location.href = '/booking-confirmed/';
-        return;
-      }
-      if (pr.state === 'processing') {
-        showStatus('Your payment is being confirmed — please do not pay again. If you do not hear from us shortly, text us at (239) 672-5543.', 'info');
-      } else {
-        throw new Error('Your card was not charged. Please check the card details and try again.');
-      }
-    } catch (err) {
-      showStatus((err && err.message) ? err.message : 'Something went wrong. Please try again, or text us at (239) 672-5543.');
-    }
-    paying = false;
-    payBtn.textContent = label; if (stickyBtn) stickyBtn.textContent = label;
-    validateGate();
-  });
-})();
-
-</script>
 </body>
 </html>
