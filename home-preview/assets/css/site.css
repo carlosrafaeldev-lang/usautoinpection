@@ -1619,8 +1619,8 @@ p.hw-benefits{color:#3D4B61}
 /* ===== MOCKUP DESIGN LAYER — header buttons, Jakarta scale step (Dec 24, 2026) =====
    Quick links sit at 14px/600; the header buttons take the same scale step:
    14px/600, padding 9px 16px (from 15.2px/700, 11-12.5px x 18-22px, 42px tall). */
-header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16px}
-.hp-header .hp-book{font-size:14px;font-weight:600;padding:9px 16px}
+header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
+.hp-header .hp-book{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
 
 /* ===== MOCKUP DESIGN LAYER — home reviews carousel (Dec 24, 2026) =====
    One fixed, smaller card size (was 332px desktop / 357px phone, track-driven);
