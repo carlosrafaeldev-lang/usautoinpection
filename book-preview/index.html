@@ -372,6 +372,9 @@ window.dataLayer = window.dataLayer || [];
 .field label{font-size:13px;font-weight:600;color:var(--pv-label);margin-bottom:6px}
 .field input,.field select,.field textarea{border-radius:8px;padding:10px 14px}
 @media(min-width:761px){.field input,.field select,.field textarea{font-size:14px}}
+/* --- Notes textarea: FIXED template (owner rule, Dec 24, 2026) — one fixed
+       height at every width; never draggable, never auto-grows or shrinks --- */
+#payForm .form-field textarea{width:100%;height:120px;min-height:120px;max-height:120px;resize:none}
 /* --- Value section (What's Included / What You Receive) — left column, with room --- */
 .value-title{margin:0;font-size:17px;font-weight:700;letter-spacing:-.025em;color:var(--pv-navy)}
 .value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--pv-gold);margin-top:7px}
