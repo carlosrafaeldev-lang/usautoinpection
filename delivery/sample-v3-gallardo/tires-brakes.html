@@ -542,7 +542,7 @@ const SECTIONSTATUS = {"engine": "amber", "trunk": "amber", "convertible-top": "
 const SPOTS = {"0": [{"n": 17, "x": 50, "y": 72}], "1": [{"n": 17, "x": 42, "y": 70}], "2": [{"n": 16, "x": 42, "y": 63}, {"n": 17, "x": 72, "y": 56}], "3": [{"n": 16, "x": 50, "y": 64}], "4": [{"n": 17, "x": 28, "y": 56}], "7": [{"n": 17, "x": 50, "y": 50}], "8": [{"n": 17, "x": 50, "y": 50}], "9": [{"n": 16, "x": 50, "y": 56}]};
 const PHOTOVIEWS = {"scan": {"photos": []}};
 const SUMMARIES = {"exterior": "Inspector assessment on site: exterior wear is normal wear and tear for the vehicle's age and mileage, with the minor cosmetic details noted in this section. Headlights and taillights were photographed on.", "interior": "Inspector assessment on site: interior wear is a bit more noticeable than the exterior, with seat leather wear and carpet soiling documented in the close-up photos in this section. Detailing is recommended. The front lift system was tested through its full cycle on site: it raised, held up, and lowered again when the button was pressed a second time. Navigation, FM radio and the backup camera were operated and function; the telephone screen shows not connected. Interior reading lights were operated and photographed on.", "engine": "Inspector note on site: the engine-bay view on this mid-engine Spyder is very limited by design. Inspector-reported on site: no oil leak was observed in the visible engine areas. Oil level was correct when measured on site, and the power-steering fluid level was fine; the slight milky emulsion on the oil filler cap is documented as an attention item.", "under": "Underbody documented from ground level only; no lift was available at this private property and the vehicle sits very low. Inspector-confirmed: an oil leak is present underneath, with wet oil residue visible on the undertray at a seam. The leak source was not identified because the undertrays were not removed and no lift was available. This is separate from the engine-bay top areas, where no oil leak was observed in the visible areas. Components concealed by undertrays and covers are not verified.", "tires": "Hankook Ventus V12 evo2 tires, 235/35ZR19 front and 295/30ZR19 rear. Front driver DOT 4124 (week 41, 2024); rear driver DOT 0723 (week 7, 2023). Tread depth approximately 5/32 in front driver and approximately 6/32 in at the other three corners (inspector gauge readings confirmed at closing). Inspector-measured brake pads: front 5 mm (yellow zone), rear main pad 7 mm, rear parking-brake pad 4 mm. Inner pads and inner rotor faces are not verified without wheel removal.", "scan": "Diagnostic scan performed on site with an Autel MaxiCheck MX808. The scanner connected successfully and acquired the vehicle VIN, which matches this vehicle; scanner odometer 47,851.8 mi, battery voltage shown at connection 11.7 V. Seven systems were scanned. MAJOR ACTIVE FAULT: P0019 in ECM2 — crankshaft–camshaft position correlation, Bank 2 Sensor A, upper limit exceeded, ACTIVE/static. The Bank 2 cam/crank correlation is out of range; possible causes in this class include timing chain stretch, cam adjuster or sensor faults, and specialist Lamborghini diagnosis is required before purchase. Do not clear the code and drive. This active fault is consistent with the check engine light observed on site. Documented history context: camshaft work was recorded in May 2025 and the engine/powertrain computer was replaced on December 10, 2026, yet this correlation fault is active today. Companion and passive codes are listed below. Airbag, instrument cluster and immobilizer reported no codes. Systems the scanner cannot access remain unverified.", "road": "Limited neighborhood road test performed on site: approximately 3 miles including maneuvering (odometer 47,854 to 47,857; trip 1509.3 to 1512.4), maximum approximately 50 mph. Inspector verdict: all shifting was good through the gears with no delay, the paddles worked, reverse worked, and the vehicle did not pull to either side at that speed. The check engine and traction/ESP lights stayed on for the entire drive. The owner was not present (his father received the inspector and is not insured on this vehicle), and commercial insurance and safety requirements require the owner to be present for a public-road test, so no public-road driving was performed — exactly the limitation notified to the client during the inspection. This limited drive does not verify sustained, extended or higher-speed operation, and e-gear clutch wear and pump health cannot be measured without factory tooling.", "trunk": "Front trunk opened and documented on site. The Lamborghini tool and accessory bag inside shows stain/tear damage (see Attention Item 18). The owner's manual case is present in the front trunk. No spare tire is fitted.", "video": "2 videos recorded during this inspection, with original audio."};
-const CORNERS = [{"id": "F1", "name": "Front Driver", "tread": "5/32″ (measured)", "pad": "5 mm (measured)", "built": "Week 41, 2024 (DOT 4124)", "photos": {"wheel": "tires-2-fd-wheel.jpg", "dot": "tires-3-fd-dot.jpg", "gauge": "tires-4-fd-tread.jpg", "brakegauge": "tires-5-fd-brake-gauge.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "R1", "name": "Rear Driver", "tread": "6/32″ (measured)", "pad": "7 mm (measured)", "built": "Week 07, 2023 (DOT 0723)", "photos": {"wheel": "tires-6-rd-wheel.jpg", "dot": "tires-7-rd-dot.jpg", "gauge": "tires-8-rd-tread.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "R2", "name": "Rear Passenger", "tread": "6/32″ (measured)", "pad": "7 mm (measured)", "built": "", "photos": {"wheel": "tires-9-rp-wheel.jpg", "sidewall": "tires-10-rp-sidewall.jpg", "gauge": "tires-11-rp-tread.jpg", "caliper": "tires-12-rp-parking-brake.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "F2", "name": "Front Passenger", "tread": "6/32″ (measured)", "pad": "5 mm (measured)", "built": "", "photos": {"wheel": "tires-13-fp-wheel.jpg", "sidewall": "tires-14-fp-sidewall.jpg", "gauge": "tires-15-fp-tread.jpg", "caliper": "tires-16-fp-caliper.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "SP", "name": "Spare", "spare": true, "photos": {}, "chip": "CHECK", "chipClass": "amber"}];
+const CORNERS = [{"id": "F1", "name": "Front Driver", "tread": "5/32″ (measured)", "pad": "5 mm (measured)", "dTread": "5/32″", "dPad": "5 mm", "dPos": "TL", "built": "Week 41, 2024 (DOT 4124)", "photos": {"wheel": "tires-2-fd-wheel.jpg", "dot": "tires-3-fd-dot.jpg", "gauge": "tires-4-fd-tread.jpg", "brakegauge": "tires-5-fd-brake-gauge.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "R1", "name": "Rear Driver", "tread": "6/32″ (measured)", "pad": "7 mm (measured)", "dTread": "6/32″", "dPad": "7 mm", "dPos": "BL", "built": "Week 07, 2023 (DOT 0723)", "photos": {"wheel": "tires-6-rd-wheel.jpg", "dot": "tires-7-rd-dot.jpg", "gauge": "tires-8-rd-tread.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "R2", "name": "Rear Passenger", "tread": "6/32″ (measured)", "pad": "7 mm (measured)", "dTread": "6/32″", "dPad": "7 mm", "dPos": "BR", "built": "", "photos": {"wheel": "tires-9-rp-wheel.jpg", "sidewall": "tires-10-rp-sidewall.jpg", "gauge": "tires-11-rp-tread.jpg", "caliper": "tires-12-rp-parking-brake.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "F2", "name": "Front Passenger", "tread": "6/32″ (measured)", "pad": "5 mm (measured)", "dTread": "6/32″", "dPad": "5 mm", "dPos": "TR", "built": "", "photos": {"wheel": "tires-13-fp-wheel.jpg", "sidewall": "tires-14-fp-sidewall.jpg", "gauge": "tires-15-fp-tread.jpg", "caliper": "tires-16-fp-caliper.jpg"}, "chip": "GOOD", "chipClass": "good"}, {"id": "SP", "name": "Spare", "spare": true, "photos": {"label": "tires-1-loading-label.jpg"}, "chip": "CHECK", "chipClass": "amber"}];
 const CODES = [{"code": "P0019", "sys": "ENGINE CONTROL MODULE 2 (ECM2)", "st": "ACTIVE", "cls": "bad", "ttl": "Crankshaft–camshaft position correlation, Bank 2 Sensor A — upper limit exceeded", "txt": "ACTIVE/static fault. The Bank 2 camshaft/crankshaft correlation is out of range. This active fault is consistent with the check engine light observed on site. Possible causes in this class include timing chain stretch, cam adjuster or sensor faults; specialist Lamborghini diagnosis is required. Do not clear the code and drive."}, {"code": "P1923", "sys": "ENGINE CONTROL MODULE 1 (ECM1)", "st": "ACTIVE", "cls": "bad", "ttl": "Check DTC memory of ECM2", "txt": "ACTIVE/static. ECM1 is reporting that fault memory in ECM2 must be checked — the companion pointer to the active P0019 fault in ECM2."}, {"code": "P0513", "sys": "ENGINE CONTROL MODULE 1 (ECM1)", "st": "PASSIVE", "cls": "gray", "ttl": "Incorrect immobilizer key", "txt": "Passive/sporadic. An incorrect immobilizer key event was recorded; only one key was presented with the vehicle."}, {"code": "P0513", "sys": "ENGINE CONTROL MODULE 2 (ECM2)", "st": "PASSIVE", "cls": "gray", "ttl": "Incorrect immobilizer key", "txt": "Passive/sporadic, also recorded in ECM2."}, {"code": "02446", "sys": "NAVIGATION", "st": "PASSIVE", "cls": "gray", "ttl": "Drive mechanical malfunction", "txt": "Passive/sporadic fault in the navigation/radio drive mechanism."}, {"code": "02446", "sys": "RADIO", "st": "PASSIVE", "cls": "gray", "ttl": "Drive mechanical malfunction", "txt": "Passive/sporadic fault in the navigation/radio drive mechanism."}];
 const SYSTEMS = [["Engine Control Module 1 (ECM1)", 2, "P1923", "bad"], ["Engine Control Module 2 (ECM2)", 2, "P0019", "bad"], ["Navigation", 1, "02446", "amber"], ["Radio", 1, "02446", "amber"], ["Airbag", 0], ["Instrument Cluster", 0], ["Immobilizer", 0]];
 const DOCS = [{"t": "Inspection Report", "d": "The full pre-purchase inspection report", "m": "PDF · 108 pages · 7.1 MB", "u": "assets/inspection-report.pdf"}, {"t": "1-Page Summary", "d": "The one-page summary of this inspection", "m": "PDF · 1 page", "u": "assets/summary-1-page.pdf"}, {"t": "Vehicle History Report", "d": "Vehicle history report — owners, title, service and damage records", "m": "PDF · 8 pages · 0.6 MB", "m2": "4 owners · 16 service history records", "u": "assets/vehicle-history.pdf"}, {"t": "Diagnostic Report", "d": "The full diagnostic scan report", "m": "PDF · 2 pages · 0.7 MB", "u": "assets/diagnostic-report.pdf"}];
@@ -599,7 +599,7 @@ en: {
   pageW:'Page', scanSummaryBack:'‹ Scan summary', codeW:'CODE',
   photoW2:'Photo', prevW:'‹ Prev', nextW:'Next ›',
   summaryT:'SUMMARY', attSheetT:'ATTENTION ITEMS', viewOrig:'View the original scan report',
-  det_wheel:'Wheel & tire', det_dot:'Tire date code', det_gauge:'Tread gauge', det_caliper:'Brake caliper', det_brakegauge:'Brake pad gauge', det_strut:'Air suspension strut', det_sidewall:'Sidewall', det_rotor:'Brake rotor', det_tools:'Jack & tools',
+  det_wheel:'Wheel & tire', det_dot:'Tire date code', det_gauge:'Tread gauge', det_caliper:'Brake caliper', det_brakegauge:'Brake pad gauge', det_strut:'Air suspension strut', det_sidewall:'Sidewall', det_rotor:'Brake rotor', det_tools:'Jack & tools', det_label:'Tire & loading label',
   negAttPre:'ITEMS THAT NEED ATTENTION — ', negAtt:'ITEMS THAT NEED ATTENTION',
   negNone:'No attention items were recorded for the areas covered in this inspection.',
   negSummary:'Open the 1-page summary',
@@ -1029,33 +1029,74 @@ function createStage(shell, opts){
       const _band=(v,isTread)=>{const m=/(\d+(?:\.\d+)?)/.exec(v||''); if(!m) return 'gray'; const n=parseFloat(m[1]); const g=isTread?_floor:7; return n>=g?'good':n>=4?'amber':'bad';};
       const _col={good:'#1e7d46',amber:'#b07d10',bad:'#b02a20',gray:'#8a8f98'};
       const _corners=L_CORNERS.filter(x=>!x.spare);
-      const _pos=[[52,34],[248,34],[52,118],[248,118]];
+      /* Physical layout on the silhouette (front at top): each
+         corner card sits at ITS corner of the car, by the dPos the
+         generator stamps from the corner id — never by list order
+         (the list runs FD, RD, RP, FP; indexing positions by it
+         put three cards on the wrong corners). Values are the
+         generator's diagram-ready short forms (dTread / dPad):
+         the full "(measured)" line is wider than the 84-unit card
+         and its digits were cut at the card edge in all four cards
+         (Maikel, live review 2026-12-23). The corner currently
+         open in the pager is highlighted in gold. */
+      const _posByKey={TL:[52,34],TR:[248,34],BL:[52,118],BR:[248,118]};
       const _diagram='<svg viewBox="0 0 300 170" style="width:100%;max-width:420px;display:block;margin:6px auto" role="img" aria-label="Tire and brake diagram by corner">'
         +'<rect x="105" y="18" width="90" height="134" rx="26" fill="#101827"/><rect x="118" y="52" width="64" height="52" rx="12" fill="#2b3648"/>'
         +'<text x="150" y="82" text-anchor="middle" fill="#c9a227" font-size="10" font-weight="700">FRONT</text>'
-        +_corners.map((x,i)=>{const cx=_pos[i][0],cy=_pos[i][1];const tc=_col[_band(x.tread,true)],bc=_col[_band(x.pad)];
-          return '<rect x="'+(cx-42)+'" y="'+(cy-22)+'" width="84" height="46" rx="8" fill="#fff" stroke="'+tc+'" stroke-width="2.5"/>'
+        +_corners.map((x)=>{const _pp=_posByKey[x.dPos]||[52,34];const cx=_pp[0],cy=_pp[1];const tc=_col[_band(x.tread,true)],bc=_col[_band(x.pad)];const _sel=x.id===c.id;
+          return '<rect x="'+(cx-42)+'" y="'+(cy-22)+'" width="84" height="46" rx="8" fill="'+(_sel?'#fdf6dd':'#fff')+'" stroke="'+(_sel?'#c9a227':tc)+'" stroke-width="'+(_sel?4:2.5)+'"/>'
             +'<text x="'+cx+'" y="'+(cy-7)+'" text-anchor="middle" font-size="9.5" font-weight="700" fill="#101827">'+x.name+'</text>'
-            +'<text x="'+cx+'" y="'+(cy+7)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+tc+'">'+x.tread.replace(/\s*\(measured\)/,'')+'</text>'
-            +'<text x="'+cx+'" y="'+(cy+20)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+bc+'">'+x.pad.replace(/\s*\(visual estimate\)/,' est.')+'</text>';}).join('')
+            +'<text x="'+cx+'" y="'+(cy+7)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+tc+'">'+(x.dTread||x.tread)+'</text>'
+            +'<text x="'+cx+'" y="'+(cy+20)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+bc+'">'+(x.dPad||x.pad)+'</text>';}).join('')
         +'</svg><div style="text-align:center;font-size:var(--t12);color:var(--mut)">Tread (top) and brake pad (bottom) at each corner — green '+(L_JOB.tires.treadGreenFloor||5)+' and up, amber 4 to under '+(L_JOB.tires.treadGreenFloor||5)+', red under 4.</div>';
-      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>' + _diagram
+      /* Corner pager (Maikel 2026-12-23): the client steps corner
+         to corner with an evident Prev / Next control — same
+         pattern as the photo stage — instead of having to guess
+         the diagram cards are tappable. Fixed order FD → RD →
+         RP → FP (the CORNERS order), position counter and corner
+         name always visible; ends clamp and the dead arrow dims,
+         exactly like the stage nav. */
+      const _ci=_corners.findIndex(x=>x.id===c.id);
+      const _pager='<div class="stagenav" style="margin:8px 0 2px"><button class="navbtn prev'+(_ci<=0?' dim':'')+'" type="button" data-pager="-1">'+t('prevW')+'</button>'
+        +'<span class="posctr">'+(_ci+1)+' / '+_corners.length+' · '+c.name+'</span>'
+        +'<button class="navbtn next'+(_ci>=_corners.length-1?' dim':'')+'" type="button" data-pager="1">'+t('nextW')+'</button></div>';
+      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>' + _diagram + _pager
         +(L_JOB.tires.spec?'<div class="drow"><span class="k">'+t('tireT')+'</span><span class="v">'+L_JOB.tires.spec+'</span></div>':'')
-        +((c.built||L_JOB.tires.dotLine)?'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+(c.built||L_JOB.tires.dotLine)+'</span></div>':'')
+        /* Built is THIS corner's own DOT only. The global dotLine
+           fallback put OTHER corners' DOTs inside this corner's
+           card under this corner's name (Rear Passenger showed
+           "Front Driver: DOT 4124 · Rear Driver: DOT 0723") —
+           a corner with no DOT of its own shows no Built row
+           (Maikel, live review 2026-12-23). */
+        +(c.built?'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+c.built+'</span></div>':'')
         +'<div class="drow"><span class="k">'+t('tireTread')+'</span><span class="v big" style="color:'+_col[_band(c.tread,true)]+'">'+c.tread+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tirePad')+'</span><span class="v big" style="color:'+_col[_band(c.pad)]+'">'+(c.pad||L_JOB.tires.pad)+'</span></div>'
         +((c.rotor||L_JOB.tires.rotor)?'<div class="drow"><span class="k">'+t('tireRotor')+'</span><span class="v">'+(c.rotor||L_JOB.tires.rotor)+'</span></div>':'')+'</div>'
         + summaryCard('tires');
+      /* Pager wiring: step through the four real corners in
+         CORNERS order; the stage photo and this card move
+         together (showTire re-renders both). Ends clamp. */
+      panel.querySelectorAll('[data-pager]').forEach(b=>b.addEventListener('click', ()=>{
+        const cs=L_CORNERS.filter(x=>!x.spare); if(!cs.length) return;
+        let i=cs.findIndex(x=>x.id===s.corner().id);
+        i=Math.max(0, Math.min(cs.length-1, i+Number(b.dataset.pager)));
+        s.cornerIdx=L_CORNERS.indexOf(cs[i]); s.detail='wheel'; s.showTire();
+      }));
     }
   };
   s.showTire = () => {
     const c=s.corner();
     if(!c.photos || !Object.keys(c.photos).length){
       /* A corner with no photo of its own (e.g. a Spare corner on
-         a car with no spare fitted): never point the stage at an
-         undefined file — the corner's own text rides the caption
-         line and its data card still renders. */
+         a car with no spare fitted and no label shot): never point
+         the stage at an undefined file AND never leave the empty
+         dark stage frame standing as a black box — the frame
+         hides, the corner's own text rides the caption line and
+         its data card still renders (Maikel, live review
+         2026-12-23: the client opened Spare and met a black
+         rectangle). */
       s.img.style.display='none';
+      if(s.stageEl) s.stageEl.style.display='none';
       s.capEl.textContent = c.spare ? (L_JOB.tires.spareCap || c.name) : c.name;
       chipRow(s.chipsEl, L_CORNERS.map(x=>x.name), s.cornerIdx, '', i=>{ s.cornerIdx=i; s.detail='wheel'; s.showTire(); },
               L_CORNERS.map(cornerBandClass));
@@ -1063,10 +1104,14 @@ function createStage(shell, opts){
       s.renderTireCard();
       return;
     }
-    if(!c.photos[s.detail]) s.detail='wheel';
+    if(s.stageEl) s.stageEl.style.display='';
+    if(!c.photos[s.detail]) s.detail = c.photos.wheel ? 'wheel' : Object.keys(c.photos)[0];
     const f=c.photos[s.detail], gp=photoByFile(f);
     let capText = gp ? gp.cap : '';
-    if(c.spare && s.detail==='wheel') capText = L_JOB.tires.spareCap;
+    /* A spare corner never carries a 'wheel' photo (generator
+       law): its label shot rides under its own caption as
+       evidence — the spareCap override that renamed it into the
+       finding text is gone. */
     s.img.src='assets/'+f; s.img.alt=capText||c.name; s.img.style.display='block';
     s.resetZoom();
     s.capEl.innerHTML = capText && capText.toLowerCase().startsWith(c.name.toLowerCase()) ? capText : c.name + ' — ' + capText;
@@ -1090,7 +1135,11 @@ function createStage(shell, opts){
         s.capEl.textContent = (typeof JOB!=='undefined' && JOB.pendingText) || '';
         s.setNav(); return;
       }
-      if(!s.corner().photos || !s.corner().photos.wheel){
+      /* The stage opens on a corner WITH photos (Front Driver by
+         construction); a corner carrying only evidence (the Spare
+         label shot) is a legitimate stop and is NOT re-pointed
+         away — only a corner with no photo at all is. */
+      if(!s.corner().photos || !Object.keys(s.corner().photos).length){
         const i=L_CORNERS.findIndex(c=>c.photos && c.photos.wheel);
         if(i>=0) s.cornerIdx=i;
       }
