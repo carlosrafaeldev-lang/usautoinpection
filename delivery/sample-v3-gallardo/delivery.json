@@ -3,7 +3,7 @@
   "slug": "sample-gallardo",
   "preInspection": false,
   "counts": {
-    "photos": 111,
+    "photos": 110,
     "videos": 2,
     "documents": 4,
     "attentionItems": 18,
@@ -48,20 +48,20 @@
     "video.html"
   ],
   "pieces": {
-    "app:main": "56a16f9a042057b16c09ee3e604ce36596ab5cf35e57a5871e98fc4afb75c12c",
-    "app:documents": "5083964fef0cc54dbcfdde783e06e8e0387613951e77eacc350a6e8cf3922bb7",
-    "app:concerns": "7efbac64e7231a0c31d9b537c801fa5350751c83889bd6463dc96f12b55ef934",
-    "app:exterior": "bdff212849080b7fa4d2bb7fa1c02b326e9cfda246c81c755af35c92a078cfa2",
-    "app:interior": "7411e1d44d4c57747b2faa79dfbf64d4d9f7c65805738e94b71368b204764cd5",
-    "app:tires": "c39f58ce8f4ae58e9aa534647696be21297f3923a9954b37f27ae9868832d300",
-    "app:engine": "10a8db1472ff88711e92d284b58114da3bc95b00475e17d4e5ba485c1bbf8434",
-    "app:under": "69d7431ae7cd958380df9d8f304c8c477c53cf19af20e91a4504a612954136af",
-    "app:trunk": "1415f22237ea7c3fe689a6ad957ef77c3ad88ab8fe27996c83cdf34019a0ac72",
-    "app:scan": "a72beeb138ba8f673a8d0a543398b94bd919736423fc7d0f1234ee9ddf525c80",
-    "app:road": "71311936eddc05bde638499ded61d554a697cbd8304c98d4dc3fb2a19a3a769c",
-    "app:video": "075f6136777b2728f9cb7e3945eefe212129154ab8f7f62c4f13f1621483364b",
-    "app:vehicle-history": "24bde8eb632d6c1484199bbf3d78436bed99a689d71c3278568146b4d224738d",
-    "app:convertible-top": "dda0579b1449041622b15eddac7382514fe0e743f3f7faca0795c5f65e81f94e"
+    "app:main": "008e93d7c051c808a209c72575c86f5b786689db536056f2599ab312040b0bba",
+    "app:documents": "94c2c470cd8aa3e99dda26485942f6d616bb434c2cf272be165ac5ac6d89ab97",
+    "app:concerns": "61c50e77c1831dacbe4f2e938868324b3b43ba83d58b2e2c404cdd43993db153",
+    "app:exterior": "22267e7c8101c14666a476bc2d241bd1dc187ca21035a8a58caf822f1a2951c3",
+    "app:interior": "a5b7cbb224c86d9a164ac2b25f9297a8cc07e5da8c8bfb488ae4a2fdb624f7c3",
+    "app:tires": "40185a7057781555b12d8e3e11426dee192c21cccff1a3f7874b9e56ba7425fe",
+    "app:engine": "926d338d55cc755d48faf7a837aa70bdf60631bb4e2fe88910cf9e92d4cddbf6",
+    "app:under": "276da53689c8016fdf23f0d9af13486418aaa1a4ba61419a6ef8a9fb7209ecc7",
+    "app:trunk": "89dc2a30df7c93434f57c6bdc45e82ad268e3da574cfb24cb860b830169c095d",
+    "app:scan": "991d07280d5717c3b605741c94437403ca67952012df4d83143bcb132b3f3a09",
+    "app:road": "4d68336edd72dfe1746a86306ff5ff9cb49a429cad6a169389316a8e40cd0ec4",
+    "app:video": "fd1bf6e700af2cb25eec63bca1e97654fa12c33b3d8bf33e2cfb0124ed988abc",
+    "app:vehicle-history": "cf254e7b2af3e834d6d3888aa4be070c514ed13974427dd3598ddaa66bed0489",
+    "app:convertible-top": "3fb7719b1b94deb5ded34ecc3f034d4bfa376e8c50c4b48618c90fddc0dd1186"
   },
   "gallerySha256": [
     "4e68fea59d858932670f6db5e782ee2aa126e9b3cdb78c7f6186aed8039a41a4",
@@ -92,7 +92,6 @@
     "592e6008d200737c48a4b5c9e3bc9bf583111c5a0997d2a945f7f053ea759a2c",
     "51257bf6d49127a1413fd7e36772b57c61cab3706ddaa466cc4353b0faf8dd49",
     "686c0f51842f786f34dc44fcae454ee5049c077c1775280c5aa8a10c3b9169ee",
-    "786d2fe63af3add79607c87c707fb81ff424e5946e62f5de0f187bfc468fdd81",
     "10f48d18c1117633b150f9f48db19fe66ce2b1324d4250fd7234f26619b39794",
     "fe9bfe3797fb6c7f1fa5f11532d7505f359e3bc6bf29d2506a3a3fc381f0d7e2",
     "0901b52a4a83d061870404cdff05b3a8a6932753a2257e61643e5d5161065b60",
@@ -179,5 +178,5 @@
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-e66c36efc3495eda"
+  "buildId": "BLD-3e55c47340fa1895"
 }

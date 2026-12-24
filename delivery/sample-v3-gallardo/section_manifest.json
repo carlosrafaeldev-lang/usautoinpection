@@ -69,12 +69,12 @@
   {
    "id": "tires",
    "title": "Tires / Wheels / Brakes",
-   "startPage": 66
+   "startPage": 65
   },
   {
    "id": "under",
    "title": "Undercarriage",
-   "startPage": 76
+   "startPage": 75
   },
   {
    "id": "scan",
@@ -84,37 +84,37 @@
   {
    "id": "road",
    "title": "Road Test",
-   "startPage": 87
+   "startPage": 86
   },
   {
    "id": "video",
    "title": "Video",
-   "startPage": 92
+   "startPage": 91
   },
   {
    "id": "considerations",
    "title": "Considerations",
-   "startPage": 92
+   "startPage": 91
   },
   {
    "id": "recommendation",
    "title": "Recommendation",
-   "startPage": 93
+   "startPage": 92
   },
   {
    "id": "scope",
    "title": "Scope of Inspection",
-   "startPage": 94
+   "startPage": 93
   },
   {
    "id": "dealer-sheet",
    "title": "What to Ask the Dealer to Address",
-   "startPage": 95
+   "startPage": 94
   },
   {
    "id": "limitations",
    "title": "Limitations / Disclaimer",
-   "startPage": 96
+   "startPage": 95
   }
  ]
 }
