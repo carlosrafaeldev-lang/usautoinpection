@@ -321,8 +321,14 @@ window.dataLayer = window.dataLayer || [];
   .sample-modal-head h2{margin:0;font-size:1.08rem;flex:1}
   .sample-pill{background:var(--gold,#c9a227);color:#101827;font-size:.68rem;font-weight:800;letter-spacing:.08em;padding:4px 9px;border-radius:999px}
   .sample-x{background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;padding:4px 8px;color:var(--ink,#101827)}
-  .sample-modal-body{flex:1;min-height:0}
+  .sample-modal-body{flex:1;min-height:0;position:relative}
   .sample-modal-body iframe{width:100%;height:100%;border:0;display:block}
+  .sample-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:#fff;color:var(--ink,#101827);font-size:.95rem;font-weight:600;text-align:center;padding:24px}
+  .sample-overlay[hidden]{display:none}
+  .sample-spinner{width:36px;height:36px;border-radius:50%;border:3px solid #e2e8f0;border-top-color:var(--gold,#c9a227);animation:sampleSpin .8s linear infinite}
+  @keyframes sampleSpin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.sample-spinner{animation:none}}
+  .sample-overlay p{margin:0;max-width:420px;line-height:1.5;font-weight:500;color:#475569}
   .sample-modal-foot{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line-soft,#e2e8f0);background:#fff}
 </style>
 <style id="preview-css">
@@ -967,7 +973,7 @@ window.dataLayer = window.dataLayer || [];
 <div class="sample-modal" id="sampleModal" hidden role="dialog" aria-modal="true" aria-labelledby="sampleTitle">
   <div class="sample-modal-card">
     <div class="sample-modal-head"><h2 id="sampleTitle">Sample Inspection Report</h2><span class="sample-pill">SAMPLE</span><button type="button" class="sample-x" id="sampleClose" aria-label="Close sample report">&times;</button></div>
-    <div class="sample-modal-body"><iframe id="sampleFrame" title="Sample Inspection Report" data-src="https://www.usautoinspection.com/delivery/sample-gallardo-modal/"></iframe></div>
+    <div class="sample-modal-body"><iframe id="sampleFrame" title="Sample Inspection Report" data-src="https://www.usautoinspection.com/delivery/sample-gallardo-modal/"></iframe><div class="sample-overlay" id="sampleLoading" hidden role="status"><span class="sample-spinner" aria-hidden="true"></span><span>Loading sample&hellip;</span></div><div class="sample-overlay" id="sampleFailed" hidden role="alert"><p>The sample report is taking a moment to load. Please close this window and tap &ldquo;See a Sample Report&rdquo; again in a few seconds.</p></div></div>
     <div class="sample-modal-foot"><button type="button" class="btn btn-navy btn-block" id="sampleContinue">Continue your order</button></div>
   </div>
 </div>
@@ -1852,14 +1858,79 @@ function inspToggleReview(btn) {
   var modal = document.getElementById('sampleModal'), frame = document.getElementById('sampleFrame'),
       openBtn = document.getElementById('sampleOpen'), lastFocus = null;
   if(!modal || !openBtn) return;
+  /* Resilient sample loader (Dec 24, 2026): the sample URL intermittently
+     serves a GitHub Pages 404. The iframe is same-origin, so each load is
+     inspected: a real sample carries #app; the GitHub 404 carries the
+     "Page not found" title / "File not found" body. Chain on a 404:
+     primary -> primary + cache-bust retry -> standalone sample fallback.
+     A "Loading sample..." overlay covers the frame until a real sample is
+     confirmed, so the raw 404 is never left on screen. */
+  var PRIMARY = frame.getAttribute('data-src'),
+      FALLBACK = 'https://www.usautoinspection.com/delivery/sample-gallardo/',
+      loading = document.getElementById('sampleLoading'),
+      failed = document.getElementById('sampleFailed');
+  var attempt = 0, done = false, started = false, loadToken = 0;
+  function showLoading(){ if(failed) failed.hidden = true; if(loading) loading.hidden = false; }
+  function hideLoading(){ if(loading) loading.hidden = true; }
+  function showFailed(){ hideLoading(); if(failed) failed.hidden = false; }
+  function classify(){
+    var doc = null;
+    try{ doc = frame.contentDocument; }catch(e){ doc = null; }
+    if(!doc) return 'unknown';
+    if(doc.querySelector && doc.querySelector('#app')) return 'sample';
+    var t = doc.title || '', b = doc.body ? (doc.body.textContent || '') : '';
+    if(/page not found/i.test(t) || /file not found/i.test(b)) return '404';
+    if(doc.body && doc.body.children.length) return 'sample';
+    return 'unknown';
+  }
+  function armWatchdog(){
+    var t = ++loadToken;
+    setTimeout(function(){ if(!done && t === loadToken && !modal.hidden) recover(); }, 20000);
+  }
+  function recover(){
+    if(done) return;
+    attempt++;
+    showLoading();
+    if(attempt === 1){
+      frame.setAttribute('src', PRIMARY + '?pv=' + Date.now());
+    } else if(attempt === 2){
+      frame.setAttribute('src', FALLBACK);
+    } else {
+      showFailed();
+      return;
+    }
+    armWatchdog();
+  }
+  frame.addEventListener('load', function(){
+    var src = frame.getAttribute('src') || '';
+    if(!src || src === 'about:blank') return;
+    var c = classify();
+    if(c === 'sample'){ done = true; loadToken++; hideLoading(); if(failed) failed.hidden = true; return; }
+    if(c === '404'){ recover(); }
+    /* 'unknown' (empty/intermediate document): leave the watchdog armed;
+       it advances the chain only if nothing readable ever arrives. */
+  });
   function open(){
     lastFocus = document.activeElement;
-    if(frame && !frame.getAttribute('src')) frame.setAttribute('src', frame.getAttribute('data-src'));
+    if(frame && !done){
+      if(!started){
+        started = true;
+        showLoading();
+        frame.setAttribute('src', PRIMARY);
+        armWatchdog();
+      } else {
+        attempt = 0;
+        showLoading();
+        frame.setAttribute('src', PRIMARY + '?pv=' + Date.now());
+        armWatchdog();
+      }
+    }
     modal.hidden = false; document.body.style.overflow = 'hidden';
     var c = document.getElementById('sampleContinue'); if(c) c.focus();
   }
   function close(){
     modal.hidden = true; document.body.style.overflow = '';
+    loadToken++;
     if(lastFocus && lastFocus.focus) lastFocus.focus();
   }
   openBtn.addEventListener('click', open);
