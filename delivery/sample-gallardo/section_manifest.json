@@ -1,0 +1,120 @@
+{
+ "version": 1,
+ "sections": [
+  {
+   "id": "summary",
+   "title": "Executive Buyer Summary",
+   "startPage": 4
+  },
+  {
+   "id": "info",
+   "title": "Vehicle / Client / Inspection Information",
+   "startPage": 6
+  },
+  {
+   "id": "listing",
+   "title": "Vehicle Listing Verification",
+   "startPage": 8
+  },
+  {
+   "id": "snapshot",
+   "title": "Condition Snapshot",
+   "startPage": 9
+  },
+  {
+   "id": "positives",
+   "title": "Positive Findings",
+   "startPage": 10
+  },
+  {
+   "id": "attention",
+   "title": "Items Requiring Attention",
+   "startPage": 11
+  },
+  {
+   "id": "concerns",
+   "title": "Client Concerns",
+   "startPage": 31
+  },
+  {
+   "id": "history",
+   "title": "Vehicle History Summary",
+   "startPage": 32
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior & Body",
+   "startPage": 36
+  },
+  {
+   "id": "frunk",
+   "title": "Front Trunk",
+   "startPage": 43
+  },
+  {
+   "id": "convertible-top",
+   "title": "Convertible Top",
+   "startPage": 45
+  },
+  {
+   "id": "interior",
+   "title": "Interior / Cabin / Electronics",
+   "startPage": 47
+  },
+  {
+   "id": "engine",
+   "title": "Engine Bay & Fluids",
+   "startPage": 58
+  },
+  {
+   "id": "tires",
+   "title": "Tires / Wheels / Brakes",
+   "startPage": 65
+  },
+  {
+   "id": "under",
+   "title": "Undercarriage",
+   "startPage": 75
+  },
+  {
+   "id": "scan",
+   "title": "Diagnostic Scan",
+   "startPage": 83
+  },
+  {
+   "id": "road",
+   "title": "Road Test",
+   "startPage": 86
+  },
+  {
+   "id": "video",
+   "title": "Video",
+   "startPage": 91
+  },
+  {
+   "id": "considerations",
+   "title": "Considerations",
+   "startPage": 91
+  },
+  {
+   "id": "recommendation",
+   "title": "Recommendation",
+   "startPage": 92
+  },
+  {
+   "id": "scope",
+   "title": "Scope of Inspection",
+   "startPage": 93
+  },
+  {
+   "id": "dealer-sheet",
+   "title": "What to Ask the Dealer to Address",
+   "startPage": 94
+  },
+  {
+   "id": "limitations",
+   "title": "Limitations / Disclaimer",
+   "startPage": 95
+  }
+ ]
+}
