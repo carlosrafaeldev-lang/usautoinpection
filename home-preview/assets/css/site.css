@@ -1633,3 +1633,22 @@ header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16p
 .review-text.is-clamped{-webkit-line-clamp:2}
 .rc-slide .review-card:has(> .review-text:not(.is-clamped)):has(> .review-toggle){height:auto}
 @media(max-width:760px){.rc-slide .review-card{height:292px}}
+
+/* ===== OWNER CORRECTION PASS — Dec 24, 2026 (§14): phone header social row =====
+   The Dec-9 follow-up block sized the five social circles at 22px with 3px
+   gaps and 13px glyphs: cramped on the owner's phone, and the Google icon
+   (an <img> among inline SVGs) rendered as a broken-image glyph because its
+   src was mangled (fixed in the header markup itself). Same five
+   destinations; the row now breathes: 26px circles, 5px gaps, 15px glyphs,
+   stepping down only under 380px. Appended last so it wins at equal
+   specificity over the Dec-9 block. */
+@media (max-width:720px){
+.hdr-social{gap:5px;margin-left:6px}
+.hdr-social a{width:26px;height:26px}
+.hdr-social a svg,.hdr-social a img{width:15px;height:15px}
+}
+@media (max-width:380px){
+.hdr-social{gap:3px}
+.hdr-social a{width:24px;height:24px}
+.hdr-social a svg,.hdr-social a img{width:14px;height:14px}
+}
