@@ -67,58 +67,164 @@ window.dataLayer = window.dataLayer || [];
 })();
 </script>
 <!-- End Google Tag Manager -->
+<style>
+  /* ===== Terms mockup — standalone legal page in the site design system =====
+     Layout mirrors the live /terms/ standalone pattern (navy header band,
+     title block, ~820px content column, navy footer, mobile quick-actions bar),
+     styled with the live site.css variables and self-hosted Roboto. */
+  body{background:#fff}
+  
+  .t-header{background:var(--navy);color:#fff;text-align:center;padding:30px 20px 26px}
+  .t-header .site-name{font-size:1.65rem;font-weight:900;letter-spacing:.01em;color:#fff}
+  .t-header p{margin-top:6px;color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.18em}
+  .t-main{max-width:820px;margin:0 auto;padding:36px 20px 56px}
+  .t-main h1{font-size:clamp(1.9rem,5vw,2.5rem);color:var(--navy);margin-bottom:14px}
+  .t-intro{font-style:italic;color:var(--muted);font-size:.98rem;line-height:1.6;border-left:4px solid var(--gold);background:var(--bg-soft);border-radius:0 12px 12px 0;padding:14px 16px;margin-bottom:8px}
+  .t-main section{margin-top:34px}
+  .t-main h2{font-size:1.28rem;color:var(--navy);margin-bottom:10px;padding-bottom:7px;border-bottom:2px solid var(--gold)}
+  .t-main p{font-size:1rem;line-height:1.68;color:var(--ink);margin-bottom:13px}
+  .t-main ul{list-style:disc;padding-left:22px;margin:0 0 13px}
+  .t-main li{font-size:1rem;line-height:1.68;color:var(--ink);margin-bottom:8px}
+  .t-main li::marker{color:var(--gold-2)}
+  .t-footer{background:var(--navy);color:var(--footer-text);text-align:center;padding:26px 20px 30px;font-size:.85rem}
+  .t-footer .socials{display:flex;gap:12px;justify-content:center;margin-bottom:12px}
+  .t-footer .socials a{color:#fff;width:34px;height:34px;border:1px solid rgba(255,255,255,.4);border-radius:50%;display:inline-flex;align-items:center;justify-content:center}
+  /* Mobile quick-actions bar — same standalone copy as the live /terms/ page */
+  .t-quickbar{position:fixed;left:0;right:0;bottom:0;z-index:9990;background:rgba(255,255,255,.97);border-top:1px solid #e5e7eb;box-shadow:0 -6px 24px rgba(15,23,42,.12);padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px}
+  .t-quickbar a{display:flex;flex-direction:row;align-items:center;justify-content:center;gap:7px;border-radius:999px;padding:.62rem 0;min-height:0;box-shadow:none;font-weight:800;font-size:.98rem;text-decoration:none}
+  .t-quickbar a.call{background:#2563eb;color:#fff}
+  .t-quickbar a.book{background:#e11d2e;color:#fff}
+  .t-quickbar a.text{background:#fff;color:#0f172a;border:1px solid #e5e7eb}
+  @media(min-width:960px){.t-quickbar{display:none}}
+  body{padding-bottom:76px}
+  @media(min-width:960px){body{padding-bottom:0}}
+</style>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
-<header>
+
+
+<header class="t-header">
   <div class="site-name">U.S. Auto Inspection</div>
   <p>INSPECT BEFORE YOU INVEST!</p>
 </header>
-<nav class="sticky-bar top-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_top','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="/#contact" onclick="trackBookClick('top')">Book</a><a class="text" href="sms:+12396725543?&body=Hi,%20I%20would%20like%20to%20book%20an%20inspection." onclick="trackAction('text_click_top','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav><main>
-  <h1>Terms of Service</h1>
-  <p><strong>Effective date:</strong> November 17, 2026</p>
-  <p>These Terms of Service govern the services provided by MFL Automotive Group LLC, doing business as U.S. Auto Inspection ("U.S. Auto Inspection," "we," "us," or "our"), a mobile pre-purchase vehicle inspection company based in Cape Coral, Florida. By requesting or purchasing any of our services, you agree to these terms.</p>
 
-  <h2>1. Our Services</h2>
-  <p>We provide used vehicle pre-purchase inspections at the location of the vehicle (dealership, private seller, or other agreed location) throughout Cape Coral, Fort Myers and surrounding areas, as well as vehicle history review services and digital educational products. An inspection includes a visual, non-invasive review of the vehicle's condition, photo documentation, an OBD-II diagnostic scan when vehicle communication is available, and a road test when the seller or dealer permits it and the vehicle is safe and legal to drive. A digital report is delivered after the inspection.</p>
+<main class="t-main">
+  <h1>Terms &amp; Conditions</h1>
+  <p class="t-intro">U.S. Auto Inspection is a DBA of MFL Automotive Group LLC, Cape Coral, Florida. These Terms &amp; Conditions apply to every inspection ordered through our website booking form. Last updated: December 2026.</p>
 
-  <h2>2. Booking and Payment</h2>
-  <p>Submitting a request does not reserve an appointment. We first review the vehicle, location, availability, and final price, then send a secure Square invoice link. <strong>Your inspection is officially booked and your appointment time is reserved only after the invoice is paid.</strong> A signed service agreement may also be required before the inspection is performed.</p>
+  <section id="s1">
+    <h2>1. Your agreement</h2>
+    <p>By completing the booking form, checking “I agree to the Terms &amp; Conditions,” and paying, you enter into this agreement with U.S. Auto Inspection (“we,” “us,” “our”) for the inspection described in your order. No signature is required: your click and your payment are your acceptance. You must be at least 18 years old to place an order. If any part of these Terms is found unenforceable, the rest still applies.</p>
+  </section>
 
-  <h2>3. Refund Policy</h2>
-  <p>If the vehicle is sold before an inspector is dispatched, we refund your payment to the original payment method, minus the Square processing fee. Once an inspector has been dispatched, no refund is issued.</p>
+  <section id="s2">
+    <h2>2. The service</h2>
+    <p>We provide mobile pre-purchase inspections in Southwest Florida. Our inspector travels to the vehicle — at a dealership or a private seller’s location — and performs a visual inspection of the areas of the vehicle that can be seen and reached without taking the vehicle apart, a diagnostic scan where the vehicle supports one, and a road test when the seller authorizes it and conditions allow. Every inspection includes a full written report (30+ pages), a 1-page summary, the diagnostic scan report, a photo record of the vehicle (100+ photos), inspection videos, a short audio summary, and a vehicle history report — all delivered to you electronically through your personal report link, which we send you by text and email. This service covers cars, SUVs and pickup trucks — we do not inspect RVs, motorcycles or commercial vehicles.</p>
+    <p>Our business hours are Monday to Friday, 8:00 AM to 4:00 PM. We do not perform inspections on weekends.</p>
+  </section>
 
-  <h2>4. Inspection Scope and Limitations</h2>
-  <ul>
-    <li>Our inspection is a visual, non-invasive evaluation. We do not disassemble the vehicle or remove parts, covers, wheels, panels, or trim.</li>
-    <li>Undercarriage review depends on access. Lift access depends on the seller or dealership; without a lift, visibility is limited and the undercarriage is evaluated from ground level.</li>
-    <li>Diagnostic scan results depend on OBD access, battery condition, module communication, and scanner compatibility. Some vehicles restrict aftermarket scanner access, and full data cannot be guaranteed.</li>
-    <li>The report reflects the vehicle's condition at the time of inspection only. It is not a warranty, guarantee, or prediction of future condition or reliability, and it is not a state inspection, emissions test, or legal certification.</li>
-    <li>Findings are provided to help you make a purchasing decision. The final decision to purchase any vehicle is yours alone.</li>
-  </ul>
+  <section id="s3">
+    <h2>3. What the inspection does not include</h2>
+    <ul>
+      <li>The inspection is <strong>non-invasive</strong>. We do not disassemble the vehicle, remove parts or covers, or put the vehicle on a lift.</li>
+      <li>Some items can only be checked as far as they are accessible without disassembly (for example the battery, transmission, and brakes). A diagnostic scan cannot detect every fault: some vehicles limit what a scanner can read, and some problems are hidden or intermittent and cannot be detected on the day.</li>
+      <li>The inspection is not a state or safety inspection, and it does not certify the vehicle for any legal purpose. <strong>Our report cannot be used to convert, certify, or change a vehicle’s title status.</strong></li>
+      <li>We do not provide repair estimates, and we do not repair vehicles.</li>
+    </ul>
+  </section>
 
-  <h2>5. Access to the Vehicle</h2>
-  <p>You are responsible for coordinating with the seller or dealership so the vehicle is available at the agreed date and time, and for requesting any access (such as lift access) that the seller or dealership controls. If the vehicle is not available when our inspector arrives after dispatch, the inspection fee is not refundable.</p>
+  <section id="payment">
+    <h2>4. Price and payment</h2>
+    <p>The inspection price is <strong>$280</strong>, plus a travel fee based on the city where the vehicle is located: <strong>no travel fee</strong> in Cape Coral, Fort Myers, or North Fort Myers; <strong>+$50</strong> (total <strong>$330</strong>) in Estero, Punta Gorda, Lehigh Acres, Fort Myers Beach, or Pine Island; <strong>+$80</strong> (total <strong>$360</strong>) in Naples, Port Charlotte, Sanibel, Bonita Springs, North Port, or Captiva Island. The total for your vehicle is shown in the form before you pay.</p>
+    <p><strong>You pay the full amount when you submit the form.</strong> Payment is processed by Square; we never see or store your full card number. The form requires the essentials before you can pay: your contact details, the vehicle, the city where the car is, and your seller’s name and phone number — plus, for a private seller, the address where the car is located. Everything else — the VIN, the exact address at a dealership, your notes — can be corrected with us after payment; if anything is missing or incorrect, we contact you after your order is placed.</p>
+    <p>If we cannot perform inspections at the vehicle’s location at all (for example, the vehicle is outside our service area), we will refund your payment in full.</p>
+  </section>
 
-  <h2>6. Communications</h2>
-  <p>By providing your phone number or email address, you agree that we may contact you by call, text message, or email about your request, appointment, payment, and report delivery. Message and data rates may apply. You may opt out of text messages at any time by replying STOP.</p>
+  <section id="s5">
+    <h2>5. Before you pay: your confirmation about your seller</h2>
+    <p><strong>By placing your order, you confirm that you have already told your seller or dealership that you are purchasing an independent, third-party inspection, and that U.S. Auto Inspection will contact them to schedule the inspection appointment.</strong> You also confirm that the seller information you provide in the form — for a dealership, the dealership name and your salesperson’s name and direct phone number; for a private seller, the seller’s name and phone number — is the right contact for scheduling. Reaching your seller quickly depends on this information being correct.</p>
+  </section>
 
-  <h2>7. Digital Products</h2>
-  <p>Digital products, such as our DIY Used Car Inspection Guide, are delivered electronically after payment and are provided for educational purposes only. They do not replace an independent professional inspection.</p>
+  <section id="s6">
+    <h2>6. Scheduling</h2>
+    <p>After you pay, <strong>we contact your seller or dealership to schedule the inspection</strong> — you do not have to arrange the appointment. We schedule the inspection <strong>within 2 business days of your payment</strong>. Once the appointment is set, we confirm the date and the arrival window with you. The arrival window is an estimate; please keep your phone reachable on the inspection day and let us know right away if anything changes with the vehicle or the seller.</p>
+    <p>A road test is performed only when the seller authorizes it, with a seller representative riding along or with the seller’s express permission, and only when the vehicle can be driven safely and legally.</p>
+  </section>
 
-  <h2>8. Limitation of Liability</h2>
-  <p>To the fullest extent permitted by Florida law, our liability arising from any service is limited to the amount paid for that service. We are not responsible for purchasing decisions made in reliance on a report, or for defects that were not visible or detectable during a non-invasive inspection at the time it was performed.</p>
+  <section id="refunds">
+    <h2>7. Cancellations and refunds</h2>
+    <p>Orders are final once paid, except as stated in this section.</p>
+    <ul>
+      <li><strong>The seller side fails — the seller does not authorize the inspection or refuses access, or the vehicle sells, before we dispatch our inspector:</strong> we refund your payment to your original payment method, <strong>minus the Square processing fee</strong> charged on your payment, which we cannot recover.</li>
+      <li><strong>Our side fails — we decline your order, or we cannot perform the inspection for a reason on our side</strong> (for example, the vehicle turns out to be outside our service area): <strong>full refund</strong>.</li>
+      <li><strong>After our inspector has been dispatched:</strong> no refund — including if the inspector arrives and the vehicle is not there, has been moved, or access is refused.</li>
+      <li><strong>Change of mind:</strong> no refund at any point.</li>
+    </ul>
+    <p>Refunds are issued to the original payment method; how long they take to appear depends on your bank.</p>
+  </section>
 
-  <h2>9. Changes to These Terms</h2>
-  <p>We may update these terms from time to time. The version posted on this page at the time of your purchase applies to your service.</p>
+  <section id="s8">
+    <h2>8. Your report</h2>
+    <p>Your report records what our inspector observed on the day of the inspection, together with the documented history we reviewed. It is a snapshot of the vehicle’s condition at that moment. Conditions can change, and a problem that is hidden or appears only later may not be detected.</p>
+    <ul>
+      <li><strong>The report is not a warranty or guarantee of any kind</strong>, and it is not a promise that the vehicle is free of defects.</li>
+      <li><strong>We do not recommend buying or not buying the vehicle.</strong> The report gives you the observed information and the documented history so that you can make your own decision.</li>
+      <li>The report is prepared for you. You may share it with the seller; no one else may rely on it.</li>
+    </ul>
+  </section>
 
-  <h2>10. Contact Us</h2>
-  <p>MFL Automotive Group LLC d/b/a U.S. Auto Inspection<br>
-  Cape Coral, Florida<br>
-  Email: mflautomotivegroup@gmail.com<br>
-  Phone: 239-672-5543<br>
-  Website: www.usautoinspection.com</p>
+  <section id="s9">
+    <h2>9. Questions after delivery</h2>
+    <p>Your inspection includes <strong>30 days of written follow-up questions</strong> about your report, starting on the day your report is delivered. Write to us and we will answer in writing.</p>
+  </section>
+
+  <section id="s10">
+    <h2>10. Claims</h2>
+    <p>If you believe we failed to meet these Terms, you must: (a) notify us <strong>in writing within 7 days</strong> of your report’s delivery; and (b) send your <strong>full written claim within 30 days</strong> of delivery, describing the issue and the amount claimed. You must preserve the vehicle and any related evidence in the condition they were in, and give us a reasonable opportunity to re-inspect the vehicle before it is repaired or sold. Following these steps is a condition of any claim.</p>
+  </section>
+
+  <section id="s11">
+    <h2>11. Limitation of liability</h2>
+    <p>To the fullest extent the law allows: (a) our total liability for any claim related to your inspection is limited to <strong>the amount you paid for that inspection</strong>; and (b) we are not liable for indirect, incidental, or consequential damages, including a lost purchase or sale, repair costs, loss of use, or a change in the vehicle’s value. Nothing in these Terms limits liability that cannot be limited by law.</p>
+  </section>
+
+  <section id="s12">
+    <h2>12. Your responsibilities and indemnity</h2>
+    <p>You are responsible for the accuracy of the information you provide and for having your seller’s permission for the inspection, as confirmed in Section 5. You agree to indemnify and hold us harmless against claims, damages, and reasonable costs arising from information you provided that was false or incomplete, or from an inspection your seller had not authorized — except where the claim was caused by our own negligence.</p>
+  </section>
+
+  <section id="s13">
+    <h2>13. Photos and media</h2>
+    <p>We take photos and video of the vehicle during the inspection. You authorize us to use that material in our marketing (for example, our website and social media) in anonymized form: license plates and the VIN are obscured, and your name is never published. You may withdraw this authorization in writing at any time for future use.</p>
+  </section>
+
+  <section id="s14">
+    <h2>14. Privacy and communications</h2>
+    <p>We use the information in your order to provide the service, contact you and your seller about scheduling, and deliver your report. Payment is processed by Square under Square’s own terms and privacy policy. By placing an order, you agree to receive email and text updates about your order. Our Privacy Policy, published on our website, is part of these Terms.</p>
+  </section>
+
+  <section id="s15">
+    <h2>15. Dispute resolution</h2>
+    <p>These Terms are governed by the laws of the State of Florida. <strong>Any dispute arising from your order or your inspection will be resolved by binding individual arbitration in Lee County, Florida, under the American Arbitration Association’s Consumer Arbitration Rules — not in court, and not as part of a class, collective, or representative action; each party may bring claims only in its individual capacity.</strong> You may opt out of this arbitration agreement by notifying us in writing at mflautomotivegroup@gmail.com within 30 days of your order; if you opt out, disputes will be resolved in the courts of Lee County, Florida. Either party may bring a qualifying claim in small claims court instead of arbitration.</p>
+  </section>
+
+  <section id="s16">
+    <h2>16. Changes to these Terms</h2>
+    <p>We may update these Terms from time to time. The version in effect when you place your order is the version that governs your order.</p>
+  </section>
+
+  <section id="s17">
+    <h2>17. Contact</h2>
+    <p>U.S. Auto Inspection (MFL Automotive Group LLC) · Cape Coral, Florida · 239-672-5543 · mflautomotivegroup@gmail.com · www.usautoinspection.com</p>
+  </section>
 </main>
-<footer><div style="display:flex;gap:12px;justify-content:center;margin-bottom:10px"><a href="https://www.facebook.com/usautoinspection" aria-label="U.S. Auto Inspection on Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a><a href="https://www.instagram.com/usautoinspection" aria-label="U.S. Auto Inspection on Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.8-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c-2.5 0-2.8 0-3.8.1-1 .1-1.5.2-1.9.4-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.2.4-.3.9-.4 1.9-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8c.1 1 .2 1.5.4 1.9.2.5.4.8.7 1.1.3.3.6.5 1.1.7.4.2.9.3 1.9.4 1 .1 1.3.1 3.8.1s2.8 0 3.8-.1c1-.1 1.5-.2 1.9-.4.5-.2.8-.4 1.1-.7.3-.3.6-.5 1.1-.7.4-.2.9-.3 1.9-.4-1-.1-1.3-.1-3.8-.1zM12 2.6c2.6 0 2.9 0 3.9.1 1 .1 1.7.2 2.3.5.6.2 1.1.5 1.6 1 .5.5.8 1 1 1.6.3.6.4 1.3.5 2.3.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1-1-.2-1.7-.5-2.3-.2-.6-.5-1.1-1-1.6-.5-.5-1-.8-1.6-1-.6-.3-1.3-.4-2.3-.5-1-.1-1.3-.1-3.9-.1z"/></svg></a><a href="https://www.youtube.com/@u.s.autoinspection" aria-label="U.S. Auto Inspection on YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a href="https://www.tiktok.com/@usautoinspection" aria-label="U.S. Auto Inspection on TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.6 6.1-6 6.1a5.9 5.9 0 0 1-6-5.9c0-3.4 2.7-6 6-6 .4 0 .7 0 1.1.1v3.1c-.4-.2-.7-.2-1.1-.2-1.6 0-2.9 1.3-2.9 2.9 0 1.7 1.3 3 2.9 3 1.7 0 3-1.3 3-3.1V3h3z"/></svg></a></div>© 2026 MFL Automotive Group LLC d/b/a U.S. Auto Inspection. All rights reserved.</footer>
+
+<footer class="t-footer">
+  <div class="socials"><a href="https://www.facebook.com/usautoinspection" aria-label="U.S. Auto Inspection on Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a><a href="https://www.instagram.com/usautoinspection" aria-label="U.S. Auto Inspection on Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.8-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c-2.5 0-2.8 0-3.8.1-1 .1-1.5.2-1.9.4-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.2.4-.3.9-.4 1.9-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8c.1 1 .2 1.5.4 1.9.2.5.4.8.7 1.1.3.3.6.5 1.1.7.4.2.9.3 1.9.4 1 .1 1.3.1 3.8.1s2.8 0 3.8-.1c1-.1 1.5-.2 1.9-.4.5-.2.8-.4 1.1-.7.3-.3.5-.6.7-1.1.2-.4.3-.9.4-1.9.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8c-.1-1-.2-1.5-.4-1.9-.2-.5-.4-.8-.7-1.1-.3-.3-.6-.5-1.1-.7-.4-.2-.9-.3-1.9-.4-1-.1-1.3-.1-3.8-.1z"/></svg></a><a href="https://www.youtube.com/@u.s.autoinspection" aria-label="U.S. Auto Inspection on YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a href="https://www.tiktok.com/@usautoinspection" aria-label="U.S. Auto Inspection on TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.6 6.1-6 6.1a5.9 5.9 0 0 1-6-5.9c0-3.4 2.7-6 6-6 .4 0 .7 0 1.1.1v3.1c-.4-.2-.7-.2-1.1-.2-1.6 0-2.9 1.3-2.9 2.9 0 1.7 1.3 3 2.9 3 1.7 0 3-1.3 3-3.1V3h3z"/></svg></a></div>
+  © 2026 MFL Automotive Group LLC d/b/a U.S. Auto Inspection. All rights reserved.
+</footer>
+
+<nav class="t-quickbar" aria-label="Quick actions"><a class="call" href="tel:+12396725543"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="/#contact">Book</a><a class="text" href="sms:+12396725543?&amp;body=Hi,%20I%20would%20like%20to%20book%20an%20inspection."><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav>
 </body>
 </html>
