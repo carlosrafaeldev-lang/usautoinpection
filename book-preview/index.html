@@ -329,17 +329,19 @@ window.dataLayer = window.dataLayer || [];
 /* ===== /book-preview/ REDESIGN (Dec 24, 2026) — presentation only.
    All wording, prices, fields and section text are the live page's own. ===== */
 .preview-bar{background:var(--gold,#c9a227);color:#101827;text-align:center;font-weight:800;font-size:.86rem;letter-spacing:.03em;padding:9px 12px}
-/* --- Hero: compact, left-aligned, no dead space --- */
-.hero-book{background:linear-gradient(180deg,#0b1220 0%,#182c49 100%);color:#fff}
-.hero-book .hero-in{padding:26px 0 24px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
-.hero-book h1{color:#fff;font-size:clamp(1.75rem,4.2vw,2.05rem);line-height:1.15;margin:0 0 8px;max-width:26ch;letter-spacing:-.01em}
-.hero-book h1 .gold{color:var(--gold,#c9a227)}
-.hero-book .sub{margin:0 0 14px;color:#c3cedd;max-width:60ch;font-size:1.03rem}
-.hero-book .book-trust{margin:0 0 14px}
-.hero-book .book-points{display:flex;flex-wrap:wrap;gap:8px 30px;margin:0 0 12px}
+/* --- Hero: ONE focal point — eyebrow pill, a big confident headline,
+       quiet trust line. Benchmark-grade air (Rizq / Lemon Squad heroes). --- */
+.book-header{border-bottom:1px solid rgba(255,255,255,.08)}
+.hero-book{background:radial-gradient(920px 430px at 16% -60px,rgba(201,162,39,.16),rgba(201,162,39,0) 62%),linear-gradient(180deg,#0b1220 0%,#17293f 100%);color:#fff}
+.hero-book .hero-in{padding:36px 0 32px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
+.hero-book .book-trust{order:-1;margin:0}
+.hero-book h1{color:#fff;font-size:clamp(2.55rem,5.2vw,3.35rem);font-weight:800;line-height:1.07;letter-spacing:-.02em;margin:18px 0 14px;max-width:none}
+.hero-book h1 .gold{color:var(--gold,#c9a227);display:block}
+.hero-book .sub{margin:0 0 22px;color:#c9d4e6;max-width:58ch;font-size:1.12rem;line-height:1.55}
+.hero-book .book-points{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 16px;font-size:.97rem}
 .hero-book .book-points li{align-items:center}
 .hero-book .book-points svg{margin-top:0}
-.hero-book .book-price-line{margin:0}
+.hero-book .book-price-line{margin:0;font-size:1.02rem}
 /* --- Value section (What's Included / What You Receive / Book With Confidence):
        moved out of the rail into the left column, with room --- */
 .form-section{box-shadow:0 1px 3px rgba(15,23,42,.05),0 12px 32px -20px rgba(15,23,42,.22)}
