@@ -1870,6 +1870,38 @@ function inspToggleReview(btn) {
     payBtn.textContent = label; if (stickyBtn) stickyBtn.textContent = label;
     validateGate();
   });
+  // BFCache restore (Dec 24, 2026): pressing the browser Back button
+  // can restore this page from the back-forward cache FROZEN exactly
+  // as it was left. After a successful payment that meant the button
+  // stuck on "Processing…", a stale error banner from an earlier
+  // failed attempt ("Your card was not charged…") still showing, and
+  // the Square card fields still filled — a client who had just paid
+  // would think the payment failed. Owner, live: "debería quedar
+  // todo limpio." A normal first load never reaches this handler in
+  // its persisted form, so only restores are touched.
+  window.addEventListener('pageshow', function (ev) {
+    if (!ev.persisted) return;
+    var paidConf = null;
+    try { paidConf = JSON.parse(window.sessionStorage.getItem('inspConfirmation') || 'null'); } catch (e) {}
+    if (paidConf && paidConf.orderId) {
+      // This session already paid: never present the form again on
+      // Back — send him to his confirmation instead. replace() swaps
+      // the frozen form out of the history stack, so pressing Back on
+      // the confirmation page does not bounce him into the form again.
+      // (The Square block never re-renders with the paid card data:
+      // the form is simply never shown.)
+      window.location.replace('/booking-confirmed/');
+      return;
+    }
+    // Unpaid restore (Back mid-flow, or after a failed attempt):
+    // clear the frozen in-flight state so the form is exactly as
+    // usable as on a fresh load. Field values and the saved draft are
+    // untouched — only the payment UI resets.
+    paying = false;
+    if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+    updatePrice();
+    validateGate();
+  });
 })();
 
 </script>
