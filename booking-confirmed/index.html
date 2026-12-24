@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Payment Received — Your Inspection Is Booked | U.S. Auto Inspection</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="stylesheet" href="../assets/css/site.css?v=202612203">
+<style>
+  /* ===== Confirmation screen mockup — standalone page in the site design system =====
+     Sample order data below (John Doe · 2021 Toyota Camry · Naples · $360) mirrors the
+     form mockup's test state. "Order #——" is a PLACEHOLDER: no order-number format is
+     promised or designed yet; the build phase wires the real reference from Square. */
+  body{background:var(--bg-soft)}
+  
+  .c-header{background:var(--navy);color:#fff;text-align:center;padding:30px 20px 26px}
+  .c-header .site-name{font-size:1.65rem;font-weight:900;letter-spacing:.01em;color:#fff}
+  .c-header p{margin-top:6px;color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.18em}
+  .c-wrap{max-width:720px;margin:0 auto;padding:36px 20px 56px}
+  .c-card{background:#fff;border:1px solid var(--line-soft);border-radius:16px;box-shadow:var(--shadow-lg);padding:30px 26px;text-align:center}
+  .c-check{width:74px;height:74px;border-radius:50%;background:var(--green-soft);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
+  .c-card h1{font-size:1.65rem;color:var(--navy);margin:0 0 10px}
+  .c-card .c-lede{color:var(--muted);line-height:1.6;max-width:520px;margin:0 auto}
+  /* Order summary (navy, same family as the form's price summary) */
+  .c-summary{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:24px;text-align:left}
+  .c-summary h3{margin:0 0 12px;font-size:1rem;letter-spacing:.02em;color:#fff}
+  .c-row{display:flex;justify-content:space-between;gap:14px;padding:5px 0;font-size:.98rem;color:#dbeafe}
+  .c-row b{color:#fff;text-align:right}
+  .c-total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid #334155;margin-top:12px;padding-top:12px}
+  .c-total span{font-weight:700;color:#fff}
+  .c-total b{font-size:1.6rem;color:var(--gold);white-space:nowrap}
+  /* What Happens Next (same component + wording as the form card) */
+  .next-card{background:#fff;border:1px solid var(--line,#dbe3ee);border-radius:16px;padding:20px 22px;margin-top:26px;text-align:left}
+  .next-card h3{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
+  .next-grid{display:grid;gap:14px;margin-top:14px}
+  @media(min-width:760px){.next-grid{grid-template-columns:repeat(3,1fr)}}
+  .next-grid .process-step{padding:20px}
+  .next-grid .process-step p{margin:0}
+  /* Nothing-else-to-do block */
+  .c-relax{background:var(--green-soft);border:1px solid #bbf7d0;border-radius:16px;padding:18px 22px;margin-top:26px;text-align:left}
+  .c-relax h3{margin:0 0 8px;font-size:1rem;color:var(--navy)}
+  .c-relax p{margin:0;line-height:1.6;color:#334155}
+  .c-note{margin-top:22px;color:var(--muted);line-height:1.6;text-align:center}
+  .c-foot{margin-top:26px;text-align:center;color:var(--muted);font-size:.92rem}
+  .c-foot a{font-weight:700}
+</style>
+</head>
+<body>
+
+
+<header class="c-header">
+  <div class="site-name">U.S. Auto Inspection</div>
+  <p>INSPECT BEFORE YOU INVEST!</p>
+</header>
+
+<main class="c-wrap">
+  <div class="c-card">
+    <div class="c-check" aria-hidden="true">
+      <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
+    </div>
+    <p class="eyebrow" style="text-align:center">Order Confirmed</p>
+    <h1>Payment received — your inspection is booked.</h1>
+    <p class="c-lede">Thank you<span id="cNameWrap">, <span id="cName">John</span></span>. Your payment is in — this page is your confirmation. Your scheduling email from us follows as soon as your window is set — often the same day or the next day, depending on availability.</p>
+
+    <!-- Order summary — sample data from the form mockup's Naples test state -->
+    <div class="c-summary">
+      <h3>Your Order</h3>
+      <div class="c-row"><span>Order</span><b id="cOrder">#——</b></div>
+      <div class="c-row"><span>Vehicle</span><b id="cVehicle">2021 Toyota Camry</b></div>
+      <div class="c-row"><span>City where the car is</span><b id="cCity">Naples</b></div>
+      <div class="c-row"><span>Pre-Purchase Inspection</span><b>$280</b></div>
+      <div class="c-row" id="cTravelRow"><span id="cTravelLabel">Travel fee — Naples</span><b id="cTravelAmount">+$80</b></div>
+      <div class="c-total"><span>Paid today</span><b id="cTotal">$360</b></div>
+    </div>
+
+    <!-- What Happens Next — same wording as the form card -->
+    <div class="next-card">
+      <h3>What Happens Next</h3>
+      <div class="next-grid">
+        <div class="process-step"><div class="num">1</div><p>We contact your seller to schedule — within 2 business days of your payment.</p></div>
+        <div class="process-step"><div class="num">2</div><p>We inspect the vehicle — with text updates while we work.</p></div>
+        <div class="process-step"><div class="num">3</div><p>Your report is delivered — your personal link arrives by text and email.</p></div>
+      </div>
+    </div>
+
+    <div class="c-relax">
+      <h3>Nothing else you need to do</h3>
+      <p>You already told your seller that you purchased an independent inspection and that we would contact them to schedule. We take it from here: we contact your seller, set the appointment, and send you a scheduling email with the scheduled date and arrival window. That email will also ask you to help confirm with your seller that the vehicle will be ready — your direct contact helps guarantee it. If anything changes with the vehicle or the seller, just text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a>.</p>
+    </div>
+
+    <p class="c-note">When the inspection is complete, your personal report link — the full report, 1-page summary, diagnostic report, photos and inspection videos — arrives by text and email, about two hours after the inspection is finished.</p>
+  </div>
+
+  <p class="c-foot">Questions about your order? <a href="sms:+12396725543">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
+</main>
+<script>
+(function(){
+  var d=null;
+  try { d=JSON.parse(sessionStorage.getItem('inspConfirmation')||'null'); } catch(e){}
+  if(!d){ var w=document.getElementById('cNameWrap'); if(w) w.style.display='none'; return; }
+  function set(id,v){ var el=document.getElementById(id); if(el&&v) el.textContent=v; }
+  set('cName', (d.name||'').split(' ')[0]);
+  set('cOrder', d.orderId ? '#'+String(d.orderId).slice(0,8).toUpperCase() : '#——');
+  set('cVehicle', d.vehicle); set('cCity', d.city);
+  var travel=Number(d.travel||0);
+  var row=document.getElementById('cTravelRow');
+  if(row){
+    if(travel>0){ set('cTravelLabel','Travel fee — '+d.city); set('cTravelAmount','+$'+(travel/100)); }
+    else { row.style.display='none'; }
+  }
+  set('cTotal', d.total ? '$'+(Number(d.total)/100) : '');
+})();
+</script>
+</body>
+</html>
