@@ -326,74 +326,118 @@ window.dataLayer = window.dataLayer || [];
   .sample-modal-foot{padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line-soft,#e2e8f0);background:#fff}
 </style>
 <style id="preview-css">
-/* ===== /book-preview/ REDESIGN (Dec 24, 2026) — presentation only.
-   All wording, prices, fields and section text are the live page's own. ===== */
-.preview-bar{background:var(--gold,#c9a227);color:#101827;text-align:center;font-weight:800;font-size:.86rem;letter-spacing:.03em;padding:9px 12px}
-/* --- Hero: ONE focal point — eyebrow pill, a big confident headline,
-       quiet trust line. Benchmark-grade air (Rizq / Lemon Squad heroes). --- */
+/* ============================================================
+   BOOK REDESIGN PREVIEW — presentation layer only.
+   Aligned to the adoption spec (competitor-code-analysis §8):
+   LS checkout geometry + Rizq trust-row pattern, our navy/gold.
+   Tokens first (spec §8.1) — the navy product card's text is
+   white BY TOKEN, closing the Dec 24 contrast defect by
+   construction, not by patch.
+   ============================================================ */
+:root{
+  --pv-navy:#101827; --pv-deep:#0B1220; --pv-gold:#C9A227; --pv-gold-hover:#B78F1D;
+  --pv-slate:#5B6B82; --pv-label:#3D4B61; --pv-border:#DBE1E8; --pv-page:#F4F6F9;
+  --pv-shadow-sm:0 1px 2px rgb(0 0 0/.05);
+  --pv-shadow-lg:0 10px 15px -3px rgb(16 24 39/.18),0 4px 6px -4px rgb(16 24 39/.12);
+  --pv-ease:cubic-bezier(.4,0,.2,1);
+}
+/* --- Preview banner --- */
+.pv-banner{background:var(--pv-gold);color:var(--pv-deep);text-align:center;font-weight:700;font-size:.92rem;padding:9px 14px;letter-spacing:.01em}
+/* --- Page frame: one 1120px grid line for header, hero and form (spec §8.7) --- */
 .book-header{border-bottom:1px solid rgba(255,255,255,.08)}
-.hero-book{background:radial-gradient(920px 430px at 16% -60px,rgba(201,162,39,.16),rgba(201,162,39,0) 62%),linear-gradient(180deg,#0b1220 0%,#17293f 100%);color:#fff}
+.book-header-in,.hero-book .wrap,.book-main .wrap{max-width:1120px}
+.book-main{background:var(--pv-page)!important;padding:32px 0 64px}
+/* --- Hero: ONE focal point (spec §8.2/§8.5 transposed to the checkout):
+       eyebrow pill -> 54px headline -> subline -> quiet trust line -> price line --- */
+.hero-book{background:radial-gradient(920px 430px at 16% -60px,rgba(201,162,39,.16),rgba(201,162,39,0) 62%),linear-gradient(180deg,#0B1220 0%,#17293F 100%);color:#fff}
 .hero-book .hero-in{padding:36px 0 32px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
 .hero-book .book-trust{order:-1;margin:0}
-.hero-book h1{color:#fff;font-size:clamp(2.55rem,5.2vw,3.35rem);font-weight:800;line-height:1.07;letter-spacing:-.02em;margin:18px 0 14px;max-width:none}
-.hero-book h1 .gold{color:var(--gold,#c9a227);display:block}
-.hero-book .sub{margin:0 0 22px;color:#c9d4e6;max-width:58ch;font-size:1.12rem;line-height:1.55}
-.hero-book .book-points{display:flex;flex-wrap:wrap;gap:10px 34px;margin:0 0 16px;font-size:.97rem}
+.hero-book h1{color:#fff;font-size:clamp(2.25rem,5.2vw,3.375rem);font-weight:800;line-height:1.08;letter-spacing:-.035em;margin:18px 0 10px;max-width:none}
+.hero-book h1 .gold{color:var(--pv-gold);display:block}
+.hero-book .sub{margin:0 0 28px;color:#C9D4E6;max-width:580px;font-size:17px;line-height:1.625}
+.hero-book .book-points{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 16px;font-size:14px;color:rgba(255,255,255,.78)}
 .hero-book .book-points li{align-items:center}
-.hero-book .book-points svg{margin-top:0}
-.hero-book .book-price-line{margin:0;font-size:1.02rem}
-/* --- Value section (What's Included / What You Receive / Book With Confidence):
-       moved out of the rail into the left column, with room --- */
-.form-section{box-shadow:0 1px 3px rgba(15,23,42,.05),0 12px 32px -20px rgba(15,23,42,.22)}
-.value-title{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
-.value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--gold,#c9a227);margin-top:7px}
-.value-section .value-sub{margin:22px 0 0;padding-top:18px;border-top:1px solid var(--line-soft,#e2e8f0)}
+.hero-book .book-points svg{margin-top:0;width:16px;height:16px}
+.hero-book .book-price-line{margin:0;font-size:14px;font-weight:600;color:#fff}
+/* --- Layout: LS geometry — flex/grid gap 24, rail 340 (spec §8.7) --- */
+#payForm{grid-template-columns:minmax(0,1fr) 340px;gap:24px}
+.form-col{gap:16px}
+#payForm>.book-rail{top:8px;height:calc(100vh - 16px);max-height:calc(100vh - 16px);gap:14px}
+.book-rail .rail-scroll{gap:14px;padding-right:2px;overflow-x:hidden}
+/* --- Section cards: radius 16, border token, shadow-sm, padding 20/24 (spec §8.7) --- */
+.form-section{background:#fff;border:1px solid var(--pv-border);border-radius:16px;box-shadow:var(--pv-shadow-sm);padding:20px 24px}
+.form-step-head{margin-bottom:14px}
+.form-step-name{font-size:17px;font-weight:700;color:var(--pv-navy)}
+/* --- Form fields: labels 13/600, inputs radius 8, padding 10x14 (spec §8.2) --- */
+.field label{font-size:13px;font-weight:600;color:var(--pv-label);margin-bottom:6px}
+.field input,.field select,.field textarea{border-radius:8px;padding:10px 14px}
+@media(min-width:761px){.field input,.field select,.field textarea{font-size:14px}}
+/* --- Value section (What's Included / What You Receive) — left column, with room --- */
+.value-title{margin:0;font-size:17px;font-weight:700;letter-spacing:-.025em;color:var(--pv-navy)}
+.value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--pv-gold);margin-top:7px}
+.value-section .value-sub{margin:24px 0 0;padding-top:20px;border-top:1px solid var(--pv-border)}
 .value-section .check-list{margin-top:12px}
 .value-section .check-list li{line-height:1.45}
-@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:12px 28px}}
-/* --- Premium finish: deep navy product card, gold keyline, soft depth --- */
-.product-card{background:linear-gradient(180deg,#13294e 0%,#0b1220 100%);box-shadow:inset 0 3px 0 var(--gold,#c9a227),0 20px 36px -20px rgba(11,18,32,.6)}
-.btn{transition:transform .18s ease,box-shadow .18s ease,background-color .18s ease}
-.pay-btn{box-shadow:0 14px 26px -14px rgba(11,18,32,.55);letter-spacing:.01em}
-.sample-modal{animation:pvFade .22s ease}
-.sample-modal-card{animation:pvUp .26s ease}
+@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:12px 24px}}
+/* --- What Happens Next: full-width horizontal rows in the left column --- */
+.next-section .next-grid{display:flex;flex-direction:column;gap:12px;margin-top:14px;max-width:none}
+.next-section .next-step{display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px 18px}
+.next-section .next-step p{max-width:none}
+/* --- Rail: reviews carousel with COMPACT slides that fit the 340px rail --- */
+.book-rail .pay-reviews{padding:18px 20px 12px;border-radius:12px}
+.book-rail .rc-head{display:flex;flex-wrap:nowrap;align-items:center;gap:7px;margin-bottom:6px;white-space:nowrap}
+.book-rail .rc-head .rc-g{width:24px;height:24px}
+.book-rail .rc-head .rc-score{font-size:1.3rem}
+.book-rail .rc-head .rc-stars{font-size:.92rem;letter-spacing:1px}
+.book-rail .rc-head .rc-count{font-size:.8rem;margin-left:1px}
+.book-rail .rc-slide{padding:4px 38px}
+.book-rail .rc-viewport{border-radius:12px}
+.book-rail .rc-card{padding:14px 15px;border-radius:12px}
+.book-rail .rc-text:not(.has-toggle){display:block;overflow:visible;-webkit-line-clamp:unset;line-clamp:unset;max-height:none}
+.book-rail .rc-arrow{width:34px;height:34px;box-shadow:0 4px 14px rgba(15,23,42,.16)}
+.book-rail .rc-prev{left:0}
+.book-rail .rc-next{right:0}
+/* --- Rail: navy product card — white text BY TOKEN, gold keyline (spec §8.7) --- */
+.product-card{border-radius:12px;padding:20px 24px;background:linear-gradient(180deg,#13294E 0%,var(--pv-deep) 100%);color:#fff;box-shadow:inset 0 3px 0 var(--pv-gold),0 20px 36px -20px rgba(11,18,32,.6)}
+.product-card h3{font-size:14px;font-weight:700;color:#fff}
+.product-card .rail-vehicle{color:#fff}
+.sample-in-card{display:block;width:100%;margin-top:12px;background:transparent;color:#fff;border:1.5px solid rgba(255,255,255,.55);border-radius:8px;padding:10px 14px;font-weight:600;font-size:.92rem;cursor:pointer;transition:background-color 200ms var(--pv-ease),border-color 200ms var(--pv-ease)}
+.sample-in-card:hover{border-color:#fff;background:rgba(255,255,255,.08)}
+.rail-help{border-radius:12px}
+/* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
+.btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
+.pay-btn{background:var(--pv-gold);color:var(--pv-navy);font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
+.pay-btn:hover:not(:disabled){background:var(--pv-gold-hover)}
+.trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
+.trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
+.trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
+/* --- Terms: 6px custom scrollbar (spec §8.7) --- */
+.terms-box{scrollbar-width:thin}
+.terms-box::-webkit-scrollbar{width:6px}
+.terms-box::-webkit-scrollbar-thumb{background:#C3CCD9;border-radius:3px}
+/* --- Modals: radius 16 + shadow-lg tokens (spec §8.7), gentle entrance (§8.8) --- */
+.sample-modal-card,.leave-card{border-radius:16px;box-shadow:var(--pv-shadow-lg)}
+.sample-modal{animation:pvFade .22s var(--pv-ease)}
+.sample-modal-card{animation:pvUp .26s var(--pv-ease)}
 @keyframes pvFade{from{opacity:0}}
 @keyframes pvUp{from{opacity:0;transform:translateY(10px)}}
-/* --- Product card: vehicle echo readable on navy; sample button inside the card --- */
-.product-card .rail-vehicle{color:#fff}
-.product-card .rail-sample{margin:14px 0 0}
-.product-card .sample-btn{border:1.5px solid #e8edf5;color:#fff;background:transparent;box-shadow:none;padding:11px 16px}
-/* --- What Happens Next: its own left-column section, full-width rows --- */
-.next-section .next-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-top:12px}
-.next-section .process-step{display:flex;gap:14px;align-items:flex-start;padding:14px 16px}
-.next-section .process-step .num{flex:none;width:32px;height:32px;margin:0}
-.next-section .process-step p{margin:0}
-/* --- Preview placeholders (non-transacting) --- */
-.ts-mock{display:flex;align-items:center;gap:10px;border:1px solid var(--line-soft,#e2e8f0);border-radius:10px;background:#fff;padding:11px 14px;font-size:.93rem;color:#334155}
-.ts-mock .ts-check{width:22px;height:22px;border-radius:50%;background:#16a34a;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;font-size:.8rem;flex:none}
-.ts-mock .ts-note{margin-left:auto;font-size:.72rem;font-weight:800;letter-spacing:.07em;text-transform:uppercase;color:var(--muted,#64748b)}
-.sq-preview-note{font-size:.8rem;color:var(--muted,#64748b);margin-top:8px}
-@media(min-width:1024px){
-  /* --- Rail: no horizontal scroll, ever; vertical scroll area breathes --- */
-  .rail-scroll{overflow-x:hidden;padding-right:6px;gap:12px}
-  .rail-scroll>*{min-width:0}
-  /* --- Reviews carousel: compact cards sized to the rail, arrows inside --- */
-  .book-rail .pay-reviews{margin-top:4px}
-  .book-rail .pay-reviews-head{flex-wrap:nowrap;gap:9px;margin-bottom:8px}
-  .book-rail .pay-reviews-score{font-size:1.35rem}
-  .book-rail .pay-reviews-head .stars{font-size:1.02rem!important}
-  .book-rail .pay-reviews-count{font-size:.87rem}
-  .book-rail .rc-slide{padding:4px 38px}
-  .book-rail .rc-arrow{width:34px;height:34px}
-  .book-rail .rc-prev{left:0}
-  .book-rail .rc-next{right:0}
-  .book-rail .rc-dots{margin-top:8px}
-  .book-rail .price-summary{padding:14px 18px}
-  .book-rail .price-total{margin-top:10px;padding-top:10px}
-  .book-rail .rail-sample{margin-top:10px}
-  /* Reviews without a Read-more toggle show their full text in the rail
-     (the 3-line clamp would cut them with no way to expand) */
-  .book-rail #payReviewsCarousel .review-card p:not(.review-text){display:block;-webkit-line-clamp:none;overflow:visible}
+@media (prefers-reduced-motion: reduce){
+  .sample-modal,.sample-modal-card{animation:none}
+  .book-rail .rc-track{transition:none}
+  .btn,.sample-in-card{transition:none}
+}
+/* --- Preview-only payment placeholder (no live Square fields on this page) --- */
+.sq-fields{display:grid;gap:10px}
+.sq-fields .sq-row{display:flex;gap:10px}
+.sq-fields .sq-input{flex:1;border:1px solid #CBD5E1;border-radius:8px;padding:12px 14px;color:#94A3B8;background:#fff;font-size:.95rem}
+.pv-note{font-size:.82rem;color:var(--pv-slate);margin-top:10px}
+/* --- Mobile: single column, everything full width --- */
+@media(max-width:760px){
+  .hero-book .hero-in{padding:28px 0 24px}
+  .hero-book .sub{margin-bottom:22px}
+  .hero-book .book-points{gap:8px 18px}
+  .form-section{padding:18px}
+  .trust-row{gap:8px 16px}
 }
 </style>
 
@@ -675,8 +719,6 @@ window.dataLayer = window.dataLayer || [];
           <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>177-point inspection — engine, transmission &amp; drivetrain</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan — engine, transmission, ABS &amp; airbag codes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Steering, suspension &amp; brakes — pads measured</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Underbody check on a lift, when the dealer provides one</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Accident &amp; flood damage check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Tires measured, all four corners</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Fluid levels &amp; battery check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Road test when the seller authorizes it</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos &amp; videos taken during the inspection</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Independent, third-party — we don't sell or repair cars</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Text updates during the inspection</span></li></ul>
           <h3 class="value-title value-sub">What You Receive</h3>
           <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full inspection report (30+ pages) with diagnostic results</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>1-page summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Short audio summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report — included</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your personal report link, delivered by text and email</span></li></ul>
-          <h3 class="value-title value-sub">Book With Confidence</h3>
-          <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul>
         </div>
         <div class="form-section next-section"><h3 class="value-title">What Happens Next</h3>
           <div class="next-grid">
@@ -888,6 +930,7 @@ window.dataLayer = window.dataLayer || [];
         </div>
         <div class="pay-btn-wrap" id="payBtnWrap"><button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button></div>
         <p id="payStatus" class="pay-status" role="alert"></p>
+          <ul class="trust-row" aria-label="Why book with us"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul>
         <div id="gateHint" class="gate-hint" hidden role="alert"></div></div>
 
         
