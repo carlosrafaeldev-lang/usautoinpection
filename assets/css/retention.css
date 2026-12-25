@@ -1,0 +1,67 @@
+/* ============================================================
+   RETENTION PASS (Dec 25, 2026) — owner contact card, soft
+   prompt and /book/ undecided panel. Navy/gold design tokens
+   (adoption spec §8.1): navy #101827, deep #0B1220, gold
+   #C9A227, slate #5B6B82, label #3D4B61, border #DBE1E8.
+   Human warmth comes from copy and role — no personal name,
+   no personal photo (owner rule, Dec 25, 2026).
+   ============================================================ */
+
+/* ---------- Owner contact card (static placements) ---------- */
+.owner-strip{padding:30px 0 4px}
+.owner-card{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #DBE1E8;border-top:3px solid #C9A227;border-radius:16px;box-shadow:0 1px 2px rgb(0 0 0/.05);padding:22px 24px;text-align:left}
+.owner-card .oc-avatar{flex:none;width:52px;height:52px;border-radius:50%;background:#101827;border:2px solid #C9A227;display:flex;align-items:center;justify-content:center}
+.owner-card .oc-main{flex:1;min-width:0}
+.owner-card .oc-title{margin:0;font-size:19px;font-weight:700;letter-spacing:-.02em;color:#101827;line-height:1.25}
+.owner-card .oc-body{margin:8px 0 0;font-size:15px;line-height:1.55;color:#3D4B61;max-width:62ch}
+.owner-card .oc-actions{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0 0}
+.owner-card .oc-line{margin:12px 0 0;font-size:13px;font-weight:600;color:#5B6B82}
+.owner-card .oc-line[hidden]{display:none}
+
+/* ---------- Shared channel buttons ---------- */
+.oc-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:15px;font-weight:600;line-height:1;padding:11px 18px;border-radius:10px;border:1px solid transparent;text-decoration:none;cursor:pointer;transition:background-color 200ms cubic-bezier(.4,0,.2,1),color 200ms cubic-bezier(.4,0,.2,1)}
+.oc-btn-text{background:#C9A227;color:#101827}
+.oc-btn-text:hover{background:#B78F1D;color:#101827}
+.oc-btn-call{background:#101827;color:#fff}
+.oc-btn-call:hover{background:#0B1220;color:#fff}
+.oc-btn-mail{background:#fff;border-color:#DBE1E8;color:#101827}
+.oc-btn-mail:hover{background:#F4F6F9;color:#101827}
+
+/* ---------- /book/ rail variant of the card ---------- */
+.book-rail .owner-card{flex-direction:column;gap:12px;padding:18px 20px;border-radius:12px}
+.book-rail .owner-card .oc-title{font-size:16px}
+.book-rail .owner-card .oc-body{font-size:13.5px;line-height:1.5}
+.book-rail .owner-card .oc-actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.book-rail .owner-card .oc-btn{font-size:14px;padding:10px 12px}
+.book-rail .owner-card .oc-btn-text{grid-column:1/-1}
+.book-rail .owner-card .oc-line{font-size:12.5px}
+
+/* ---------- /book/ undecided panel ---------- */
+.undecided-panel{background:#fff;border:1px solid #DBE1E8;border-radius:12px;padding:18px 20px;text-align:left}
+.undecided-panel h3{margin:0;font-size:15px;font-weight:700;color:#101827}
+.undecided-panel ul{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:9px}
+.undecided-panel li{display:flex;gap:8px;align-items:flex-start;font-size:13.5px;line-height:1.5;color:#3D4B61}
+.undecided-panel li svg{flex:none;width:16px;height:16px;margin-top:2px;stroke:#C9A227}
+.undecided-panel a{color:#101827;font-weight:600;text-decoration:underline;text-decoration-color:#C9A227;text-underline-offset:2px}
+
+/* ---------- Behavior-triggered soft prompt (/book/ + /pricing/) ---------- */
+.owner-prompt{position:fixed;right:20px;bottom:20px;z-index:250;width:min(348px,calc(100vw - 24px));background:#fff;border:1px solid #DBE1E8;border-top:3px solid #C9A227;border-radius:16px;box-shadow:0 24px 48px -16px rgba(11,18,32,.35);padding:18px 20px 16px;text-align:left;opacity:0;transform:translateY(14px);transition:opacity 260ms cubic-bezier(.4,0,.2,1),transform 260ms cubic-bezier(.4,0,.2,1)}
+.owner-prompt.is-in{opacity:1;transform:translateY(0)}
+.owner-prompt[hidden]{display:none}
+.owner-prompt .op-close{position:absolute;top:6px;right:10px;background:none;border:0;font-size:22px;line-height:1;color:#5B6B82;cursor:pointer;padding:6px}
+.owner-prompt .op-close:hover{color:#101827}
+.owner-prompt .op-title{margin:0 26px 0 0;font-size:16.5px;font-weight:700;letter-spacing:-.02em;color:#101827;line-height:1.3}
+.owner-prompt .op-line{margin:8px 0 0;font-size:14px;line-height:1.55;color:#3D4B61}
+.owner-prompt .op-line[hidden]{display:none}
+.owner-prompt .op-actions{display:flex;align-items:center;gap:14px;margin:14px 0 0}
+.owner-prompt .op-alt{font-size:14px;font-weight:600;color:#5B6B82}
+.owner-prompt .op-alt a{color:#101827;text-decoration:underline;text-decoration-color:#C9A227;text-underline-offset:2px}
+@media(max-width:760px){
+  .owner-prompt{left:12px;right:12px;bottom:84px;width:auto}
+  .owner-card{padding:18px}
+  .owner-card .oc-avatar{width:44px;height:44px}
+}
+@media (prefers-reduced-motion: reduce){
+  .owner-prompt{transition:none}
+  .oc-btn{transition:none}
+}
