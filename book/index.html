@@ -1502,6 +1502,27 @@ function inspToggleReview(btn) {
   var stickyBtn = document.getElementById('stickyPayButton');
   var terms = document.getElementById('terms');
   var statusEl = document.getElementById('payStatus');
+  // Paid marker, cross-session (Dec 24, 2026): at payment success the
+  // order summary is ALSO persisted in localStorage (key
+  // 'inspPaidMarker') with a 7-day lifetime — the same horizon as the
+  // form draft. sessionStorage dies with the tab; this marker is what
+  // routes a NEW TAB or a LATER VISIT in the same browser back to the
+  // client's confirmation instead of a fresh booking form. Expired or
+  // malformed markers are removed on read and treated as absent. The
+  // confirmation page's "Book another inspection" action clears it.
+  var PAID_MARKER_KEY = 'inspPaidMarker';
+  var PAID_MARKER_TTL = 7 * 24 * 60 * 60 * 1000;
+  function readPaidMarker() {
+    try {
+      var m = JSON.parse(window.localStorage.getItem(PAID_MARKER_KEY) || 'null');
+      if (!m || !m.orderId || !m.paidAt) return null;
+      if ((Date.now() - m.paidAt) > PAID_MARKER_TTL) {
+        window.localStorage.removeItem(PAID_MARKER_KEY);
+        return null;
+      }
+      return m;
+    } catch (e) { return null; }
+  }
   // Paid-session arrival gate (Dec 24, 2026, widened on the owner's
   // order — "no solo el botón de atrás"): if THIS session already
   // completed a payment, ANY arrival at /book/ — fresh load, refresh,
@@ -1509,9 +1530,13 @@ function inspToggleReview(btn) {
   // The form is never presented again in this session: the success
   // path wiped it before leaving (see wipePaidForm below), and this
   // gate makes every return path land on the same clean outcome.
+  // The cross-session marker above extends the same routing beyond
+  // the tab: any arrival carrying a live marker goes to the
+  // confirmation too, since every Book button and widget hand-off
+  // sitewide lands on this page.
   try {
     var conf = JSON.parse(window.sessionStorage.getItem('inspConfirmation') || 'null');
-    if (conf && conf.orderId) {
+    if ((conf && conf.orderId) || readPaidMarker()) {
       window.location.replace('/booking-confirmed/');
       return;
     }
@@ -1876,10 +1901,16 @@ function inspToggleReview(btn) {
           if (typeof trackAction === 'function') trackAction('inspection_paid', 'payment', { value: pr.amount / 100 });
         } catch (e2) {}
         try {
-          sessionStorage.setItem('inspConfirmation', JSON.stringify({
+          var confRec = {
             name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
             city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId
-          }));
+          };
+          sessionStorage.setItem('inspConfirmation', JSON.stringify(confRec));
+          // Cross-session paid marker: the same summary in
+          // localStorage, stamped with the payment time (7-day
+          // lifetime — see readPaidMarker at the arrival gate).
+          confRec.paidAt = Date.now();
+          localStorage.setItem('inspPaidMarker', JSON.stringify(confRec));
         } catch (e3) {}
         // Payment confirmed: wipe the book page in the background
         // BEFORE leaving it, so the copy the browser keeps for
@@ -1914,6 +1945,7 @@ function inspToggleReview(btn) {
   window.addEventListener('pageshow', function (ev) {
     var paidConf = null;
     try { paidConf = JSON.parse(window.sessionStorage.getItem('inspConfirmation') || 'null'); } catch (e) {}
+    if (!(paidConf && paidConf.orderId)) paidConf = readPaidMarker();
     if (paidConf && paidConf.orderId) {
       // This session already paid. A restored cached copy is BLANKED
       // first — the document is emptied, so no filled or frozen form
