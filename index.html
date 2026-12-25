@@ -127,7 +127,7 @@ window.dataLayer = window.dataLayer || [];
 @media(min-width:720px){.hero-home .sub{font-size:17px}}
 .eyebrow-loc{font-size:12.5px;font-weight:600;margin:0 0 2px}
 .hero-home{padding-top:26px;padding-bottom:24px}
-@media(min-width:720px){.hero-home{padding-top:30px;padding-bottom:28px}}
+@media(min-width:720px){.hero-home{padding-top:20px;padding-bottom:28px}}
 .hero-home .hero-in>*+*{margin-top:10px}
 .hero-home .hero-widget{margin-top:16px;padding:14px 16px}
 .hero-home .hw-field select{height:48px}
@@ -140,8 +140,25 @@ window.dataLayer = window.dataLayer || [];
    below the fold. The sticky pay bar belongs to the embedded-form system
    the /book/ build removes; hidden here as in the restructured mockup. */
 .hero-home .hero-in{min-height:calc(100svh - 123px)}
-@media(min-width:720px){.hero-home .hero-in{min-height:calc(100svh - 141px)}}
+@media(min-width:720px){.hero-home .hero-in{min-height:calc(100svh - 95px)}}
 .sticky-pay{display:none!important}
+
+/* ===== OWNER CORRECTION — Dec 24, 2026 (evening): raise the hero CONTENT
+   on desktop; the photo does not move. On the owner's real Chrome the
+   visible height is ~620px and the benefits micro-line fell below the
+   first screen. The desktop stack is compressed (measured −26px at the
+   micro-line: hero top padding 30→20; hero-in padding-top 14→9; sibling
+   gaps 10→8; widget margin 16→13, padding 14→13) so the micro-line lands
+   at ~610px — visible at 620 — and the hero-in min-height constant is
+   raised (−141→−95) so the freed room reappears under the micro-line
+   as photo breathing space: the section height and the carousel's start
+   below the 700px fold are exactly as published. Phone rules
+   untouched. */
+@media(min-width:720px){
+.hero-home .hero-in{padding-top:9px!important}
+.hero-home .hero-in>*+*{margin-top:8px}
+.hero-home .hero-widget{margin-top:13px;padding:13px 16px}
+}
 
 /* ===== OWNER CORRECTION PASS — Dec 24, 2026 (§14), phone hero =====
    1) Eyebrow pair: at 10.88px/.06em the location line wrapped with AREAS
