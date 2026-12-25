@@ -40,8 +40,6 @@
   .c-note{margin-top:22px;color:var(--muted);line-height:1.6;text-align:center}
   .c-foot{margin-top:26px;text-align:center;color:var(--muted);font-size:.92rem}
   .c-foot a{font-weight:700}
-  .c-another{margin-top:26px;text-align:center}
-  .c-another .btn{cursor:pointer}
 </style>
 </head>
 <body>
@@ -116,10 +114,6 @@
       <p>You already told your seller that you purchased an independent inspection and that we would contact them to schedule. We take it from here: we contact your seller, set the appointment, and send you a scheduling email with the scheduled date and arrival window. That email will also ask you to help confirm with your seller that the vehicle will be ready — your direct contact helps guarantee it. If anything changes with the vehicle or the seller, just text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a>.</p>
     </div>
 
-    <div class="c-another">
-      <button type="button" class="btn btn-navy" id="bookAnother">Book another inspection</button>
-    </div>
-
     <p class="c-note">When the inspection is complete, your personal report link — the full report, 1-page summary, diagnostic report, photos and inspection videos — arrives by text and email, about two hours after the inspection is finished.</p>
   </div>
 
@@ -146,26 +140,6 @@ function toggleMobileMenu(open){
 (function(){
   var d=null;
   try { d=JSON.parse(sessionStorage.getItem('inspConfirmation')||'null'); } catch(e){}
-  if(!d){
-    // Cross-session paid marker (Dec 24, 2026): a new tab or a later
-    // visit has no sessionStorage — render the same summary from the
-    // localStorage marker (7-day lifetime, the horizon written by
-    // /book/ at payment success). An expired marker is removed and
-    // treated as absent.
-    try {
-      var m=JSON.parse(localStorage.getItem('inspPaidMarker')||'null');
-      if(m && m.orderId && m.paidAt && (Date.now()-m.paidAt) <= 7*24*60*60*1000){ d=m; }
-      else if(m){ localStorage.removeItem('inspPaidMarker'); }
-    } catch(e){}
-  }
-  // The one clean escape: booking a SECOND car stays easy and
-  // deliberate — this clears the paid records and opens a fresh form.
-  var ba=document.getElementById('bookAnother');
-  if(ba){ ba.addEventListener('click', function(){
-    try { localStorage.removeItem('inspPaidMarker'); } catch(e){}
-    try { sessionStorage.removeItem('inspConfirmation'); } catch(e){}
-    window.location.href='/book/';
-  }); }
   if(!d){ var w=document.getElementById('cNameWrap'); if(w) w.style.display='none'; return; }
   function set(id,v){ var el=document.getElementById(id); if(el&&v) el.textContent=v; }
   set('cName', (d.name||'').split(' ')[0]);
