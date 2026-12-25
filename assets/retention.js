@@ -1,7 +1,7 @@
 /* U.S. Auto Inspection — retention pass (Dec 25, 2026).
-   1) Business-hours line swap on the owner contact card and the
-      soft prompt: Mon–Fri 8 AM–4 PM America/New_York is "open";
-      anything else shows the honest closed line.
+   1) Business-hours line swap on the "Questions? contact card"
+      and the soft prompt: Mon–Fri 8 AM–4 PM America/New_York is
+      "open"; anything else shows the honest closed line.
    2) ONE behavior-triggered soft prompt per session, only where
       the prompt markup exists (/book/ and /pricing/): hesitation
       (~45s), desktop exit intent (/book/), or a repeat /pricing/
@@ -63,7 +63,20 @@
         // visible one; after hours the honest closed line (already
         // visible) is the right message as-is.
         var l = prompt.querySelector('[data-owner-open]');
-        if (l && !l.hidden) l.textContent = 'Cars sell while buyers think. If you want a second pair of eyes on this one first, talk with a real person — the owner replies himself.';
+        if (l && !l.hidden) l.textContent = 'Cars sell while buyers decide. If you\'d like an independent inspection before you commit, our team is here to help.';
+      }
+      // On phones, lift the prompt clear of any fixed bottom bar
+      // (e.g. the /book/ sticky pay bar) so the two never overlap.
+      if (window.innerWidth <= 760) {
+        var bars = document.querySelectorAll('.sticky-pay, .sticky-bar');
+        for (var bi = 0; bi < bars.length; bi++) {
+          var cs = window.getComputedStyle(bars[bi]);
+          var r = bars[bi].getBoundingClientRect();
+          if (cs.position === 'fixed' && r.height > 0 && Math.abs(window.innerHeight - r.bottom) < 2) {
+            prompt.style.bottom = (r.height + 12) + 'px';
+            break;
+          }
+        }
       }
       prompt.hidden = false;
       // force reflow so the slide-in transition runs
