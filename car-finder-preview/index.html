@@ -52,6 +52,13 @@
   .cf-nomatch{ background:#fff; border:1.5px dashed #b9c4d4; border-radius:16px; padding:22px 24px; margin-top:22px; max-width:720px; }
   .cf-nomatch p{ font-size:16.5px; font-weight:700; color:var(--cf-ink); margin:0; line-height:1.5; }
   .cf-nomatch small{ display:block; font-size:13.5px; color:var(--cf-muted); margin-top:6px; line-height:1.5; }
+  .cf-photowrap{ margin:-20px -20px 14px; }
+  .cf-photo{ display:block; aspect-ratio:16/10; background:#e8edf3; border-radius:16px 16px 0 0; overflow:hidden; }
+  .cf-photo img{ width:100%; height:100%; object-fit:cover; display:block; }
+  .cf-credit{ font-size:11px; color:#8494ab; margin-top:6px; padding:0 20px; }
+  .cf-more{ margin-top:20px; border-top:1px solid var(--cf-line); padding-top:16px; }
+  .cf-more-h{ font-size:13px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--cf-muted); margin:0 0 12px; }
+  .cf-more-h span{ text-transform:none; letter-spacing:0; font-weight:600; }
   .cf-cards{ display:grid; grid-template-columns:repeat(auto-fill,minmax(262px,1fr)); gap:16px; margin-top:22px; }
   .cf-card{ background:#fff; border:1px solid var(--cf-line); border-radius:16px; padding:20px; display:flex; flex-direction:column; box-shadow:0 8px 22px rgba(16,24,39,.07); }
   .cf-card .car{ font-size:17px; font-weight:800; line-height:1.3; color:var(--cf-ink); }
@@ -210,7 +217,18 @@
             </select>
           </div>
         </form>
-        <div class="cf-go">
+        <div class="cf-more">
+          <p class="cf-more-h">More filters <span>&mdash; the options below update to match the cars we found for your make, model and city</span></p>
+          <form class="cf-form" id="cfMoreForm">
+            <div class="cf-field"><label for="fColor">Color</label><select id="fColor"></select></div>
+            <div class="cf-field"><label for="fEngine">Engine</label><select id="fEngine"></select></div>
+            <div class="cf-field"><label for="fTrans">Transmission</label><select id="fTrans"></select></div>
+            <div class="cf-field"><label for="fDrive">Drivetrain</label><select id="fDrive"></select></div>
+            <div class="cf-field"><label for="fBody">Body style</label><select id="fBody"></select></div>
+            <div class="cf-field"><label for="fFuel">Fuel</label><select id="fFuel"></select></div>
+          </form>
+        </div>
+        <div class="cf-go">        <div class="cf-go">
           <button type="button" class="cf-btn" id="cfFindBtn">Search dealer sites</button>
           <span class="cf-hint">Free. No account, no sign-up.</span>
         </div>
@@ -348,7 +366,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-5ee2ea17ac18189db50c2dd9f6b5c9.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "",
+  "fuel": ""
  },
  {
   "y": 2024,
@@ -362,7 +387,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-aaa7549dac1800e06ea8fa6185ce97b0.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Ice Cap",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2024,
@@ -376,7 +408,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-4525d804ac181cb2ac90ede1e716e60b.htm",
-  "note": "This car is at another AutoNation store \u2014 the dealer can transfer it."
+  "note": "This car is at another AutoNation store — the dealer can transfer it.",
+  "photo_url": "",
+  "color": "Ice Cap",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2021,
@@ -390,7 +429,14 @@ var CARS = [
   "dealer": "Fred Anderson Toyota of Cape Coral",
   "city": "Cape Coral",
   "url": "https://www.toyotaofcapecoral.com/vehicle/Used/2021/Honda/CR-V/2HKRW2H5XMH658788/",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Modern Steel Metallic",
+  "engine": "1.5L I-4 DOHC Turbo",
+  "transmission": "CVT",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2023,
@@ -404,7 +450,14 @@ var CARS = [
   "dealer": "Kia of Cape Coral",
   "city": "Cape Coral",
   "url": "https://kiaofcapecoral.com/inventory/Used-2023-Honda-CR-V_Hybrid-Sport-2HKRS5H50PH700807",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Platinum White Pearl",
+  "engine": "2.0L I4 DOHC 16V",
+  "transmission": "eCVT",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": "Hybrid"
  },
  {
   "y": 2019,
@@ -418,7 +471,14 @@ var CARS = [
   "dealer": "Sam Galloway Lincoln",
   "city": "Fort Myers",
   "url": "https://www.samgallowaylincoln.com/certified/Ford/2019-Ford-F-150-4c54e414ac183410e003442a2f9eaed6.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Magnetic",
+  "engine": "2.7L V6 24V PDI DOHC Twin Turbo",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "",
+  "body": "Truck",
+  "fuel": "Gasoline"
  },
  {
   "y": 2022,
@@ -432,7 +492,14 @@ var CARS = [
   "dealer": "Kia of Cape Coral",
   "city": "Cape Coral",
   "url": "https://kiaofcapecoral.com/inventory/Used-2022-Ford-F-150-Lariat-1FTFW1E81NFA97887",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Oxford White",
+  "engine": "3.5L V6 EcoBoost",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -446,7 +513,14 @@ var CARS = [
   "dealer": "Sam Galloway Lincoln",
   "city": "Fort Myers",
   "url": "https://www.samgallowaylincoln.com/certified/Ford/2022-Ford-F-150-4fe2c252ac182ca389c28a5afe8494d6.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Iconic Silver Metallic",
+  "engine": "2.7L V6 24V PDI DOHC Twin Turbo",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "",
+  "body": "Truck",
+  "fuel": "Gasoline"
  },
  {
   "y": 2024,
@@ -460,7 +534,14 @@ var CARS = [
   "dealer": "Airport Kia of Naples",
   "city": "Naples",
   "url": "https://airportkiaofnaples.com/inventory/Used-2024-Jeep-Wrangler-Sahara_4xe-1C4RJXP62RW187792",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Pearl",
+  "engine": "2.0L I4 DOHC",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "SUV",
+  "fuel": "Hybrid"
  },
  {
   "y": 2023,
@@ -474,7 +555,14 @@ var CARS = [
   "dealer": "Germain Honda of Naples",
   "city": "Naples",
   "url": "https://www.germainhonda.com/inventory/used-2023-jeep-wrangler-sport-s-4wd-2d-sport-utility-1c4hjxag1pw649995/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/d830-110005017/1C4HJXAG1PW649995/d286841d34ed72eb7c8caf6d850c7076.webp",
+  "color": "Bright White Clearcoat",
+  "engine": "3.6L V6 24V VVT",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2021,
@@ -488,7 +576,14 @@ var CARS = [
   "dealer": "Naples Chrysler Dodge Jeep Ram",
   "city": "Naples",
   "url": "https://www.naplesdodgechrysler.com/inventory/used-2021-jeep-wrangler-unlimited-sahara-4wd-4d-sport-utility-1c4hjxen0mw665111/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/dc7a-110012778/1C4HJXEN0MW665111/75dd26837cce8a314eacbbfa1fd6baf5.webp",
+  "color": "Silver",
+  "engine": "2.0L I4 DOHC",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -502,7 +597,14 @@ var CARS = [
   "dealer": "Mazda of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.mazdaoffortmyers.com/viewdetails/used/5YJ3E1EB8NF155838",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Pearl White Multi Coat",
+  "engine": "Electric",
+  "transmission": "1-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "Sedan",
+  "fuel": "Electric"
  },
  {
   "y": 2023,
@@ -516,7 +618,14 @@ var CARS = [
   "dealer": "Sam Galloway Lincoln",
   "city": "Fort Myers",
   "url": "https://www.samgallowaylincoln.com/used/Tesla/2023-Tesla-Model-3-70b2f13cac181a84e557d2f715dabd44.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Pearl White",
+  "engine": "Electric Motor",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "Sedan",
+  "fuel": "Electric"
  },
  {
   "y": 2023,
@@ -530,7 +639,14 @@ var CARS = [
   "dealer": "Audi Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.audifortmyers.com/used/Tesla/2023-Tesla-Model-3-7ade2e8dac185b5fc1fc5f610a90e455.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Gray",
+  "engine": "Electric Motor",
+  "transmission": "1-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Sedan",
+  "fuel": "Electric"
  },
  {
   "y": 2019,
@@ -544,7 +660,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2019-chevrolet-silverado-1500-custom-3gcpwbeh3kg151792",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Summit White",
+  "engine": "4.3L EcoTec3 V6",
+  "transmission": "6-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Truck",
+  "fuel": "Gasoline"
  },
  {
   "y": 2020,
@@ -558,7 +681,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2020-chevrolet-silverado-1500-lt-trail-boss-3gcpyfel1lg363890",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Summit White",
+  "engine": "6.2L EcoTec3 V8",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "Truck",
+  "fuel": "Gasoline"
  },
  {
   "y": 2024,
@@ -572,7 +702,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2024-chevrolet-silverado-1500-lt-2gcpacedxr1157996",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Summit White",
+  "engine": "5.3L EcoTec3 V8",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Truck",
+  "fuel": "Gasoline"
  },
  {
   "y": 2024,
@@ -586,7 +723,14 @@ var CARS = [
   "dealer": "Coconut Point Honda",
   "city": "Estero",
   "url": "https://coconutpointhonda.com/used-listings/used-2024-honda-accord-sedan-lx-1hgcy1f26ra019682-ra019682t/",
-  "note": null
+  "note": null,
+  "photo_url": "https://content.homenetiol.com/2002266/2158845/1280x960/3f45c8d43fed456d95bfbabe46b502de.jpg",
+  "color": "White",
+  "engine": "1.5L I-4 Turbo",
+  "transmission": "CVT",
+  "drivetrain": "FWD",
+  "body": "Sedan",
+  "fuel": "Gasoline"
  },
  {
   "y": 2019,
@@ -600,7 +744,14 @@ var CARS = [
   "dealer": "Coconut Point Honda",
   "city": "Estero",
   "url": "https://coconutpointhonda.com/used-listings/used-2019-honda-accord-sedan-sport-1.5t-1hgcv1f3xka092254-ka092254t/",
-  "note": null
+  "note": null,
+  "photo_url": "https://content.homenetiol.com/2002266/2158845/1280x960/76608c83c0024db69c2ace57d4ee5ffa.jpg",
+  "color": "Modern Steel Metallic",
+  "engine": "1.5L I-4 Turbo",
+  "transmission": "CVT",
+  "drivetrain": "FWD",
+  "body": "Sedan",
+  "fuel": "Gasoline"
  },
  {
   "y": 2021,
@@ -614,7 +765,14 @@ var CARS = [
   "dealer": "BMW of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.bmwoffortmyers.com/used/BMW/2021-BMW-330i-fort-myers-fl-93d3e15bac185aa9f4b085a3c6e22c2e.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Sunset Orange Metallic",
+  "engine": "2.0L I-4 Turbo",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "Sedan",
+  "fuel": "Gasoline"
  },
  {
   "y": 2019,
@@ -628,7 +786,14 @@ var CARS = [
   "dealer": "BMW of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.bmwoffortmyers.com/used/BMW/2019-BMW-330i-fort-myers-fl-9b54ecb4ac181757888731c75808c402.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Mineral Gray Metallic",
+  "engine": "2.0L I-4 Turbo",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "",
+  "body": "Sedan",
+  "fuel": "Gasoline"
  },
  {
   "y": 2023,
@@ -642,7 +807,14 @@ var CARS = [
   "dealer": "Hyundai of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.hyundaioffortmyers.com/inventory/used-2023-bmw-3-series-330i-xdrive-awd-4d-sedan-3mw89ff09p8d34642/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/3d94-110007314/3MW89FF09P8D34642/854d48fafb0811aa7670563dc304ffc6.jpg",
+  "color": "Gray",
+  "engine": "2.0L I-4 Turbo",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "Sedan",
+  "fuel": ""
  },
  {
   "y": 2013,
@@ -656,7 +828,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2013-Toyota-Tacoma-572d5670ac185ef00c19f31b4f46895b.htm",
-  "note": "This car is at AutoNation Chevrolet Greenacres \u2014 the dealer can transfer it."
+  "note": "This car is at AutoNation Chevrolet Greenacres — the dealer can transfer it.",
+  "photo_url": "",
+  "color": "Black",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2017,
@@ -670,7 +849,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2017-Toyota-Tacoma-98b5c1ecac1848f180a10ad0b8d340e4.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Barcelona Red",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2017,
@@ -684,7 +870,14 @@ var CARS = [
   "dealer": "AutoNation Toyota Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2017-Toyota-Tacoma-fa767af4ac183f259a8b3fd1a6763860.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Magnetic Gray",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2021,
@@ -698,7 +891,14 @@ var CARS = [
   "dealer": "Nissan of Cape Coral",
   "city": "Cape Coral",
   "url": "https://capecoralnissan.com/for-sale/certified-ford-mustang-ecoboost-cape-coral-fl/2021-ford-mustang-ecoboost-1fa6p8th4m5133154",
-  "note": null
+  "note": null,
+  "photo_url": "https://vimg.remora.inc/714736/1fa6p8th4m5133154-2021-ford-mustang-ecoboost-shadow-black-1-115983.avif",
+  "color": "Shadow Black",
+  "engine": "2.3L EcoBoost I4 Turbo",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Coupe",
+  "fuel": "Gasoline"
  },
  {
   "y": 2010,
@@ -712,7 +912,14 @@ var CARS = [
   "dealer": "Nissan of Cape Coral",
   "city": "Cape Coral",
   "url": "https://capecoralnissan.com/for-sale/used-ford-mustang-gt-cape-coral-fl/2010-ford-mustang-gt-1zvbp8ch1a5147319",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Kona Blue Metallic",
+  "engine": "4.6L V8",
+  "transmission": "5-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Coupe",
+  "fuel": "Gasoline"
  },
  {
   "y": 2024,
@@ -726,7 +933,14 @@ var CARS = [
   "dealer": "Nissan of Cape Coral",
   "city": "Cape Coral",
   "url": "https://capecoralnissan.com/for-sale/certified-ford-mustang-ecoboost-premium-cape-coral-fl/2024-ford-mustang-ecoboost-premium-1fagp8uh1r5119951",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Race Red",
+  "engine": "2.3L EcoBoost I4 Turbo",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Convertible",
+  "fuel": "Gasoline"
  },
  {
   "y": 2022,
@@ -740,7 +954,14 @@ var CARS = [
   "dealer": "Tamiami Hyundai",
   "city": "Naples",
   "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-front-wheel-drive-sport-utility-5nmjc3ae8nh101432/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/21b5-110005354/5NMJC3AE8NH101432/2ac70e12b492f5dea6466bda4c28a5b9.jpg",
+  "color": "Amazon Gray",
+  "engine": "2.5L I-4",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2022,
@@ -754,7 +975,14 @@ var CARS = [
   "dealer": "Tamiami Hyundai",
   "city": "Naples",
   "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-all-wheel-drive-sport-utility-5nmjfcae8nh047542/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/edb9-110005354/5NMJFCAE8NH047542/e935f9b55557d583d65dfe35ea10f787.jpg",
+  "color": "Amazon Gray",
+  "engine": "2.5L I-4",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2022,
@@ -768,7 +996,14 @@ var CARS = [
   "dealer": "Tamiami Hyundai",
   "city": "Naples",
   "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-front-wheel-drive-sport-utility-5nmjf3ae7nh009378/",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Intense Blue",
+  "engine": "2.5L I-4",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2020,
@@ -782,7 +1017,14 @@ var CARS = [
   "dealer": "Gettel Chrysler Dodge Jeep Ram",
   "city": "Punta Gorda",
   "url": "https://www.gettelcdjr.com/inventory/used-2020-ram-1500-big-hornlone-star-4wd-4d-crew-cab-1c6srfftxln350981/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/f0ee-110010241/1C6SRFFTXLN350981/e2c791f4836170ef3e3ab5029052f71c.jpg",
+  "color": "Patriot Blue Pearlcoat",
+  "engine": "5.7L HEMI V8",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -796,7 +1038,14 @@ var CARS = [
   "dealer": "Gettel Chrysler Dodge Jeep Ram",
   "city": "Punta Gorda",
   "url": "https://www.gettelcdjr.com/inventory/used-2022-ram-1500-big-hornlone-star-4wd-4d-crew-cab-1c6rr6ftxns237220/",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "4WD",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2018,
@@ -810,7 +1059,14 @@ var CARS = [
   "dealer": "Gettel Chrysler Dodge Jeep Ram",
   "city": "Punta Gorda",
   "url": "https://www.gettelcdjr.com/inventory/used-2018-ram-1500-express-4wd-quad-cab-1c6rr7ft7js304360/",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "4WD",
+  "body": "Truck",
+  "fuel": ""
  },
  {
   "y": 2025,
@@ -824,7 +1080,14 @@ var CARS = [
   "dealer": "Mazda of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbbl6s0671905/2025-mazda-cx-5-sport-utility?type=cash",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Platinum Quartz Metallic",
+  "engine": "2.5L I-4",
+  "transmission": "6-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2022,
@@ -838,7 +1101,14 @@ var CARS = [
   "dealer": "Mazda of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbem6n1553159/2022-mazda-cx-5-sport-utility?type=cash",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Machine Gray Metallic",
+  "engine": "2.5L I-4",
+  "transmission": "6-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2025,
@@ -852,7 +1122,14 @@ var CARS = [
   "dealer": "Mazda of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbbl8s0681173/2025-mazda-cx-5-sport-utility?type=cash",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Platinum Quartz Metallic",
+  "engine": "2.5L I-4",
+  "transmission": "6-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2021,
@@ -866,7 +1143,14 @@ var CARS = [
   "dealer": "Kia of Cape Coral",
   "city": "Cape Coral",
   "url": "https://kiaofcapecoral.com/inventory/Used-2021-Kia-Telluride-LX-5XYP2DHC4MG126778",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Gravity Gray",
+  "engine": "3.8L V6",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -880,7 +1164,14 @@ var CARS = [
   "dealer": "Kia of Cape Coral",
   "city": "Cape Coral",
   "url": "https://kiaofcapecoral.com/inventory/Used-2022-Kia-Telluride-EX-5XYP34HC8NG281168",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Everlasting Silver",
+  "engine": "3.8L V6",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -894,7 +1185,14 @@ var CARS = [
   "dealer": "Kia of Cape Coral",
   "city": "Cape Coral",
   "url": "https://kiaofcapecoral.com/inventory/Used-2022-Kia-Telluride-SX-5XYP5DHC6NG219715",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Ebony Black",
+  "engine": "3.8L V6",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2024,
@@ -908,7 +1206,14 @@ var CARS = [
   "dealer": "Rick Hendrick Chevrolet Naples",
   "city": "Naples",
   "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-convertible-1g1yb3d44r5123935/",
-  "note": null
+  "note": null,
+  "photo_url": "https://content.homenetiol.com/c63388b3c8f447a595e7e7840d506497.jpg",
+  "color": "Red Mist Metallic Tintcoat",
+  "engine": "6.2L V8",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "Convertible",
+  "fuel": ""
  },
  {
   "y": 2024,
@@ -922,7 +1227,14 @@ var CARS = [
   "dealer": "Rick Hendrick Chevrolet Naples",
   "city": "Naples",
   "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-coupe-1g1yb2d40r5100694/",
-  "note": "This car is physically in Charlotte, NC \u2014 the dealer can transfer it."
+  "note": "This car is physically in Charlotte, NC — the dealer can transfer it.",
+  "photo_url": "https://content.homenetiol.com/95d9b9de729b4c8aa41a7bfc1d5a4f7b.jpg",
+  "color": "Arctic White",
+  "engine": "6.2L V8",
+  "transmission": "Automatic",
+  "drivetrain": "RWD",
+  "body": "Coupe",
+  "fuel": ""
  },
  {
   "y": 2024,
@@ -936,7 +1248,14 @@ var CARS = [
   "dealer": "Rick Hendrick Chevrolet Naples",
   "city": "Naples",
   "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-coupe-1g1yb2d47r5101552/",
-  "note": "This car is physically in Merriam, KS \u2014 the dealer can transfer it."
+  "note": "This car is physically in Merriam, KS — the dealer can transfer it.",
+  "photo_url": "https://content.homenetiol.com/56009bf7cfa34c4aa5d45cfdb4d5ec10.jpg",
+  "color": "Rapid Blue",
+  "engine": "6.2L V8",
+  "transmission": "Automatic",
+  "drivetrain": "RWD",
+  "body": "Coupe",
+  "fuel": ""
  },
  {
   "y": 2022,
@@ -950,7 +1269,14 @@ var CARS = [
   "dealer": "Group 1 Chevrolet Estero Bay",
   "city": "Estero",
   "url": "https://www.group1chevroletesterobay.com/inventory/used-2022-volkswagen-atlas-2-0t-se-wtechnology-fwd-sport-utility-1v2jp2ca4nc529679/",
-  "note": null
+  "note": null,
+  "photo_url": "https://vehicle-images.carscommerce.inc/4b2b-110008857/1V2JP2CA4NC529679/10e1fc2b16b49db109f4386d804c95ab.jpg",
+  "color": "Pure White",
+  "engine": "2.0L I-4 Turbo",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2023,
@@ -964,7 +1290,14 @@ var CARS = [
   "dealer": "Volkswagen of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.vwoffortmyers.com/used/Volkswagen/2023-Volkswagen-Atlas-9e55bd9aac18439c9c497096e76a22d1.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Black",
+  "engine": "3.6L V6",
+  "transmission": "8-Speed Automatic",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2023,
@@ -978,7 +1311,14 @@ var CARS = [
   "dealer": "Volkswagen of Fort Myers",
   "city": "Fort Myers",
   "url": "https://www.vwoffortmyers.com/used/Volkswagen/2023-Volkswagen-Atlas-5e0f70ac183c07c3c0d2cde8b579.htm",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "",
+  "engine": "",
+  "transmission": "",
+  "drivetrain": "",
+  "body": "",
+  "fuel": ""
  },
  {
   "y": 2023,
@@ -992,7 +1332,14 @@ var CARS = [
   "dealer": "Nissan of Fort Myers",
   "city": "Fort Myers",
   "url": "https://nissansales.com/for-sale/certified-nissan-rogue-sl-fort-myers-fl/2023-nissan-rogue-sl-5n1bt3ca3pc685945",
-  "note": null
+  "note": null,
+  "photo_url": "https://vimg.remora.inc/31556/5n1bt3ca3pc685945-2023-nissan-rogue-sl-pearl-white-tricoat-1-115438.avif",
+  "color": "Pearl White Tricoat",
+  "engine": "1.5L I3 Turbo",
+  "transmission": "CVT",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2021,
@@ -1006,7 +1353,14 @@ var CARS = [
   "dealer": "Nissan of Fort Myers",
   "city": "Fort Myers",
   "url": "https://nissansales.com/for-sale/certified-nissan-rogue-s-fort-myers-fl/2021-nissan-rogue-s-jn8at3aa0mw000933",
-  "note": null
+  "note": null,
+  "photo_url": "https://vimg.remora.inc/120566/jn8at3aa0mw000933-2021-nissan-rogue-s-caspian-blue-metallic-1-115312.avif",
+  "color": "Caspian Blue Metallic",
+  "engine": "2.5L I4",
+  "transmission": "CVT",
+  "drivetrain": "FWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2023,
@@ -1020,7 +1374,14 @@ var CARS = [
   "dealer": "Nissan of Fort Myers",
   "city": "Fort Myers",
   "url": "https://nissansales.com/for-sale/certified-nissan-rogue-sv-fort-myers-fl/2023-nissan-rogue-sv-jn8bt3bb0pw482996",
-  "note": null
+  "note": null,
+  "photo_url": "https://vimg.remora.inc/678908/jn8bt3bb0pw482996-2023-nissan-rogue-sv-pearl-white-tricoat-1-115438.avif",
+  "color": "Pearl White Tricoat",
+  "engine": "1.5L I3 Turbo",
+  "transmission": "CVT",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2019,
@@ -1034,7 +1395,14 @@ var CARS = [
   "dealer": "Mercedes-Benz of Bonita Springs",
   "city": "Naples",
   "url": "https://www.mbbonitasprings.com/inventory/used-2019-mercedes-benz-glc-glc-300-rwd-4d-sport-utility-wdc0g4jb7kv121272/",
-  "note": "This dealer's lot is in Naples."
+  "note": "This dealer's lot is in Naples.",
+  "photo_url": "",
+  "color": "White",
+  "engine": "I4",
+  "transmission": "9-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2019,
@@ -1048,7 +1416,14 @@ var CARS = [
   "dealer": "Mercedes-Benz of Bonita Springs",
   "city": "Naples",
   "url": "https://www.mbbonitasprings.com/inventory/used-2019-mercedes-benz-glc-glc-300-4matic%C2%AE-4d-sport-utility-wdc0g4kb6kv195359/",
-  "note": "This dealer's lot is in Naples."
+  "note": "This dealer's lot is in Naples.",
+  "photo_url": "",
+  "color": "White",
+  "engine": "I4",
+  "transmission": "9-Speed Automatic",
+  "drivetrain": "AWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2026,
@@ -1062,7 +1437,14 @@ var CARS = [
   "dealer": "Mercedes-Benz of Bonita Springs",
   "city": "Naples",
   "url": "https://www.mbbonitasprings.com/inventory/used-2026-mercedes-benz-glc-glc-300-rwd-4d-sport-utility-w1nkm4gb3tf594668/",
-  "note": "This dealer's lot is in Naples."
+  "note": "This dealer's lot is in Naples.",
+  "photo_url": "https://vehicle-images.carscommerce.inc/32d5-11002196/W1NKM4GB3TF594668/865d0e4e5a6f23bbaf5ac1ae0c6da3f3.jpg",
+  "color": "White",
+  "engine": "I4",
+  "transmission": "9-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "SUV",
+  "fuel": ""
  },
  {
   "y": 2025,
@@ -1076,7 +1458,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/certified-2025-ford-explorer-active-1fmuk7dh4sgb84496",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Carbonized Gray Metallic",
+  "engine": "2.3L EcoBoost I-4",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "RWD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2023,
@@ -1090,7 +1479,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/certified-2023-ford-explorer-platinum-1fm5k8hc3pga28207",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Carbonized Gray Metallic",
+  "engine": "3.0L EcoBoost V6",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  },
  {
   "y": 2020,
@@ -1104,7 +1500,14 @@ var CARS = [
   "dealer": "Jarrett Ford Charlotte County",
   "city": "Port Charlotte",
   "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2020-ford-explorer-xlt-1fmsk8dh1lga34859",
-  "note": null
+  "note": null,
+  "photo_url": "",
+  "color": "Magnetic Metallic",
+  "engine": "2.3L EcoBoost I-4",
+  "transmission": "10-Speed Automatic",
+  "drivetrain": "4WD",
+  "body": "SUV",
+  "fuel": "Gasoline"
  }
 ];
 </script>
@@ -1148,7 +1551,64 @@ var CARS = [
   var dYear=$("dYear"), dMake=$("dMake"), dModel=$("dModel");
   fillYears(fYearFrom, "Any"); fillYears(fYearTo, "Any"); fillMakes(fMake); fillModels(fMake, fModel);
   fillYears(dYear, null); fillMakes(dMake); fillModels(dMake, dModel);
-  fMake.addEventListener("change", function(){ fillModels(fMake, fModel); });
+
+  /* Faceted "More filters": options are derived from the cars matching the
+     current primary selection (make / model / city / year range), each with a
+     count. A selection that disappears from the subset resets to Any.
+     Max price / max miles stay fixed buyer caps and are NOT facets. */
+  function engineBucket(car){
+    var e = (car.engine || "").toLowerCase();
+    if (!e) return "";
+    if (e.indexOf("electric") >= 0) return "Electric";
+    if (car.fuel === "Hybrid") return "Hybrid";
+    if (e.indexOf("diesel") >= 0) return "Diesel";
+    if (/\bv8\b/.test(e)) return "V8";
+    if (/\bv6\b/.test(e)) return "V6";
+    if (/\bi-?3\b/.test(e)) return "3-Cylinder";
+    if (/\bi-?4\b/.test(e) || /4-cylinder/.test(e) || e === "i4") return "4-Cylinder";
+    return "";
+  }
+  var FACETS = [
+    { id:"fColor", key:function(c){ return c.color || ""; } },
+    { id:"fEngine", key:function(c){ return engineBucket(c); } },
+    { id:"fTrans",  key:function(c){ return c.transmission || ""; } },
+    { id:"fDrive",  key:function(c){ return c.drivetrain || ""; } },
+    { id:"fBody",   key:function(c){ return c.body || ""; } },
+    { id:"fFuel",   key:function(c){ return c.fuel || ""; } }
+  ];
+  function primaryPool(){
+    var mk = fMake.value, md = fModel.value, city = fCity.value;
+    var yFrom = fYearFrom.value ? Number(fYearFrom.value) : null;
+    var yTo = fYearTo.value ? Number(fYearTo.value) : null;
+    if (yFrom != null && yTo != null && yFrom > yTo){ var sw = yFrom; yFrom = yTo; yTo = sw; }
+    return CARS.filter(function(c){
+      if (mk && c.mk !== mk) return false;
+      if (md && c.md !== md) return false;
+      if (city && c.city !== city) return false;
+      if (yFrom != null && c.y < yFrom) return false;
+      if (yTo != null && c.y > yTo) return false;
+      return true;
+    });
+  }
+  function refreshFacets(){
+    var pool = primaryPool();
+    FACETS.forEach(function(f){
+      var sel = $(f.id); if (!sel) return;
+      var cur = sel.value, counts = {};
+      pool.forEach(function(c){ var v = f.key(c); if (v) counts[v] = (counts[v] || 0) + 1; });
+      var vals = Object.keys(counts).sort();
+      sel.innerHTML = "";
+      var o = document.createElement("option"); o.value = ""; o.textContent = "Any"; sel.appendChild(o);
+      vals.forEach(function(v){ var op = document.createElement("option"); op.value = v; op.textContent = v + " (" + counts[v] + ")"; sel.appendChild(op); });
+      sel.value = (cur && counts[cur]) ? cur : "";
+    });
+  }
+  fMake.addEventListener("change", function(){ fillModels(fMake, fModel); refreshFacets(); });
+  fModel.addEventListener("change", refreshFacets);
+  fCity.addEventListener("change", refreshFacets);
+  fYearFrom.addEventListener("change", refreshFacets);
+  fYearTo.addEventListener("change", refreshFacets);
+  refreshFacets();
   dMake.addEventListener("change", function(){ fillModels(dMake, dModel); });
 
   /* Door tabs */
@@ -1175,14 +1635,23 @@ var CARS = [
     if (!p) return "Pre-Purchase Inspection";
     return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + city + (TRAVEL_NOTE[p] || "");
   }
+  function factLine(label, val){ return val ? "<li>" + label + " <b>" + esc(val) + "</b></li>" : ""; }
   function cardHTML(car){
     var total = car.total ? "<small>Dealer\u2019s page total: " + fmtPrice(car.total) + "</small>" : "<small>Price shown on the dealer\u2019s page</small>";
     var note = car.note ? '<p class="cf-note">' + esc(car.note) + "</p>" : "";
+    var photo = car.photo_url ? '<div class="cf-photowrap"><a class="cf-photo" href="' + car.url + '" target="_blank" rel="noopener"><img src="' + car.photo_url + '" alt="' + esc(car.y + " " + car.name) + ' at ' + esc(car.dealer) + '" loading="lazy" onerror="var w=this.closest(\'.cf-photowrap\'); if(w) w.style.display=\'none\';"></a><div class="cf-credit">Photo: dealer listing</div></div>' : "";
     return '<article class="cf-card">'
+      + photo
       + '<div class="car">' + car.y + " " + esc(car.name) + "</div>"
       + '<div class="price">' + fmtPrice(car.price) + total + "</div>"
       + '<ul class="cf-facts">'
       + "<li>Miles <b>" + fmtMiles(car.miles, car.approx) + "</b></li>"
+      + factLine("Color", car.color)
+      + factLine("Engine", car.engine)
+      + factLine("Transmission", car.transmission)
+      + factLine("Drivetrain", car.drivetrain)
+      + factLine("Body", car.body)
+      + factLine("Fuel", car.fuel)
       + "<li>Dealer <b>" + esc(car.dealer) + "</b></li>"
       + "<li>City <b>" + esc(car.city) + ", FL</b></li>"
       + "</ul>" + note
@@ -1257,6 +1726,15 @@ var CARS = [
     if (!ranged.length){ showNoMatch("No cars in our latest run match that range \u2014 try widening it.", "just not inside the years or miles you picked. Set the year range or the max miles to Any and search again.", pool.length, what); return; }
     var out = ranged.filter(function(c){ return cap == null || c.price <= cap; });
     if (!out.length){ showNoMatch("No cars in our latest run match those filters \u2014 try widening them.", "just not under the max price you picked. Raise the max price and search again.", pool.length, what); return; }
+    var faceted = out.filter(function(c){
+      for (var i = 0; i < FACETS.length; i++){
+        var sel = $(FACETS[i].id);
+        if (sel && sel.value && FACETS[i].key(c) !== sel.value) return false;
+      }
+      return true;
+    });
+    if (!faceted.length){ showNoMatch("No cars in our latest run match those filters \u2014 try widening them.", "just not with the More filters you picked. Set one of them back to Any and search again.", pool.length, what); return; }
+    out = faceted;
     out.sort(function(a,b){ return a.price - b.price || a.miles - b.miles; });
     var head = "<h2>Options we found for you \u2014 <span>searched " + SEARCH_DATE + "</span></h2>"
       + '<p class="cf-honest">We searched dealer websites across the Cape Coral &amp; Fort Myers area for cars matching your request. Listings, photos and prices belong to the dealers \u2014 tap through to see each car on the dealer\u2019s own site.</p>'
@@ -1284,6 +1762,7 @@ var CARS = [
     b.addEventListener("click", function(){
       fMake.value = ch[0]; fillModels(fMake, fModel); fModel.value = ch[1];
       fYearFrom.value = ""; fYearTo.value = ""; fPrice.value = ""; fMiles.value = ""; fCity.value = ch[2];
+      refreshFacets();
       runFind();
     });
     chipsEl.appendChild(b);
