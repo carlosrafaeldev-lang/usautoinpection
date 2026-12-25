@@ -41,6 +41,16 @@
   .rv-cta h2{color:#fff}
   .rv-cta p{color:#dbeafe;max-width:46em;margin:10px auto 22px}
   .rv-cta .rv-actions{justify-content:center;margin-top:0}
+  /* AUDIT FIX F5 (Dec 24, 2026): one fixed card size — the home standard
+     (272px desktop / 292px phone). Text clamps at 2 lines (site.css
+     .review-text.is-clamped) with Read-more-only expansion; an expanded
+     card grows via the :has() rule; "Read on Google" is pinned to the
+     card bottom by the flex column. */
+  .review-grid .review-card{display:flex;flex-direction:column;height:272px}
+  .review-grid .review-card>*{flex-shrink:0}
+  .review-grid .review-card .review-glink{margin-top:auto}
+  .review-grid .review-card:has(> .review-text:not(.is-clamped)):has(> .review-toggle){height:auto}
+  @media(max-width:760px){.review-grid .review-card{height:292px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Customer Reviews | U.S. Auto Inspection","url":"https://www.usautoinspection.com/reviews/","description":"Real Google reviews for U.S. Auto Inspection — rated 5.0 across 190 reviews from used car buyers in Cape Coral, Fort Myers and Southwest Florida.","isPartOf":{"@type":"WebSite","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"}}
@@ -134,13 +144,15 @@ window.dataLayer = window.dataLayer || [];
         <div class="review-card">
           <div class="who" data-initial="I">Ian Broudy <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Posted on Google · 6 days ago</div>
-          <p>Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <p class="review-text is-clamped">Just had an inspection on a Lamborghini. Great attention to detail and a really good experience. Will definitely use again for future purchases!</p>
+          <button type="button" class="review-toggle" onclick="toggleReviewText(this)" aria-expanded="false" aria-label="Read more of Ian Broudy’s review" data-more=" of Ian Broudy’s review">Read more</button>
           <a class="review-glink" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_card','reviews')">Read on Google</a>
         </div>
         <div class="review-card">
           <div class="who" data-initial="J">Jordan Rickett <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Posted on Google · 2 weeks ago</div>
-          <p>Maikel and the team were fantastic to work with! They were very flexible in setting up a PPI appointment for a truck at a local dealership. The inspection was very thorough, including many photos, videos, and a comprehensive report of every aspect of the vehicle. Highly recommend them for any future vehicle purchases!</p>
+          <p class="review-text is-clamped">Maikel and the team were fantastic to work with! They were very flexible in setting up a PPI appointment for a truck at a local dealership. The inspection was very thorough, including many photos, videos, and a comprehensive report of every aspect of the vehicle. Highly recommend them for any future vehicle purchases!</p>
+          <button type="button" class="review-toggle" onclick="toggleReviewText(this)" aria-expanded="false" aria-label="Read more of Jordan Rickett’s review" data-more=" of Jordan Rickett’s review">Read more</button>
           <a class="review-glink" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_card','reviews')">Read on Google</a>
         </div>
         <div class="review-card">
@@ -152,7 +164,8 @@ window.dataLayer = window.dataLayer || [];
         <div class="review-card">
           <div class="who" data-initial="R">Rob &amp; Cindy Martindale <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Posted on Google · 6 weeks ago</div>
-          <p>YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <p class="review-text is-clamped">YES!! This company is great! Very fast response and straightforward paperwork. Definitely worth the $ for peace of mind purchasing a vehicle. Caught a few things that saved me money. HIGHLY recommend!</p>
+          <button type="button" class="review-toggle" onclick="toggleReviewText(this)" aria-expanded="false" aria-label="Read more of Rob &amp; Cindy Martindale’s review" data-more=" of Rob &amp; Cindy Martindale’s review">Read more</button>
           <a class="review-glink" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_card','reviews')">Read on Google</a>
         </div>
         <div class="review-card">
@@ -164,16 +177,39 @@ window.dataLayer = window.dataLayer || [];
         <div class="review-card">
           <div class="who" data-initial="F">Francois Payot <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Posted on Google · 7 weeks ago</div>
-          <p>Very quick to respond and flexible given the local constraints (no access to dealer&#x27;s lift). Thorough inspection and very detailed report / pictures obtained within a few hours. Very pleasant staff. Dealer&#x27;s sales person was also very impressed with the inspector thoroughness. Cannot be more happy with the experience. Highly recommended.</p>
+          <p class="review-text is-clamped">Very quick to respond and flexible given the local constraints (no access to dealer&#x27;s lift). Thorough inspection and very detailed report / pictures obtained within a few hours. Very pleasant staff. Dealer&#x27;s sales person was also very impressed with the inspector thoroughness. Cannot be more happy with the experience. Highly recommended.</p>
+          <button type="button" class="review-toggle" onclick="toggleReviewText(this)" aria-expanded="false" aria-label="Read more of Francois Payot’s review" data-more=" of Francois Payot’s review">Read more</button>
           <a class="review-glink" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_card','reviews')">Read on Google</a>
         </div>
         <div class="review-card">
           <div class="who" data-initial="L">Luiz Giovanini <span class="stars" aria-hidden="true">★★★★★</span></div>
           <div class="meta">Posted on Google · 7 weeks ago</div>
-          <p>I had a great experience with U.S. Auto Inspection! They did a very thorough inspection of a used car I was interested in buying. The report was detailed, with lots of photos and clear explanations of everything they found. The team was professional, honest, and super helpful throughout the process. Highly recommend!</p>
+          <p class="review-text is-clamped">I had a great experience with U.S. Auto Inspection! They did a very thorough inspection of a used car I was interested in buying. The report was detailed, with lots of photos and clear explanations of everything they found. The team was professional, honest, and super helpful throughout the process. Highly recommend!</p>
+          <button type="button" class="review-toggle" onclick="toggleReviewText(this)" aria-expanded="false" aria-label="Read more of Luiz Giovanini’s review" data-more=" of Luiz Giovanini’s review">Read more</button>
           <a class="review-glink" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_card','reviews')">Read on Google</a>
         </div>
       </div>
+      <script>
+      function toggleReviewText(btn){var p=btn.previousElementSibling;var expanded=p.classList.toggle('is-clamped')===false;btn.textContent=expanded?'Read less':'Read more';btn.setAttribute('aria-expanded',expanded?'true':'false');if(btn.hasAttribute('data-more')){btn.setAttribute('aria-label',(expanded?'Read less':'Read more')+btn.getAttribute('data-more'));}}
+      </script>
+      <script>
+      (function(){
+        function fit(){
+          document.querySelectorAll('.review-grid .review-toggle').forEach(function(btn){
+            var p = btn.previousElementSibling;
+            if(!p || !p.classList.contains('review-text')) return;
+            if(p.classList.contains('is-clamped')){
+              btn.style.display = (p.scrollHeight > p.clientHeight + 2) ? '' : 'none';
+            } else { btn.style.display = ''; }
+          });
+        }
+        var orig = window.toggleReviewText;
+        window.toggleReviewText = function(btn){ orig(btn); fit(); };
+        window.addEventListener('load', fit);
+        window.addEventListener('resize', fit);
+        fit();
+      })();
+      </script>
       <div class="rv-actions">
         <a class="btn btn-outline-dark" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" onclick="trackAction('reviews_click_all','reviews')">Read All 190 Reviews on Google</a>
         <a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('reviews_page')">Book My Inspection</a>
