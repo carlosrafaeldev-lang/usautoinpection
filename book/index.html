@@ -1502,24 +1502,18 @@ function inspToggleReview(btn) {
   var stickyBtn = document.getElementById('stickyPayButton');
   var terms = document.getElementById('terms');
   var statusEl = document.getElementById('payStatus');
-  // Already-paid notice (Dec 24, 2026): if THIS session already completed
-  // a payment (e.g. the client pressed Back after paying, or reloaded),
-  // say so up front so nobody pays twice for the same car by mistake.
-  // It never blocks the form — booking a different car stays possible.
+  // Paid-session arrival gate (Dec 24, 2026, widened on the owner's
+  // order — "no solo el botón de atrás"): if THIS session already
+  // completed a payment, ANY arrival at /book/ — fresh load, refresh,
+  // Forward, re-entry via a link — goes straight to the confirmation.
+  // The form is never presented again in this session: the success
+  // path wiped it before leaving (see wipePaidForm below), and this
+  // gate makes every return path land on the same clean outcome.
   try {
     var conf = JSON.parse(window.sessionStorage.getItem('inspConfirmation') || 'null');
     if (conf && conf.orderId) {
-      var nb = document.createElement('div');
-      nb.id = 'alreadyPaidNotice';
-      nb.setAttribute('role', 'status');
-      nb.style.cssText = 'background:#101827;color:#fff;border:1px solid #C9A227;border-radius:12px;padding:14px 16px;margin:0 0 16px;font-size:15px;line-height:1.5;';
-      nb.innerHTML = '<strong style="color:#C9A227;">Payment already received in this session.</strong> Order #' +
-        String(conf.orderId).slice(0, 8).toUpperCase() +
-        (conf.vehicle ? ' — ' + String(conf.vehicle).replace(/</g, '&lt;') : '') +
-        '. If that payment was for this car, you are all set — no need to pay again. Booking a different car? You can use the form below.' +
-        ' <button type="button" style="margin-left:8px;background:none;border:1px solid #C9A227;color:#C9A227;border-radius:8px;padding:2px 10px;cursor:pointer;">Dismiss</button>';
-      nb.querySelector('button').addEventListener('click', function () { nb.remove(); });
-      form.parentNode.insertBefore(nb, form);
+      window.location.replace('/booking-confirmed/');
+      return;
     }
   } catch (e) {}
   // Vehicle selects (Dec 24, 2026): models by make (NHTSA vPIC, curated),
@@ -1786,6 +1780,44 @@ function inspToggleReview(btn) {
       throw new Error(failMsg);
     } finally { if (timer) clearTimeout(timer); }
   }
+  // Post-payment wipe (Dec 24, 2026, owner: "la book page se borra
+  // completa... aunque no se vea, en segundo plano"): the moment a
+  // payment is CONFIRMED, before this page navigates to the
+  // confirmation, erase the book page itself so no copy of the filled
+  // form survives anywhere — including the snapshot the browser keeps
+  // for Back/Forward, which is taken from the DOM as it stands when
+  // the page is left. Erased here: every field value (inputs,
+  // textareas, selects back to their placeholder, checkboxes/radios
+  // unchecked, Terms unchecked), the mounted Square card block (its
+  // DOM is removed, so no card UI can reappear on a restore), the
+  // status banner, the price/rail readouts, the localStorage draft
+  // (bookFormState) and the session's leave-modal flag. The
+  // inspConfirmation record itself is NOT touched — the confirmation
+  // page reads it. Field values are set directly, without firing
+  // input/change events, so the draft autosave cannot re-save them.
+  function wipePaidForm() {
+    try {
+      var els = form.elements;
+      for (var i = 0; i < els.length; i++) {
+        var fx = els[i];
+        if (!fx || !fx.tagName) continue;
+        var tg = fx.tagName.toLowerCase();
+        if (tg === 'select') { fx.selectedIndex = 0; }
+        else if (fx.type === 'checkbox' || fx.type === 'radio') { fx.checked = false; }
+        else if (tg === 'input' || tg === 'textarea') { fx.value = ''; }
+      }
+      try { if (card && card.destroy) card.destroy(); } catch (e1) {}
+      var cardBox = document.getElementById('card-container');
+      if (cardBox) cardBox.innerHTML = '';
+      if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+      paying = false;
+      updatePrice();
+      var rv = document.getElementById('railVehicle');
+      if (rv) rv.textContent = '';
+    } catch (e) {}
+    try { window.localStorage.removeItem('bookFormState'); } catch (e) {}
+    try { window.sessionStorage.removeItem('bookLeaveShown'); } catch (e) {}
+  }
   var paying = false;
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
@@ -1849,6 +1881,10 @@ function inspToggleReview(btn) {
             city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId
           }));
         } catch (e3) {}
+        // Payment confirmed: wipe the book page in the background
+        // BEFORE leaving it, so the copy the browser keeps for
+        // Back/Forward is the erased page, never the filled form.
+        wipePaidForm();
         try { localStorage.removeItem('bookFormState'); } catch (e) {}
           window.__bookPaid = true;
           window.location.href = '/booking-confirmed/';
@@ -1870,33 +1906,37 @@ function inspToggleReview(btn) {
     payBtn.textContent = label; if (stickyBtn) stickyBtn.textContent = label;
     validateGate();
   });
-  // BFCache restore (Dec 24, 2026): pressing the browser Back button
-  // can restore this page from the back-forward cache FROZEN exactly
-  // as it was left. After a successful payment that meant the button
-  // stuck on "Processing…", a stale error banner from an earlier
-  // failed attempt ("Your card was not charged…") still showing, and
-  // the Square card fields still filled — a client who had just paid
-  // would think the payment failed. Owner, live: "debería quedar
-  // todo limpio." A normal first load never reaches this handler in
-  // its persisted form, so only restores are touched.
+  // Clean state on EVERY arrival (Dec 24, 2026; widened the same
+  // night on the owner's order — "no solo el botón de atrás", and the
+  // book page must stay wiped after a payment). pageshow fires for
+  // fresh loads, refreshes, link re-entries AND back-forward cache
+  // restores, so every return path gets the same treatment:
   window.addEventListener('pageshow', function (ev) {
-    if (!ev.persisted) return;
     var paidConf = null;
     try { paidConf = JSON.parse(window.sessionStorage.getItem('inspConfirmation') || 'null'); } catch (e) {}
     if (paidConf && paidConf.orderId) {
-      // This session already paid: never present the form again on
-      // Back — send him to his confirmation instead. replace() swaps
-      // the frozen form out of the history stack, so pressing Back on
-      // the confirmation page does not bounce him into the form again.
-      // (The Square block never re-renders with the paid card data:
-      // the form is simply never shown.)
+      // This session already paid. A restored cached copy is BLANKED
+      // first — the document is emptied, so no filled or frozen form
+      // can ever be presented — and then replaced by the
+      // confirmation. replace() also swaps the book entry out of the
+      // history stack, so Back on the confirmation page does not
+      // bounce him into the form again. (On a fresh load the arrival
+      // gate at the top of this script normally redirects before this
+      // handler even matters; this branch is the restore path and the
+      // safety net.)
+      if (ev.persisted) {
+        try { document.body.innerHTML = ''; } catch (e) {}
+      }
       window.location.replace('/booking-confirmed/');
       return;
     }
-    // Unpaid restore (Back mid-flow, or after a failed attempt):
-    // clear the frozen in-flight state so the form is exactly as
-    // usable as on a fresh load. Field values and the saved draft are
-    // untouched — only the payment UI resets.
+    // Unpaid arrival (any path — fresh load, refresh, Back mid-flow,
+    // Back after a failed attempt): no in-flight UI state may
+    // survive. A cache restore in particular can bring the page back
+    // FROZEN as it was left — button stuck on "Processing…", a stale
+    // "Your card was not charged…" banner still showing — so the
+    // payment UI resets to exactly its fresh-load state. Field values
+    // and the saved draft are untouched — only the payment UI resets.
     paying = false;
     if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
     updatePrice();
