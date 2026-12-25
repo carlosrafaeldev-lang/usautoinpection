@@ -11,78 +11,14 @@
 /* Self-hosted Roboto (Apache-2.0) — replaces the Google Fonts stylesheet chain.
    Files are the same woff2 Google serves for css2?family=Roboto:wght@400;500;700;900
    (one variable font per subset; per-weight files mirror Google's delivery). */
-/* roboto latin-ext 400 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/roboto-400-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* roboto latin 400 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 400;
-  font-display: swap;
-  src: url('../fonts/roboto-400.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* roboto latin-ext 500 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('../fonts/roboto-500-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* roboto latin 500 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 500;
-  font-display: swap;
-  src: url('../fonts/roboto-500.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* roboto latin-ext 700 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/roboto-700-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* roboto latin 700 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 700;
-  font-display: swap;
-  src: url('../fonts/roboto-700.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
-/* roboto latin-ext 900 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('../fonts/roboto-900-latin-ext.woff2') format('woff2');
-  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
-}
-/* roboto latin 900 */
-@font-face {
-  font-family: 'Plus Jakarta Sans';
-  font-style: normal;
-  font-weight: 900;
-  font-display: swap;
-  src: url('../fonts/roboto-900.woff2') format('woff2');
-  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
-}
+
+
+
+
+
+
+
+
 /* U.S. Auto Inspection — site.css (GRAFT 2026-12)
    ============================================================
    OWNER FORMULA (final): "la identidad visual de U.S. Auto
@@ -1226,7 +1162,7 @@ section[id]{scroll-margin-top:88px}
    freeze the Book buttons' color transitions and break the measured
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s.webp") type("image/webp"), url("../img/carousel-mclaren-750s.jpg") type("image/jpeg"))}}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s-m.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s-m.webp") type("image/webp"), url("../img/carousel-mclaren-750s-m.jpg") type("image/jpeg"))}}
 /* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
 Footer links were rendering as default browser blue/underlined on pages whose
 footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
@@ -1485,7 +1421,7 @@ section[id]{scroll-margin-top:118px}
 .faq details summary{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
 .faq details.reveal{opacity:1!important;transform:none!important}
 }
-.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),image-set(url("../img/cover-jaguar-ftype-svr.webp") type("image/webp"), url("../img/cover-jaguar-ftype-svr.jpg") type("image/jpeg"))background-size:cover;background-position:center;color:#fff}
+.pricing-hero{padding:44px 0 36px;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),url("../img/cover-jaguar-ftype-svr.jpg");;background-image:linear-gradient(rgba(11,18,32,.78),rgba(11,18,32,.82)),image-set(url("../img/cover-jaguar-ftype-svr.webp") type("image/webp"), url("../img/cover-jaguar-ftype-svr.jpg") type("image/jpeg"));background-size:cover;background-position:center;color:#fff}
 .pricing-hero .eyebrow{color:#f5c044}
 .pricing-hero h1{color:#fff}
 .pricing-hero .lede{color:#e8eef7}
