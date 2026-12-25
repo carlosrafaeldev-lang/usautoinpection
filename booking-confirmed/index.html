@@ -3,14 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Payment Received — Your Inspection Is Booked | U.S. Auto Inspection</title>
+<title>Payment Received — Inspection Booked | U.S. Auto Inspection</title>
 <meta name="robots" content="noindex, nofollow">
+<meta name="description" content="Your pre-purchase inspection is booked and paid. What happens next: we contact your seller, inspect the vehicle, and deliver your full report.">
 <link rel="stylesheet" href="../assets/css/site.css?v=202612204">
 <style>
-  /* ===== Confirmation screen mockup — standalone page in the site design system =====
-     Sample order data below (John Doe · 2021 Toyota Camry · Naples · $360) mirrors the
-     form mockup's test state. "Order #——" is a PLACEHOLDER: no order-number format is
-     promised or designed yet; the build phase wires the real reference from Square. */
+  /* ===== Confirmation screen — standalone page in the site design system =====
+     AUDIT FIX F1 (Dec 24, 2026): the order summary carries NO baked-in
+     sample data. It renders only from the buyer's real session data
+     (sessionStorage inspConfirmation, written by /book/ at payment);
+     without data it stays hidden and a neutral note shows instead. */
   body{background:var(--bg-soft)}
   
   .c-wrap{max-width:720px;margin:0 auto;padding:36px 20px 56px}
@@ -38,6 +40,8 @@
   .c-relax h3{margin:0 0 8px;font-size:1rem;color:var(--navy)}
   .c-relax p{margin:0;line-height:1.6;color:#334155}
   .c-note{margin-top:22px;color:var(--muted);line-height:1.6;text-align:center}
+  .c-neutral{background:#f8fafc;border:1px dashed var(--line-soft);border-radius:16px;padding:18px 22px;margin-top:24px;text-align:left}
+  .c-neutral p{margin:0;line-height:1.6;color:#334155}
   .c-foot{margin-top:26px;text-align:center;color:var(--muted);font-size:.92rem}
   .c-foot a{font-weight:700}
 </style>
@@ -86,17 +90,22 @@
     </div>
     <p class="eyebrow" style="text-align:center">Order Confirmed</p>
     <h1>Payment received — your inspection is booked.</h1>
-    <p class="c-lede">Thank you<span id="cNameWrap">, <span id="cName">John</span></span>. Your payment is in — this page is your confirmation. Your scheduling email from us follows as soon as your window is set — often the same day or the next day, depending on availability.</p>
+    <p class="c-lede">Thank you<span id="cNameWrap">, <span id="cName"></span></span>. Your payment is in — this page is your confirmation. Your scheduling email from us follows as soon as your window is set — often the same day or the next day, depending on availability.</p>
 
-    <!-- Order summary — sample data from the form mockup's Naples test state -->
-    <div class="c-summary">
+    <!-- Order summary — filled by the script at the end of this page from the
+         buyer's real session data; hidden when there is none (F1). -->
+    <div class="c-summary" id="cSummary" hidden>
       <h3>Your Order</h3>
       <div class="c-row"><span>Order</span><b id="cOrder">#——</b></div>
-      <div class="c-row"><span>Vehicle</span><b id="cVehicle">2021 Toyota Camry</b></div>
-      <div class="c-row"><span>City where the car is</span><b id="cCity">Naples</b></div>
+      <div class="c-row"><span>Vehicle</span><b id="cVehicle"></b></div>
+      <div class="c-row"><span>City where the car is</span><b id="cCity"></b></div>
       <div class="c-row"><span>Pre-Purchase Inspection</span><b>$280</b></div>
-      <div class="c-row" id="cTravelRow"><span id="cTravelLabel">Travel fee — Naples</span><b id="cTravelAmount">+$80</b></div>
-      <div class="c-total"><span>Paid today</span><b id="cTotal">$360</b></div>
+      <div class="c-row" id="cTravelRow"><span id="cTravelLabel">Travel fee</span><b id="cTravelAmount"></b></div>
+      <div class="c-total"><span>Paid today</span><b id="cTotal"></b></div>
+    </div>
+
+    <div class="c-neutral" id="cNeutral">
+      <p>Your order summary appears here right after you book and pay. If you just completed a payment and do not see your summary on this page, it is also on the payment receipt Square emailed you — or text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a> and we will confirm your order right away.</p>
     </div>
 
     <!-- What Happens Next — same wording as the form card -->
@@ -141,6 +150,8 @@ function toggleMobileMenu(open){
   var d=null;
   try { d=JSON.parse(sessionStorage.getItem('inspConfirmation')||'null'); } catch(e){}
   if(!d){ var w=document.getElementById('cNameWrap'); if(w) w.style.display='none'; return; }
+  var sum=document.getElementById('cSummary'); if(sum) sum.hidden=false;
+  var neu=document.getElementById('cNeutral'); if(neu) neu.style.display='none';
   function set(id,v){ var el=document.getElementById(id); if(el&&v) el.textContent=v; }
   set('cName', (d.name||'').split(' ')[0]);
   set('cOrder', d.orderId ? '#'+String(d.orderId).slice(0,8).toUpperCase() : '#——');
