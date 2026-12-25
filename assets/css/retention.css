@@ -1,13 +1,13 @@
 /* ============================================================
-   RETENTION PASS (Dec 25, 2026) — owner contact card, soft
-   prompt and /book/ undecided panel. Navy/gold design tokens
-   (adoption spec §8.1): navy #101827, deep #0B1220, gold
-   #C9A227, slate #5B6B82, label #3D4B61, border #DBE1E8.
-   Human warmth comes from copy and role — no personal name,
-   no personal photo (owner rule, Dec 25, 2026).
+   RETENTION PASS (Dec 25, 2026) — "Questions? contact card",
+   soft prompt and /book/ undecided panel. Navy/gold design
+   tokens (adoption spec §8.1): navy #101827, deep #0B1220,
+   gold #C9A227, slate #5B6B82, label #3D4B61, border #DBE1E8.
+   Copy is company voice only (owner rule, Dec 25, 2026): no
+   personal name, no personal photo, no owner persona.
    ============================================================ */
 
-/* ---------- Owner contact card (static placements) ---------- */
+/* ---------- Contact card (static placements) ---------- */
 .owner-strip{padding:30px 0 4px}
 .owner-card{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #DBE1E8;border-top:3px solid #C9A227;border-radius:16px;box-shadow:0 1px 2px rgb(0 0 0/.05);padding:22px 24px;text-align:left}
 .owner-card .oc-avatar{flex:none;width:52px;height:52px;border-radius:50%;background:#101827;border:2px solid #C9A227;display:flex;align-items:center;justify-content:center}
