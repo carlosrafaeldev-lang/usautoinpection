@@ -1,0 +1,1307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Car Finder — Design Preview | U.S. Auto Inspection</title>
+<meta name="description" content="Design preview: the Smart Car Finder — a free buyer tool that searches dealer websites across the Cape Coral & Fort Myers area and compares the car you already found.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../assets/img/logo.jpg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="../assets/css/site.css?v=202612204">
+<style>
+  :root{ --cf-ink:#101827; --cf-navy:#0d1526; --cf-gold:#C9A227; --cf-muted:#5B6B82; --cf-line:#e3e8ef; }
+  .cf-banner{ background:var(--cf-gold); color:var(--cf-ink); text-align:center; font-size:13px; font-weight:700; letter-spacing:.06em; padding:8px 14px; text-transform:uppercase; }
+  .cf-hero{ background:linear-gradient(155deg,#131f38 0%,#0d1526 70%); color:#fff; padding:46px 0 40px; }
+  .cf-eyebrow{ color:var(--cf-gold); font-size:13px; font-weight:700; letter-spacing:.14em; text-transform:uppercase; margin:0 0 10px; }
+  .cf-hero h1{ font-size:46px; font-weight:800; letter-spacing:-.02em; line-height:1.05; margin:0; }
+  .cf-promise{ color:var(--cf-gold); font-size:23px; font-weight:700; margin:14px 0 0; line-height:1.3; }
+  .cf-hero .cf-sub{ color:#aeb9c9; font-size:16.5px; line-height:1.6; max-width:660px; margin:12px 0 0; }
+  .cf-steps{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; margin:26px 0 0; }
+  .cf-step{ background:rgba(255,255,255,.05); border:1px solid rgba(255,255,255,.14); border-radius:14px; padding:16px 18px; }
+  .cf-step b{ display:block; font-size:16px; font-weight:800; color:#fff; }
+  .cf-step b span{ color:var(--cf-gold); margin-right:8px; }
+  .cf-step p{ margin:6px 0 0; font-size:14px; color:#aeb9c9; line-height:1.5; }
+  .cf-main{ padding:34px 0 10px; }
+  .cf-doors{ display:grid; grid-template-columns:1fr 1fr; gap:14px; }
+  .cf-door{ appearance:none; cursor:pointer; text-align:left; background:#fff; border:2px solid var(--cf-line); border-radius:16px; padding:18px 20px; font:inherit; }
+  .cf-door b{ display:block; font-size:19px; font-weight:800; color:var(--cf-ink); }
+  .cf-door span{ display:block; font-size:14px; color:var(--cf-muted); margin-top:4px; line-height:1.45; }
+  .cf-door.active{ border-color:var(--cf-gold); box-shadow:0 8px 24px rgba(16,24,39,.10); }
+  .cf-panel{ background:#fff; border:1px solid var(--cf-line); border-radius:16px; padding:24px; margin-top:16px; box-shadow:0 10px 30px rgba(16,24,39,.06); }
+  .cf-panel h2{ font-size:21px; font-weight:800; margin:0 0 4px; color:var(--cf-ink); }
+  .cf-panel .cf-lede{ font-size:15px; color:var(--cf-muted); margin:0 0 18px; line-height:1.55; }
+  .cf-form{ display:grid; grid-template-columns:repeat(3,1fr); gap:14px; }
+  .cf-field label{ display:block; font-size:13px; font-weight:700; color:var(--cf-ink); margin-bottom:6px; }
+  .cf-field select,.cf-field input{ width:100%; font:inherit; font-size:15.5px; color:var(--cf-ink); background:#fff; border:1.5px solid #c8d1dd; border-radius:10px; padding:11px 12px; }
+  .cf-field select:focus,.cf-field input:focus{ outline:2px solid var(--cf-gold); outline-offset:1px; border-color:var(--cf-gold); }
+  .cf-go{ margin-top:18px; display:flex; align-items:center; gap:14px; flex-wrap:wrap; }
+  .cf-btn{ appearance:none; border:none; cursor:pointer; font:inherit; font-weight:700; border-radius:12px; padding:14px 26px; font-size:16.5px; background:var(--cf-gold); color:var(--cf-ink); }
+  .cf-btn:hover{ filter:brightness(1.05); }
+  .cf-hint{ font-size:13.5px; color:var(--cf-muted); }
+  .cf-chips{ margin-top:20px; }
+  .cf-chips p{ font-size:13px; font-weight:700; letter-spacing:.05em; text-transform:uppercase; color:var(--cf-muted); margin:0 0 8px; }
+  .cf-chip{ appearance:none; cursor:pointer; font:inherit; font-size:14px; font-weight:600; color:var(--cf-ink); background:#f2f5f9; border:1px solid var(--cf-line); border-radius:999px; padding:8px 14px; margin:0 6px 8px 0; }
+  .cf-chip:hover{ border-color:var(--cf-gold); }
+  .cf-results{ padding:30px 0 6px; }
+  .cf-results h2{ font-size:27px; font-weight:800; letter-spacing:-.015em; color:var(--cf-ink); margin:0; }
+  .cf-results h2 span{ color:#8a6d14; }
+  .cf-honest{ color:var(--cf-muted); font-size:14.5px; line-height:1.55; margin:8px 0 0; max-width:680px; }
+  .cf-convention{ color:var(--cf-muted); font-size:13px; line-height:1.5; margin:6px 0 0; max-width:680px; }
+  .cf-summary{ font-size:16px; color:var(--cf-ink); line-height:1.55; margin:10px 0 0; max-width:720px; }
+  .cf-cards{ display:grid; grid-template-columns:repeat(auto-fill,minmax(262px,1fr)); gap:16px; margin-top:22px; }
+  .cf-card{ background:#fff; border:1px solid var(--cf-line); border-radius:16px; padding:20px; display:flex; flex-direction:column; box-shadow:0 8px 22px rgba(16,24,39,.07); }
+  .cf-card .car{ font-size:17px; font-weight:800; line-height:1.3; color:var(--cf-ink); }
+  .cf-card .price{ font-size:24px; font-weight:800; color:var(--cf-ink); margin-top:10px; }
+  .cf-card .price small{ font-size:12px; font-weight:600; color:var(--cf-muted); display:block; margin-top:2px; }
+  .cf-facts{ list-style:none; margin:14px 0 4px; padding:0; }
+  .cf-facts li{ font-size:14px; color:#33415c; padding:5px 0; border-top:1px solid #edf0f4; display:flex; justify-content:space-between; gap:8px; }
+  .cf-facts li b{ color:var(--cf-ink); font-weight:700; text-align:right; }
+  .cf-note{ font-size:12.5px; color:var(--cf-muted); line-height:1.45; margin-top:8px; }
+  .cf-notinsp{ margin-top:12px; background:#fdf6e0; border:1px solid #e8d48a; border-radius:10px; padding:9px 12px; }
+  .cf-notinsp .tag{ font-size:12px; font-weight:800; letter-spacing:.04em; text-transform:uppercase; color:#8a6d14; }
+  .cf-notinsp p{ font-size:12px; color:#6b5a1e; line-height:1.45; margin:3px 0 0; }
+  .cf-actions{ margin-top:auto; padding-top:16px; display:flex; flex-direction:column; gap:8px; }
+  .cf-abtn{ display:block; text-align:center; text-decoration:none; border-radius:12px; font-weight:700; }
+  .cf-inspect{ background:var(--cf-gold); color:var(--cf-ink); font-size:15.5px; padding:13px 14px; }
+  .cf-inspect small{ display:block; font-size:12px; font-weight:600; margin-top:2px; }
+  .cf-dealer{ background:#fff; color:var(--cf-ink); border:1.5px solid var(--cf-ink); font-size:14px; padding:10px 14px; }
+  .cf-found{ font-size:11.5px; color:#8494ab; margin-top:10px; text-align:center; }
+  .cf-card.mine{ background:var(--cf-ink); border-color:var(--cf-ink); }
+  .cf-card.mine .car,.cf-card.mine .price{ color:#fff; }
+  .cf-card.mine .price small{ color:#aeb9c9; }
+  .cf-card.mine .cf-facts li{ color:#aeb9c9; border-top-color:rgba(255,255,255,.16); }
+  .cf-card.mine .cf-facts li b{ color:#fff; }
+  .cf-card.mine .cf-note{ color:#aeb9c9; }
+  .cf-card.mine .cf-found{ color:#7e8ca3; }
+  .cf-minetag{ display:inline-block; background:var(--cf-gold); color:var(--cf-ink); font-size:11.5px; font-weight:800; letter-spacing:.06em; text-transform:uppercase; border-radius:999px; padding:4px 10px; margin-bottom:10px; }
+  .cf-sellfast{ color:var(--cf-muted); font-size:13.5px; margin-top:22px; }
+  .cf-disclaimer{ color:#8494ab; font-size:12px; line-height:1.6; margin-top:10px; max-width:720px; }
+  .cf-searching{ padding:30px 0 6px; }
+  .cf-searchbox{ background:#fff; border:1.5px dashed #b9c4d4; border-radius:16px; padding:28px 24px; text-align:center; }
+  .cf-searchbox h2{ font-size:23px; font-weight:800; color:var(--cf-ink); margin:0; }
+  .cf-dots{ display:inline-flex; gap:6px; margin:16px 0 4px; }
+  .cf-dots i{ width:10px; height:10px; border-radius:50%; background:var(--cf-gold); animation:cfpulse 1.1s infinite ease-in-out; }
+  .cf-dots i:nth-child(2){ animation-delay:.15s; } .cf-dots i:nth-child(3){ animation-delay:.3s; }
+  @keyframes cfpulse{ 0%,100%{ transform:scale(.7); opacity:.5; } 50%{ transform:scale(1.15); opacity:1; } }
+  @media (prefers-reduced-motion: reduce){ .cf-dots i{ animation:none; } }
+  .cf-status{ color:var(--cf-muted); font-size:14.5px; min-height:22px; margin:6px 0 0; }
+  .cf-emailbox{ margin-top:22px; border-top:1px solid var(--cf-line); padding-top:20px; }
+  .cf-emailbox p{ font-size:15px; color:var(--cf-ink); margin:0 0 10px; }
+  .cf-emailrow{ display:flex; gap:10px; justify-content:center; flex-wrap:wrap; }
+  .cf-emailrow input{ font:inherit; font-size:15.5px; padding:12px 14px; border:1.5px solid #c8d1dd; border-radius:10px; min-width:min(320px,100%); }
+  .cf-previewnote{ font-size:12.5px; color:#8494ab; margin-top:14px; }
+  .cf-sent{ font-size:15px; color:var(--cf-ink); background:#fdf6e0; border:1px solid #e8d48a; border-radius:10px; padding:12px 16px; max-width:560px; margin:0 auto; }
+  @media (max-width:760px){
+    .cf-hero h1{ font-size:36px; } .cf-promise{ font-size:20px; }
+    .cf-steps{ grid-template-columns:1fr; }
+    .cf-doors{ grid-template-columns:1fr; }
+    .cf-form{ grid-template-columns:1fr; }
+    .cf-panel{ padding:20px 16px; }
+  }
+</style>
+</head>
+<body>
+<div class="cf-banner">Design Preview — not live yet · Cars shown are real listings found on Dec 24, 2026</div>
+<header class="site-header hp-header">
+<div class="wrap header-in">
+<div class="brand">
+<a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="48" height="48"></a>
+<div class="brand-col">
+<a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><span class="b-tag">Inspect Before You Invest!</span></a>
+</div>
+</div><nav class="hq-nav" aria-label="Quick links"><a href="/pre-purchase-inspection-cape-coral/">Inspections</a><a href="/pricing/">Prices</a><a href="/sample-report/">Sample Report</a><a href="/reviews/">Reviews</a><a href="/#how-it-works">How It Works</a><a href="/#faq">FAQ</a></nav>
+<a class="hdr-call" href="tel:+12396725543" onclick="trackCallClick('header')">Call</a><a class="hdr-text" href="sms:+12396725543" onclick="trackTextClick('header')">Text</a><a class="btn btn-gold hp-book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('header')">Book</a>
+<a class="home-btn" href="/" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></a><nav class="hdr-social" aria-label="Social media"><a class="hdr-soc" href="https://www.facebook.com/usautoinspection" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M13.5 21v-7h2.41l.36-2.8H13.5V9.4c0-.81.23-1.36 1.39-1.36h1.5V5.56c-.26-.03-1.15-.11-2.18-.11-2.16 0-3.64 1.32-3.64 3.74v2.01H8.3V14h2.27v7h2.93z"/></svg></a><a class="hdr-soc" href="https://www.instagram.com/usautoinspection" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6Zm6.8-.3a1.24 1.24 0 1 1-2.48 0 1.24 1.24 0 0 1 2.48 0ZM12 4.2c-2.5 0-2.8 0-3.8.1a5.1 5.1 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5.1 5.1 0 0 0-.3 1.7c-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8a5.1 5.1 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5.1 5.1 0 0 0 1.7.3c1 .1 1.3.1 3.8.1s2.8 0 3.8-.1a5.1 5.1 0 0 0 1.7-.3 3.4 3.4 0 0 0 2-2 5.1 5.1 0 0 0 .3-1.7c.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8a5.1 5.1 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5.1 5.1 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1Z"/></svg></a><a class="hdr-soc" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" aria-label="Google Business Profile"><img src="/assets/img/google-logo.svg" alt="Google" width="13" height="13"></a><a class="hdr-soc" href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M21.6 8.2a2.8 2.8 0 0 0-2-2C17.9 5.8 12 5.8 12 5.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 3.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-3.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a class="hdr-soc" href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.2-2.6 5.8-5.8 5.8S5 17.9 5 14.7s2.6-5.8 5.8-5.8c.3 0 .7 0 1 .1v3.1c-.3-.1-.6-.2-1-.2-1.5 0-2.8 1.3-2.8 2.8s1.3 2.8 2.8 2.8 2.8-1.2 2.8-2.8V3h3z"/></svg></a></nav><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
+</div>
+</header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+<div class="mm-head"><span>U.S. Auto Inspection</span><button class="mm-close" aria-label="Close menu" onclick="toggleMobileMenu(false)">×</button></div>
+<a class="mm-link" href="/pricing/" onclick="toggleMobileMenu(false)" style="--i:1"><span class="mm-num" aria-hidden="true">01</span>Prices</a><a class="mm-link" href="/tesla-ev-inspection/" onclick="toggleMobileMenu(false)" style="--i:2"><span class="mm-num" aria-hidden="true">02</span>Tesla &amp; EV Inspection</a>
+<a class="mm-link" href="/#how-it-works" onclick="toggleMobileMenu(false)" style="--i:3"><span class="mm-num" aria-hidden="true">03</span>How It Works</a>
+<a class="mm-link" href="/sample-report/" onclick="toggleMobileMenu(false)" style="--i:4"><span class="mm-num" aria-hidden="true">04</span>See a Sample Report</a>
+<a class="mm-link" href="/buying-a-car-in-florida-from-out-of-state/" onclick="toggleMobileMenu(false)" style="--i:5"><span class="mm-num" aria-hidden="true">05</span>Buying From Out of State</a>
+<a class="mm-link" href="/reviews/" onclick="toggleMobileMenu(false)" style="--i:6"><span class="mm-num" aria-hidden="true">06</span>Google Reviews</a>
+<a class="mm-link" href="/#faq" onclick="toggleMobileMenu(false)" style="--i:7"><span class="mm-num" aria-hidden="true">07</span>FAQ</a>
+<a class="mm-link" href="/gallery/" onclick="toggleMobileMenu(false)" style="--i:8"><span class="mm-num" aria-hidden="true">08</span>Gallery</a>
+<a class="mm-link" href="/blog/" onclick="toggleMobileMenu(false)" style="--i:9"><span class="mm-num" aria-hidden="true">09</span>Blog</a> 
+<a class="mm-link" href="/locations/" onclick="toggleMobileMenu(false)" style="--i:10"><span class="mm-num" aria-hidden="true">10</span>Service Areas</a>
+<a class="mm-link" href="/coverage/" onclick="toggleMobileMenu(false)" style="--i:11"><span class="mm-num" aria-hidden="true">11</span>Licensed &amp; Insured</a>
+<a class="mm-link" href="https://app.usautoinspection.com/" onclick="toggleMobileMenu(false)" style="--i:12"><span class="mm-num" aria-hidden="true">12</span>Free Buyer Tools</a>
+<a class="mm-link" href="/become-an-inspector/" onclick="toggleMobileMenu(false)" style="--i:13"><span class="mm-num" aria-hidden="true">13</span>Become an Inspector</a>
+ <div class="mm-actions">
+  <a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')" style="--i:14">Book My Inspection</a>
+  <a class="btn btn-navy" href="tel:+12396725543" onclick="toggleMobileMenu(false)" style="--i:15">Call / Text</a>
+ </div>
+</div>
+<nav class="sticky-bar top-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_top','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('top')">Book</a><a class="text" href="sms:+12396725543?&body=Hi,%20I%20would%20like%20to%20book%20an%20inspection." onclick="trackAction('text_click_top','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a></nav>
+<main>
+  <section class="cf-hero">
+    <div class="wrap">
+      <p class="cf-eyebrow">Free Buyer Tool</p>
+      <h1>Smart Car Finder</h1>
+      <p class="cf-promise">Find a good deal. We&rsquo;ll make sure it&rsquo;s a good car.</p>
+      <p class="cf-sub">Our search agent checks dealer websites across Cape Coral, Fort Myers and the surrounding area, and brings the options back here — facts only, with the inspection one tap away.</p>
+      <div class="cf-steps">
+        <div class="cf-step"><b><span>1</span>Search the area</b><p>Tell us the car you want. The agent reads dealer sites for you.</p></div>
+        <div class="cf-step"><b><span>2</span>Compare the facts</b><p>Same year, same model — price and miles, side by side.</p></div>
+        <div class="cf-step"><b><span>3</span>Inspect before you buy</b><p>Pick the one you like and we inspect it in person before you pay for it.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cf-main">
+    <div class="wrap">
+      <div class="cf-doors" role="tablist" aria-label="Choose how to start">
+        <button type="button" class="cf-door active" id="cfDoorFind" role="tab" aria-selected="true">
+          <b>Find a car</b>
+          <span>Tell us what you&rsquo;re looking for — we&rsquo;ll search dealer sites across the area.</span>
+        </button>
+        <button type="button" class="cf-door" id="cfDoorDeal" role="tab" aria-selected="false">
+          <b>Already have a deal?</b>
+          <span>Enter the car you found and compare it against the area before you sign.</span>
+        </button>
+      </div>
+
+      <div class="cf-panel" id="cfPanelFind">
+        <h2>What are you looking for?</h2>
+        <p class="cf-lede">Pick the car and your max price. The agent searches dealer websites in our seven service cities.</p>
+        <form class="cf-form" id="cfFindForm">
+          <div class="cf-field"><label for="fYear">Year</label><select id="fYear"></select></div>
+          <div class="cf-field"><label for="fMake">Make</label><select id="fMake"></select></div>
+          <div class="cf-field"><label for="fModel">Model</label><select id="fModel"></select></div>
+          <div class="cf-field"><label for="fPrice">Max price</label>
+            <select id="fPrice">
+              <option value="">No max</option>
+              <option value="15000">Up to $15,000</option>
+              <option value="20000">Up to $20,000</option>
+              <option value="25000">Up to $25,000</option>
+              <option value="30000">Up to $30,000</option>
+              <option value="35000">Up to $35,000</option>
+              <option value="40000">Up to $40,000</option>
+              <option value="50000">Up to $50,000</option>
+              <option value="75000">Up to $75,000</option>
+            </select>
+          </div>
+          <div class="cf-field"><label for="fCity">City</label>
+            <select id="fCity">
+              <option value="">All 7 cities</option>
+              <option>Cape Coral</option>
+              <option>Fort Myers</option>
+              <option>Estero</option>
+              <option>Bonita Springs</option>
+              <option>Naples</option>
+              <option>Punta Gorda</option>
+              <option>Port Charlotte</option>
+            </select>
+          </div>
+        </form>
+        <div class="cf-go">
+          <button type="button" class="cf-btn" id="cfFindBtn">Search dealer sites</button>
+          <span class="cf-hint">Free. No account, no sign-up.</span>
+        </div>
+        <div class="cf-chips">
+          <p>Popular searches from our latest run</p>
+          <div id="cfChips"></div>
+        </div>
+      </div>
+
+      <div class="cf-panel" id="cfPanelDeal" hidden>
+        <h2>Already have a deal? Compare it against the area before you sign.</h2>
+        <p class="cf-lede">Same year. Same model. Every dealer in the area — compared. Enter the car you found and we&rsquo;ll line it up against the same car at dealers near you.</p>
+        <form class="cf-form" id="cfDealForm">
+          <div class="cf-field"><label for="dYear">Year</label><select id="dYear"></select></div>
+          <div class="cf-field"><label for="dMake">Make</label><select id="dMake"></select></div>
+          <div class="cf-field"><label for="dModel">Model</label><select id="dModel"></select></div>
+          <div class="cf-field"><label for="dPrice">Your price ($)</label><input id="dPrice" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 24900"></div>
+          <div class="cf-field"><label for="dMiles">Miles</label><input id="dMiles" type="number" min="0" step="any" inputmode="numeric" placeholder="e.g. 61200"></div>
+          <div class="cf-field"><label for="dDealer">Dealer or seller (optional)</label><input id="dDealer" type="text" placeholder="Where you found it"></div>
+        </form>
+        <div class="cf-go">
+          <button type="button" class="cf-btn" id="cfDealBtn">Compare my deal</button>
+          <span class="cf-hint">Free. We don&rsquo;t contact the dealer — this is your homework tool.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cf-results" id="cfResults" hidden>
+    <div class="wrap">
+      <div id="cfResultsHead"></div>
+      <div class="cf-cards" id="cfCards"></div>
+      <div id="cfResultsFoot"></div>
+    </div>
+  </section>
+
+  <section class="cf-searching" id="cfSearching" hidden>
+    <div class="wrap">
+      <div class="cf-searchbox">
+        <h2>We&rsquo;re searching dealer sites across the area for you</h2>
+        <div class="cf-dots" aria-hidden="true"><i></i><i></i><i></i></div>
+        <p class="cf-status" id="cfStatus">Checking dealer websites&hellip;</p>
+        <p class="cf-honest" style="margin-left:auto;margin-right:auto;">That combination isn&rsquo;t in our latest search results yet. In the live version, our agent runs this search in real time — it takes a few minutes, because it reads each dealer&rsquo;s own pages.</p>
+        <div class="cf-emailbox" id="cfEmailBox">
+          <p><b>Don&rsquo;t want to wait?</b> Get the results by email as soon as the search finishes.</p>
+          <form class="cf-emailrow" id="cfEmailForm">
+            <input type="email" id="cfEmail" placeholder="Your email address" aria-label="Your email address">
+            <button type="submit" class="cf-btn">Email me the results</button>
+          </form>
+        </div>
+        <p class="cf-previewnote">Preview: the live search and the email delivery are not wired up on this design preview — nothing is sent from this page.</p>
+      </div>
+    </div>
+  </section>
+</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-grid">
+<div>
+<div class="footer-brand"><img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection shield logo" width="56" height="56"><div><strong>U.S. Auto Inspection</strong><p class="f-tag">Inspect Before You Invest!</p></div></div>
+<p class="footer-contact">Contact</p>
+<p>Call / Text<br><a href="tel:+12396725543">(239) 672-5543</a></p>
+<p>Email<br><a href="mailto:mflautomotivegroup@gmail.com">mflautomotivegroup@gmail.com</a></p>
+<p>Mon–Fri<br>8 AM–4 PM</p>
+<p><a href="https://www.google.com/maps/search/U.S.+Auto+Inspection" target="_blank" rel="noopener">Google Business Profile</a></p>
+<a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="Google">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>190 reviews</a>
+<p class="footer-social"><a href="https://www.facebook.com/usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Facebook"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.41l.36-2.8H13.5V9.4c0-.81.23-1.36 1.39-1.36h1.5V5.56c-.26-.03-1.15-.11-2.18-.11-2.16 0-3.64 1.32-3.64 3.74v2.01H8.3V14h2.27v7h2.93z"/></svg></a> <a href="https://www.instagram.com/usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on Instagram"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.8-.3a1.24 1.24 0 1 1-2.48 0 1.24 1.24 0 0 1 2.48 0zM12 4.2c-2.5 0-2.8 0-3.8.1a5.1 5.1 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5.1 5.1 0 0 0-.3 1.7c-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8a5.1 5.1 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5.1 5.1 0 0 0 1.7.3c1 .1 1.3.1 3.8.1s2.8 0 3.8-.1a5.1 5.1 0 0 0 1.7-.3 3.4 3.4 0 0 0-2-2 5.1 5.1 0 0 0-.3-1.7c-.1-1-.1-1.3-.1-3.8s0-2.8-.1-3.8a5.1 5.1 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5.1 5.1 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1z"/></svg></a> <a href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on YouTube"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 8.2a2.8 2.8 0 0 0-2-2C17.9 5.8 12 5.8 12 5.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 3.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-3.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a> <a href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="U.S. Auto Inspection on TikTok"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3.1c-1.5-.1-2.9-.5-4.1-1.2v6.9c0 3.4-2.7 6.1-6.1 6.1-3.4 0-6.1-2.7-6.1-6.1 0-3.4 2.7-6.1 6.1-6.1.3 0 .7 0 1 .1v3.2c-.3-.1-.7-.1-1-.1-1.6 0-2.9 1.3-2.9 2.9s1.3 2.9 2.9 2.9 2.9-1.3 2.9-2.9V3h3.4z"/></svg></a></p>
+</div>
+<div>
+<p class="footer-head">Services</p>
+<ul>
+<li><a href="/pricing/">Prices</a></li>
+<li><a href="/#services">Pre-Purchase Inspection</a></li>
+<li><a href="/vin-review/">VIN Review — $25</a></li>
+<li><a href="/diy-guide/">DIY Inspection Guide — $9.99</a></li>
+<li><a href="https://app.usautoinspection.com/">Free Buyer Tools</a></li>
+</ul>
+</div>
+<div>
+<p class="footer-head">Top Areas</p>
+<ul>
+<li><a href="/pre-purchase-inspection-cape-coral/">Cape Coral</a></li>
+<li><a href="/pre-purchase-inspection-fort-myers/">Fort Myers</a></li>
+<li><a href="/pre-purchase-inspection-naples/">Naples</a></li>
+<li><a href="/pre-purchase-inspection-lehigh-acres/">Lehigh Acres</a></li>
+<li><a href="/locations/">All service areas</a></li>
+</ul>
+</div>
+<div>
+<p class="footer-head">Company</p>
+<ul>
+<li><a href="/coverage/">Licensed &amp; Insured</a></li>
+<li><a href="/sample-report/">Sample Report</a></li>
+<li><a href="/become-an-inspector/">Become an Inspector</a></li>
+<li><a href="/gallery/">Gallery</a></li>
+<li><a href="/#faq">FAQ</a></li>
+</ul>
+</div>
+</div>
+<p class="footer-disclaimer">Inspections are visual and non-invasive and reflect the vehicle's condition at the time of inspection.</p>
+<div class="footer-bottom"><span>© 2026 MFL Automotive Group LLC · U.S. Auto Inspection</span><span><a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></span></div>
+</div>
+</footer>
+<script>
+function trackCallClick(){}
+function trackTextClick(){}
+function trackBookClick(){}
+function trackAction(){}
+function toggleMobileMenu(open){
+  var menu=document.getElementById('mobileMenu');
+  if(!menu)return;
+  var show=typeof open==='boolean'?open:!menu.classList.contains('open');
+  menu.classList.toggle('open',show);
+  menu.setAttribute('aria-hidden',show?'false':'true');
+  var btn=document.querySelector('.site-header .menu-btn');
+  if(btn)btn.setAttribute('aria-expanded',show?'true':'false');
+  document.body.classList.toggle('menu-open',show);
+  document.body.style.overflow=show?'hidden':'';
+  if(show)menu.scrollTop=0;
+}
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
+</script>
+<script>
+var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", "NSX", "RDX", "RL", "RLX", "RSX", "SLX", "TL", "TLX", "TSX", "Vigor", "ZDX"], "Alfa Romeo": ["164", "4C", "8C", "Giulia", "GTV6", "Milano", "Spider", "Stelvio", "Tonale"], "Aston Martin": ["DB11", "DB12", "DB7", "DB9", "DBS", "DBX", "DBX707", "Lagonda", "Rapide", "V12 Vantage", "V8 Vantage", "Valhalla", "Valiant", "Vanquish", "Vanquish Zagato", "Vantage", "Virage"], "Audi": ["100", "200", "4000", "5000", "80", "90", "A3", "A4", "A4 allroad", "A5", "A6", "A6 allroad", "A7", "A8", "A8 L", "allroad", "Cabriolet", "Coupe", "e-tron", "e-tron GT", "e-tron Sportback", "Q3", "Q4", "Q5", "Q5 e", "Q6", "Q7", "Q8", "R8", "RS 3", "RS 4", "RS 5", "RS 6", "RS 6 Avant", "RS 7", "RS e-tron GT", "RS Q8", "S e-tron GT", "S3", "S4", "S5", "S6", "S7", "S8", "SQ5", "SQ6", "SQ7", "SQ8", "TT", "TT RS", "TTS", "V8"], "BMW": ["1 Series", "2 Series", "2002", "3 Series", "4 Series", "5 Series", "6 Series", "7 Series", "8 Series", "i3", "i4", "i5", "i7", "i8", "iX", "iX1", "iX3", "M2", "M3", "M4", "M5", "M6", "M8", "X1", "X2", "X3", "X4", "X5", "X6", "X7", "XM", "Z3", "Z4", "Z8"], "Buick": ["Allure", "Cascada", "Century", "Electra", "Enclave", "Encore", "Encore GX", "Envision", "Envista", "LaCrosse", "LeSabre", "Lucerne", "Park Avenue", "Rainier", "Reatta", "Regal", "Regal TourX", "Rendezvous", "Riviera", "Roadmaster", "Skyhawk", "Skylark", "Somerset", "Terraza", "Verano"], "Cadillac": ["60 Special", "Allante", "ATS", "Brougham", "Catera", "Celestiq", "Cimarron", "CT4", "CT5", "CT6", "CTS", "Deville", "DTS", "Eldorado", "ELR", "Escalade", "Escalade ESV", "Escalade IQ", "Escalade IQL", "Fleetwood", "Lyriq", "Optiq", "Seville", "SRX", "STS", "Vistiq", "XLR", "XT4", "XT5", "XT6", "XTS"], "Chevrolet": ["Astro", "Avalanche", "Aveo", "Beretta", "Blazer", "Bolt EUV", "Bolt EV", "Camaro", "Caprice", "Cavalier", "Chevette", "Citation", "Cobalt", "Colorado", "Corvette", "Cruze", "El Camino", "Equinox", "HHR", "Impala", "Lumina", "Malibu", "Metro", "Monte Carlo", "Nova", "Prizm", "S-10", "Silverado 1500", "Silverado 2500HD", "Silverado 3500HD", "Silverado EV", "Sonic", "Spark", "Spectrum", "SSR", "Suburban", "Tahoe", "Tracker", "Trailblazer", "Traverse", "Trax", "Vega", "Volt"], "Chrysler": ["200", "300", "300C", "Aspen", "Caravan", "Cirrus", "Concorde", "Conquest", "Cordoba", "Crossfire", "Daytona", "Dynasty", "FIFTH AVENUE", "Grand Caravan", "Grand Voyager", "Imperial", "Intrepid", "Laser", "LeBaron", "LHS", "Neon", "New Yorker", "NEWPORT", "Pacifica", "Prowler", "PT Cruiser", "Sebring", "Shadow", "Stratus", "TC", "Town and Country", "Viper", "Vision", "Voyager"], "Dodge": ["400", "600", "ARIES", "Avenger", "Caliber", "Caravan", "Challenger", "Charger", "Colt", "Conquest", "D-Series", "D50", "Dakota", "Dart", "Daytona", "DIPLOMAT", "Durango", "Dynasty", "Grand Caravan", "Hornet", "Intrepid", "Journey", "LANCER", "Magnum", "Mini Ram", "Mirada", "Monaco", "Neon", "Nitro", "OMNI", "Raider", "Ram", "RAM 50", "Ramcharger", "Rampage", "Shadow", "Shelby Charger", "Spirit", "ST.REGIS", "Stealth", "Stratus", "Viper", "W-Series"], "Ford": ["Aerostar", "Aspire", "Bronco", "Bronco Sport", "Contour", "Crown Victoria", "Edge", "Escape", "Escort", "Excursion", "Expedition", "Explorer", "F-150", "F-250 Super Duty", "F-350 Super Duty", "Fiesta", "Five Hundred", "Flex", "Focus", "Freestar", "Freestyle", "Fusion", "GT", "Maverick", "Mustang", "Mustang Mach-E", "Probe", "Ranger", "Taurus", "Taurus X", "Tempo", "Thunderbird", "Transit Connect", "Windstar"], "Genesis": ["G70", "G80", "G90", "GV60", "GV70", "GV80", "GV90"], "GMC": ["Acadia", "Canyon", "Envoy", "Hummer EV", "Jimmy", "Sierra 1500", "Sierra 2500HD", "Sierra 3500HD", "Sonoma", "Syclone", "Terrain", "Typhoon", "Yukon", "Yukon XL"], "Honda": ["Accord", "Civic", "Clarity", "CR-V", "CR-Z", "Crosstour", "Del Sol", "Element", "Fit", "HR-V", "Insight", "Odyssey", "Passport", "Pilot", "Prelude", "Prologue", "Ridgeline", "S2000"], "Hyundai": ["Accent", "Azera", "Elantra", "Elantra GT", "Elantra N", "Elantra Touring", "Entourage", "Equus", "Excel", "Genesis", "Genesis Coupe", "Ioniq", "Ioniq 5", "Ioniq 5 N", "Ioniq 6", "Ioniq 6 N", "Ioniq 9", "Kona", "Kona N", "Nexo", "Palisade", "Santa Cruz", "Santa Fe", "Santa Fe Sport", "Santa Fe XL", "Scoupe", "Sonata", "Stellar", "Tiburon", "Tucson", "Veloster", "Veloster N", "Venue", "Veracruz", "XG300", "XG350"], "Infiniti": ["EX35", "FX35", "FX37", "FX45", "FX50", "G20", "G25", "G35", "G37", "I30", "I35", "J30", "JX35", "M30", "M35", "M35h", "M37", "M45", "M56", "Q40", "Q45", "Q50", "Q60", "Q70", "Q70L", "QX30", "QX4", "QX50", "QX55", "QX56", "QX60", "QX65", "QX70", "QX80"], "Jaguar": ["E-PACE", "F-PACE", "F-TYPE", "I-PACE", "S-Type", "X-Type", "XE", "XF", "XJ", "XK"], "Jeep": ["Cherokee", "CJ-5", "CJ-6", "CJ-7", "CJ-8 Scrambler", "Comanche", "Commander", "Compass", "Gladiator", "Grand Cherokee", "Grand Cherokee L", "Grand Wagoneer", "Grand Wagoneer L", "J-10", "J-20", "Liberty", "Patriot", "Recon", "Renegade", "Wagoneer", "Wagoneer L", "Wagoneer S", "Wrangler"], "Kia": ["Amanti", "Borrego", "Cadenza", "Carnival", "EV3", "EV6", "EV9", "Forte", "Forte Koup", "K4", "K5", "K900", "Niro", "Optima", "Rio", "Rondo", "Sedona", "Seltos", "Sephia", "Sorento", "Soul", "Spectra", "Sportage", "Stinger", "Telluride"], "Land Rover": ["Defender", "Discovery", "Discovery Sport", "Freelander", "LR2", "LR3", "LR4", "Range Rover", "Range Rover Evoque", "Range Rover Sport", "Range Rover Velar"], "Lexus": ["CT", "ES", "GS", "GX", "HS", "IS", "LC", "LFA", "LS", "LX", "NX", "RC", "RX", "RZ", "SC", "TX", "TZ", "UX"], "Lincoln": ["Aviator", "Blackwood", "Continental", "Corsair", "LS", "Mark", "Mark LT", "MKC", "MKS", "MKT", "MKX", "MKZ", "Nautilus", "Navigator", "Navigator L", "Town Car", "Zephyr"], "Lotus": ["2-Eleven", "340R", "Eclat", "Elan", "Eletre", "Elise", "Elite", "Emira", "Esprit", "Europa", "Evora", "Exige", "Turbo Esprit"], "Mazda": ["323", "626", "929", "B-Series", "CX-3", "CX-30", "CX-5", "CX-50", "CX-7", "CX-70", "CX-9", "CX-90", "GLC", "Mazda2", "Mazda3", "Mazda5", "Mazda6", "Millenia", "MPV", "MX-3", "MX-30", "MX-5", "MX-6", "Navajo", "Protege", "RX-7", "RX-8", "Tribute"], "Mercedes-Benz": ["190", "240", "260", "280", "300", "350", "380", "400", "420", "500", "560", "600", "A-Class", "AMG GT", "B-Class", "C-Class", "CL-Class", "CLA-Class", "CLE", "CLK-Class", "CLS-Class", "E-Class", "EQB-Class", "EQC-Class", "EQE-Class", "EQS-Class", "G-Class", "GL-Class", "GLA-Class", "GLB-Class", "GLC-Class", "GLE-Class", "GLK-Class", "GLS-Class", "M-Class", "ML-Class", "R-Class", "S-Class", "SL-Class", "SLC-Class", "SLK-Class", "SLR McLaren", "SLS-Class"], "MINI": ["Clubman", "Convertible", "Cooper", "Cooper Convertible", "Cooper Coupe", "Cooper Roadster", "Countryman", "Hardtop", "Paceman"], "Mitsubishi": ["3000GT", "Cordia", "Diamante", "Eclipse", "Eclipse Cross", "Endeavor", "Expo", "Galant", "i-MiEV", "Lancer", "Lancer Evolution", "Mighty Max", "Mirage", "Mirage G4", "Montero", "Montero Sport", "Outlander", "Outlander PHEV", "Outlander Sport", "Precis", "Raider", "Sigma", "Starion", "Tredia"], "Nissan": ["200SX", "240SX", "300ZX", "350Z", "370Z", "Altima", "Ariya", "Armada", "Axxess", "Cube", "Frontier", "GT-R", "Juke", "Kicks", "Kicks Play", "Leaf", "Maxima", "Micra", "Murano", "Nissan Z", "NX", "Pathfinder", "Pickup", "PULSAR", "Quest", "Rogue", "Rogue Select", "Rogue Sport", "Sentra", "Sentra Classic", "Stanza", "Stanza Wagon", "Titan", "Versa", "Versa Note", "X-Trail", "Xterra"], "Porsche": ["718 Boxster", "718 Cayman", "718 Spyder", "911", "918", "924", "928", "944", "968", "Boxster", "Cayenne", "Cayman", "Macan", "Panamera", "Taycan"], "Ram": ["1500", "2500", "3500", "Dakota"], "Rolls-Royce": ["Camargue", "Corniche", "Cullinan", "Dawn", "Flying Spur", "Ghost", "Park Ward", "Phantom", "Silver Dawn", "Silver Seraph", "Silver Spirit", "Silver Spur", "Spectre", "Touring Limousine", "Wraith"], "Subaru": ["Ascent", "B9 Tribeca", "Baja", "Brat", "BRZ", "Crosstrek", "Forester", "Impreza", "Justy", "Legacy", "Loyale", "Outback", "Solterra", "SVX", "Trailseeker", "Uncharted", "WRX", "XT", "XT6", "XV CrossTrek"], "Tesla": ["Cybertruck", "Model 3", "Model S", "Model X", "Model Y", "Roadster"], "Toyota": ["4Runner", "86", "Avalon", "bZ", "bZ Woodland", "bZ4X", "C-HR", "Camry", "Camry Solara", "Celica", "Corolla", "Corolla Cross", "Corolla iM", "Corolla Matrix", "Corona", "Cressida", "Crown", "Crown Signia", "Echo", "FJ Cruiser", "GR Corolla", "GR86", "Grand Highlander", "Highlander", "Land Cruiser", "Mirai", "MR2", "Paseo", "Previa", "Prius", "Prius C", "Prius Prime", "Prius V", "RAV4", "RAV4 Prime", "Sequoia", "Sienna", "Starlet", "Supra", "T100", "Tacoma", "Tercel", "Tundra", "Venza", "Yaris", "Yaris iA"], "Volkswagen": ["Arteon", "Atlas", "Atlas Cross Sport", "Beetle", "Cabrio", "CABRIOLET", "CC", "Corrado", "Dasher", "e-Golf", "Eos", "EuroVan", "FOX", "Golf", "Golf Alltrack", "Golf GTI", "Golf R", "Golf SportWagen", "GTI", "ID. Buzz", "ID.4", "Jetta", "Jetta GLI", "Jetta SportWagen", "Jetta Wagon", "Passat", "Phaeton", "Quantum", "R32", "Rabbit", "Routan", "Scirocco", "Taos", "Tiguan", "Tiguan Limited", "Touareg", "Vanagon"], "Volvo": ["240", "740", "760", "850", "940", "960", "C30", "C40", "C70", "EX30", "EX90", "S40", "S60", "S70", "S80", "S90", "V40", "V50", "V60", "V70", "V90", "XC40", "XC60", "XC70", "XC90"], "Fiat": ["124 Spider", "500", "500e", "500L", "500X", "Brava", "Spider 2000", "X 1/9"], "Maserati": ["Biturbo", "Coupe", "Ghibli", "Grancabrio", "Granturismo", "Grecale", "Levante", "MC20", "MCPura", "Merak", "Quattroporte", "Spyder"], "Bentley": ["Arnage", "Azure", "Bentayga", "Brooklands", "Continental", "Continental Flying Spur", "Continental GT", "Flying Spur", "Mulsanne"], "Ferrari": ["12Cilindri", "296", "308", "328", "348", "355", "360", "430", "456", "458", "488", "512 TR", "550 Maranello", "575M Maranello", "599", "612 Scaglietti", "812", "California", "California T", "Daytona SP3", "Enzo", "F12", "F40", "F430", "F50", "F8", "FF", "GTC4Lusso", "LaFerrari", "Mondial", "Portofino", "Portofino M", "Purosangue", "Roma", "SF90", "Testarossa"], "Lamborghini": ["Aventador", "Countach", "Diablo", "Gallardo", "Huracan", "Murcielago", "Revuelto", "Roadster", "Temerario", "URUS"], "McLaren": ["540C", "570GT", "570S", "600LT", "620R", "625C", "650S", "675LT", "720S", "750S", "765LT", "Artura", "ELVA", "GT", "GTS", "MP4-12C", "P1", "SENNA", "SENNA GTR"], "Rivian": ["R1S", "R1T", "R2"], "Lucid": ["Air", "Gravity"], "Scion": ["FR-S", "iA", "iM", "iQ", "tC", "xA", "xB", "xD"], "Pontiac": ["6000", "Aztek", "Bonneville", "Catalina", "Fiero", "Firebird", "G3", "G5", "G6", "G8", "Grand AM", "Grand Lemans", "Grand Prix", "GTO", "J2000", "Lemans", "Montana", "Montana SV6", "Parisienne", "Phoenix", "Safari", "Solstice", "Sunbird", "Sunfire", "T1000", "Tempest", "Torrent", "Trans Sport", "Vibe"], "Saturn": ["Astra", "Aura", "Ion", "L200", "L300", "LS", "LS1", "LS2", "LW1", "LW2", "LW200", "LW300", "Outlook", "Relay", "SC1", "SC2", "Sky", "SL", "SL1", "SL2", "SW1", "SW2", "Vue"], "Hummer": ["H1", "H2", "H3", "H3T"]};
+var CARS = [
+ {
+  "y": 2024,
+  "mk": "Toyota",
+  "md": "RAV4",
+  "name": "Toyota RAV4 XLE FWD",
+  "price": 18496,
+  "total": null,
+  "miles": 52190,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-5ee2ea17ac18189db50c2dd9f6b5c9.htm",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Toyota",
+  "md": "RAV4",
+  "name": "Toyota RAV4 LE FWD",
+  "price": 23495,
+  "total": null,
+  "miles": 39696,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-aaa7549dac1800e06ea8fa6185ce97b0.htm",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Toyota",
+  "md": "RAV4",
+  "name": "Toyota RAV4 XLE",
+  "price": 23627,
+  "total": 25121,
+  "miles": 64229,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2024-Toyota-RAV4-4525d804ac181cb2ac90ede1e716e60b.htm",
+  "note": "This car is at another AutoNation store \u2014 the dealer can transfer it."
+ },
+ {
+  "y": 2021,
+  "mk": "Honda",
+  "md": "CR-V",
+  "name": "Honda CR-V EX AWD",
+  "price": 20486,
+  "total": null,
+  "miles": 104205,
+  "approx": false,
+  "dealer": "Fred Anderson Toyota of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://www.toyotaofcapecoral.com/vehicle/Used/2021/Honda/CR-V/2HKRW2H5XMH658788/",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Honda",
+  "md": "CR-V",
+  "name": "Honda CR-V Hybrid Sport",
+  "price": 22378,
+  "total": null,
+  "miles": 83500,
+  "approx": false,
+  "dealer": "Kia of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://kiaofcapecoral.com/inventory/Used-2023-Honda-CR-V_Hybrid-Sport-2HKRS5H50PH700807",
+  "note": null
+ },
+ {
+  "y": 2019,
+  "mk": "Ford",
+  "md": "F-150",
+  "name": "Ford F-150 XL Crew Cab",
+  "price": 25990,
+  "total": 26889,
+  "miles": 52753,
+  "approx": false,
+  "dealer": "Sam Galloway Lincoln",
+  "city": "Fort Myers",
+  "url": "https://www.samgallowaylincoln.com/certified/Ford/2019-Ford-F-150-4c54e414ac183410e003442a2f9eaed6.htm",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Ford",
+  "md": "F-150",
+  "name": "Ford F-150 Lariat",
+  "price": 31800,
+  "total": null,
+  "miles": 76712,
+  "approx": false,
+  "dealer": "Kia of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://kiaofcapecoral.com/inventory/Used-2022-Ford-F-150-Lariat-1FTFW1E81NFA97887",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Ford",
+  "md": "F-150",
+  "name": "Ford F-150 XLT",
+  "price": 27894,
+  "total": null,
+  "miles": 102831,
+  "approx": false,
+  "dealer": "Sam Galloway Lincoln",
+  "city": "Fort Myers",
+  "url": "https://www.samgallowaylincoln.com/certified/Ford/2022-Ford-F-150-4fe2c252ac182ca389c28a5afe8494d6.htm",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Jeep",
+  "md": "Wrangler",
+  "name": "Jeep Wrangler Sahara 4xe 4WD",
+  "price": 29900,
+  "total": 31000,
+  "miles": 33003,
+  "approx": false,
+  "dealer": "Airport Kia of Naples",
+  "city": "Naples",
+  "url": "https://airportkiaofnaples.com/inventory/Used-2024-Jeep-Wrangler-Sahara_4xe-1C4RJXP62RW187792",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Jeep",
+  "md": "Wrangler",
+  "name": "Jeep Wrangler Sport S 2-Door",
+  "price": 29721,
+  "total": null,
+  "miles": 2727,
+  "approx": false,
+  "dealer": "Germain Honda of Naples",
+  "city": "Naples",
+  "url": "https://www.germainhonda.com/inventory/used-2023-jeep-wrangler-sport-s-4wd-2d-sport-utility-1c4hjxag1pw649995/",
+  "note": null
+ },
+ {
+  "y": 2021,
+  "mk": "Jeep",
+  "md": "Wrangler",
+  "name": "Jeep Wrangler Unlimited Sahara",
+  "price": 21691,
+  "total": null,
+  "miles": 75566,
+  "approx": false,
+  "dealer": "Naples Chrysler Dodge Jeep Ram",
+  "city": "Naples",
+  "url": "https://www.naplesdodgechrysler.com/inventory/used-2021-jeep-wrangler-unlimited-sahara-4wd-4d-sport-utility-1c4hjxen0mw665111/",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Tesla",
+  "md": "Model 3",
+  "name": "Tesla Model 3 Long Range AWD",
+  "price": 27591,
+  "total": null,
+  "miles": 26682,
+  "approx": false,
+  "dealer": "Mazda of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.mazdaoffortmyers.com/viewdetails/used/5YJ3E1EB8NF155838",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Tesla",
+  "md": "Model 3",
+  "name": "Tesla Model 3",
+  "price": 26990,
+  "total": 27889,
+  "miles": 48842,
+  "approx": false,
+  "dealer": "Sam Galloway Lincoln",
+  "city": "Fort Myers",
+  "url": "https://www.samgallowaylincoln.com/used/Tesla/2023-Tesla-Model-3-70b2f13cac181a84e557d2f715dabd44.htm",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Tesla",
+  "md": "Model 3",
+  "name": "Tesla Model 3",
+  "price": 27995,
+  "total": 29792,
+  "miles": 34784,
+  "approx": false,
+  "dealer": "Audi Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.audifortmyers.com/used/Tesla/2023-Tesla-Model-3-7ade2e8dac185b5fc1fc5f610a90e455.htm",
+  "note": null
+ },
+ {
+  "y": 2019,
+  "mk": "Chevrolet",
+  "md": "Silverado 1500",
+  "name": "Chevrolet Silverado 1500 Custom",
+  "price": 17598.5,
+  "total": null,
+  "miles": 142318,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2019-chevrolet-silverado-1500-custom-3gcpwbeh3kg151792",
+  "note": null
+ },
+ {
+  "y": 2020,
+  "mk": "Chevrolet",
+  "md": "Silverado 1500",
+  "name": "Chevrolet Silverado 1500 LT Trail Boss",
+  "price": 29848.5,
+  "total": null,
+  "miles": 83095,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2020-chevrolet-silverado-1500-lt-trail-boss-3gcpyfel1lg363890",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Chevrolet",
+  "md": "Silverado 1500",
+  "name": "Chevrolet Silverado 1500 LT",
+  "price": 32348.5,
+  "total": null,
+  "miles": 48270,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2024-chevrolet-silverado-1500-lt-2gcpacedxr1157996",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Honda",
+  "md": "Accord",
+  "name": "Honda Accord LX",
+  "price": 21205,
+  "total": null,
+  "miles": 40272,
+  "approx": false,
+  "dealer": "Coconut Point Honda",
+  "city": "Estero",
+  "url": "https://coconutpointhonda.com/used-listings/used-2024-honda-accord-sedan-lx-1hgcy1f26ra019682-ra019682t/",
+  "note": null
+ },
+ {
+  "y": 2019,
+  "mk": "Honda",
+  "md": "Accord",
+  "name": "Honda Accord Sport 1.5T",
+  "price": 18308,
+  "total": null,
+  "miles": 83735,
+  "approx": false,
+  "dealer": "Coconut Point Honda",
+  "city": "Estero",
+  "url": "https://coconutpointhonda.com/used-listings/used-2019-honda-accord-sedan-sport-1.5t-1hgcv1f3xka092254-ka092254t/",
+  "note": null
+ },
+ {
+  "y": 2021,
+  "mk": "BMW",
+  "md": "3 Series",
+  "name": "BMW 330i xDrive",
+  "price": 16996,
+  "total": 18045,
+  "miles": 75545,
+  "approx": false,
+  "dealer": "BMW of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.bmwoffortmyers.com/used/BMW/2021-BMW-330i-fort-myers-fl-93d3e15bac185aa9f4b085a3c6e22c2e.htm",
+  "note": null
+ },
+ {
+  "y": 2019,
+  "mk": "BMW",
+  "md": "3 Series",
+  "name": "BMW 330i",
+  "price": 18999,
+  "total": 20048,
+  "miles": 75152,
+  "approx": false,
+  "dealer": "BMW of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.bmwoffortmyers.com/used/BMW/2019-BMW-330i-fort-myers-fl-9b54ecb4ac181757888731c75808c402.htm",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "BMW",
+  "md": "3 Series",
+  "name": "BMW 330i xDrive",
+  "price": 23388,
+  "total": null,
+  "miles": 89900,
+  "approx": false,
+  "dealer": "Hyundai of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.hyundaioffortmyers.com/inventory/used-2023-bmw-3-series-330i-xdrive-awd-4d-sedan-3mw89ff09p8d34642/",
+  "note": null
+ },
+ {
+  "y": 2013,
+  "mk": "Toyota",
+  "md": "Tacoma",
+  "name": "Toyota Tacoma PreRunner",
+  "price": 14998,
+  "total": 16492,
+  "miles": 162457,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2013-Toyota-Tacoma-572d5670ac185ef00c19f31b4f46895b.htm",
+  "note": "This car is at AutoNation Chevrolet Greenacres \u2014 the dealer can transfer it."
+ },
+ {
+  "y": 2017,
+  "mk": "Toyota",
+  "md": "Tacoma",
+  "name": "Toyota Tacoma SR5",
+  "price": 17502,
+  "total": 18996,
+  "miles": 120969,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2017-Toyota-Tacoma-98b5c1ecac1848f180a10ad0b8d340e4.htm",
+  "note": null
+ },
+ {
+  "y": 2017,
+  "mk": "Toyota",
+  "md": "Tacoma",
+  "name": "Toyota Tacoma TRD Sport V6",
+  "price": 17959,
+  "total": 19453,
+  "miles": 181360,
+  "approx": false,
+  "dealer": "AutoNation Toyota Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.autonationtoyotafortmyers.com/used/Toyota/2017-Toyota-Tacoma-fa767af4ac183f259a8b3fd1a6763860.htm",
+  "note": null
+ },
+ {
+  "y": 2021,
+  "mk": "Ford",
+  "md": "Mustang",
+  "name": "Ford Mustang EcoBoost",
+  "price": 18632,
+  "total": 20828,
+  "miles": 57308,
+  "approx": false,
+  "dealer": "Nissan of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://capecoralnissan.com/for-sale/certified-ford-mustang-ecoboost-cape-coral-fl/2021-ford-mustang-ecoboost-1fa6p8th4m5133154",
+  "note": null
+ },
+ {
+  "y": 2010,
+  "mk": "Ford",
+  "md": "Mustang",
+  "name": "Ford Mustang GT",
+  "price": 15991,
+  "total": 18187,
+  "miles": 95157,
+  "approx": false,
+  "dealer": "Nissan of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://capecoralnissan.com/for-sale/used-ford-mustang-gt-cape-coral-fl/2010-ford-mustang-gt-1zvbp8ch1a5147319",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Ford",
+  "md": "Mustang",
+  "name": "Ford Mustang EcoBoost Premium",
+  "price": 24932,
+  "total": 27128,
+  "miles": 49287,
+  "approx": false,
+  "dealer": "Nissan of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://capecoralnissan.com/for-sale/certified-ford-mustang-ecoboost-premium-cape-coral-fl/2024-ford-mustang-ecoboost-premium-1fagp8uh1r5119951",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Hyundai",
+  "md": "Tucson",
+  "name": "Hyundai Tucson SEL FWD",
+  "price": 20840,
+  "total": 22058,
+  "miles": 42360,
+  "approx": false,
+  "dealer": "Tamiami Hyundai",
+  "city": "Naples",
+  "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-front-wheel-drive-sport-utility-5nmjc3ae8nh101432/",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Hyundai",
+  "md": "Tucson",
+  "name": "Hyundai Tucson SEL AWD",
+  "price": 19431,
+  "total": 20649,
+  "miles": 40621,
+  "approx": false,
+  "dealer": "Tamiami Hyundai",
+  "city": "Naples",
+  "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-all-wheel-drive-sport-utility-5nmjfcae8nh047542/",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Hyundai",
+  "md": "Tucson",
+  "name": "Hyundai Tucson SEL FWD",
+  "price": 16950,
+  "total": 18168,
+  "miles": 74708,
+  "approx": false,
+  "dealer": "Tamiami Hyundai",
+  "city": "Naples",
+  "url": "https://www.tamiamihyundai.com/inventory/used-2022-hyundai-tucson-sel-front-wheel-drive-sport-utility-5nmjf3ae7nh009378/",
+  "note": null
+ },
+ {
+  "y": 2020,
+  "mk": "Ram",
+  "md": "1500",
+  "name": "Ram 1500 Big Horn / Lone Star 4WD Crew Cab",
+  "price": 24907,
+  "total": 26791,
+  "miles": 80143,
+  "approx": false,
+  "dealer": "Gettel Chrysler Dodge Jeep Ram",
+  "city": "Punta Gorda",
+  "url": "https://www.gettelcdjr.com/inventory/used-2020-ram-1500-big-hornlone-star-4wd-4d-crew-cab-1c6srfftxln350981/",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Ram",
+  "md": "1500",
+  "name": "Ram 1500 Big Horn / Lone Star 4WD Crew Cab",
+  "price": 24173,
+  "total": 26057,
+  "miles": 95760,
+  "approx": false,
+  "dealer": "Gettel Chrysler Dodge Jeep Ram",
+  "city": "Punta Gorda",
+  "url": "https://www.gettelcdjr.com/inventory/used-2022-ram-1500-big-hornlone-star-4wd-4d-crew-cab-1c6rr6ftxns237220/",
+  "note": null
+ },
+ {
+  "y": 2018,
+  "mk": "Ram",
+  "md": "1500",
+  "name": "Ram 1500 Express 4WD Quad Cab",
+  "price": 17478,
+  "total": 19362,
+  "miles": 20124,
+  "approx": false,
+  "dealer": "Gettel Chrysler Dodge Jeep Ram",
+  "city": "Punta Gorda",
+  "url": "https://www.gettelcdjr.com/inventory/used-2018-ram-1500-express-4wd-quad-cab-1c6rr7ft7js304360/",
+  "note": null
+ },
+ {
+  "y": 2025,
+  "mk": "Mazda",
+  "md": "CX-5",
+  "name": "Mazda CX-5 2.5 S Select",
+  "price": 23976,
+  "total": null,
+  "miles": 34724,
+  "approx": false,
+  "dealer": "Mazda of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbbl6s0671905/2025-mazda-cx-5-sport-utility?type=cash",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Mazda",
+  "md": "CX-5",
+  "name": "Mazda CX-5 2.5 S Premium Plus",
+  "price": 24255,
+  "total": null,
+  "miles": 39835,
+  "approx": false,
+  "dealer": "Mazda of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbem6n1553159/2022-mazda-cx-5-sport-utility?type=cash",
+  "note": null
+ },
+ {
+  "y": 2025,
+  "mk": "Mazda",
+  "md": "CX-5",
+  "name": "Mazda CX-5 2.5 S Select",
+  "price": 24591,
+  "total": null,
+  "miles": 28617,
+  "approx": false,
+  "dealer": "Mazda of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.mazdaoffortmyers.com/viewdetails/cpo/jm3kfbbl8s0681173/2025-mazda-cx-5-sport-utility?type=cash",
+  "note": null
+ },
+ {
+  "y": 2021,
+  "mk": "Kia",
+  "md": "Telluride",
+  "name": "Kia Telluride LX AWD",
+  "price": 18700,
+  "total": null,
+  "miles": 82374,
+  "approx": false,
+  "dealer": "Kia of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://kiaofcapecoral.com/inventory/Used-2021-Kia-Telluride-LX-5XYP2DHC4MG126778",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Kia",
+  "md": "Telluride",
+  "name": "Kia Telluride EX FWD",
+  "price": 23634,
+  "total": null,
+  "miles": 75300,
+  "approx": true,
+  "dealer": "Kia of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://kiaofcapecoral.com/inventory/Used-2022-Kia-Telluride-EX-5XYP34HC8NG281168",
+  "note": null
+ },
+ {
+  "y": 2022,
+  "mk": "Kia",
+  "md": "Telluride",
+  "name": "Kia Telluride SX AWD",
+  "price": 24112,
+  "total": null,
+  "miles": 89300,
+  "approx": true,
+  "dealer": "Kia of Cape Coral",
+  "city": "Cape Coral",
+  "url": "https://kiaofcapecoral.com/inventory/Used-2022-Kia-Telluride-SX-5XYP5DHC6NG219715",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Chevrolet",
+  "md": "Corvette",
+  "name": "Chevrolet Corvette Stingray 2LT Convertible",
+  "price": 71249,
+  "total": null,
+  "miles": 21523,
+  "approx": false,
+  "dealer": "Rick Hendrick Chevrolet Naples",
+  "city": "Naples",
+  "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-convertible-1g1yb3d44r5123935/",
+  "note": null
+ },
+ {
+  "y": 2024,
+  "mk": "Chevrolet",
+  "md": "Corvette",
+  "name": "Chevrolet Corvette Stingray 2LT Coupe",
+  "price": 66907,
+  "total": null,
+  "miles": 9005,
+  "approx": false,
+  "dealer": "Rick Hendrick Chevrolet Naples",
+  "city": "Naples",
+  "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-coupe-1g1yb2d40r5100694/",
+  "note": "This car is physically in Charlotte, NC \u2014 the dealer can transfer it."
+ },
+ {
+  "y": 2024,
+  "mk": "Chevrolet",
+  "md": "Corvette",
+  "name": "Chevrolet Corvette Stingray 2LT Coupe",
+  "price": 71354,
+  "total": null,
+  "miles": 2810,
+  "approx": false,
+  "dealer": "Rick Hendrick Chevrolet Naples",
+  "city": "Naples",
+  "url": "https://www.rickhendrickchevynaples.com/inventory/used-2024-chevrolet-corvette-stingray-2lt-rear-wheel-drive-coupe-1g1yb2d47r5101552/",
+  "note": "This car is physically in Merriam, KS \u2014 the dealer can transfer it."
+ },
+ {
+  "y": 2022,
+  "mk": "Volkswagen",
+  "md": "Atlas",
+  "name": "Volkswagen Atlas 2.0T SE w/Technology FWD",
+  "price": 16940,
+  "total": null,
+  "miles": 84574,
+  "approx": false,
+  "dealer": "Group 1 Chevrolet Estero Bay",
+  "city": "Estero",
+  "url": "https://www.group1chevroletesterobay.com/inventory/used-2022-volkswagen-atlas-2-0t-se-wtechnology-fwd-sport-utility-1v2jp2ca4nc529679/",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Volkswagen",
+  "md": "Atlas",
+  "name": "Volkswagen Atlas 3.6L V6 SE w/Technology",
+  "price": 21999,
+  "total": 23028,
+  "miles": 56770,
+  "approx": false,
+  "dealer": "Volkswagen of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.vwoffortmyers.com/used/Volkswagen/2023-Volkswagen-Atlas-9e55bd9aac18439c9c497096e76a22d1.htm",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Volkswagen",
+  "md": "Atlas",
+  "name": "Volkswagen Atlas 3.6L V6 SEL R-Line Black",
+  "price": 24999,
+  "total": 26028,
+  "miles": 63078,
+  "approx": false,
+  "dealer": "Volkswagen of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://www.vwoffortmyers.com/used/Volkswagen/2023-Volkswagen-Atlas-5e0f70ac183c07c3c0d2cde8b579.htm",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Nissan",
+  "md": "Rogue",
+  "name": "Nissan Rogue SL FWD",
+  "price": 14581,
+  "total": 16777,
+  "miles": 99521,
+  "approx": false,
+  "dealer": "Nissan of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://nissansales.com/for-sale/certified-nissan-rogue-sl-fort-myers-fl/2023-nissan-rogue-sl-5n1bt3ca3pc685945",
+  "note": null
+ },
+ {
+  "y": 2021,
+  "mk": "Nissan",
+  "md": "Rogue",
+  "name": "Nissan Rogue S FWD",
+  "price": 14409,
+  "total": 16605,
+  "miles": 71373,
+  "approx": false,
+  "dealer": "Nissan of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://nissansales.com/for-sale/certified-nissan-rogue-s-fort-myers-fl/2021-nissan-rogue-s-jn8at3aa0mw000933",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Nissan",
+  "md": "Rogue",
+  "name": "Nissan Rogue SV AWD",
+  "price": 14458,
+  "total": 16654,
+  "miles": 79151,
+  "approx": false,
+  "dealer": "Nissan of Fort Myers",
+  "city": "Fort Myers",
+  "url": "https://nissansales.com/for-sale/certified-nissan-rogue-sv-fort-myers-fl/2023-nissan-rogue-sv-jn8bt3bb0pw482996",
+  "note": null
+ },
+ {
+  "y": 2019,
+  "mk": "Mercedes-Benz",
+  "md": "GLC-Class",
+  "name": "Mercedes-Benz GLC 300 RWD",
+  "price": 21344,
+  "total": 22642,
+  "miles": 21151,
+  "approx": false,
+  "dealer": "Mercedes-Benz of Bonita Springs",
+  "city": "Naples",
+  "url": "https://www.mbbonitasprings.com/inventory/used-2019-mercedes-benz-glc-glc-300-rwd-4d-sport-utility-wdc0g4jb7kv121272/",
+  "note": "This dealer's lot is in Naples."
+ },
+ {
+  "y": 2019,
+  "mk": "Mercedes-Benz",
+  "md": "GLC-Class",
+  "name": "Mercedes-Benz GLC 300 4MATIC",
+  "price": 21579,
+  "total": 22877,
+  "miles": 29794,
+  "approx": false,
+  "dealer": "Mercedes-Benz of Bonita Springs",
+  "city": "Naples",
+  "url": "https://www.mbbonitasprings.com/inventory/used-2019-mercedes-benz-glc-glc-300-4matic%C2%AE-4d-sport-utility-wdc0g4kb6kv195359/",
+  "note": "This dealer's lot is in Naples."
+ },
+ {
+  "y": 2026,
+  "mk": "Mercedes-Benz",
+  "md": "GLC-Class",
+  "name": "Mercedes-Benz GLC 300 RWD",
+  "price": 53130,
+  "total": 54428,
+  "miles": 2940,
+  "approx": false,
+  "dealer": "Mercedes-Benz of Bonita Springs",
+  "city": "Naples",
+  "url": "https://www.mbbonitasprings.com/inventory/used-2026-mercedes-benz-glc-glc-300-rwd-4d-sport-utility-w1nkm4gb3tf594668/",
+  "note": "This dealer's lot is in Naples."
+ },
+ {
+  "y": 2025,
+  "mk": "Ford",
+  "md": "Explorer",
+  "name": "Ford Explorer Active",
+  "price": 32598.5,
+  "total": null,
+  "miles": 4302,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/certified-2025-ford-explorer-active-1fmuk7dh4sgb84496",
+  "note": null
+ },
+ {
+  "y": 2023,
+  "mk": "Ford",
+  "md": "Explorer",
+  "name": "Ford Explorer Platinum",
+  "price": 35348.5,
+  "total": null,
+  "miles": 40620,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/certified-2023-ford-explorer-platinum-1fm5k8hc3pga28207",
+  "note": null
+ },
+ {
+  "y": 2020,
+  "mk": "Ford",
+  "md": "Explorer",
+  "name": "Ford Explorer XLT",
+  "price": 15798.5,
+  "total": null,
+  "miles": 99792,
+  "approx": false,
+  "dealer": "Jarrett Ford Charlotte County",
+  "city": "Port Charlotte",
+  "url": "https://www.jarrettfordofcharlottecounty.net/vehicle-info/used-2020-ford-explorer-xlt-1fmsk8dh1lga34859",
+  "note": null
+ }
+];
+</script>
+<script>
+(function(){
+  "use strict";
+  var SEARCH_DATE = "Dec 24, 2026";
+  var INSP_PRICE = {"Cape Coral":280,"Fort Myers":280,"Estero":330,"Bonita Springs":330,"Punta Gorda":330,"Naples":360,"Port Charlotte":360};
+  var TRAVEL_NOTE = {330:" ($280 + $50 travel)",360:" ($280 + $80 travel)"};
+  var $ = function(id){ return document.getElementById(id); };
+
+  function fmtPrice(n){
+    if (n == null) return "";
+    var opts = (n % 1 !== 0) ? {minimumFractionDigits:2, maximumFractionDigits:2} : {maximumFractionDigits:0};
+    return "$" + n.toLocaleString("en-US", opts);
+  }
+  function fmtMiles(n, approx){ return (approx ? "\u2248" : "") + Number(n).toLocaleString("en-US"); }
+  function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+
+  function fillYears(sel, anyLabel, selected){
+    sel.innerHTML = "";
+    if (anyLabel){ var o=document.createElement("option"); o.value=""; o.textContent=anyLabel; sel.appendChild(o); }
+    for (var y=2026; y>=2010; y--){ var op=document.createElement("option"); op.value=y; op.textContent=y; sel.appendChild(op); }
+    if (selected) sel.value = selected;
+  }
+  function fillMakes(sel){
+    sel.innerHTML = "";
+    var o=document.createElement("option"); o.value=""; o.textContent="Choose a make"; sel.appendChild(o);
+    Object.keys(VEHICLE_MODELS).sort().forEach(function(mk){ var op=document.createElement("option"); op.value=mk; op.textContent=mk; sel.appendChild(op); });
+    var ot=document.createElement("option"); ot.value="Other"; ot.textContent="Other"; sel.appendChild(ot);
+  }
+  function fillModels(makeSel, modelSel){
+    var mk = makeSel.value;
+    modelSel.innerHTML = "";
+    var o=document.createElement("option"); o.value=""; o.textContent = mk ? "Any model" : "Pick a make first"; modelSel.appendChild(o);
+    if (mk && VEHICLE_MODELS[mk]){ VEHICLE_MODELS[mk].forEach(function(md){ var op=document.createElement("option"); op.value=md; op.textContent=md; modelSel.appendChild(op); }); }
+    if (mk){ var ot=document.createElement("option"); ot.value="Other"; ot.textContent="Other"; modelSel.appendChild(ot); }
+  }
+
+  var fYear=$("fYear"), fMake=$("fMake"), fModel=$("fModel"), fPrice=$("fPrice"), fCity=$("fCity");
+  var dYear=$("dYear"), dMake=$("dMake"), dModel=$("dModel");
+  fillYears(fYear, "Any year"); fillMakes(fMake); fillModels(fMake, fModel);
+  fillYears(dYear, null); fillMakes(dMake); fillModels(dMake, dModel);
+  fMake.addEventListener("change", function(){ fillModels(fMake, fModel); });
+  dMake.addEventListener("change", function(){ fillModels(dMake, dModel); });
+
+  /* Door tabs */
+  var doorFind=$("cfDoorFind"), doorDeal=$("cfDoorDeal"), panelFind=$("cfPanelFind"), panelDeal=$("cfPanelDeal");
+  function setDoor(which){
+    var find = which==="find";
+    doorFind.classList.toggle("active", find); doorFind.setAttribute("aria-selected", find?"true":"false");
+    doorDeal.classList.toggle("active", !find); doorDeal.setAttribute("aria-selected", !find?"true":"false");
+    panelFind.hidden = !find; panelDeal.hidden = find;
+    hideOutputs();
+  }
+  doorFind.addEventListener("click", function(){ setDoor("find"); });
+  doorDeal.addEventListener("click", function(){ setDoor("deal"); });
+
+  function hideOutputs(){ $("cfResults").hidden = true; $("cfSearching").hidden = true; }
+  function scrollToEl(el){ el.scrollIntoView({behavior:"smooth", block:"start"}); }
+
+  function bookURL(car){
+    var q = "year=" + encodeURIComponent(car.y) + "&make=" + encodeURIComponent(car.mk) + "&model=" + encodeURIComponent(car.md) + "&city=" + encodeURIComponent(car.city);
+    return "https://www.usautoinspection.com/book/?" + q;
+  }
+  function inspLine(city){
+    var p = INSP_PRICE[city];
+    if (!p) return "Pre-Purchase Inspection";
+    return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + city + (TRAVEL_NOTE[p] || "");
+  }
+  function cardHTML(car){
+    var total = car.total ? "<small>Dealer\u2019s page total: " + fmtPrice(car.total) + "</small>" : "<small>Price shown on the dealer\u2019s page</small>";
+    var note = car.note ? '<p class="cf-note">' + esc(car.note) + "</p>" : "";
+    return '<article class="cf-card">'
+      + '<div class="car">' + car.y + " " + esc(car.name) + "</div>"
+      + '<div class="price">' + fmtPrice(car.price) + total + "</div>"
+      + '<ul class="cf-facts">'
+      + "<li>Miles <b>" + fmtMiles(car.miles, car.approx) + "</b></li>"
+      + "<li>Dealer <b>" + esc(car.dealer) + "</b></li>"
+      + "<li>City <b>" + esc(car.city) + ", FL</b></li>"
+      + "</ul>" + note
+      + '<div class="cf-notinsp"><div class="tag">Not inspected yet</div><p>This vehicle has not been inspected by U.S. Auto Inspection. The listing, photos and price are the dealer\u2019s.</p></div>'
+      + '<div class="cf-actions">'
+      + '<a class="cf-abtn cf-inspect" href="' + bookURL(car) + '">Inspect This Car Before You Buy<small>' + inspLine(car.city) + "</small></a>"
+      + '<a class="cf-abtn cf-dealer" href="' + car.url + '" target="_blank" rel="noopener">View at dealer</a>'
+      + "</div>"
+      + '<div class="cf-found">Found ' + SEARCH_DATE + ' on the dealer\u2019s website</div>'
+      + "</article>";
+  }
+  var DISCLAIMER = '<p class="cf-sellfast">Cars sell fast \u2014 if the one you pick is gone, we\u2019ll tell you right away and your options are in our Terms.</p>'
+    + '<p class="cf-disclaimer">Results are cars we found on dealers\u2019 public websites. U.S. Auto Inspection does not sell vehicles, does not represent any dealer, and makes no statement about any car\u2019s condition, history or value. The only way to know what we found is to inspect it \u2014 that\u2019s what we do.</p>';
+  var CONVENTION = '<p class="cf-convention">Prices are the dealer\u2019s advertised vehicle price. When the dealer\u2019s page also shows a total with fees, we note it under the price.</p>';
+
+  function showResults(headHTML, cardsHTML, footHTML){
+    $("cfSearching").hidden = true;
+    $("cfResultsHead").innerHTML = headHTML;
+    $("cfCards").innerHTML = cardsHTML;
+    $("cfResultsFoot").innerHTML = footHTML;
+    $("cfResults").hidden = false;
+    scrollToEl($("cfResults"));
+  }
+
+  /* Searching state */
+  var statusTimer = null;
+  function showSearching(city){
+    $("cfResults").hidden = true;
+    $("cfSearching").hidden = false;
+    var lines = ["Checking dealer websites\u2026", "Reading listings in " + (city || "the area") + "\u2026", "Pulling prices and miles from each dealer\u2019s own pages\u2026", "Still searching \u2014 good matches take a minute\u2026"];
+    var i = 0; $("cfStatus").textContent = lines[0];
+    if (statusTimer) clearInterval(statusTimer);
+    statusTimer = setInterval(function(){ i = (i+1) % lines.length; $("cfStatus").textContent = lines[i]; }, 2600);
+    scrollToEl($("cfSearching"));
+  }
+  $("cfEmailForm").addEventListener("submit", function(ev){
+    ev.preventDefault();
+    var em = $("cfEmail").value.trim();
+    $("cfEmailBox").innerHTML = '<p class="cf-sent">Preview only \u2014 nothing was sent' + (em ? " to " + esc(em) : "") + '. In the live version, the results land in your inbox as soon as the search finishes.</p>';
+  });
+
+  /* Door 1 — Find */
+  function runFind(){
+    var mk = fMake.value, md = fModel.value, yr = fYear.value, cap = fPrice.value ? Number(fPrice.value) : null, city = fCity.value;
+    if (!mk || mk === "Other" || md === "Other"){ showSearching(city); return; }
+    var out = CARS.filter(function(c){
+      if (c.mk !== mk) return false;
+      if (md && c.md !== md) return false;
+      if (yr && c.y !== Number(yr)) return false;
+      if (cap != null && c.price > cap) return false;
+      if (city && c.city !== city) return false;
+      return true;
+    });
+    out.sort(function(a,b){ return a.price - b.price || a.miles - b.miles; });
+    if (!out.length){ showSearching(city); return; }
+    var head = "<h2>Options we found for you \u2014 <span>searched " + SEARCH_DATE + "</span></h2>"
+      + '<p class="cf-honest">We searched dealer websites across the Cape Coral &amp; Fort Myers area for cars matching your request. Listings, photos and prices belong to the dealers \u2014 tap through to see each car on the dealer\u2019s own site.</p>'
+      + CONVENTION
+      + '<p class="cf-summary">Showing ' + out.length + (out.length===1 ? " option" : " options") + " from our latest search.</p>";
+    showResults(head, out.map(cardHTML).join(""), DISCLAIMER);
+  }
+  $("cfFindBtn").addEventListener("click", runFind);
+
+  /* Starter chips */
+  var CHIPS = [
+    ["Toyota","RAV4","Fort Myers","Toyota RAV4 \u00b7 Fort Myers"],
+    ["Ford","F-150","Cape Coral","Ford F-150 \u00b7 Cape Coral"],
+    ["Tesla","Model 3","Fort Myers","Tesla Model 3 \u00b7 Fort Myers"],
+    ["Mazda","CX-5","Fort Myers","Mazda CX-5 \u00b7 Fort Myers"],
+    ["Jeep","Wrangler","Naples","Jeep Wrangler \u00b7 Naples"],
+    ["Kia","Telluride","Cape Coral","Kia Telluride \u00b7 Cape Coral"],
+    ["Nissan","Rogue","Fort Myers","Nissan Rogue \u00b7 Fort Myers"],
+    ["Chevrolet","Silverado 1500","Port Charlotte","Chevrolet Silverado \u00b7 Port Charlotte"]
+  ];
+  var chipsEl = $("cfChips");
+  CHIPS.forEach(function(ch){
+    var b = document.createElement("button");
+    b.type = "button"; b.className = "cf-chip"; b.textContent = ch[3];
+    b.addEventListener("click", function(){
+      fMake.value = ch[0]; fillModels(fMake, fModel); fModel.value = ch[1];
+      fYear.value = ""; fPrice.value = ""; fCity.value = ch[2];
+      runFind();
+    });
+    chipsEl.appendChild(b);
+  });
+
+  /* Door 2 — Compare */
+  function mineCardHTML(mine){
+    var q = "year=" + encodeURIComponent(mine.y) + "&make=" + encodeURIComponent(mine.mk) + "&model=" + encodeURIComponent(mine.md);
+    var facts = "<li>Price <b>" + fmtPrice(mine.price) + "</b></li>"
+      + (mine.miles != null ? "<li>Miles <b>" + fmtMiles(mine.miles, false) + "</b></li>" : "")
+      + "<li>Dealer <b>" + esc(mine.dealer || "Your find") + "</b></li>";
+    return '<article class="cf-card mine"><span class="cf-minetag">Your deal</span>'
+      + '<div class="car">' + mine.y + " " + esc(mine.mk) + " " + esc(mine.md) + "</div>"
+      + '<div class="price">' + fmtPrice(mine.price) + "<small>The car you already found</small></div>"
+      + '<ul class="cf-facts">' + facts + "</ul>"
+      + '<div class="cf-actions"><a class="cf-abtn cf-inspect" href="https://www.usautoinspection.com/book/?' + q + '">Inspect This Car Before You Buy<small>Pre-Purchase Inspection \u2014 from $280</small></a></div>'
+      + '<div class="cf-found">Entered by you just now</div></article>';
+  }
+  function runCompare(){
+    var mk = dMake.value, md = dModel.value, yr = dYear.value;
+    var price = parseFloat($("dPrice").value), milesRaw = $("dMiles").value, dealer = $("dDealer").value.trim();
+    if (!mk || mk === "Other" || !md || md === "Other" || !yr || !(price > 0)){ showSearching(""); return; }
+    var mine = { y:Number(yr), mk:mk, md:md, price:price, miles: milesRaw==="" ? null : Number(milesRaw), dealer: dealer };
+    var poolAll = CARS.filter(function(c){ return c.mk === mk && c.md === md; });
+    if (!poolAll.length){ showSearching(""); return; }
+    var sameYear = poolAll.filter(function(c){ return c.y === mine.y; });
+    var otherYears = sameYear.length === 0;
+    var pool = otherYears ? poolAll : sameYear;
+    var entries = pool.map(function(c){ return {mine:false, car:c}; });
+    entries.push({mine:true, car:mine});
+    entries.sort(function(a,b){
+      var pa = a.mine ? mine.price : a.car.price, pb = b.mine ? mine.price : b.car.price;
+      if (pa !== pb) return pa - pb;
+      var ma = a.mine ? (mine.miles||0) : a.car.miles, mb = b.mine ? (mine.miles||0) : b.car.miles;
+      return ma - mb;
+    });
+    var cheaper = pool.filter(function(c){ return c.price < mine.price; }).length;
+    var label = mine.y + " " + mk + " " + md;
+    var summary;
+    if (otherYears){
+      summary = "No other " + label + " turned up in our latest search \u2014 here are the other " + mk + " " + md + "s we found in the area, all years, lined up with yours.";
+    } else {
+      summary = "We found " + pool.length + " other " + label + (pool.length===1 ? "" : "s") + " at dealers in the area. "
+        + (cheaper > 0 ? cheaper + (cheaper===1 ? " is" : " are") + " listed below your price." : "None of the ones we found is listed below your price.");
+    }
+    var head = "<h2>Same year. Same model. <span>Every dealer in the area \u2014 compared.</span></h2>"
+      + '<p class="cf-summary">' + esc(summary) + "</p>" + CONVENTION;
+    var cards = entries.map(function(e){ return e.mine ? mineCardHTML(mine) : cardHTML(e.car); }).join("");
+    showResults(head, cards, DISCLAIMER);
+  }
+  $("cfDealBtn").addEventListener("click", runCompare);
+})();
+</script>
+</body>
+</html>
