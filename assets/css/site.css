@@ -1652,3 +1652,24 @@ header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16p
 .hdr-social a{width:24px;height:24px}
 .hdr-social a svg,.hdr-social a img{width:14px;height:14px}
 }
+
+/* ===== FINDINGS CARDS — one fixed size (Dec 24, 2026) =====
+   The findings grids (home #why-inspect, out-of-state #problems) sized each
+   card to its text: the two-paragraph Rebuilt titles card stood at 445px
+   against a 262px typical card on desktop (345px vs 212px on phone), and
+   the short cards carried the difference as dead space. Per the owner's
+   review-card standard: ONE fixed height per breakpoint fitted to this
+   grid's typical card (measured on live bytes), longer text clamps and
+   ONLY the Read more toggle expands the card; Read less restores it.
+   Desktop/tablet 280px with a 4-line clamp (fits the ~137px of card
+   chrome + 4 text lines + the toggle); phone 255px, 3-line clamp. */
+.findings-cards>.card{display:flex;flex-direction:column;height:280px}
+.findings-cards>.card>*{flex-shrink:0}
+.findings-cards .fc-text.is-clamped{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+.findings-cards>.card:has(> .fc-text:not(.is-clamped)):has(> .fc-toggle){height:auto}
+.fc-toggle{align-self:flex-start;display:inline-flex;align-items:center;gap:6px;margin-top:auto;padding:6px 12px;border:1px solid var(--line-soft);border-radius:999px;background:#fff;color:var(--ink);font:inherit;font-size:.85rem;font-weight:600;cursor:pointer;text-decoration:none}
+.fc-toggle::after{content:"▾";font-size:.75rem;line-height:1;transition:transform .2s ease}
+.fc-toggle[aria-expanded="true"]::after{transform:rotate(180deg)}
+.fc-toggle:hover{border-color:var(--gold);color:#101827}
+.fc-toggle:focus-visible{outline:2px solid var(--blue);outline-offset:2px}
+@media(max-width:759px){.findings-cards>.card{height:255px}.findings-cards .fc-text.is-clamped{-webkit-line-clamp:3}}
