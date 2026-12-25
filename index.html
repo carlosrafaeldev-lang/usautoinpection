@@ -188,6 +188,21 @@ window.dataLayer = window.dataLayer || [];
 .hero-home .hero-trust{margin-top:10px}
 .hero-home .hw-benefits{margin-top:6px}
 }
+
+/* ===== AUDIT FIX F0 — Dec 24, 2026 (late evening): phone hero height =====
+   On the owner's phone the 100svh hero-in min-height left a large empty
+   dark band between the benefits micro-line and the carousel (measured
+   at 412x915: micro-line bottom 644, carousel top 921 — a 277px gap).
+   On phone the hero-in now ends with its content: the micro-line
+   closes the composition and the carousel follows ~50px below it
+   (20px hero-in padding + the carousel's own 30px top margin).
+   The first-screen composition (eyebrow on one line, H1, subline,
+   Google pill, complete widget, micro-line) is unchanged; the desktop
+   min-height and the desktop geometry (micro-line 585 @1366,
+   carousel top 752 @700) are untouched. */
+@media(max-width:719px){
+.hero-home .hero-in{min-height:0;padding-bottom:20px}
+}
 </style>
 
 <style id="mockup-hero-crop">
