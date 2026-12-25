@@ -11,6 +11,44 @@
 
     function get(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
     function set(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+    function lget(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+    function lset(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+    function ldel(k) { try { localStorage.removeItem(k); } catch (e) {} }
+
+    // Internal-browser marker (Dec 25, 2026): the owner's own browsers
+    // register once by opening any site page with ?internal=1, which
+    // sets a persistent localStorage flag; ?internal=0 removes it.
+    // While the flag is set, every beacon carries i=1 and the server
+    // stores the row as internal so the owner's own visits never
+    // appear as client activity in alerts or the daily digest.
+    var internalParam = null;
+    try { internalParam = new URLSearchParams(location.search).get('internal'); } catch (e) { internalParam = null; }
+    if (internalParam === '1') {
+      lset('usai_internal', '1');
+      showInternalNotice(true);
+    } else if (internalParam === '0') {
+      ldel('usai_internal');
+      showInternalNotice(false);
+    }
+    var isInternal = lget('usai_internal') === '1';
+    function showInternalNotice(marked) {
+      try {
+        var show = function () {
+          if (document.getElementById('usai-internal-note')) return;
+          var d = document.createElement('div');
+          d.id = 'usai-internal-note';
+          d.setAttribute('role', 'status');
+          d.textContent = marked
+            ? 'Este navegador quedó marcado como interno — tus visitas no contarán como clientes.'
+            : 'Marcador interno eliminado — este navegador vuelve a contar como visita normal.';
+          d.style.cssText = 'position:fixed;left:50%;bottom:18px;transform:translateX(-50%);z-index:2147483647;background:#101827;color:#fff;font:600 14px/1.45 system-ui,-apple-system,Segoe UI,Roboto,sans-serif;padding:12px 18px;border-radius:10px;border:2px solid #C9A227;box-shadow:0 8px 28px rgba(0,0,0,.35);max-width:min(92vw,560px);text-align:center;';
+          document.body.appendChild(d);
+          setTimeout(function () { try { d.remove(); } catch (e) {} }, 7000);
+        };
+        if (document.body) show();
+        else document.addEventListener('DOMContentLoaded', show);
+      } catch (e) { /* silent */ }
+    }
 
     var sid = get('usai_sid');
     if (!sid) {
@@ -34,7 +72,7 @@
     }
     function send(t) {
       try {
-        var payload = JSON.stringify({ t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g });
+        var payload = JSON.stringify({ t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0 });
         var body = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
         if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, body)) return;
         fetch(ENDPOINT, { method: 'POST', body: body, keepalive: true }).catch(function () {});
