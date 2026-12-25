@@ -1,9 +1,19 @@
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/plusjakartasans-400-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:400;font-display:swap;src:url('../fonts/plusjakartasans-400.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/plusjakartasans-500-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:500;font-display:swap;src:url('../fonts/plusjakartasans-500.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/plusjakartasans-600-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:600;font-display:swap;src:url('../fonts/plusjakartasans-600.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/plusjakartasans-700-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:700;font-display:swap;src:url('../fonts/plusjakartasans-700.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/plusjakartasans-800-latin-ext.woff2') format('woff2');unicode-range:U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF}
+@font-face{font-family:'Plus Jakarta Sans';font-style:normal;font-weight:800;font-display:swap;src:url('../fonts/plusjakartasans-800.woff2') format('woff2');unicode-range:U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD}
 /* Self-hosted Roboto (Apache-2.0) — replaces the Google Fonts stylesheet chain.
    Files are the same woff2 Google serves for css2?family=Roboto:wght@400;500;700;900
    (one variable font per subset; per-weight files mirror Google's delivery). */
 /* roboto latin-ext 400 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -12,7 +22,7 @@
 }
 /* roboto latin 400 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 400;
   font-display: swap;
@@ -21,7 +31,7 @@
 }
 /* roboto latin-ext 500 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
@@ -30,7 +40,7 @@
 }
 /* roboto latin 500 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 500;
   font-display: swap;
@@ -39,7 +49,7 @@
 }
 /* roboto latin-ext 700 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -48,7 +58,7 @@
 }
 /* roboto latin 700 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 700;
   font-display: swap;
@@ -57,7 +67,7 @@
 }
 /* roboto latin-ext 900 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 900;
   font-display: swap;
@@ -66,7 +76,7 @@
 }
 /* roboto latin 900 */
 @font-face {
-  font-family: 'Roboto';
+  font-family: 'Plus Jakarta Sans';
   font-style: normal;
   font-weight: 900;
   font-display: swap;
@@ -79,7 +89,7 @@
    Inspection va con el color patriotico del pais y el diseno
    grafico de Google" — PATRIOTIC colors (vivid red primary,
    bright blue secondary, white) rendered through GOOGLE'S
-   GRAPHIC DESIGN grammar (white/#f8f9fa surfaces, Roboto,
+   GRAPHIC DESIGN grammar (white/#f8f9fa surfaces, Plus Jakarta Sans,
    pill buttons, 24px cards, Material shadows, clean type
    scale) — never Google blue as the identity color.
    Earlier formula: "mismo estilo actualizado con la estructura
@@ -126,7 +136,7 @@
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{
-  font-family:'Roboto',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
+  font-family:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',Arial,sans-serif;
   color:var(--ink); background:var(--bg); line-height:1.6; font-size:16px;
   padding-bottom:calc(var(--bar-h) + env(safe-area-inset-bottom,0px));
   -webkit-font-smoothing:antialiased;
@@ -983,14 +993,14 @@ body.hw-all-done .book-attention::before,body.hw-all-done .sticky-bar a.book::be
    Owner addition (Dec 4, 2026, 5:44 PM): the homepage hero also
    takes Lemon Squad's dark photographic background treatment. The
    photo is the existing real inspection asset
-   assets/img/proof-fort-myers-svr-dealer.jpg (2017 Jaguar F-TYPE SVR
+   assets/img/carousel-mclaren-750s.jpg (2017 Jaguar F-TYPE SVR
    at Porsche Fort Myers — dealer lettering and the
    Fort Myers sign in frame, hood open; full-build curation swap,
    Dec 4, 2026),
    dimmed under a navy overlay; the booking widget remains the
    bright white card and its CTA remains red. Homepage only. */
 .hero.hero-home{color:#fff;background-color:#050a14;
-  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");;background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/proof-fort-myers-svr-dealer.webp") type("image/webp"), url("../img/proof-fort-myers-svr-dealer.jpg") type("image/jpeg")).price-note{font-weight:800}.check{font-weight:700}
+  background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s.jpg");;background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s.webp") type("image/webp"), url("../img/carousel-mclaren-750s.jpg") type("image/jpeg")).price-note{font-weight:800}.check{font-weight:700}
   background-position:center 38%;background-repeat:no-repeat;background-size:cover}
 .hero-home .eyebrow-loc{color:#fff}
 .hero-home h1{color:#fff;text-shadow:0 2px 18px rgba(0,0,0,.38)}
@@ -1216,7 +1226,7 @@ section[id]{scroll-margin-top:88px}
    freeze the Book buttons' color transitions and break the measured
    anchor landing on #contact — the Fix 32/47 gates caught both.) */
 .footer-bottom a{text-decoration:underline;text-underline-offset:2px}
-@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/proof-fort-myers-svr-dealer.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/proof-fort-myers-svr-dealer.webp") type("image/webp"), url("../img/proof-fort-myers-svr-dealer.jpg") type("image/jpeg"))}}
+@media(max-width:720px){.hero.hero-home{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../img/carousel-mclaren-750s.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../img/carousel-mclaren-750s.webp") type("image/webp"), url("../img/carousel-mclaren-750s.jpg") type("image/jpeg"))}}
 /* ===== Fix 50 — FOOTER LINKS + SOCIAL ICONS, WHITE HEADINGS ON DARK BANDS, BLOG TINT (owner, Dec 7, 2026) =====
 Footer links were rendering as default browser blue/underlined on pages whose
 footer is a plain <footer> (not .site-footer) — notably the blog pages. This block
@@ -1450,7 +1460,7 @@ includes section: its area paragraphs get gold check marks without any wording c
 .hdr-call,.hdr-text{display:none}
 @media (min-width:721px){
 .site-header .wrap{flex-wrap:nowrap}
-.hdr-call,.hdr-text{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Roboto,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.hdr-call,.hdr-text{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Plus Jakarta Sans,Arial,sans-serif;text-decoration:none;white-space:nowrap}
 .hdr-call{background:#2563eb;color:#fff}
 .hdr-text{background:#fff;color:#0b1220;border:1px solid #cbd5e1}
 .hdr-social{display:none!important}
@@ -1557,4 +1567,88 @@ section[id]{scroll-margin-top:118px}
 @media(max-width:959px){
   .card .ic.ic-cond{background:#fef3c7}
   .card .ic.ic-no{background:#fee2e2}
+}
+
+/* ===== MOCKUP DESIGN LAYER — adopted type scale (NOTES §9) ===== */
+body{line-height:1.625}
+h2{font-size:24px;line-height:1.25;font-weight:700;letter-spacing:-.025em}
+@media(min-width:640px){h2{font-size:28px}}
+.btn{font-size:16px;font-weight:600}
+.hero h1{font-size:36px;line-height:1.08;font-weight:800;letter-spacing:-.035em}
+@media(min-width:640px){.hero h1{font-size:48px}}
+@media(min-width:1024px){.hero h1{font-size:54px}}
+.hero .sub{font-size:15px;line-height:1.625}
+@media(min-width:640px){.hero .sub{font-size:17px}}
+.eyebrow-loc{font-size:13px;font-weight:600}
+form label,.bk-field label,.field label{font-size:13px;font-weight:600}
+
+/* ===== MOCKUP DESIGN LAYER — desktop header quick links + brand fix (§8) ===== */
+.hq-nav{display:none}
+@media(min-width:1024px){
+  .hq-nav{display:flex;align-items:center;gap:15px;margin:0 auto 0 34px}
+  .hq-nav a{font-size:14px;font-weight:600;color:#1f2937;text-decoration:none;white-space:nowrap}
+  .hq-nav a:hover{color:#b8860b}
+}
+@media(min-width:1024px) and (max-width:1279px){
+  .hq-nav a:nth-child(n+5){display:none}
+  .hq-nav{gap:14px;margin-left:16px}
+}
+@media(min-width:1024px){
+  header .brand .b-name{font-size:1rem}
+  header .brand .b-tag{font-size:.52rem;letter-spacing:.05em}
+  .hq-nav{margin-left:40px}
+}
+@media(min-width:1024px) and (max-width:1279px){
+  .hq-nav{margin-left:26px}
+}
+
+/* ===== MOCKUP DESIGN LAYER — §8 text-color tokens + contrast fixes (Dec 24, 2026) =====
+   Token values per competitor-code-analysis ANALYSIS.md §8.1. --ink/--muted/--gold
+   are redefined to the token values (later :root wins); offenders measured in the
+   live contrast audit (evidence/contrast-audit-live.txt) are repointed below. */
+:root{--ink:#101827;--muted:#5B6B82;--gold:#C9A227;--gold-2:#C9A227;
+--navy:#101827;--navy-deep:#0B1220;--gold-token:#C9A227;--gold-hover-token:#B78F1D;
+--slate-token:#5B6B82;--slate-dark-token:#3D4B61;--border-token:#DBE1E8;--page-token:#F4F6F9}
+.stars,.hero-trust-card .hero-trust-stars{color:#B78F1D}
+p.hw-benefits{color:#3D4B61}
+.hero p.hw-benefits{color:#E8EDF3}
+.hw-field.is-done .hw-badge{background:#15803d;border-color:#15803d}
+.review-toggle:hover{color:#101827}
+.trust .t-item small{color:#3D4B61}
+
+/* ===== MOCKUP DESIGN LAYER — header buttons, Jakarta scale step (Dec 24, 2026) =====
+   Quick links sit at 14px/600; the header buttons take the same scale step:
+   14px/600, padding 9px 16px (from 15.2px/700, 11-12.5px x 18-22px, 42px tall). */
+header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
+.hp-header .hp-book{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
+
+/* ===== MOCKUP DESIGN LAYER — home reviews carousel (Dec 24, 2026) =====
+   One fixed, smaller card size (was 332px desktop / 357px phone, track-driven);
+   text clamps at 3 lines with Read more (toggle-only, per the /book/ standard);
+   "Read on Google" pinned to the card bottom via the flex column. */
+.rc-slide .review-card{display:flex;flex-direction:column;height:272px}
+.rc-slide .review-card>*{flex-shrink:0}
+.rc-slide .review-glink{padding:9px 18px}
+.rc-slide .review-card .review-glink{margin-top:auto}
+.review-text.is-clamped{-webkit-line-clamp:2}
+.rc-slide .review-card:has(> .review-text:not(.is-clamped)):has(> .review-toggle){height:auto}
+@media(max-width:760px){.rc-slide .review-card{height:292px}}
+
+/* ===== OWNER CORRECTION PASS — Dec 24, 2026 (§14): phone header social row =====
+   The Dec-9 follow-up block sized the five social circles at 22px with 3px
+   gaps and 13px glyphs: cramped on the owner's phone, and the Google icon
+   (an <img> among inline SVGs) rendered as a broken-image glyph because its
+   src was mangled (fixed in the header markup itself). Same five
+   destinations; the row now breathes: 26px circles, 5px gaps, 15px glyphs,
+   stepping down only under 380px. Appended last so it wins at equal
+   specificity over the Dec-9 block. */
+@media (max-width:720px){
+.hdr-social{gap:5px;margin-left:6px}
+.hdr-social a{width:26px;height:26px}
+.hdr-social a svg,.hdr-social a img{width:15px;height:15px}
+}
+@media (max-width:380px){
+.hdr-social{gap:3px}
+.hdr-social a{width:24px;height:24px}
+.hdr-social a svg,.hdr-social a img{width:14px;height:14px}
 }
