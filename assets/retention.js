@@ -63,7 +63,7 @@
         // visible one; after hours the honest closed line (already
         // visible) is the right message as-is.
         var l = prompt.querySelector('[data-owner-open]');
-        if (l && !l.hidden) l.textContent = 'Cars sell while buyers decide. If you\'d like an independent inspection before you commit, our team is here to help.';
+        if (l && !l.hidden) l.textContent = 'Cars sell fast. If you\'d like this one inspected before you decide, text or email us.';
       }
       // On phones, lift the prompt clear of any fixed bottom bar
       // (e.g. the /book/ sticky pay bar) so the two never overlap.
