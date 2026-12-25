@@ -49,6 +49,9 @@
   .cf-honest{ color:var(--cf-muted); font-size:14.5px; line-height:1.55; margin:8px 0 0; max-width:680px; }
   .cf-convention{ color:var(--cf-muted); font-size:13px; line-height:1.5; margin:6px 0 0; max-width:680px; }
   .cf-summary{ font-size:16px; color:var(--cf-ink); line-height:1.55; margin:10px 0 0; max-width:720px; }
+  .cf-nomatch{ background:#fff; border:1.5px dashed #b9c4d4; border-radius:16px; padding:22px 24px; margin-top:22px; max-width:720px; }
+  .cf-nomatch p{ font-size:16.5px; font-weight:700; color:var(--cf-ink); margin:0; line-height:1.5; }
+  .cf-nomatch small{ display:block; font-size:13.5px; color:var(--cf-muted); margin-top:6px; line-height:1.5; }
   .cf-cards{ display:grid; grid-template-columns:repeat(auto-fill,minmax(262px,1fr)); gap:16px; margin-top:22px; }
   .cf-card{ background:#fff; border:1px solid var(--cf-line); border-radius:16px; padding:20px; display:flex; flex-direction:column; box-shadow:0 8px 22px rgba(16,24,39,.07); }
   .cf-card .car{ font-size:17px; font-weight:800; line-height:1.3; color:var(--cf-ink); }
@@ -165,9 +168,10 @@
 
       <div class="cf-panel" id="cfPanelFind">
         <h2>What are you looking for?</h2>
-        <p class="cf-lede">Pick the car and your max price. The agent searches dealer websites in our seven service cities.</p>
+        <p class="cf-lede">Pick the car, a year range, and your max price and miles. The agent searches dealer websites in our seven service cities.</p>
         <form class="cf-form" id="cfFindForm">
-          <div class="cf-field"><label for="fYear">Year</label><select id="fYear"></select></div>
+          <div class="cf-field"><label for="fYearFrom">Year from</label><select id="fYearFrom"></select></div>
+          <div class="cf-field"><label for="fYearTo">Year to</label><select id="fYearTo"></select></div>
           <div class="cf-field"><label for="fMake">Make</label><select id="fMake"></select></div>
           <div class="cf-field"><label for="fModel">Model</label><select id="fModel"></select></div>
           <div class="cf-field"><label for="fPrice">Max price</label>
@@ -181,6 +185,16 @@
               <option value="40000">Up to $40,000</option>
               <option value="50000">Up to $50,000</option>
               <option value="75000">Up to $75,000</option>
+            </select>
+          </div>
+          <div class="cf-field"><label for="fMiles">Max miles</label>
+            <select id="fMiles">
+              <option value="">No max</option>
+              <option value="50000">Up to 50,000</option>
+              <option value="75000">Up to 75,000</option>
+              <option value="100000">Up to 100,000</option>
+              <option value="125000">Up to 125,000</option>
+              <option value="150000">Up to 150,000</option>
             </select>
           </div>
           <div class="cf-field"><label for="fCity">City</label>
@@ -1130,9 +1144,9 @@ var CARS = [
     if (mk){ var ot=document.createElement("option"); ot.value="Other"; ot.textContent="Other"; modelSel.appendChild(ot); }
   }
 
-  var fYear=$("fYear"), fMake=$("fMake"), fModel=$("fModel"), fPrice=$("fPrice"), fCity=$("fCity");
+  var fYearFrom=$("fYearFrom"), fYearTo=$("fYearTo"), fMake=$("fMake"), fModel=$("fModel"), fPrice=$("fPrice"), fMiles=$("fMiles"), fCity=$("fCity");
   var dYear=$("dYear"), dMake=$("dMake"), dModel=$("dModel");
-  fillYears(fYear, "Any year"); fillMakes(fMake); fillModels(fMake, fModel);
+  fillYears(fYearFrom, "Any"); fillYears(fYearTo, "Any"); fillMakes(fMake); fillModels(fMake, fModel);
   fillYears(dYear, null); fillMakes(dMake); fillModels(dMake, dModel);
   fMake.addEventListener("change", function(){ fillModels(fMake, fModel); });
   dMake.addEventListener("change", function(){ fillModels(dMake, dModel); });
@@ -1211,19 +1225,39 @@ var CARS = [
   });
 
   /* Door 1 — Find */
+  function showNoMatch(line, why, poolCount, what){
+    var head = "<h2>Options we found for you \u2014 <span>searched " + SEARCH_DATE + "</span></h2>"
+      + '<div class="cf-nomatch"><p>' + line + "</p>"
+      + "<small>Our latest search did find " + poolCount + (poolCount===1 ? " car" : " cars") + " (" + esc(what) + ") \u2014 " + why + "</small></div>";
+    showResults(head, "", DISCLAIMER);
+  }
   function runFind(){
-    var mk = fMake.value, md = fModel.value, yr = fYear.value, cap = fPrice.value ? Number(fPrice.value) : null, city = fCity.value;
+    var mk = fMake.value, md = fModel.value;
+    var yFrom = fYearFrom.value ? Number(fYearFrom.value) : null;
+    var yTo = fYearTo.value ? Number(fYearTo.value) : null;
+    var cap = fPrice.value ? Number(fPrice.value) : null;
+    var maxMiles = fMiles.value ? Number(fMiles.value) : null;
+    var city = fCity.value;
     if (!mk || mk === "Other" || md === "Other"){ showSearching(city); return; }
-    var out = CARS.filter(function(c){
+    if (yFrom != null && yTo != null && yFrom > yTo){ var sw = yFrom; yFrom = yTo; yTo = sw; }
+    var pool = CARS.filter(function(c){
       if (c.mk !== mk) return false;
       if (md && c.md !== md) return false;
-      if (yr && c.y !== Number(yr)) return false;
-      if (cap != null && c.price > cap) return false;
       if (city && c.city !== city) return false;
       return true;
     });
+    if (!pool.length){ showSearching(city); return; }
+    var what = mk + (md ? " " + md : "") + (city ? " in " + city : " across the area");
+    var ranged = pool.filter(function(c){
+      if (yFrom != null && c.y < yFrom) return false;
+      if (yTo != null && c.y > yTo) return false;
+      if (maxMiles != null && c.miles > maxMiles) return false;
+      return true;
+    });
+    if (!ranged.length){ showNoMatch("No cars in our latest run match that range \u2014 try widening it.", "just not inside the years or miles you picked. Set the year range or the max miles to Any and search again.", pool.length, what); return; }
+    var out = ranged.filter(function(c){ return cap == null || c.price <= cap; });
+    if (!out.length){ showNoMatch("No cars in our latest run match those filters \u2014 try widening them.", "just not under the max price you picked. Raise the max price and search again.", pool.length, what); return; }
     out.sort(function(a,b){ return a.price - b.price || a.miles - b.miles; });
-    if (!out.length){ showSearching(city); return; }
     var head = "<h2>Options we found for you \u2014 <span>searched " + SEARCH_DATE + "</span></h2>"
       + '<p class="cf-honest">We searched dealer websites across the Cape Coral &amp; Fort Myers area for cars matching your request. Listings, photos and prices belong to the dealers \u2014 tap through to see each car on the dealer\u2019s own site.</p>'
       + CONVENTION
@@ -1249,7 +1283,7 @@ var CARS = [
     b.type = "button"; b.className = "cf-chip"; b.textContent = ch[3];
     b.addEventListener("click", function(){
       fMake.value = ch[0]; fillModels(fMake, fModel); fModel.value = ch[1];
-      fYear.value = ""; fPrice.value = ""; fCity.value = ch[2];
+      fYearFrom.value = ""; fYearTo.value = ""; fPrice.value = ""; fMiles.value = ""; fCity.value = ch[2];
       runFind();
     });
     chipsEl.appendChild(b);
