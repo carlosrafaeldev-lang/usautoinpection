@@ -13,9 +13,6 @@
      promised or designed yet; the build phase wires the real reference from Square. */
   body{background:var(--bg-soft)}
   
-  .c-header{background:var(--navy);color:#fff;text-align:center;padding:30px 20px 26px}
-  .c-header .site-name{font-size:1.65rem;font-weight:900;letter-spacing:.01em;color:#fff}
-  .c-header p{margin-top:6px;color:var(--gold);font-size:.85rem;font-weight:700;letter-spacing:.18em}
   .c-wrap{max-width:720px;margin:0 auto;padding:36px 20px 56px}
   .c-card{background:#fff;border:1px solid var(--line-soft);border-radius:16px;box-shadow:var(--shadow-lg);padding:30px 26px;text-align:center}
   .c-check{width:74px;height:74px;border-radius:50%;background:var(--green-soft);border:2px solid var(--green);display:flex;align-items:center;justify-content:center;margin:0 auto 16px}
@@ -43,18 +40,48 @@
   .c-note{margin-top:22px;color:var(--muted);line-height:1.6;text-align:center}
   .c-foot{margin-top:26px;text-align:center;color:var(--muted);font-size:.92rem}
   .c-foot a{font-weight:700}
+  .c-another{margin-top:26px;text-align:center}
+  .c-another .btn{cursor:pointer}
 </style>
 </head>
 <body>
 
 
-<header class="c-header">
-  <div class="site-name">U.S. Auto Inspection</div>
-  <p>INSPECT BEFORE YOU INVEST!</p>
+<a class="skip-link" href="#main">Skip to main content</a>
+<header class="site-header hp-header">
+<div class="wrap header-in">
+<div class="brand">
+<a class="brand-logo" href="/" aria-label="U.S. Auto Inspection — home"><img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="48" height="48"></a>
+<div class="brand-col">
+<a class="brand-name" href="/"><span class="b-name">U.S. Auto Inspection</span><span class="b-tag">Inspect Before You Invest!</span></a>
+</div>
+</div><nav class="hq-nav" aria-label="Quick links"><a href="/pre-purchase-inspection-cape-coral/">Inspections</a><a href="/pricing/">Prices</a><a href="/sample-report/">Sample Report</a><a href="/reviews/">Reviews</a><a href="/#how-it-works">How It Works</a><a href="/#faq">FAQ</a></nav>
+<a class="hdr-call" href="tel:+12396725543" onclick="trackCallClick('header')">Call</a><a class="hdr-text" href="sms:+12396725543" onclick="trackTextClick('header')">Text</a><a class="btn btn-gold hp-book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('header')">Book</a>
+<a class="home-btn" href="/" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></a><nav class="hdr-social" aria-label="Social media"><a class="hdr-soc" href="https://www.facebook.com/usautoinspection" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M13.5 21v-7h2.41l.36-2.8H13.5V9.4c0-.81.23-1.36 1.39-1.36h1.5V5.56c-.26-.03-1.15-.11-2.18-.11-2.16 0-3.64 1.32-3.64 3.74v2.01H8.3V14h2.27v7h2.93z"/></svg></a><a class="hdr-soc" href="https://www.instagram.com/usautoinspection" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8Zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6Zm6.8-.3a1.24 1.24 0 1 1-2.48 0 1.24 1.24 0 0 1 2.48 0ZM12 4.2c-2.5 0-2.8 0-3.8.1a5.1 5.1 0 0 0-1.7.3 3.4 3.4 0 0 0-2 2 5.1 5.1 0 0 0-.3 1.7c-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8a5.1 5.1 0 0 0 .3 1.7 3.4 3.4 0 0 0 2 2 5.1 5.1 0 0 0 1.7.3c1 .1 1.3.1 3.8.1s2.8 0 3.8-.1a5.1 5.1 0 0 0 1.7-.3 3.4 3.4 0 0 0 2-2 5.1 5.1 0 0 0 .3-1.7c.1-1 .1-1.3.1-3.8s0-2.8-.1-3.8a5.1 5.1 0 0 0-.3-1.7 3.4 3.4 0 0 0-2-2 5.1 5.1 0 0 0-1.7-.3c-1-.1-1.3-.1-3.8-.1Z"/></svg></a><a class="hdr-soc" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" aria-label="Google Business Profile"><img src="/assets/img/google-logo.svg" alt="Google" width="13" height="13"></a><a class="hdr-soc" href="https://www.youtube.com/@u.s.autoinspection" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M21.6 8.2a2.8 2.8 0 0 0-2-2C17.9 5.8 12 5.8 12 5.8s-5.9 0-7.6.4a2.8 2.8 0 0 0-2 2A29 29 0 0 0 2 12a29 29 0 0 0 .4 3.8 2.8 2.8 0 0 0 2 2c1.7.4 7.6.4 7.6.4s5.9 0 7.6-.4a2.8 2.8 0 0 0 2-2A29 29 0 0 0 22 12a29 29 0 0 0-.4-3.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a class="hdr-soc" href="https://www.tiktok.com/@usautoinspection" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" width="13" height="13" fill="#fff" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.2-2.6 5.8-5.8 5.8S5 17.9 5 14.7s2.6-5.8 5.8-5.8c.3 0 .7 0 1 .1v3.1c-.3-.1-.6-.2-1-.2-1.5 0-2.8 1.3-2.8 2.8s1.3 2.8 2.8 2.8 2.8-1.2 2.8-2.8V3h3z"/></svg></a></nav><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
+</div>
 </header>
+<div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+<div class="mm-head"><span>U.S. Auto Inspection</span><button class="mm-close" aria-label="Close menu" onclick="toggleMobileMenu(false)">×</button></div>
+<a class="mm-link" href="/pricing/" onclick="toggleMobileMenu(false)" style="--i:1"><span class="mm-num" aria-hidden="true">01</span>Prices</a><a class="mm-link" href="/tesla-ev-inspection/" onclick="toggleMobileMenu(false)" style="--i:2"><span class="mm-num" aria-hidden="true">02</span>Tesla &amp; EV Inspection</a>
+<a class="mm-link" href="/#how-it-works" onclick="toggleMobileMenu(false)" style="--i:3"><span class="mm-num" aria-hidden="true">03</span>How It Works</a>
+<a class="mm-link" href="/sample-report/" onclick="toggleMobileMenu(false)" style="--i:4"><span class="mm-num" aria-hidden="true">04</span>See a Sample Report</a>
+<a class="mm-link" href="/buying-a-car-in-florida-from-out-of-state/" onclick="toggleMobileMenu(false)" style="--i:5"><span class="mm-num" aria-hidden="true">05</span>Buying From Out of State</a>
+<a class="mm-link" href="/reviews/" onclick="toggleMobileMenu(false)" style="--i:6"><span class="mm-num" aria-hidden="true">06</span>Google Reviews</a>
+<a class="mm-link" href="/#faq" onclick="toggleMobileMenu(false)" style="--i:7"><span class="mm-num" aria-hidden="true">07</span>FAQ</a>
+<a class="mm-link" href="/gallery/" onclick="toggleMobileMenu(false)" style="--i:8"><span class="mm-num" aria-hidden="true">08</span>Gallery</a>
+<a class="mm-link" href="/blog/" onclick="toggleMobileMenu(false)" style="--i:9"><span class="mm-num" aria-hidden="true">09</span>Blog</a> 
+<a class="mm-link" href="/locations/" onclick="toggleMobileMenu(false)" style="--i:10"><span class="mm-num" aria-hidden="true">10</span>Service Areas</a>
+<a class="mm-link" href="/coverage/" onclick="toggleMobileMenu(false)" style="--i:11"><span class="mm-num" aria-hidden="true">11</span>Licensed &amp; Insured</a>
+<a class="mm-link" href="https://app.usautoinspection.com/" onclick="toggleMobileMenu(false)" style="--i:12"><span class="mm-num" aria-hidden="true">12</span>Free Buyer Tools</a>
+<a class="mm-link" href="/become-an-inspector/" onclick="toggleMobileMenu(false)" style="--i:13"><span class="mm-num" aria-hidden="true">13</span>Become an Inspector</a>
+ <div class="mm-actions">
+  <a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="toggleMobileMenu(false);trackBookClick('mobile_menu')" style="--i:14">Book My Inspection</a>
+  <a class="btn btn-navy" href="tel:+12396725543" onclick="toggleMobileMenu(false)" style="--i:15">Call / Text</a>
+ </div>
+</div>
 
 
-<main class="c-wrap">
+<main class="c-wrap" id="main">
   <div class="c-card">
     <div class="c-check" aria-hidden="true">
       <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
@@ -89,15 +116,56 @@
       <p>You already told your seller that you purchased an independent inspection and that we would contact them to schedule. We take it from here: we contact your seller, set the appointment, and send you a scheduling email with the scheduled date and arrival window. That email will also ask you to help confirm with your seller that the vehicle will be ready — your direct contact helps guarantee it. If anything changes with the vehicle or the seller, just text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a>.</p>
     </div>
 
+    <div class="c-another">
+      <button type="button" class="btn btn-navy" id="bookAnother">Book another inspection</button>
+    </div>
+
     <p class="c-note">When the inspection is complete, your personal report link — the full report, 1-page summary, diagnostic report, photos and inspection videos — arrives by text and email, about two hours after the inspection is finished.</p>
   </div>
 
   <p class="c-foot">Questions about your order? <a href="sms:+12396725543">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
 </main>
 <script>
+function trackAction(){}
+function trackBookClick(){}
+function toggleMobileMenu(open){
+ var menu=document.getElementById('mobileMenu');
+ if(!menu)return;
+ var show=typeof open==='boolean'?open:!menu.classList.contains('open');
+ menu.classList.toggle('open',show);
+ menu.setAttribute('aria-hidden',show?'false':'true');
+ var btn=document.querySelector('.site-header .menu-btn');
+ if(btn)btn.setAttribute('aria-expanded',show?'true':'false');
+ document.body.classList.toggle('menu-open',show);
+ document.body.style.overflow=show?'hidden':'';
+ if(show)menu.scrollTop=0;
+}
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
+</script>
+<script>
 (function(){
   var d=null;
   try { d=JSON.parse(sessionStorage.getItem('inspConfirmation')||'null'); } catch(e){}
+  if(!d){
+    // Cross-session paid marker (Dec 24, 2026): a new tab or a later
+    // visit has no sessionStorage — render the same summary from the
+    // localStorage marker (7-day lifetime, the horizon written by
+    // /book/ at payment success). An expired marker is removed and
+    // treated as absent.
+    try {
+      var m=JSON.parse(localStorage.getItem('inspPaidMarker')||'null');
+      if(m && m.orderId && m.paidAt && (Date.now()-m.paidAt) <= 7*24*60*60*1000){ d=m; }
+      else if(m){ localStorage.removeItem('inspPaidMarker'); }
+    } catch(e){}
+  }
+  // The one clean escape: booking a SECOND car stays easy and
+  // deliberate — this clears the paid records and opens a fresh form.
+  var ba=document.getElementById('bookAnother');
+  if(ba){ ba.addEventListener('click', function(){
+    try { localStorage.removeItem('inspPaidMarker'); } catch(e){}
+    try { sessionStorage.removeItem('inspConfirmation'); } catch(e){}
+    window.location.href='/book/';
+  }); }
   if(!d){ var w=document.getElementById('cNameWrap'); if(w) w.style.display='none'; return; }
   function set(id,v){ var el=document.getElementById(id); if(el&&v) el.textContent=v; }
   set('cName', (d.name||'').split(' ')[0]);
