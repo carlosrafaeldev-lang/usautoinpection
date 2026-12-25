@@ -68,6 +68,21 @@
 
 @media(max-width:720px){.g-hero{background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),url("../assets/img/hero-bentley-m.jpg");background-image:linear-gradient(180deg,rgba(5,10,20,.88) 0%,rgba(5,10,20,.80) 44%,rgba(5,10,20,.91) 100%),image-set(url("../assets/img/hero-bentley-m.webp") type("image/webp"), url("../assets/img/hero-bentley-m.jpg") type("image/jpeg"))}}
 /* Fix 49: right-sized mobile hero variant */
+
+/* AUDIT FIX F4 (Dec 24, 2026): on phone the fixed bottom bar (64px) and its
+   "Book now" bubble covered the widget's benefits micro-line on first paint
+   (measured at 412x915: micro-line bottom 899; bar top 851; bubble top
+   ~815). Phone-only spacing trims — the same class as the home §14 fix —
+   raise the micro-line clear of both. Desktop untouched. */
+@media(max-width:719px){
+.g-hero{padding:18px 0 14px}
+.g-hero .eyebrow{margin-bottom:4px}
+.g-hero h1{line-height:1.12}
+.g-hero .lede{line-height:1.5}
+.g-chips{margin-top:10px;gap:8px}
+.g-chips a{padding:6px 14px}
+.hero-widget{margin-top:8px}
+}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"WebPage","name":"Pre-Purchase Inspection Photos — Inspections in Cape Coral, Fort Myers and Surrounding Areas","url":"https://www.usautoinspection.com/gallery/","description":"Findings from pre-purchase inspections in Cape Coral, Fort Myers and surrounding areas: leaks, rust, broken and worn parts, tires, brakes and batteries — plus cars of every brand, lift work, scans and measurements. No stock photos.","isPartOf":{"@type":"WebSite","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"}}
