@@ -79,6 +79,8 @@
       } catch (e) { /* silent */ }
     }
 
+    window.usaiTrack = function (t) { if (t === 'prompt_shown' || t === 'prompt_dismissed') send(t); };
+
     if (path === '/book/') {
       send('book_enter');
       var form = document.getElementById('payForm');
