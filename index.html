@@ -127,7 +127,7 @@ window.dataLayer = window.dataLayer || [];
 @media(min-width:720px){.hero-home .sub{font-size:17px}}
 .eyebrow-loc{font-size:12.5px;font-weight:600;margin:0 0 2px}
 .hero-home{padding-top:26px;padding-bottom:24px}
-@media(min-width:720px){.hero-home{padding-top:20px;padding-bottom:28px}}
+@media(min-width:720px){.hero-home{padding-top:12px;padding-bottom:28px}}
 .hero-home .hero-in>*+*{margin-top:10px}
 .hero-home .hero-widget{margin-top:16px;padding:14px 16px}
 .hero-home .hw-field select{height:48px}
@@ -140,7 +140,7 @@ window.dataLayer = window.dataLayer || [];
    below the fold. The sticky pay bar belongs to the embedded-form system
    the /book/ build removes; hidden here as in the restructured mockup. */
 .hero-home .hero-in{min-height:calc(100svh - 123px)}
-@media(min-width:720px){.hero-home .hero-in{min-height:calc(100svh - 95px)}}
+@media(min-width:720px){.hero-home .hero-in{min-height:calc(100svh - 87px)}}
 .sticky-pay{display:none!important}
 
 /* ===== OWNER CORRECTION — Dec 24, 2026 (evening): raise the hero CONTENT
@@ -153,11 +153,21 @@ window.dataLayer = window.dataLayer || [];
    raised (−141→−95) so the freed room reappears under the micro-line
    as photo breathing space: the section height and the carousel's start
    below the 700px fold are exactly as published. Phone rules
-   untouched. */
+   untouched.
+   SECOND RAISE (same evening): on the owner's screen the effective
+   height is ~600px and the line still clipped at the edge ("todavía
+   se corta"). The stack is compressed another −25px at the micro-line
+   (section top padding 20→12; hero-in padding-top 9→5; sibling gaps
+   8→6; widget margin 13→10, padding 13→11) and the min-height
+   constant is raised again (−95→−87) to absorb the section-padding
+   trim, so the micro-line lands at 585px — fully visible with air
+   at a 600px viewport — while hero-in bottom (708), section height
+   (1167) and carousel top (752) at the 700px reference remain
+   exactly as published. Phone rules still untouched. */
 @media(min-width:720px){
-.hero-home .hero-in{padding-top:9px!important}
-.hero-home .hero-in>*+*{margin-top:8px}
-.hero-home .hero-widget{margin-top:13px;padding:13px 16px}
+.hero-home .hero-in{padding-top:5px!important}
+.hero-home .hero-in>*+*{margin-top:6px}
+.hero-home .hero-widget{margin-top:10px;padding:11px 16px}
 }
 
 /* ===== OWNER CORRECTION PASS — Dec 24, 2026 (§14), phone hero =====
