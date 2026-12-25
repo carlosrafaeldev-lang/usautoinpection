@@ -203,6 +203,22 @@ window.dataLayer = window.dataLayer || [];
 @media(max-width:719px){
 .hero-home .hero-in{min-height:0;padding-bottom:20px}
 }
+
+/* ===== AUDIT FIX F0b — Dec 24, 2026 (late evening): phone DESKTOP-MODE
+   band (720–1023px) =====
+   With the phone browser's "Desktop site" mode ON, the layout viewport
+   is ~980px wide but its CSS height is inflated by the ~0.42 scale.
+   The F0 fix only covered max-width:719px, so at 980 the >=720 rule
+   still stretched hero-in to calc(100svh - 87px): measured at
+   980x1900 (live bytes) hero-in height 1813px, micro-line bottom 585,
+   carousel top 1952 — a 1367px empty dark band (owner's screenshot,
+   9:44 PM). In the 720–1023 band the hero-in now ends with its
+   content, exactly as on phone: the carousel follows ~50px below the
+   micro-line. True phone (<=719) and real desktop (>=1024, micro-line
+   585 / carousel 752 @1366x700) are untouched. */
+@media(min-width:720px) and (max-width:1023px){
+.hero-home .hero-in{min-height:0;padding-bottom:20px}
+}
 </style>
 
 <style id="mockup-hero-crop">
