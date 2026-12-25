@@ -21,6 +21,7 @@
 <link rel="icon" href="../assets/img/logo.jpg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="../assets/css/site.css?v=202612204">
+<link rel="stylesheet" href="/assets/css/retention.css">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Pre-Purchase Inspection Prices — Cape Coral & Fort Myers","url":"https://www.usautoinspection.com/pricing/","description":"Prices for U.S. Auto Inspection: the $280 flat pre-purchase inspection and everything it includes, the $25 VIN Review, the $9.99 DIY Guide, and the free Used Car Buyer Assistant.","isPartOf":{"@type":"WebSite","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Service","name":"Pre-Purchase Inspection Prices — Cape Coral & Fort Myers","serviceType":"Mobile pre-purchase vehicle inspection","provider":{"@type":"AutoRepair","name":"U.S. Auto Inspection","url":"https://www.usautoinspection.com/","telephone":"+1-239-672-5543","address":{"@type":"PostalAddress","addressLocality":"Cape Coral","addressRegion":"FL"}},"areaServed":["Cape Coral, FL","Fort Myers, FL","Estero, FL","Bonita Springs, FL","Punta Gorda, FL","Naples, FL","Port Charlotte, FL","Lehigh Acres, FL"],"hasOfferCatalog":{"@type":"OfferCatalog","name":"Prices","itemListElement":[{"@type":"Offer","name":"Pre-Purchase Inspection","price":"280","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"Pre-Purchase Inspection"}},{"@type":"Offer","name":"VIN Review","price":"25","priceCurrency":"USD","itemOffered":{"@type":"Service","name":"VIN Review"}},{"@type":"Offer","name":"DIY Used Car Inspection Guide","price":"9.99","priceCurrency":"USD","itemOffered":{"@type":"Product","name":"DIY Used Car Inspection Guide"}}]}}</script>
 <!-- Google Tag Manager -->
@@ -209,6 +210,18 @@ window.dataLayer = window.dataLayer || [];
 </div>
 </div>
 </section>
+<section class="section owner-strip"><div class="wrap">
+<div class="owner-card" data-owner-card>
+  <div class="oc-avatar" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="#C9A227" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" focusable="false"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div>
+  <div class="oc-main">
+    <h3 class="oc-title">Not sure yet? Talk with a real person.</h3>
+    <p class="oc-body">The owner reads and replies to these messages himself — no bots, no call center, no pressure. Text us the car you're looking at, or just ask what's on your mind.</p>
+    <p class="oc-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20I%27m%20looking%20at%20a%20used%20car%20in%20the%20Cape%20Coral%20%2F%20Fort%20Myers%20area%20and%20I%20have%20a%20question%20before%20I%20book%20an%20inspection.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a><a class="oc-btn oc-btn-mail" href="mailto:mflautomotivegroup@gmail.com">Email Us</a></p>
+    <p class="oc-line" data-owner-open>Mon–Fri · 8 AM–4 PM</p>
+    <p class="oc-line" data-owner-closed hidden>We're closed right now (Mon–Fri, 8 AM–4 PM) — but text or email anyway. Your message lands on the owner's phone, and he replies the next business morning.</p>
+  </div>
+</div>
+</div></section>
 <section class="section soft" id="inspection">
 <div class="wrap">
 <div class="card reveal">
@@ -448,5 +461,13 @@ updateDealerLabels();
 <script>(function(){document.documentElement.classList.add('js');var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e);});})();</script>
 
 <script src="/assets/track.js" defer></script>
+<script src="/assets/retention.js" defer></script>
+<div class="owner-prompt" id="ownerPrompt" hidden role="dialog" aria-label="Questions before you book? Talk with a real person">
+  <button type="button" class="op-close" id="ownerPromptClose" aria-label="Dismiss">&times;</button>
+  <h3 class="op-title" data-op-title>Questions before you book?</h3>
+  <p class="op-line" data-owner-open>Talk with a real person — the owner reads and replies himself. No bots, no pressure.</p>
+  <p class="op-line" data-owner-closed hidden>We're closed right now — text or email and the owner replies the next business morning.</p>
+  <p class="op-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20I%27m%20looking%20at%20a%20used%20car%20in%20the%20Cape%20Coral%20%2F%20Fort%20Myers%20area%20and%20I%20have%20a%20question%20before%20I%20book%20an%20inspection.">Text Us</a><span class="op-alt"><a href="tel:+12396725543">Call</a> · <a href="mailto:mflautomotivegroup@gmail.com">Email</a></span></p>
+</div>
 </body>
 </html>
