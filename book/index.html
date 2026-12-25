@@ -1858,6 +1858,8 @@ function inspToggleReview(btn) {
   var paying = false;
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
+    window.__bookPayAttempt = true; // a pay attempt has begun: arms the
+    // leave warning at the payment step (owner rule, Dec 24, 2026).
     if (paying) return;
     if (!validateGate()) { showStatus('Please complete the required fields, pick the city where the car is, and accept the Terms & Conditions.'); return; }
     paying = true;
@@ -2081,18 +2083,38 @@ function inspToggleReview(btn) {
   }
   if(wrap) wrap.addEventListener('click', showHint);
   if(sticky) sticky.addEventListener('click', showHint);
-  // Leave-order retention (Addition 15): the draft lives in localStorage
-  // (this device, 7 days, cleared on payment by the payform patch);
-  // exit intent / back button show the modal at most once per session;
-  // beforeunload guards tab close, refresh and address-bar exits.
+  // Leave-order retention (Addition 15, narrowed by the owner Dec 24,
+  // 2026, 8:43 PM ET): the leave warning engages ONLY at Step 5 -- Card
+  // Payment. Filling or browsing Steps 1-4 NEVER arms any prompt or
+  // modal, data or not: menu, logo and links leave silently at those
+  // stages. The draft still autosaves to localStorage (this device,
+  // 7 days, cleared on payment by the payform patch) -- silently, with
+  // no prompt attached. The trigger is ENGAGEMENT with the payment
+  // step: a pointer or focus interaction inside the payment section,
+  // focus entering Square's card iframe (the card fields are iframes;
+  // their content cannot be read, so engagement is detected, never
+  // card data), or a pay attempt (the payform submit handler sets
+  // window.__bookPayAttempt). Once engaged: exit intent / back button
+  // show the modal at most once per session; beforeunload guards tab
+  // close, refresh and address-bar exits. After a completed payment
+  // (window.__bookPaid) nothing ever prompts -- the wipe flow governs.
   var leaveModal = el('leaveModal'), leaveSrc = 'intent', leaving = false;
-  function isDirty(){
-    for (var i = 0; i < IDS.length; i++){ var e2 = el(IDS[i]); if (e2 && e2.value && e2.value.trim() !== '') return true; }
-    var t2 = el('terms'); return !!(t2 && t2.checked);
+  var payEngaged = false;
+  function engagePay(){ payEngaged = true; }
+  function payStepEngaged(){ return payEngaged || window.__bookPayAttempt === true; }
+  var cardBox2 = el('card-container');
+  var paySec = cardBox2 ? (cardBox2.closest('.form-section') || cardBox2.parentElement) : null;
+  if (paySec){
+    paySec.addEventListener('pointerdown', engagePay, true);
+    paySec.addEventListener('focusin', engagePay);
   }
+  window.addEventListener('blur', function(){
+    var a = document.activeElement;
+    if (a && a.tagName === 'IFRAME' && cardBox2 && cardBox2.contains(a)) engagePay();
+  });
   function leaveShown(){ try { return sessionStorage.getItem('bookLeaveShown') === '1'; } catch(e){ return false; } }
   function showLeave(src){
-    if (window.__bookPaid || leaving || !leaveModal || !leaveModal.hidden || !isDirty() || leaveShown()) return false;
+    if (window.__bookPaid || leaving || !leaveModal || !leaveModal.hidden || !payStepEngaged() || leaveShown()) return false;
     leaveSrc = src;
     try { sessionStorage.setItem('bookLeaveShown', '1'); } catch(e){}
     leaveModal.hidden = false;
@@ -2102,17 +2124,22 @@ function inspToggleReview(btn) {
   function hideLeave(){ if (leaveModal) leaveModal.hidden = true; }
   document.addEventListener('mouseleave', function(e){ if (e.clientY <= 0) showLeave('intent'); });
   try { history.pushState({bookGuard: 1}, ''); } catch(e){}
-  window.addEventListener('popstate', function(){ if (leaving || window.__bookPaid) return; showLeave('back'); });
+  window.addEventListener('popstate', function(){
+    if (leaving || window.__bookPaid) return;
+    if (payStepEngaged()){ showLeave('back'); }
+    else { history.back(); }
+    // Not engaged: the guard entry absorbed the press, so hand the
+    // navigation back -- Back leaves silently, as at every
+    // pre-payment stage.
+  });
   window.addEventListener('beforeunload', function(e){
-    if (window.__bookPaid || leaving || !isDirty()) return;
+    if (window.__bookPaid || leaving || !payStepEngaged()) return;
     e.preventDefault(); e.returnValue = '';
   });
   var stayBtn = el('leaveStay'), leaveBtn = el('leaveLeave');
   if (stayBtn) stayBtn.addEventListener('click', function(){
     hideLeave();
     try { history.pushState({bookGuard: 1}, ''); } catch(e){}
-    var m = missing();
-    if (m.length){ var t3 = el(m[0][1]); if (t3) t3.focus(); }
   });
   if (leaveBtn) leaveBtn.addEventListener('click', function(){
     hideLeave();
