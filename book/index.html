@@ -313,6 +313,11 @@ window.dataLayer = window.dataLayer || [];
   .leave-card h2{margin:0 0 8px;font-size:1.35rem}
   .leave-card p{margin:0;color:var(--muted,#64748b)}
   .leave-actions{display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+  .pay-rescue{margin-top:16px;border:1px solid var(--line-soft,#e2e8f0);border-left:4px solid var(--gold,#c9a227);border-radius:12px;padding:16px 18px;background:#fff;text-align:left}
+  .pay-rescue[hidden]{display:none}
+  .pay-rescue .pr-title{margin:0 0 6px;font-size:1rem;color:var(--ink,#101827)}
+  .pay-rescue .pr-body{margin:0 0 6px;color:var(--muted,#64748b);line-height:1.5}
+  .pay-rescue .pr-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
 </style>
 <style id="sample-modal-css">
   .sample-modal{position:fixed;inset:0;z-index:320;background:rgba(15,23,42,.6);display:flex;align-items:center;justify-content:center}
@@ -1010,7 +1015,13 @@ function toggleMobileMenu(open){
         <div class="pay-btn-wrap" id="payBtnWrap"><button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button></div>
         <p id="payStatus" class="pay-status" role="alert"></p>
           <ul class="trust-row" aria-label="Why book with us"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul>
-        <div id="gateHint" class="gate-hint" hidden role="alert"></div></div>
+        <div id="gateHint" class="gate-hint" hidden role="alert"></div>
+        <div id="payRescue" class="pay-rescue" hidden role="alert">
+          <h4 class="pr-title">Your payment could not be completed.</h4>
+          <p class="pr-body">Contact us and we will complete your booking for you.</p>
+          <p class="pr-body">Your information is saved — there is no need to start over.</p>
+          <p class="pr-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20my%20payment%20could%20not%20be%20completed%20on%20the%20booking%20page.%20Please%20help%20me%20complete%20my%20booking.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a><a class="oc-btn oc-btn-mail" href="mailto:mflautomotivegroup@gmail.com">Email Us</a></p>
+        </div></div>
 
         
       </form>
@@ -1874,14 +1885,42 @@ function inspToggleReview(btn) {
     try { window.localStorage.removeItem('bookFormState'); } catch (e) {}
     try { window.sessionStorage.removeItem('bookLeaveShown'); } catch (e) {}
   }
+  // Payment measurement + failure rescue (Dec 25, 2026) — see the
+  // patch note in build_book.py. Fire-and-forget only.
+  function trackPay(t, d) { try { if (window.usaiTrack) window.usaiTrack(t, d); } catch (e) {} }
+  function payFailCategory(code) {
+    var c = String(code || '').toUpperCase();
+    if (c.indexOf('INSUFFICIENT') !== -1) return 'insufficient_funds';
+    if (c.indexOf('EXPIRED') !== -1) return 'card_expired';
+    if (c.indexOf('CVV') !== -1 || c.indexOf('VERIFICATION') !== -1 || c.indexOf('ADDRESS') !== -1) return 'verification_failed';
+    if (c.indexOf('DECLIN') !== -1) return 'card_declined';
+    if (c.indexOf('INVALID') !== -1) return 'invalid_card';
+    return 'unknown';
+  }
+  function showPayRescue() { var r = document.getElementById('payRescue'); if (r) r.hidden = false; }
+  function hidePayRescue() { var r = document.getElementById('payRescue'); if (r) r.hidden = true; }
+  function reportFieldErrors() {
+    var bad = [];
+    var isDealerNow = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+    var req = ['firstName', 'lastName', 'phone', 'email', 'year', 'mileage', 'carStreet', 'carZip']
+      .concat(isDealerNow ? ['salesperson', 'salespersonPhone'] : ['sellerName', 'sellerPhone']);
+    req.forEach(function (id) { if (!fieldFilled(id)) bad.push(id); });
+    if (!citySel.value) bad.push('city');
+    if (effectiveMake() === '') bad.push(makeSel.value === 'Other' ? 'makeOther' : 'make');
+    if (effectiveModel() === '') bad.push(modelSel.value === 'Other' ? 'modelOther' : 'model');
+    if (!terms.checked) bad.push('terms');
+    bad.forEach(function (id) { trackPay('field_error', id); });
+  }
+  var payAttemptBegan = false, payFailCat = 'unknown';
   var paying = false;
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     window.__bookPayAttempt = true; // a pay attempt has begun: arms the
     // leave warning at the payment step (owner rule, Dec 24, 2026).
     if (paying) return;
-    if (!validateGate()) { showStatus('Please complete the required fields, pick the city where the car is, and accept the Terms & Conditions.'); return; }
+    if (!validateGate()) { try { reportFieldErrors(); } catch (e) {} showStatus('Please complete the required fields, pick the city where the car is, and accept the Terms & Conditions.'); return; }
     paying = true;
+    payAttemptBegan = true; payFailCat = 'unknown'; hidePayRescue(); trackPay('pay_attempt');
     payBtn.disabled = true; if (stickyBtn) stickyBtn.disabled = true;
     var label = payBtn.textContent;
     payBtn.textContent = 'Processing…'; if (stickyBtn) stickyBtn.textContent = 'Processing…';
@@ -1892,6 +1931,7 @@ function inspToggleReview(btn) {
       var ts = await inspTsEnsureFresh();
       if (!ts.token && !isTsFallback(ts.status)) {
         var gateErr = new Error('Please complete the security check above, then press Pay again.');
+        payFailCat = 'verification_failed';
         gateErr.noReset = true;
         throw gateErr;
       }
@@ -1911,20 +1951,24 @@ function inspToggleReview(btn) {
         notes: val('notes'), gclid: readGclid(), fieldRef: '',
         termsAccepted: document.getElementById('terms').checked === true, termsVersion: '2026-12'
       };
+      payFailCat = 'network_or_technical';
       var or = await fetchJson(WORKER + '/inspection/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) },
         30000, 'We could not reach the checkout service. Please check your connection and try again — no charge was made.');
-      if (!or.ok) throw new Error(or.error || 'Unable to start checkout. Please try again.');
-      if (!card) throw new Error('The secure card form is still loading — please wait a moment and try again.');
+      if (!or.ok) { payFailCat = 'unknown'; throw new Error(or.error || 'Unable to start checkout. Please try again.'); }
+      if (!card) { payFailCat = 'network_or_technical'; throw new Error('The secure card form is still loading — please wait a moment and try again.'); }
       var tok = await card.tokenize();
-      if (tok.status !== 'OK') throw new Error((tok.errors && tok.errors[0] && tok.errors[0].message) || 'Please check your card details.');
+      if (tok.status !== 'OK') { payFailCat = payFailCategory(tok.errors && tok.errors[0] && tok.errors[0].code); throw new Error((tok.errors && tok.errors[0] && tok.errors[0].message) || 'Please check your card details.'); }
+      payFailCat = 'network_or_technical';
       var pr = await fetchJson(WORKER + '/inspection/pay', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ orderId: or.orderId, accessToken: or.accessToken, sourceId: tok.token, turnstileToken: ts.token, turnstileStatus: ts.status }) },
         60000, 'We could not confirm the payment result. Please do not pay again yet — if a charge went through, we will confirm it by text and email. If you hear nothing shortly, text us at (239) 672-5543.',
         'This is taking longer than usual and we could not confirm the result. Please do not pay again yet — if a charge went through, we will confirm it by text and email. If you hear nothing shortly, text us at (239) 672-5543.');
       if (!pr.ok) {
         if (pr.error && /security verification/i.test(pr.error)) {
+          payFailCat = 'verification_failed';
           inspTsReset();
           throw new Error('The security check expired before the payment went through — it has been refreshed. Please press Pay again. No charge was made.');
         }
+        payFailCat = 'unknown';
         throw new Error(pr.error || 'Payment could not be completed.');
       }
       if (pr.state === 'paid') {
@@ -1951,10 +1995,12 @@ function inspToggleReview(btn) {
       if (pr.state === 'processing') {
         showStatus('Your payment is being confirmed — please do not pay again. If you do not hear from us shortly, text us at (239) 672-5543.', 'info');
       } else {
+        payFailCat = 'unknown';
         throw new Error('Your card was not charged. Please check the card details and try again.');
       }
     } catch (err) {
       showStatus((err && err.message) ? err.message : 'Something went wrong. Please try again, or text us at (239) 672-5543.');
+      if (payAttemptBegan) { trackPay('pay_failed', payFailCat); showPayRescue(); }
       // Whatever failed, the Turnstile token that went out is consumed
       // (or worthless): reset the widget so the next press of Pay starts
       // from a fresh challenge instead of resending a dead token.
@@ -1980,6 +2026,7 @@ function inspToggleReview(btn) {
     // and the saved draft are untouched — only the payment UI resets.
     paying = false;
     if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+    hidePayRescue();
     updatePrice();
     validateGate();
   });
@@ -2119,7 +2166,13 @@ function inspToggleReview(btn) {
   // (window.__bookPaid) nothing ever prompts -- the wipe flow governs.
   var leaveModal = el('leaveModal'), leaveSrc = 'intent', leaving = false;
   var payEngaged = false;
-  function engagePay(){ payEngaged = true; }
+  function engagePay(){
+    // pay_step (Dec 25, 2026): the SAME engagement that arms the
+    // leave warning is the measurement's "reached the card step"
+    // signal — fired once, fire-and-forget, only when it first arms.
+    if (!payEngaged) { try { if (window.usaiTrack) window.usaiTrack('pay_step'); } catch(e){} }
+    payEngaged = true;
+  }
   function payStepEngaged(){ return payEngaged || window.__bookPayAttempt === true; }
   var cardBox2 = el('card-container');
   var paySec = cardBox2 ? (cardBox2.closest('.form-section') || cardBox2.parentElement) : null;
@@ -2164,6 +2217,55 @@ function inspToggleReview(btn) {
     hideLeave();
     if (leaveSrc === 'back'){ leaving = true; history.back(); }
   });
+  // Sample views (Dec 25, 2026): opening the on-page sample modal is
+  // a sample_view with source 'modal' — fire-and-forget via the
+  // beacon, once per click (the digest counts sessions, not clicks).
+  var sampleBtn2 = el('sampleOpen');
+  if (sampleBtn2) sampleBtn2.addEventListener('click', function(){
+    try { if (window.usaiTrack) window.usaiTrack('sample_view', 'modal'); } catch(e){}
+  });
+  // Step progression (Dec 25, 2026): one step_reached event per form
+  // step per session, fired as each step section first enters the
+  // viewport. The five step sections are the ones carrying a
+  // .form-step head, in DOM order = steps 1..5. Abandonment needs no
+  // event of its own: the digest derives it from the deepest step a
+  // session reached. Fire-and-forget; a missing beacon loses the
+  // event silently after a short retry window, never an error.
+  (function(){
+    try {
+      if (!('IntersectionObserver' in window)) return;
+      var heads = form.querySelectorAll('.form-step');
+      if (!heads.length) return;
+      var doneSteps = {};
+      try { (JSON.parse(sessionStorage.getItem('usai_steps') || '[]')).forEach(function(n){ doneSteps[n] = true; }); } catch(e){}
+      function fireStep(n){
+        var tries = 0;
+        (function go(){
+          if (window.usaiTrack) { window.usaiTrack('step_reached', n); return; }
+          if (++tries < 15) setTimeout(go, 200);
+        })();
+      }
+      var ioSteps = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if (!en.isIntersecting) return;
+          var n = en.target.getAttribute('data-step-n');
+          if (!n || doneSteps[n]) return;
+          doneSteps[n] = true;
+          try { sessionStorage.setItem('usai_steps', JSON.stringify(Object.keys(doneSteps))); } catch(e){}
+          fireStep(n);
+          ioSteps.unobserve(en.target);
+        });
+      }, { threshold: 0.2 });
+      var stepCount = 0;
+      heads.forEach(function(h){
+        var sec = h.closest ? h.closest('.form-section') : null;
+        if (!sec) return;
+        stepCount++;
+        sec.setAttribute('data-step-n', String(stepCount));
+        if (!doneSteps[String(stepCount)]) ioSteps.observe(sec);
+      });
+    } catch(e){}
+  })();
   syncOff();
 })();
 </script>
