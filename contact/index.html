@@ -28,7 +28,6 @@
   @media(max-width:640px){.lead-card{padding:22px 18px 26px}}
   .lead-card h2{margin-top:2px}
   .lead-framing{margin-top:12px;font-size:1.06rem;font-weight:700;color:var(--ink);background:#eef7f1;border:1px solid #b9dfc6;border-left:5px solid #1e7a46;border-radius:12px;padding:12px 16px}
-  .lead-sub{margin-top:12px;color:var(--muted)}
   .form-step{display:flex;align-items:center;gap:10px;margin:22px 0 4px}
   .form-step-badge{background:var(--navy,#0f2040);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
   .form-step-name{font-weight:800;font-size:1.02rem;color:var(--ink,#101827)}
@@ -133,7 +132,6 @@ window.dataLayer = window.dataLayer || [];
     <div class="lead-card">
       <h2>Contact Us</h2>
       <p class="lead-framing">Send us the details — no payment and no obligation. You only pay once your inspection is confirmed.</p>
-      <p class="lead-sub">This works the way our requests have always worked: send the details, and we reply with your quote and the available times. Ready to book right now instead? <a href="https://www.usautoinspection.com/book/">Book and pay online</a> — it takes about two minutes.</p>
 
       <form id="leadForm" novalidate>
         <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
@@ -157,7 +155,7 @@ window.dataLayer = window.dataLayer || [];
           </div>
           <div class="form-field">
             <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" placeholder="john@example.com" autocomplete="email" required aria-required="true">
+            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true">
           </div>
         </div></div>
 
@@ -347,14 +345,6 @@ Anything we should know about the car or your questions:</textarea>
 </section>
 
 <!-- ================= BOOK BAND ================= -->
-<section class="section band-navy">
-  <div class="wrap center">
-    <p class="eyebrow">Already Decided?</p>
-    <h2>The Fastest Way to Book Is Online</h2>
-    <p class="lede">Booking is online and takes about two minutes: tell us the vehicle and where it is, book and pay, and we contact the seller right after your payment to set up the inspection — same-day or next-day, subject to availability. The message form above is for questions; if you're ready, skip straight to booking.</p>
-    <p style="margin-top:24px"><a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('contact_page_cta')">Book My Inspection</a></p>
-  </div>
-</section>
 
 <section class="section" style="padding-top:34px;padding-bottom:34px">
   <div class="wrap">
