@@ -112,7 +112,7 @@
     // Page-driven events (retention prompt, /book/ payment + step +
     // sample hooks, form field errors) come through this forwarder;
     // anything not on the list is ignored.
-    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer'];
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit'];
     window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
 
     // Once-per-session guards for the repeatable content events.
@@ -152,7 +152,9 @@
     }
 
     // CTA clicks (delegated, capture phase): tel: -> cta_call,
-    // sms: -> cta_text, mailto: -> cta_email, links into /book/ ->
+    // sms: -> cta_text, mailto: -> cta_email, the contact card's
+    // Message button (.oc-btn-mail, now a /contact/ link) -> cta_email,
+    // links into /book/ ->
     // cta_book. The same handler watches the "Read more" expansion
     // buttons (review cards + findings cards): a click that EXPANDS
     // (aria-expanded not yet true) fires read_more once per card per
@@ -184,7 +186,8 @@
         var a = t && t.closest ? t.closest('a') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (href.indexOf('tel:') === 0) send('cta_call');
+        if (a.classList && a.classList.contains('oc-btn-mail')) send('cta_email');
+        else if (href.indexOf('tel:') === 0) send('cta_call');
         else if (href.indexOf('sms:') === 0) send('cta_text');
         else if (href.indexOf('mailto:') === 0) send('cta_email');
         else if (path !== '/book/' && href.indexOf('/book') !== -1 && href.indexOf('/book-preview') === -1) send('cta_book');
