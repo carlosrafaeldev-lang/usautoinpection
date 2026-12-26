@@ -112,7 +112,7 @@
     // Page-driven events (retention prompt, /book/ payment + step +
     // sample hooks, form field errors) come through this forwarder;
     // anything not on the list is ignored.
-    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit'];
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit', 'finder_search', 'finder_view_dealer', 'finder_inspect_click'];
     window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
 
     // Once-per-session guards for the repeatable content events.
