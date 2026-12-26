@@ -55,24 +55,48 @@
       sid = 's-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
       set('usai_sid', sid);
     }
-    // Entry attribution, captured once per session from the landing URL
-    // and carried on every event of the session.
+    // First-touch attribution (Dec 25, 2026): the first source this
+    // browser EVER arrived with, persisted in localStorage
+    // (`usai_ft`) and never overwritten by a later visit — a later
+    // direct visit keeps the original source. A stored first touch
+    // that carries no source at all (a direct first visit) yields to
+    // the first later visit that does bring a source. /book/ reads
+    // the same record at order creation so the order row keeps it.
+    // Entry attribution for the session, carried on every event.
     var attr = null;
     try { attr = JSON.parse(get('usai_attr') || 'null'); } catch (e) { attr = null; }
     if (!attr) {
-      var q = new URLSearchParams(location.search);
-      attr = {
-        r: document.referrer || '',
-        us: q.get('utm_source') || '',
-        um: q.get('utm_medium') || '',
-        uc: q.get('utm_campaign') || '',
-        g: q.get('gclid') || ''
-      };
+      var ftStored = null;
+      try { ftStored = JSON.parse(lget('usai_ft') || 'null'); } catch (e) { ftStored = null; }
+      var ftHasSource = !!(ftStored && (ftStored.us || ftStored.um || ftStored.uc || ftStored.g || ftStored.r));
+      if (ftHasSource) {
+        attr = { r: ftStored.r || '', us: ftStored.us || '', um: ftStored.um || '', uc: ftStored.uc || '', g: ftStored.g || '' };
+      } else {
+        var q = new URLSearchParams(location.search);
+        attr = {
+          r: document.referrer || '',
+          us: q.get('utm_source') || '',
+          um: q.get('utm_medium') || '',
+          uc: q.get('utm_campaign') || '',
+          g: q.get('gclid') || ''
+        };
+        if (!ftStored) {
+          try { lset('usai_ft', JSON.stringify({ us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, r: attr.r, lp: path, ts: Date.now() })); } catch (e) {}
+        } else if (!ftHasSource && (attr.us || attr.um || attr.uc || attr.g || attr.r)) {
+          try { lset('usai_ft', JSON.stringify({ us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, r: attr.r, lp: path, ts: Date.now() })); } catch (e) {}
+        }
+      }
       set('usai_attr', JSON.stringify(attr));
     }
+    // Automation marker the browser itself volunteers
+    // (navigator.webdriver): sent as payload key `w` so reports can
+    // flag probable-bot sessions. Reporting-side only — it changes
+    // nothing about anyone's visit.
+    var isWebdriver = false;
+    try { isWebdriver = navigator.webdriver === true; } catch (e) { isWebdriver = false; }
     function send(t, d) {
       try {
-        var o = { t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0 };
+        var o = { t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0, w: isWebdriver ? 1 : 0 };
         // Coarse qualifier for the event types that carry one (Dec 25,
         // 2026): failure category, step number, sample source, load ms,
         // content key or field id. The worker re-validates it against
@@ -88,7 +112,7 @@
     // Page-driven events (retention prompt, /book/ payment + step +
     // sample hooks, form field errors) come through this forwarder;
     // anything not on the list is ignored.
-    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more'];
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer'];
     window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
 
     // Once-per-session guards for the repeatable content events.
