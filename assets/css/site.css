@@ -312,6 +312,7 @@ details .a{padding:0 0 18px;color:var(--muted);font-size:.97rem}
 .sticky-bar a.call:hover{background:#1d4ed8}
 .sticky-bar a.book{background:var(--orange-cta);color:#fff;box-shadow:0 8px 20px rgba(225,29,46,.3)}
 .sticky-bar a.text{background:#fff;color:var(--ink);border:1px solid var(--line-ctl)}
+.sticky-bar a.msg{background:#fff;color:var(--ink);border:1px solid var(--line-ctl)}
 @media(min-width:960px){.sticky-bar{display:none} body{padding-bottom:0}} .sticky-bar.top-bar{position:static;left:auto;right:auto;bottom:auto;z-index:5;height:auto;padding:8px 10px;box-shadow:none;border-top:0;border-bottom:1px solid var(--line)} .sticky-bar.top-bar a.book{animation:none} .sticky-bar.top-bar a.book::before,.sticky-bar.top-bar a.book::after{display:none} #services .card .ic{display:none} .card .ic{background:#dcfce7;color:#16a34a} .card .ic svg{stroke:#16a34a} body{padding-bottom:0}}
 
 /* ---------- Footer (navy; shield signs the page) ---------- */
@@ -1393,12 +1394,12 @@ includes section: its area paragraphs get gold check marks without any wording c
 
 /* ===== 2026-12-09 follow-up: desktop header trio, mobile header social, top trio removed, FAQ phone hardening, pricing hero ===== */
 .sticky-bar.top-bar{display:none!important}
-.hdr-call,.hdr-text{display:none}
+.hdr-call,.hdr-text,.hdr-msg{display:none}
 @media (min-width:721px){
 .site-header .wrap{flex-wrap:nowrap}
-.hdr-call,.hdr-text{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Plus Jakarta Sans,Arial,sans-serif;text-decoration:none;white-space:nowrap}
+.hdr-call,.hdr-text,.hdr-msg{display:inline-flex;align-items:center;gap:7px;padding:11px 18px;border-radius:999px;font:700 .95rem/1 Plus Jakarta Sans,Arial,sans-serif;text-decoration:none;white-space:nowrap}
 .hdr-call{background:#2563eb;color:#fff}
-.hdr-text{background:#fff;color:#0b1220;border:1px solid #cbd5e1}
+.hdr-text,.hdr-msg{background:#fff;color:#0b1220;border:1px solid #cbd5e1}
 .hdr-social{display:none!important}
 }
 .hdr-social{display:none}
@@ -1427,7 +1428,7 @@ section[id]{scroll-margin-top:118px}
 .pricing-hero .lede{color:#e8eef7}
 .pricing-hero h2{color:#fff}
 .pricing-hero .price-note{color:#f5c044}
-#inspection{padding-top:28px}.site-header .home-btn{display:none!important}.hdr-social a:visited,.hdr-social a:hover,.hdr-social a:active,.hdr-social a:focus,.hdr-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}.hdr-social a:visited svg,.hdr-social a:hover svg,.hdr-social a:active svg,.hdr-social a:focus svg,.hdr-social a:focus-visible svg{fill:#fff}footer .footer-social a:visited,footer .footer-social a:hover,footer .footer-social a:active,footer .footer-social a:focus,footer .footer-social a:focus-visible,footer .foot-social a:visited,footer .foot-social a:hover,footer .foot-social a:active,footer .foot-social a:focus,footer .foot-social a:focus-visible,footer .social a:visited,footer .social a:hover,footer .social a:active,footer .social a:focus,footer .social a:focus-visible,.site-footer .footer-social a:visited,.site-footer .footer-social a:hover,.site-footer .footer-social a:active,.site-footer .footer-social a:focus,.site-footer .footer-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}footer .footer-social a:visited svg,footer .footer-social a:hover svg,footer .footer-social a:active svg,footer .footer-social a:focus svg,footer .footer-social a:focus-visible svg,footer .foot-social a:visited svg,footer .foot-social a:hover svg,footer .foot-social a:active svg,footer .foot-social a:focus svg,footer .foot-social a:focus-visible svg,footer .social a:visited svg,footer .social a:hover svg,footer .social a:active svg,footer .social a:focus svg,footer .social a:focus-visible svg,.site-footer .footer-social a:visited svg,.site-footer .footer-social a:hover svg,.site-footer .footer-social a:active svg,.site-footer .footer-social a:focus svg,.site-footer .footer-social a:focus-visible svg{fill:#fff}@media (min-width:721px){.hdr-call,.hdr-text,.site-header .hp-book{height:42px;padding:0 20px;border-radius:999px;font-size:.95rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.header-in{gap:10px}.site-header{border-bottom:1px solid #c9a227}}@media (max-width:380px){.brand-logo img{width:26px;height:26px}.brand .b-name{font-size:.64rem}.brand .b-tag{font-size:.42rem}.menu-btn{width:32px;height:32px}.site-header .wrap{padding-left:4px;padding-right:4px}.hdr-social{gap:2px}}
+#inspection{padding-top:28px}.site-header .home-btn{display:none!important}.hdr-social a:visited,.hdr-social a:hover,.hdr-social a:active,.hdr-social a:focus,.hdr-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}.hdr-social a:visited svg,.hdr-social a:hover svg,.hdr-social a:active svg,.hdr-social a:focus svg,.hdr-social a:focus-visible svg{fill:#fff}footer .footer-social a:visited,footer .footer-social a:hover,footer .footer-social a:active,footer .footer-social a:focus,footer .footer-social a:focus-visible,footer .foot-social a:visited,footer .foot-social a:hover,footer .foot-social a:active,footer .foot-social a:focus,footer .foot-social a:focus-visible,footer .social a:visited,footer .social a:hover,footer .social a:active,footer .social a:focus,footer .social a:focus-visible,.site-footer .footer-social a:visited,.site-footer .footer-social a:hover,.site-footer .footer-social a:active,.site-footer .footer-social a:focus,.site-footer .footer-social a:focus-visible{color:#fff;background:#101827;border-color:#c9a227}footer .footer-social a:visited svg,footer .footer-social a:hover svg,footer .footer-social a:active svg,footer .footer-social a:focus svg,footer .footer-social a:focus-visible svg,footer .foot-social a:visited svg,footer .foot-social a:hover svg,footer .foot-social a:active svg,footer .foot-social a:focus svg,footer .foot-social a:focus-visible svg,footer .social a:visited svg,footer .social a:hover svg,footer .social a:active svg,footer .social a:focus svg,footer .social a:focus-visible svg,.site-footer .footer-social a:visited svg,.site-footer .footer-social a:hover svg,.site-footer .footer-social a:active svg,.site-footer .footer-social a:focus svg,.site-footer .footer-social a:focus-visible svg{fill:#fff}@media (min-width:721px){.hdr-call,.hdr-text,.hdr-msg,.site-header .hp-book{height:42px;padding:0 20px;border-radius:999px;font-size:.95rem;font-weight:700;display:inline-flex;align-items:center;justify-content:center;white-space:nowrap}.header-in{gap:10px}.site-header{border-bottom:1px solid #c9a227}}@media (max-width:380px){.brand-logo img{width:26px;height:26px}.brand .b-name{font-size:.64rem}.brand .b-tag{font-size:.42rem}.menu-btn{width:32px;height:32px}.site-header .wrap{padding-left:4px;padding-right:4px}.hdr-social{gap:2px}}
 @media (min-width:721px){.hp-header .hp-book{height:42px;padding:0 20px;border-radius:999px;font-size:.95rem;font-weight:700;margin-left:0}.hdr-call{margin-left:auto}.hp-header .menu-btn{margin-left:0}}
 /* === MENU RESTYLE — Dec 12, 2026 (Maikel): navy gradient panel (no plain white),
    numbered items 01..N in gold, staggered cascade on open. Appended last so it
@@ -1555,7 +1556,7 @@ p.hw-benefits{color:#3D4B61}
 /* ===== MOCKUP DESIGN LAYER — header buttons, Jakarta scale step (Dec 24, 2026) =====
    Quick links sit at 14px/600; the header buttons take the same scale step:
    14px/600, padding 9px 16px (from 15.2px/700, 11-12.5px x 18-22px, 42px tall). */
-header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
+header .hdr-call,header .hdr-text,header .hdr-msg{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
 .hp-header .hp-book{font-size:14px;font-weight:600;padding:9px 16px;height:38px}
 
 /* ===== MOCKUP DESIGN LAYER — home reviews carousel (Dec 24, 2026) =====
