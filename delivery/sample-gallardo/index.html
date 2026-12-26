@@ -1768,5 +1768,36 @@ if('serviceWorker' in navigator){
   @media(min-width:900px){.brb-bar{left:auto;right:22px;bottom:22px;background:transparent;padding:0}.brb-btn{box-shadow:0 10px 30px rgba(0,0,0,.35)}}
 </style>
 <div class="brb-bar"><a class="brb-btn" href="https://www.usautoinspection.com/book/">&larr; Back to Book &amp; Pay</a></div>
+<script>
+/* Sample view measurement (Dec 25, 2026): this page intentionally
+   carries NO site beacon (the beacon never runs on /delivery/*).
+   This standalone snippet is the lightest consistent route for this
+   one page: it fires a single sample_view (source 'page') to the
+   same /track endpoint, reusing the beacon's session id and
+   internal-browser flag when the visitor already has them, so the
+   session joins up in site_events. Fire-and-forget, failure-silent,
+   no personal data. The modal variant of this page deliberately has
+   NO snippet — the /book/ modal-open event covers those views. */
+(function () {
+  try {
+    if (sessionStorage.getItem('usai_sample_page')) return;
+    sessionStorage.setItem('usai_sample_page', '1');
+    var sid = sessionStorage.getItem('usai_sid');
+    if (!sid) {
+      sid = 's-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+      sessionStorage.setItem('usai_sid', sid);
+    }
+    var attr = { r: '', us: '', um: '', uc: '', g: '' };
+    try { attr = JSON.parse(sessionStorage.getItem('usai_attr') || 'null') || attr; } catch (e) {}
+    var internal = 0;
+    try { internal = localStorage.getItem('usai_internal') === '1' ? 1 : 0; } catch (e) {}
+    var payload = JSON.stringify({ t: 'sample_view', s: sid, p: '/delivery/sample-gallardo/', r: attr.r || '', us: attr.us || '', um: attr.um || '', uc: attr.uc || '', g: attr.g || '', i: internal, d: 'page' });
+    var body = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
+    var url = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev/track';
+    if (navigator.sendBeacon && navigator.sendBeacon(url, body)) return;
+    fetch(url, { method: 'POST', body: body, keepalive: true }).catch(function () {});
+  } catch (e) { /* silent */ }
+})();
+</script>
 </body>
 </html>
