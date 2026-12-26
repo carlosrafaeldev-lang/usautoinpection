@@ -130,8 +130,7 @@ window.dataLayer = window.dataLayer || [];
 <section class="section soft" id="message-form" style="padding-top:8px">
   <div class="wrap">
     <div class="lead-card">
-      <p class="eyebrow">Send a Message</p>
-      <h2>Tell Us About the Car — We'll Take It From There</h2>
+      <h2>Contact Us</h2>
       <p class="lead-framing">Send us the details — no payment and no obligation. You only pay once your inspection is confirmed.</p>
       <p class="lead-sub">This works the way our requests have always worked: send the details, and we reply with your quote and the available times. Ready to book right now instead? <a href="https://www.usautoinspection.com/book/">Book and pay online</a> — it takes about two minutes.</p>
 
@@ -306,7 +305,7 @@ Anything we should know about the car or your questions:</textarea>
         </div>
 
         <p id="leadError" class="lead-error" role="alert" hidden></p>
-        <p style="margin-top:18px"><button type="submit" class="btn btn-gold" id="leadSubmit" style="min-width:240px">Send My Request</button></p>
+        <p style="margin-top:18px"><button type="submit" class="btn btn-gold" id="leadSubmit" style="min-width:240px">Send Message</button></p>
         <p class="lead-fineprint">No payment is taken on this page, and sending this form is not a booking — we reply with your quote and the available times, and you only pay once your inspection is confirmed.</p>
       </form>
 
@@ -563,7 +562,7 @@ var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","
     errBox.textContent = msg;
     errBox.hidden = false;
     submitBtn.disabled = false;
-    submitBtn.textContent = 'Send My Request';
+    submitBtn.textContent = 'Send Message';
   }
   function fieldVal(id) { var n = el(id); return n ? String(n.value || '').trim() : ''; }
   function markInvalid(id, bad) { var n = el(id); if (n) n.classList.toggle('field-invalid', !!bad); return !bad; }
@@ -615,7 +614,8 @@ var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","
       askingPrice: fieldVal('askingPrice'), notes: fieldVal('notes'),
       fieldRef: fieldVal('fieldRef'),
       turnstileToken: token || '', turnstileStatus: token ? '' : tsStatus,
-      ft: ft
+      ft: ft,
+      source: form.getAttribute('data-source') || '/contact/'
     };
     submitBtn.disabled = true;
     submitBtn.textContent = 'Sending…';
