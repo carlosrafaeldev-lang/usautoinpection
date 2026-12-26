@@ -70,16 +70,40 @@
       };
       set('usai_attr', JSON.stringify(attr));
     }
-    function send(t) {
+    function send(t, d) {
       try {
-        var payload = JSON.stringify({ t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0 });
+        var o = { t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0 };
+        // Coarse qualifier for the event types that carry one (Dec 25,
+        // 2026): failure category, step number, sample source, load ms,
+        // content key or field id. The worker re-validates it against
+        // a closed set per type; it never holds personal/typed data.
+        if (d !== undefined && d !== null && d !== '') o.d = String(d);
+        var payload = JSON.stringify(o);
         var body = new Blob([payload], { type: 'text/plain;charset=UTF-8' });
         if (navigator.sendBeacon && navigator.sendBeacon(ENDPOINT, body)) return;
         fetch(ENDPOINT, { method: 'POST', body: body, keepalive: true }).catch(function () {});
       } catch (e) { /* silent */ }
     }
 
-    window.usaiTrack = function (t) { if (t === 'prompt_shown' || t === 'prompt_dismissed') send(t); };
+    // Page-driven events (retention prompt, /book/ payment + step +
+    // sample hooks, form field errors) come through this forwarder;
+    // anything not on the list is ignored.
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more'];
+    window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
+
+    // Once-per-session guards for the repeatable content events.
+    function firedOnce(storeKey, key) {
+      try {
+        var arr = JSON.parse(get(storeKey) || '[]');
+        if (arr.indexOf(key) !== -1) return true;
+        arr.push(key);
+        set(storeKey, JSON.stringify(arr));
+        return false;
+      } catch (e) { return false; }
+    }
+    function slug(s, max) {
+      return String(s || '').toLowerCase().replace(/&[a-z]+;/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, max || 40);
+    }
 
     if (path === '/book/') {
       send('book_enter');
@@ -104,16 +128,79 @@
     }
 
     // CTA clicks (delegated, capture phase): tel: -> cta_call,
-    // sms: -> cta_text, links into /book/ -> cta_book.
+    // sms: -> cta_text, mailto: -> cta_email, links into /book/ ->
+    // cta_book. The same handler watches the "Read more" expansion
+    // buttons (review cards + findings cards): a click that EXPANDS
+    // (aria-expanded not yet true) fires read_more once per card per
+    // session, keyed by the card's topic / reviewer — published page
+    // content, never visitor data.
     document.addEventListener('click', function (ev) {
       try {
-        var a = ev.target && ev.target.closest ? ev.target.closest('a') : null;
+        var t = ev.target;
+        var btn = t && t.closest ? t.closest('.review-toggle, .fc-toggle') : null;
+        if (btn && btn.getAttribute('aria-expanded') !== 'true') {
+          var key = '';
+          if (btn.classList.contains('fc-toggle')) {
+            var topic = (btn.getAttribute('aria-label') || '').replace(/^Read more about\s+/i, '');
+            if (!topic) { var card = btn.closest('.fc-card, .finding-card, .form-section, article, li, div'); var h = card ? card.querySelector('h3') : null; topic = h ? h.textContent : ''; }
+            key = topic ? 'finding-' + slug(topic) : '';
+          } else {
+            var rc = btn.closest('.review-card') || btn.parentElement;
+            var who = rc ? rc.querySelector('.who') : null;
+            var name = '';
+            if (who) { for (var i = 0; i < who.childNodes.length; i++) { if (who.childNodes[i].nodeType === 3) { name = who.childNodes[i].textContent; break; } } }
+            key = name && name.trim() ? 'review-' + slug(name) : '';
+            if (!key) {
+              var all = document.querySelectorAll('.review-toggle');
+              for (var j = 0; j < all.length; j++) { if (all[j] === btn) { key = 'review-' + (j + 1); break; } }
+            }
+          }
+          if (key && !firedOnce('usai_rm', key)) send('read_more', key);
+        }
+        var a = t && t.closest ? t.closest('a') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
         if (href.indexOf('tel:') === 0) send('cta_call');
         else if (href.indexOf('sms:') === 0) send('cta_text');
+        else if (href.indexOf('mailto:') === 0) send('cta_email');
         else if (path !== '/book/' && href.indexOf('/book') !== -1 && href.indexOf('/book-preview') === -1) send('cta_book');
       } catch (e) { /* silent */ }
     }, true);
+
+    // FAQ accordions (native <details>): one faq_open per question
+    // per session, keyed by the slug of the question text itself.
+    try {
+      var details = document.querySelectorAll('details');
+      for (var di = 0; di < details.length; di++) {
+        (function (det) {
+          det.addEventListener('toggle', function () {
+            try {
+              if (!det.open) return;
+              var sum = det.querySelector('summary');
+              var key = slug(sum ? sum.textContent : '');
+              if (key && !firedOnce('usai_faq', key)) send('faq_open', key);
+            } catch (e) { /* silent */ }
+          });
+        })(details[di]);
+      }
+    } catch (e) { /* silent */ }
+
+    // Real load time (Dec 25, 2026): ONE perf event per pageview with
+    // the navigation's load-event duration in ms — the owner's
+    // "never learn about a delay by accident again" metric. LCP is
+    // deliberately not piggybacked: it keeps updating until the first
+    // interaction, so a single fire-and-forget event cannot carry its
+    // final value honestly; the load duration is the Dec 25 metric.
+    function sendPerf() {
+      try {
+        var ms = 0;
+        var nav = (window.performance && performance.getEntriesByType) ? performance.getEntriesByType('navigation')[0] : null;
+        if (nav && nav.loadEventEnd) ms = Math.round(nav.loadEventEnd);
+        else if (window.performance && performance.timing && performance.timing.loadEventEnd) ms = performance.timing.loadEventEnd - performance.timing.navigationStart;
+        if (ms > 0 && ms <= 300000) send('perf', String(ms));
+      } catch (e) { /* silent */ }
+    }
+    if (document.readyState === 'complete') sendPerf();
+    else window.addEventListener('load', function () { setTimeout(sendPerf, 0); });
   } catch (e) { /* silent */ }
 })();
