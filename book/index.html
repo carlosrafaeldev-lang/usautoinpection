@@ -2107,6 +2107,18 @@ function inspToggleReview(btn) {
     if(md && hasOption(el('model'), md)){ setVal('model', md); fire(el('model'), 'change'); }
     else if(md && el('model').value === 'Other'){ setVal('modelOther', md); }
     if(ct && hasOption(el('city'), ct)){ setVal('city', ct); fire(el('city'), 'change'); }
+    // Smart Car Finder hand-off (Dec 26, 2026): a Finder card passes
+    // everything it knows about the car. Every param is optional and
+    // never blocks checkout; an absent param leaves the form untouched.
+    var dl = q.get('dealer'), pr = q.get('price'), mi = q.get('miles'),
+        vn = q.get('vin'), stk = q.get('stock'), li = q.get('listing'), sp = q.get('sellerphone');
+    if(dl){ var dr = form.querySelector('input[name="sellerType"][value="Dealership"]'); if(dr && !dr.checked){ dr.checked = true; fire(dr, 'change'); } setVal('dealer', dl); }
+    if(pr && isFinite(Number(pr))) setVal('askingPrice', String(Math.round(Number(pr))));
+    if(mi && isFinite(Number(mi))) setVal('mileage', String(Math.round(Number(mi))));
+    if(vn) setVal('vin', vn.toUpperCase().slice(0, 17));
+    if(stk) setVal('stockNumber', stk);
+    if(li) setVal('listing', li);
+    if(sp) setVal('salespersonPhone', sp);
     fire(form, 'input'); fire(form, 'change'); save();
   })();
   // rail: vehicle echo + $0 travel-fee row
