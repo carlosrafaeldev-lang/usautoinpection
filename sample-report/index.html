@@ -675,7 +675,7 @@ window.dataLayer = window.dataLayer || [];
         <img src="../assets/img/logo.jpg" alt="U.S. Auto Inspection logo" width="54" height="54">
         <div><div class="f-name">U.S. Auto Inspection</div><div class="f-tag">Inspect Before You Invest!</div></div>
         <p>Mobile pre-purchase used car inspections across Cape Coral, Fort Myers and surrounding areas. We go to the vehicle, inspect it, scan it, drive it — and put the full truth in your inbox in about 2 hours.</p>
-        <p class="f-contact"><a href="tel:+12396725543">Call/Text: (239) 672-5543</a><br><a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you.">mflautomotivegroup@gmail.com</a><br>Mon–Fri · 8:00 AM – 4:00 PM</p>
+        <p class="f-contact"><a href="tel:+12396725543">Call/Text: (239) 672-5543</a><br><a href="/cdn-cgi/l/email-protection#88e5eee4e9fdfce7e5e7fce1feedeffae7fdf8c8efe5e9e1e4a6ebe7e5b7fbfdeae2edebfcb5d8faeda5d8fdfaebe0e9fbedadbab8c1e6fbf8edebfce1e7e6adbab8cae7e7e3e1e6efadbab8daedf9fdedfbfcaeeae7ecf1b5c0ede4e4e7adbab8dda6dba6adbab8c9fdfce7adbab8c1e6fbf8edebfce1e7e6adbacbadb8c9adb8c9c1adbab8ffe7fde4ecadbab8e4e1e3edadbab8fce7adbab8eae7e7e3adbab8e9adbab8f8faeda5f8fdfaebe0e9fbedadbab8e1e6fbf8edebfce1e7e6a6adbab8c5f1adbab8ecedfce9e1e4fbadbab8e9faedadbab8eaede4e7ffadbbc9adb8c9adb8c9c6e9e5edadbbc9adb8c9deede0e1ebe4edadbab8adbab0f1ede9faadbacbadbab8e5e9e3edadbacbadbab8e5e7ecede4adbab1adbbc9adb8c9cbe1fcf1adbab8ffe0edfaedadbab8fce0edadbab8feede0e1ebe4edadbab8e1fbadbab8e4e7ebe9fcedecadbbc9adb8c9d8faedeeedfafaedecadbab8ece9fcedadbbc9adb8c9d8e0e7e6edadbbc9adb8c9adb8c9dce0e9e6e3adbab8f1e7fda6"><span class="__cf_email__" data-cfemail="3e5358525f4b4a5153514a57485b594c514b4e7e59535f5752105d5153">[email&#160;protected]</span></a><br>Mon–Fri · 8:00 AM – 4:00 PM</p>
         <a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="Google">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>190 reviews</a>
       </div>
       <div class="footer-col">
@@ -725,7 +725,7 @@ window.dataLayer = window.dataLayer || [];
   <a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('sticky_bar')">Book</a>
 </nav>
 
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 /* Tracking (mirrors the homepage's event names; IDs match the live configuration) */
 window.dataLayer = window.dataLayer || [];
 function gtag(){ dataLayer.push(arguments); }
@@ -776,7 +776,7 @@ function makeViewer(cfg){
   var current = 1, total = cfg.total;
   var img = document.getElementById(cfg.img), label = document.getElementById(cfg.label),
       bar = document.getElementById(cfg.progress), thumbsBox = document.getElementById(cfg.thumbs);
-  function src(n){ return cfg.dir + cfg.prefix + String(n).padStart(cfg.pad || 2,'0') + (WEBP_OK ? '.webp' : '.jpg'); }
+  function src(n){ return cfg.dir + cfg.prefix + String(n).padStart(cfg.pad || 2,'0') + (WEBP_OK ? '.webp' : '.jpg'); } function tsrc(n){ return cfg.dir + 'thumbs/' + cfg.prefix + String(n).padStart(cfg.pad || 2,'0') + (WEBP_OK ? '.webp' : '.jpg'); }
   function go(n){
     if (n < 1) n = total; if (n > total) n = 1;
     if (n === current && img.getAttribute('src')) { update(true); return; }
@@ -803,7 +803,7 @@ function makeViewer(cfg){
       (function(n){
         var b = document.createElement('button');
         b.setAttribute('aria-label', 'Go to page ' + n);
-        b.innerHTML = '<img loading="lazy" src="' + src(n) + '" alt=""><span>' + n + '</span>';
+        b.innerHTML = '<img loading="lazy" src="' + tsrc(n) + '" alt=""><span>' + n + '</span>';
         b.addEventListener('click', function(){ go(n); });
         thumbsBox.appendChild(b);
       })(i);
