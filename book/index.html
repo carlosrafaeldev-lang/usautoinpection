@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg">
 <link rel="icon" href="../assets/img/logo-96.webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<!-- critical: /book/ trust row must render even if external CSS fails/propagates -->
+<style id="book-trust-critical">.book-hdr-trust{display:none}@media(max-width:720px){.book-hdr-trust{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px;padding:9px 16px;background:#FFFFFF;border-top:1px solid #DBE1E8;font-size:13px;line-height:1.35;font-weight:600;color:#101827;text-align:center}.book-hdr-trust .hdr-rating-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #C9A227;border-radius:999px;padding:4px 12px;font-weight:700;color:#101827;white-space:nowrap;background:#FFFFFF}.book-hdr-trust .hdr-rating-pill .stars{color:#8A6D14;letter-spacing:1px}.book-hdr-trust .book-hdr-sep{color:#C9A227;font-weight:800}.book-hdr-trust .book-hdr-price{white-space:normal}}@media(max-width:430px){.book-hdr-trust .book-hdr-sep{display:none}}</style>
 <link rel="stylesheet" href="../assets/css/site-202612283.css" onerror="this.onerror=null;this.href='../assets/css/site-202612279.css'">
 <script>
 /* Fix 49 — third-party tags deferred off the critical path: GTM and
@@ -486,7 +488,7 @@ window.dataLayer = window.dataLayer || [];
 <a class="hdr-call" href="tel:+12396725543" onclick="trackCallClick('header')">Call</a><a class="hdr-text" href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21" onclick="trackTextClick('header')">Text</a><a class="btn btn-gold hp-book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('header')">Book</a>
 <a class="home-btn" href="/" aria-label="Home"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-6h6v6"/></svg></a><button class="menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu" onclick="toggleMobileMenu()"><i></i><i></i><i></i></button>
 </div>
-<div class="book-hdr-trust"><span class="hdr-rating-pill"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 · 190 Google reviews</span><span>$280 flat in Cape Coral &amp; Fort Myers · Same-day or next-day</span></div></header>
+<div class="book-hdr-trust"><span class="hdr-rating-pill"><span class="stars" aria-hidden="true">★★★★★</span> 5.0 · 190 Google reviews</span><span class="book-hdr-sep" aria-hidden="true">·</span><span class="book-hdr-price">$280 flat in Cape Coral &amp; Fort Myers · Same-day or next-day</span></div></header>
 <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
 <div class="mm-head"><span>U.S. Auto Inspection</span><button class="mm-close" aria-label="Close menu" onclick="toggleMobileMenu(false)">×</button></div>
 <a class="mm-link" href="/pricing/" onclick="toggleMobileMenu(false)" style="--i:1"><span class="mm-num" aria-hidden="true">01</span>Prices</a><a class="mm-link" href="/electric-vehicle-inspection/" onclick="toggleMobileMenu(false)" style="--i:2"><span class="mm-num" aria-hidden="true">02</span>Electric Vehicle Inspection</a>
@@ -901,7 +903,7 @@ function toggleMobileMenu(open){
   <p class="mv-book-exit" style="margin:10px 0 0;font-size:.95rem;line-height:1.55;color:#3D4B61"><strong>Not ready to pay online?</strong> Message us the vehicle details — no payment and no obligation. You only pay once your inspection is confirmed. <a href="https://www.usautoinspection.com/contact/" data-cta-pos="book-exit" style="font-weight:700;color:#101827;text-decoration:underline;text-decoration-color:#C9A227;text-underline-offset:2px">Message Us</a></p>
   <ul>
     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span><a href="https://www.usautoinspection.com/sample-report/">View a sample report</a></span></li>
-    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Contact us by <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">text</a>, <a href="tel:+12396725543">phone</a> or <a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you.">email</a>.</span></li>
+    <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Contact us by <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">text</a>, <a href="tel:+12396725543">phone</a> or <a href="/cdn-cgi/l/email-protection#523f343e3327263d3f3d263b243735203d272212353f333b3e7c313d3f6d212730383731266f0220377f022720313a3321377760621b3c21223731263b3d3c776062103d3d393b3c357760620037232737212674303d362b6f1a373e3e3d776062077c017c7760621327263d7760621b3c21223731263b3d3c7760117762137762131b776062253d273e367760623e3b3937776062263d776062303d3d39776062337760622220377f222720313a3321377760623b3c21223731263b3d3c7c7760621f2b776062363726333b3e2177606233203777606230373e3d257761137762137762131c333f3777611377621304373a3b313e3777606277606a2b3733207760117760623f3339377760117760623f3d36373e77606b776113776213113b262b776062253a372037776062263a3777606224373a3b313e377760623b217760623e3d313326373677611377621302203734372020373677606236332637776113776213023a3d3c37776113776213776213063a333c397760622b3d277c">email</a>.</span></li>
     <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your progress is saved on this device.</span></li>
   </ul>
 </div>
@@ -1012,7 +1014,7 @@ function toggleMobileMenu(open){
 
   <section id="s15">
     <h2>15. Dispute resolution</h2>
-    <p>These Terms are governed by the laws of the State of Florida. <strong>Any dispute arising from your order or your inspection will be resolved by binding individual arbitration in Lee County, Florida, under the American Arbitration Association’s Consumer Arbitration Rules — not in court, and not as part of a class, collective, or representative action; each party may bring claims only in its individual capacity.</strong> You may opt out of this arbitration agreement by notifying us in writing at mflautomotivegroup@gmail.com within 30 days of your order; if you opt out, disputes will be resolved in the courts of Lee County, Florida. Either party may bring a qualifying claim in small claims court instead of arbitration.</p>
+    <p>These Terms are governed by the laws of the State of Florida. <strong>Any dispute arising from your order or your inspection will be resolved by binding individual arbitration in Lee County, Florida, under the American Arbitration Association’s Consumer Arbitration Rules — not in court, and not as part of a class, collective, or representative action; each party may bring claims only in its individual capacity.</strong> You may opt out of this arbitration agreement by notifying us in writing at <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="c1aca7ada0b4b5aeacaeb5a8b7a4a6b3aeb4b181a6aca0a8adefa2aeac">[email&#160;protected]</a> within 30 days of your order; if you opt out, disputes will be resolved in the courts of Lee County, Florida. Either party may bring a qualifying claim in small claims court instead of arbitration.</p>
   </section>
 
   <section id="s16">
@@ -1022,7 +1024,7 @@ function toggleMobileMenu(open){
 
   <section id="s17">
     <h2>17. Contact</h2>
-    <p>U.S. Auto Inspection (MFL Automotive Group LLC) · Cape Coral, Florida · 239-672-5543 · mflautomotivegroup@gmail.com · www.usautoinspection.com</p>
+    <p>U.S. Auto Inspection (MFL Automotive Group LLC) · Cape Coral, Florida · 239-672-5543 · <a href="/cdn-cgi/l/email-protection" class="__cf_email__" data-cfemail="80ede6ece1f5f4efedeff4e9f6e5e7f2eff5f0c0e7ede1e9ecaee3efed">[email&#160;protected]</a> · www.usautoinspection.com</p>
   </section></div>
         </div>
         <p class="tp-note">Please read the Terms and Conditions before accepting them.</p>
@@ -1050,7 +1052,7 @@ function toggleMobileMenu(open){
           <h4 class="pr-title">Your payment could not be completed.</h4>
           <p class="pr-body">Contact us and we will complete your booking for you.</p>
           <p class="pr-body">Your information is saved — there is no need to start over.</p>
-          <p class="pr-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20my%20payment%20could%20not%20be%20completed%20on%20the%20booking%20page.%20Please%20help%20me%20complete%20my%20booking.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a><a class="oc-btn oc-btn-mail" href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you.">Email Us</a></p>
+          <p class="pr-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20my%20payment%20could%20not%20be%20completed%20on%20the%20booking%20page.%20Please%20help%20me%20complete%20my%20booking.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a><a class="oc-btn oc-btn-mail" href="/cdn-cgi/l/email-protection#98f5fef4f9edecf7f5f7ecf1eefdffeaf7ede8d8fff5f9f1f4b6fbf7f5a7ebedfaf2fdfbeca5c8eafdb5c8edeafbf0f9ebfdbdaaa8d1f6ebe8fdfbecf1f7f6bdaaa8daf7f7f3f1f6ffbdaaa8cafde9edfdebecbefaf7fce1a5d0fdf4f4f7bdaaa8cdb6cbb6bdaaa8d9edecf7bdaaa8d1f6ebe8fdfbecf1f7f6bdaadbbda8d9bda8d9d1bdaaa8eff7edf4fcbdaaa8f4f1f3fdbdaaa8ecf7bdaaa8faf7f7f3bdaaa8f9bdaaa8e8eafdb5e8edeafbf0f9ebfdbdaaa8f1f6ebe8fdfbecf1f7f6b6bdaaa8d5e1bdaaa8fcfdecf9f1f4ebbdaaa8f9eafdbdaaa8fafdf4f7efbdabd9bda8d9bda8d9d6f9f5fdbdabd9bda8d9cefdf0f1fbf4fdbdaaa8bdaaa0e1fdf9eabdaadbbdaaa8f5f9f3fdbdaadbbdaaa8f5f7fcfdf4bdaaa1bdabd9bda8d9dbf1ece1bdaaa8eff0fdeafdbdaaa8ecf0fdbdaaa8eefdf0f1fbf4fdbdaaa8f1ebbdaaa8f4f7fbf9ecfdfcbdabd9bda8d9c8eafdfefdeaeafdfcbdaaa8fcf9ecfdbdabd9bda8d9c8f0f7f6fdbdabd9bda8d9bda8d9ccf0f9f6f3bdaaa8e1f7edb6">Email Us</a></p>
         </div></div>
 
         
@@ -1094,7 +1096,7 @@ function toggleMobileMenu(open){
     <div class="sample-modal-foot"><button type="button" class="btn btn-navy btn-block" id="sampleContinue">Continue your order</button></div>
   </div>
 </div>
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 
 window.dataLayer = window.dataLayer || [];
 
@@ -2480,9 +2482,9 @@ function inspToggleReview(btn) {
   <h3 class="op-title" data-op-title>Questions? Contact us — we're here to help.</h3>
   <p class="op-line" data-owner-open>Text, call or email us. Mon–Fri · 8 AM–4 PM ET.</p>
   <p class="op-line" data-owner-closed hidden>Our office is currently closed. Send us a text or email and we'll get back to you the next business day.</p>
-  <p class="op-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text Us</a><span class="op-alt"><a href="tel:+12396725543">Call</a> · <a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you.">Email</a></span></p>
+  <p class="op-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text Us</a><span class="op-alt"><a href="tel:+12396725543">Call</a> · <a href="/cdn-cgi/l/email-protection#234e454f4256574c4e4c574a554644514c565363444e424a4f0d404c4e1c505641494640571e7351460e735651404b4250460611136a4d50534640574a4c4d061113614c4c484a4d440611137146525646505705414c475a1e6b464f4f4c061113760d700d0611136256574c0611136a4d50534640574a4c4d0611600613620613626a061113544c564f470611134f4a4846061113574c061113414c4c48061113420611135351460e535651404b4250460611134a4d50534640574a4c4d0d0611136e5a061113474657424a4f5006111342514606111341464f4c540610620613620613626d424e4606106206136275464b4a404f4606111306111b5a4642510611600611134e4248460611600611134e4c47464f06111a061062061362604a575a061113544b465146061113574b4606111355464b4a404f460611134a500611134f4c404257464706106206136273514645465151464706111347425746061062061362734b4c4d46061062061362061362774b424d480611135a4c560d">Email</a></span></p>
 </div>
-<script src="/assets/track-202612271.js?v=2" defer></script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612271.js?v=2" defer></script>
 <script src="/assets/retention-202612271.js" defer></script>
 
 <script>
