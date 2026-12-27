@@ -2086,3 +2086,6 @@ body .page-hero .crumbs a{color:#FFFFFF}
 body .page-hero .crumbs .wrap{padding:0 0 16px}
 body .hero-in>p{text-align:center}
 body .hero-book .hero-in>p{text-align:left}
+body .content a.btn-blog-gold,body .content a.btn-blog-gold:hover{color:#FFFFFF}
+body [style*="border-top:4px solid var(--orange-cta)"]{border-top-color:#C9A227!important}
+body [style*="border-left:4px solid var(--orange-cta)"]{border-left-color:#C9A227!important}
