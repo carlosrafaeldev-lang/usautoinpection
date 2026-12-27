@@ -134,10 +134,10 @@
       } catch (e) { /* silent */ }
     }
 
-    // Page-driven events (retention prompt, /book/ payment + step +
+    // Page-driven events (retention prompt, /book/ request + step +
     // sample hooks, form field errors) come through this forwarder;
     // anything not on the list is ignored.
-    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit'];
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit', 'request_submit'];
     window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
 
     // Once-per-session guards for the repeatable content events.
@@ -166,7 +166,7 @@
       send('not_found');
     } else if (path === '/book/') {
       send('book_enter');
-      var form = document.getElementById('payForm');
+      var form = document.getElementById('requestForm');
       if (form) {
         var started = false;
         var mark = function () { if (!started) { started = true; send('form_start'); } };
@@ -176,17 +176,8 @@
       }
     } else if (path === '/booking-confirmed/') {
       send('pageview');
-      // The paid hand-off: /book/ stores inspConfirmation at payment
-      // success. Fire pay_success once per paid session.
-      if (get('inspConfirmation') && !get('usai_pay_tracked')) {
-        set('usai_pay_tracked', '1');
-        // Method dimension (Dec 27, 2026): /book/ records how the
-        // client paid (card/apple_pay/google_pay) in inspConfirmation;
-        // older records without it report no detail (card era).
-        var payMethod = '';
-        try { payMethod = JSON.parse(get('inspConfirmation') || '{}').method || ''; } catch (e) {}
-        send('pay_success', payMethod || undefined);
-      }
+      // Request hand-off: request_submit fires on /book/ at submit;
+      // this page only records the pageview.
     } else {
       send('pageview');
     }
