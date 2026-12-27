@@ -1,0 +1,43 @@
+{
+ "systemVersion": "6.4.4",
+ "capabilities": [
+  "has_ice"
+ ],
+ "vehicleType": "ice",
+ "slug": "sample-camaro-iroc-z",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-camaro-iroc-z/",
+ "reportNumber": "US-AI-SAMPLE-CAMARO",
+ "publicPath": "/delivery/sample-camaro-iroc-z/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-camaro-iroc-z/",
+ "vehicle": "1986 Chevrolet Camaro Z28 IROC-Z",
+ "clientFirstName": "Customer",
+ "dealer": "the private seller · Florida",
+ "date": "December 16, 2026",
+ "assetsCopied": 123,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "documents.html",
+  "engine.html",
+  "exterior.html",
+  "index.html",
+  "interior.html",
+  "road-test.html",
+  "tires-brakes.html",
+  "trunk.html",
+  "underneath.html",
+  "videos.html"
+ ],
+ "clientConcerns": 0,
+ "galleryPhotos": 106,
+ "systemsListed": 0,
+ "documents": 3,
+ "sample": true
+}
