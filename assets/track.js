@@ -93,6 +93,18 @@
           uc: q.get('utm_campaign') || '',
           g: q.get('gclid') || ''
         };
+        // Channel completeness (Estudio #9, Dec 27, 2026): arrivals that
+        // carry no utm_source but do carry a referral code or a social
+        // click-id were landing as (none) in measurement. Map them into
+        // the utm fields so first-touch, events and the order row name
+        // the channel. Explicit utm_* always wins.
+        if (!attr.us) {
+          var refCode = (q.get('ref') || '').replace(/[^A-Za-z0-9_-]/g, '').slice(0, 40);
+          if (refCode) { attr.us = 'referral'; attr.um = 'referral'; attr.uc = refCode; }
+          else if (q.get('fbclid')) { attr.us = 'facebook'; attr.um = 'social'; }
+          else if (q.get('ttclid')) { attr.us = 'tiktok'; attr.um = 'social'; }
+          else if (q.get('msclkid')) { attr.us = 'bing'; attr.um = 'cpc'; }
+        }
         if (!ftStored) {
           try { lset('usai_ft', JSON.stringify({ us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, r: attr.r, lp: path, ts: Date.now() })); } catch (e) {}
         } else if (!ftHasSource && (attr.us || attr.um || attr.uc || attr.g || attr.r)) {
