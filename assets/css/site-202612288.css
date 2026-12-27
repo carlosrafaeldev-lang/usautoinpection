@@ -2160,4 +2160,10 @@ body .hero:not(.hero-home){background:#0B1220}
 
 /* Contrast fix Dec 27 2026: readable body text sitewide */
 body{color:#101827}
-.card p,.lede,.hero .sub,details .a,.map-card-head p,.map-fallback p{color:#334155}
+.card p,.lede,details .a{color:#334155}
+
+/* Contrast fix 2: white cards inside dark sections keep dark text */
+body section#map.section .map-card p,body section#map.section .map-card a,body .map-card-head p,body .map-fallback p,body .map-note{color:#334155!important}
+body section#map.section .map-card h3{color:#101827!important}
+body .hero .sub{color:#DBE1E8}
+body .section.band-navy .compare-row .them,body .section.band-navy .compare-row .us{color:#FFFFFF}
