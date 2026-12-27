@@ -2135,3 +2135,10 @@ body .book-hdr-trust{display:none}
   body .hero-carousel{background:#0B1220}
   body .hero-carousel .hc-slide img{object-fit:contain;background:#0B1220}
 }
+
+/* Revert FRONT B shared-CSS book rules (Dec 27, 2026): trust gap +
+   centered book hero. Scope pages use site-202612286.css. */
+body .pay-reviews-head{gap:10px!important}
+body .hero-book .hero-in{align-items:center;text-align:center}
+body .hero-book .hero-in>p{text-align:center}
+body .hero-book .sub{margin-inline:auto}
