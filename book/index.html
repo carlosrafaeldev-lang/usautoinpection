@@ -2885,5 +2885,216 @@ function inspToggleReview(btn) {
 })();
 
 </script>
+<script>
+/* Partial-lead autosave (Dec 27, 2026): as the visitor fills the
+   form, the filled fields save server-side (debounced) so an
+   abandoned form is a follow-up lead, not lost data. Contact-field
+   completion and step changes save promptly; leaving the tab saves
+   immediately (keepalive). Restore-on-return: /book/ already keeps
+   its localStorage draft; /contact/ gains the same here. A resume
+   link (?resume=id.token, from the recovery email) restores the
+   saved fields on any device, then strips the token from the URL.
+   Card fields are Square iframes and are never read. */
+(function () {
+  var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
+  var form = document.getElementById('payForm') || document.getElementById('leadForm');
+  if (!form) return;
+  var FORM = form.id === 'payForm' ? 'book' : 'contact';
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes'];
+  function el(id) { return document.getElementById(id); }
+  function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+  function lget(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lset(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function ldel(k) { try { localStorage.removeItem(k); } catch (e) {} }
+
+  var sid = sget('usai_sid');
+  if (!sid) {
+    sid = 's-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+    sset('usai_sid', sid);
+  }
+  var partialId = lget('usai_partial_' + FORM) || '';
+  var touched = false;
+  var lastStep = 1;
+  var saveTimer = null;
+  var lastSentJson = '';
+
+  function collect() {
+    var fields = {};
+    IDS.forEach(function (id) { var e = el(id); fields[id] = e ? String(e.value || '').trim() : ''; });
+    var st = form.querySelector('input[name="sellerType"]:checked');
+    fields.sellerType = st ? st.value : '';
+    return fields;
+  }
+  function stepOf(target) {
+    try {
+      var heads = form.querySelectorAll('.form-step');
+      var sec = target && target.closest ? target.closest('.form-section') : null;
+      if (!sec) return lastStep;
+      for (var i = 0; i < heads.length; i++) {
+        if (heads[i].closest && heads[i].closest('.form-section') === sec) return i + 1;
+      }
+    } catch (e) {}
+    return lastStep;
+  }
+  function worthSaving(f) {
+    var emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email || '');
+    var phoneOk = String(f.phone || '').replace(/\D/g, '').length >= 7;
+    return emailOk || phoneOk || !!((f.firstName || f.lastName) && (f.city || f.make || f.model));
+  }
+  function send(immediate) {
+    if (!touched) return;
+    var fields = collect();
+    if (!worthSaving(fields)) return;
+    var ft = null;
+    try { ft = JSON.parse(lget('usai_ft') || 'null'); } catch (e) {}
+    var body = {
+      form: FORM, sessionId: sid, partialId: partialId || undefined,
+      step: lastStep, fields: fields, ft: ft,
+      visitorId: lget('usai_vid') || undefined,
+      internal: lget('usai_internal') === '1' ? 1 : 0,
+      webdriver: navigator.webdriver === true ? 1 : 0,
+      fieldRef: ''
+    };
+    var json = JSON.stringify(body);
+    if (json === lastSentJson && !immediate) return;
+    lastSentJson = json;
+    try {
+      fetch(WORKER + '/inspection/partial', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: json, keepalive: true
+      }).then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (d) {
+          if (d && d.partialId) { partialId = d.partialId; lset('usai_partial_' + FORM, partialId); }
+        }).catch(function () {});
+    } catch (e) {}
+  }
+  function schedule(ms) {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () { send(false); }, ms);
+  }
+  form.addEventListener('pointerdown', function () { touched = true; }, true);
+  form.addEventListener('keydown', function () { touched = true; }, true);
+  form.addEventListener('input', function (ev) {
+    if (!touched) return;
+    lastStep = Math.max(lastStep, stepOf(ev.target));
+    schedule(1200);
+  });
+  form.addEventListener('change', function (ev) {
+    if (!touched) return;
+    lastStep = Math.max(lastStep, stepOf(ev.target));
+    schedule(400);
+  });
+  // Contact-field completion saves promptly — that is the moment the
+  // lead becomes followable.
+  ['firstName', 'lastName', 'phone', 'email'].forEach(function (id) {
+    var e = el(id);
+    if (e) e.addEventListener('blur', function () { if (touched) schedule(150); });
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden') send(true);
+  });
+  window.addEventListener('pagehide', function () { send(true); });
+
+  // Conversion link: the order/contact payload carries the partial
+  // id so the worker marks the row converted on pay/submit.
+  if (window.fetch && !window.__usaiPartialFetch) {
+    window.__usaiPartialFetch = true;
+    var origFetch = window.fetch;
+    window.fetch = function (input, init) {
+      try {
+        var url = typeof input === 'string' ? input : (input && input.url) || '';
+        if (partialId && init && typeof init.body === 'string' &&
+            (url.indexOf('/inspection/order') !== -1 || url.indexOf('/contact') !== -1) &&
+            url.indexOf('/inspection/partial') === -1) {
+          var data = JSON.parse(init.body);
+          if (data && typeof data === 'object' && !data.partialId) {
+            data.partialId = partialId;
+            init = Object.assign({}, init, { body: JSON.stringify(data) });
+          }
+        }
+      } catch (e) {}
+      return origFetch.call(this, input, init);
+    };
+  }
+
+  function applyFields(f) {
+    if (!f) return;
+    function fire(e, type) { if (e) e.dispatchEvent(new Event(type, { bubbles: true })); }
+    function setVal(id, v) { var e = el(id); if (e && v != null && v !== '') e.value = v; }
+    if (f.sellerType) {
+      var r = form.querySelector('input[name="sellerType"][value="' + f.sellerType + '"]');
+      if (r && !r.checked) { r.checked = true; fire(r, 'change'); }
+    }
+    setVal('year', f.year);
+    if (f.make) { setVal('make', f.make); fire(el('make'), 'change'); }
+    if (f.model) { setVal('model', f.model); fire(el('model'), 'change'); }
+    IDS.forEach(function (id) {
+      if (id !== 'make' && id !== 'model' && id !== 'year') setVal(id, f[id]);
+    });
+    if (f.city) { setVal('city', f.city); fire(el('city'), 'change'); }
+    fire(form, 'input'); fire(form, 'change');
+  }
+
+  // /contact/ restore-on-return (same browser): localStorage draft,
+  // 7-day expiry, mirroring /book/'s bookFormState. Cleared on a
+  // successful send (the success box becoming visible).
+  if (FORM === 'contact') {
+    var DKEY = 'contactFormState';
+    try {
+      var saved = JSON.parse(lget(DKEY) || 'null');
+      if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 24 * 3600 * 1000) applyFields(saved.st);
+      else if (saved) ldel(DKEY);
+    } catch (e) {}
+    var draftTimer = null;
+    form.addEventListener('input', function () {
+      clearTimeout(draftTimer);
+      draftTimer = setTimeout(function () {
+        try { lset(DKEY, JSON.stringify({ ts: Date.now(), st: collect() })); } catch (e) {}
+      }, 200);
+    });
+    var successBox = el('leadSuccess');
+    if (successBox && window.MutationObserver) {
+      new MutationObserver(function () {
+        if (!successBox.hidden) { ldel(DKEY); ldel('usai_partial_contact'); }
+      }).observe(successBox, { attributes: true, attributeFilter: ['hidden'] });
+    }
+  }
+  if (FORM === 'book') {
+    window.addEventListener('beforeunload', function () {
+      if (window.__bookPaid) ldel('usai_partial_book');
+    });
+  }
+
+  // Resume link from the recovery email: restore the saved fields on
+  // any device, then strip the token from the address bar.
+  try {
+    var resume = new URLSearchParams(window.location.search).get('resume') || '';
+    var m = resume.match(/^([a-f0-9-]{36})\.([a-f0-9-]{36})$/);
+    if (m) {
+      fetch(WORKER + '/inspection/resume', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: m[1], token: m[2] })
+      }).then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (d) {
+          if (d && d.ok && d.fields) {
+            touched = true;
+            partialId = d.partialId || m[1];
+            lset('usai_partial_' + FORM, partialId);
+            lastStep = Math.max(lastStep, d.step || 1);
+            applyFields(d.fields);
+            var first = el('firstName');
+            if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }).catch(function () {});
+      try {
+        var u = new URL(window.location.href);
+        u.searchParams.delete('resume');
+        history.replaceState(null, '', u.toString());
+      } catch (e) {}
+    }
+  } catch (e) {}
+})();
+</script>
 </body>
 </html>
