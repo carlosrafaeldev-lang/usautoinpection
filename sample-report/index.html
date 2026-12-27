@@ -191,27 +191,12 @@ window.dataLayer = window.dataLayer || [];
 /* Fix 49: right-sized mobile hero variant */
 </style>
 <!-- Cloudflare Turnstile (booking form protection) -->
-<script>
-/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
-   start so clarity() calls are preserved in order; the tag itself
-   loads on first interaction or shortly after window load — the
-   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by /assets/track.js, untouched. */
-window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
-(function(){
-  var done = false;
-  function loadClarity(){
-    if (done) return; done = true;
-    var t = document.createElement('script');
-    t.async = 1;
-    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
-    var y = document.getElementsByTagName('script')[0];
-    y.parentNode.insertBefore(t, y);
-  }
-  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
-  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
-  setTimeout(loadClarity, 6000);
-})();
+<script type="text/javascript">
+    (function(c,l,a,r,i,t,y){
+        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
+        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
+        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
+    })(window, document, "clarity", "script", "zzg3qy7hjx");
 </script>
 </head>
 <body class="sample-page">
@@ -354,7 +339,7 @@ window.clarity = window.clarity || function(){ (window.clarity.q = window.clarit
       <img src="/delivery/sample-lexus-rx350/assets/exterior-4-front-3-4-view-passenger-side.jpg" alt="2020 Lexus RX 350 F Sport during its pre-purchase inspection" loading="lazy" width="1000" height="620" style="width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block">
       <span style="display:block;padding:18px 20px 20px">
         <span style="display:block;font-weight:900;font-size:1.18rem;line-height:1.25">2020 Lexus RX 350 F Sport</span>
-        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: GOOD</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: MODERATE TO HIGH — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">11 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">98 gallery photos</span></span>
+        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: GOOD</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: MODERATE TO HIGH — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">11 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">54 pages · 116 photos</span></span>
         <span style="display:block;line-height:1.6;color:#3c4657">The family-SUV case: a clean-looking luxury crossover, documented corner by corner — every attention item photographed and explained in plain words.</span>
         <span style="display:block;margin-top:14px;font-weight:800;color:#8a6d1a">Open the full sample report →</span>
       </span>
@@ -396,7 +381,7 @@ window.clarity = window.clarity || function(){ (window.clarity.q = window.clarit
       <img src="/delivery/sample-gallardo/assets/exterior-1-hero.jpg" alt="2010 Lamborghini Gallardo LP 560-4 Spyder during its pre-purchase inspection" loading="lazy" width="1000" height="620" style="width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block">
       <span style="display:block;padding:18px 20px 20px">
         <span style="display:block;font-weight:900;font-size:1.18rem;line-height:1.25">2010 Lamborghini Gallardo LP 560-4 Spyder</span>
-        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: FAIR</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: LOW — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">18 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">97 pages · 88 gallery photos</span></span>
+        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: FAIR</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: LOW — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">18 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">107 pages · 110 photos</span></span>
         <span style="display:block;line-height:1.6;color:#3c4657">The remote exotic case: an active engine fault and 18 attention items, documented before money moved — exactly the evidence a far-away buyer needs.</span>
         <span style="display:block;margin-top:14px;font-weight:800;color:#8a6d1a">Open the full sample report →</span>
       </span>
@@ -404,7 +389,7 @@ window.clarity = window.clarity || function(){ (window.clarity.q = window.clarit
       <img src="/delivery/sample-mclaren-750s/assets/exterior-1-hero.jpg" alt="2025 McLaren 750S Spider during its pre-purchase inspection" loading="lazy" width="1000" height="620" style="width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;display:block">
       <span style="display:block;padding:18px 20px 20px">
         <span style="display:block;font-weight:900;font-size:1.18rem;line-height:1.25">2025 McLaren 750S Spider</span>
-        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: VERY GOOD</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: HIGH — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">0 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">94 captioned photos</span></span>
+        <span style="display:block;margin:12px 0 4px"><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Overall: VERY GOOD</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">Buyer Confidence: HIGH — LIMITED</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">0 attention items</span><span style="display:inline-block;padding:5px 11px;border-radius:999px;background:#eef2f7;font-weight:700;font-size:.85rem;margin:0 6px 6px 0">75 pages · 72 photos</span></span>
         <span style="display:block;line-height:1.6;color:#3c4657">A second exotic case, documented the same way: measurements, scan and photos before money moved.</span>
         <span style="display:block;margin-top:14px;font-weight:800;color:#8a6d1a">Open the full sample report →</span>
       </span>
@@ -1605,19 +1590,8 @@ function trackBookClick(
   );
 }
 
-/* Meta Pixel / UET init deferred to the same interaction/idle gate
-   as GTM/Ads and Clarity (Dec 27, 2026). */
-(function(){
-  var done = false;
-  function initDeferredTags(){
-    if (done) return; done = true;
-    initMetaPixel();
-    initMicrosoftUet();
-  }
-  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, initDeferredTags, {once:true, passive:true}); });
-  window.addEventListener('load', function(){ setTimeout(initDeferredTags, 2500); });
-  setTimeout(initDeferredTags, 6000);
-})();
+initMetaPixel();
+initMicrosoftUet();
 
 </script>
 <script src="/assets/track.js?v=202612272" defer></script>
