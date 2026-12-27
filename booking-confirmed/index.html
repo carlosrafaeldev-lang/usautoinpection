@@ -3,16 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Payment Received — Inspection Booked | U.S. Auto Inspection</title>
+<title>Request Received — No Payment Taken | U.S. Auto Inspection</title>
 <meta name="robots" content="noindex, nofollow">
-<meta name="description" content="Your pre-purchase inspection is booked and paid. What happens next: we contact your seller, inspect the vehicle, and deliver your full report.">
+<meta name="description" content="Your inspection request was received and no payment was taken. What happens next: we contact you and your seller, confirm your inspection, then send your invoice.">
 <link rel="stylesheet" href="../assets/css/site-202612285.css" onerror="this.onerror=null;this.href='../assets/css/site-202612283.css'">
-<link rel="stylesheet" href="/assets/css/retention-202612271.css">
 <style>
   /* ===== Confirmation screen — standalone page in the site design system =====
      AUDIT FIX F1 (Dec 24, 2026): the order summary carries NO baked-in
-     sample data. It renders only from the buyer's real session data
-     (sessionStorage inspConfirmation, written by /book/ at payment);
+     sample data. It renders only from the visitor's real session data
+     (sessionStorage inspConfirmation, written by /book/ at request submission);
      without data it stays hidden and a neutral note shows instead. */
   body{background:var(--bg-soft)}
   
@@ -111,54 +110,54 @@ window.clarity = window.clarity || function(){ (window.clarity.q = window.clarit
     <div class="c-check" aria-hidden="true">
       <svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#16a34a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>
     </div>
-    <p class="eyebrow" style="text-align:center">Order Confirmed</p>
-    <h1>Payment received — your inspection is booked.</h1>
-    <p class="c-lede">Thank you<span id="cNameWrap">, <span id="cName"></span></span>. Your payment is in — this page is your confirmation. Your scheduling email from us follows as soon as your window is set — often the same day or the next day, depending on availability.</p>
+    <p class="eyebrow" style="text-align:center">Request Received</p>
+    <h1 data-revert-request="v1">Request received — no payment taken.</h1>
+    <p class="c-lede">Thank you<span id="cNameWrap">, <span id="cName"></span></span>. Booking is free and contacting us is free: you pay nothing until your inspection is confirmed. We contact you and your seller or dealership to confirm authorization and a same-day or next-day window, subject to availability. Only then do we send your invoice.</p>
 
     <!-- Order summary — filled by the script at the end of this page from the
          buyer's real session data; hidden when there is none (F1). -->
     <div class="c-summary" id="cSummary" hidden>
-      <h3>Your Order</h3>
-      <div class="c-row"><span>Order</span><b id="cOrder">#——</b></div>
+      <h3>Your Request</h3>
       <div class="c-row"><span>Vehicle</span><b id="cVehicle"></b></div>
       <div class="c-row"><span>City where the car is</span><b id="cCity"></b></div>
       <div class="c-row"><span>Pre-Purchase Inspection</span><b>$280</b></div>
       <div class="c-row" id="cTravelRow"><span id="cTravelLabel">Travel fee</span><b id="cTravelAmount"></b></div>
-      <div class="c-total"><span>Paid today</span><b id="cTotal"></b></div>
+      <div class="c-total"><span>Your price — pay only once confirmed</span><b id="cTotal"></b></div>
     </div>
 
     <div class="c-neutral" id="cNeutral">
-      <p>Your order summary appears here right after you book and pay. If you just completed a payment and do not see your summary on this page, your receipt from us is on its way by email, with your order summary — or text us at <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21"><strong>(239) 672-5543</strong></a> and we will confirm your order right away.</p>
+      <p>Your request summary appears here right after you send your free request. If you just sent one and do not see your summary on this page, text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a> and we will confirm your request right away. No payment is taken on this website.</p>
     </div>
 
     <!-- What Happens Next — same wording as the form card -->
     <div class="next-card">
       <h3>What Happens Next</h3>
-      <div class="next-grid">
-        <div class="process-step"><div class="num">1</div><p>We contact your seller to schedule — same-day or next-day, subject to availability.</p></div>
-        <div class="process-step"><div class="num">2</div><p>We inspect the vehicle — with text updates while we work.</p></div>
-        <div class="process-step"><div class="num">3</div><p>Your report is delivered — your personal link arrives by text and email.</p></div>
+      <div class="next-grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">
+        <div class="process-step"><div class="num">1</div><p><strong>We contact you and your seller</strong> — to confirm authorization and the vehicle details.</p></div>
+        <div class="process-step"><div class="num">2</div><p><strong>We confirm your date and arrival window</strong> — same-day or next-day, subject to availability.</p></div>
+        <div class="process-step"><div class="num">3</div><p><strong>We send your invoice</strong> — you pay only once everything is confirmed.</p></div>
+        <div class="process-step"><div class="num">4</div><p><strong>177 points inspected</strong> — lift check when the dealer provides one, road test when the seller authorizes it. Your report arrives about 2 hours after the inspection ends.</p></div>
       </div>
+      <p style="margin:14px 0 0;color:#5B6B82;font-size:14px;line-height:1.625">We reply Mon–Fri · 8 AM–4 PM ET. We are local — Cape Coral/Fort Myers since 2019, not a national call center. Rated 5.0 across 190 Google reviews.</p>
     </div>
 
-    <!-- post-pago-v1 --><section style="margin-top:26px;background:#fff;border:1px solid #dbe3ee;border-radius:16px;padding:20px 22px">
+    <!-- post-request-v1 --><section style="margin-top:26px;background:#fff;border:1px solid #dbe3ee;border-radius:16px;padding:20px 22px;text-align:left">
 <h3 style="margin:0;color:#101827">While You Wait — And After Your Report</h3>
 <div style="display:grid;gap:12px;margin-top:14px">
-<p style="margin:0"><strong>Your receipt:</strong> sent by us by email right after payment, with your order summary. Your <strong>scheduling email</strong> follows once your window is set — often the same day or the next day, depending on availability — with the date and arrival window.</p>
-<p style="margin:0"><strong>If the seller refuses or the car sells before we dispatch:</strong> you are refunded to your original payment method under the Terms you accepted. You never pay for an inspection that never happened.</p>
+<p style="margin:0"><strong>Your invoice:</strong> sent only after we confirm your inspection with you and your seller, together with the service contract to sign before you pay.</p>
+<p style="margin:0"><strong>If the seller refuses or the car sells before we dispatch:</strong> any amount you have paid is refunded under our Terms. You never pay for an inspection that never happened.</p>
 <p style="margin:0"><strong>On inspection day:</strong> you receive text updates while we work. About two hours after the inspection is finished, your personal report link arrives by text and email — full report, 1-page summary, diagnostic report, 100+ photos and inspection videos.</p>
 <p style="margin:0"><strong>After delivery:</strong> questions about your report are answered in writing for 30 days. Comparing a second car? Returning clients get priority scheduling for the next inspection.</p>
-<p style="margin:0"><strong>Know someone buying a used car?</strong> Send them <a href="/book/"><strong>our booking page</strong></a> — the same protection you just bought, before their deposit moves.</p>
-</div></section><!-- /post-pago-v1 -->
+</div></section><!-- /post-request-v1 -->
 <div class="c-relax">
-      <h3>Nothing else you need to do</h3>
-      <p>You already told your seller that you purchased an independent inspection and that we would contact them to schedule. We take it from here: we contact your seller, set the appointment, and send you a scheduling email with the scheduled date and arrival window. That email will also ask you to help confirm with your seller that the vehicle will be ready — your direct contact helps make sure it is ready. If anything changes with the vehicle or the seller, just text us at <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21"><strong>(239) 672-5543</strong></a>.</p>
+      <h3>One small thing that helps</h3>
+      <p>Please let your seller know an independent inspection is being arranged and that we will contact them to schedule — your direct contact helps make sure the vehicle is ready. If anything changes with the vehicle or the seller, just text us at <a href="sms:+12396725543"><strong>(239) 672-5543</strong></a> or call us.</p>
     </div>
 
     <p class="c-note">When the inspection is complete, your personal report link — the full report, 1-page summary, diagnostic report, photos and inspection videos — arrives by text and email, about two hours after the inspection is finished.</p>
   </div>
 
-  <p class="c-foot">Questions about your order? <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
+  <p class="c-foot">Questions about your request? <a href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text (239) 672-5543</a> · Mon–Fri, 8 AM–4 PM</p>
 </main>
 <section class="section owner-strip"><div class="wrap">
 <div class="owner-card" data-owner-card>
@@ -198,7 +197,6 @@ function toggleMobileMenu(open){
   var neu=document.getElementById('cNeutral'); if(neu) neu.style.display='none';
   function set(id,v){ var el=document.getElementById(id); if(el&&v) el.textContent=v; }
   set('cName', (d.name||'').split(' ')[0]);
-  set('cOrder', d.orderId ? '#'+String(d.orderId).slice(0,8).toUpperCase() : '#——');
   set('cVehicle', d.vehicle); set('cCity', d.city);
   var travel=Number(d.travel||0);
   var row=document.getElementById('cTravelRow');
@@ -210,6 +208,5 @@ function toggleMobileMenu(open){
 })();
 </script>
 <script src="/assets/track-202612271.js?v=2" defer></script>
-<script src="/assets/retention-202612271.js" defer></script>
 </body>
 </html>
