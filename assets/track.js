@@ -248,6 +248,16 @@
       } catch (e) { /* silent */ }
       return 'other';
     }
+    // Hero-widget door (Round 3): the quick widget's "Book My
+    // Inspection" is a <button> that navigates by JS, not an anchor,
+    // so the delegated CTA handler never saw it — the main door was
+    // invisible. Count its click as cta_book from the hero widget.
+    try {
+      var hwBtns = document.querySelectorAll('.hero-widget button');
+      for (var hi = 0; hi < hwBtns.length; hi++) {
+        hwBtns[hi].addEventListener('click', function () { send('cta_book', 'hero-widget'); }, true);
+      }
+    } catch (e) { /* silent */ }
     function outboundKey(host) {
       if (host === 'share.google' || host === 'g.page' || host === 'maps.google.com') return 'google-reviews';
       if (/(^|\.)facebook\.com$/.test(host)) return 'facebook';
