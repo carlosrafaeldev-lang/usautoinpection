@@ -1,0 +1,50 @@
+{
+ "systemVersion": "6.3.1",
+ "capabilities": [
+  "has_ice",
+  "has_roof"
+ ],
+ "aiModel": "Muse Wonder",
+ "vehicleType": "convertible",
+ "slug": "sample-lexus-is250c",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-lexus-is250c/",
+ "reportNumber": "US-AI-SAMPLE-LEXUS-IS250C",
+ "publicPath": "/delivery/sample-lexus-is250c/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-lexus-is250c/",
+ "vehicle": "2014 Lexus IS 250C",
+ "clientFirstName": "Sample",
+ "date": "December 14, 2026",
+ "assetsCopied": 156,
+ "audioFile": "audio-summary.mp3",
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html",
+  "convertible-top.html",
+  "videos.html"
+ ],
+ "clientConcerns": 5,
+ "galleryPhotos": 146,
+ "systemsListed": 29,
+ "documents": 4,
+ "sample": true,
+ "reportPdf": "report.pdf",
+ "summaryPdf": "summary.pdf",
+ "note": "Sample copy of a completed inspection delivery. Client, dealer, VIN, plates and prices hidden; identifying photos and the vehicle history document withheld."
+}
