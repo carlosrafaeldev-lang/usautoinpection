@@ -2081,3 +2081,8 @@ body section#map.section .card h3,body .ct-hero .card h3,
 body .rv-hero .card h3,body .ck-hero .card h3{color:#101827}
 body .hero-in>p[style*="display:flex"]{justify-content:center}
 body .hero-in>p[style*="max-width:680px"]{margin-inline:auto!important}
+body .page-hero .crumbs{background:transparent;border:0;color:#DBE1E8}
+body .page-hero .crumbs a{color:#FFFFFF}
+body .page-hero .crumbs .wrap{padding:0 0 16px}
+body .hero-in>p{text-align:center}
+body .hero-book .hero-in>p{text-align:left}
