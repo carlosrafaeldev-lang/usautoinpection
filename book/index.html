@@ -15,7 +15,7 @@
 <meta property="og:image" content="https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg">
 <link rel="icon" href="../assets/img/logo.jpg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/css/site-202612273.css">
+<link rel="stylesheet" href="../assets/css/site-202612274.css">
 <script>
 /* Fix 49 — third-party tags deferred off the critical path: GTM and
    Google Ads load on the first interaction or shortly after window
@@ -664,22 +664,22 @@ function toggleMobileMenu(open){
           </div>
           <div class="form-field">
             <label for="mileage">Vehicle Mileage (optional)</label>
-            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500">
+            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="trim">Trim / Version (optional)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
+            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="listing">Listing Link (optional)</label>
-            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it">
+            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="stockNumber">Stock Number (optional)</label>
-            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it">
+            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it" enterkeyhint="next">
           </div>
           <div class="form-field full vin-field">
-            <label for="vin">VIN — Vehicle Identification Number</label>
+            <label for="vin">VIN — Vehicle Identification Number (optional)</label>
             <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it">
             <p class="field-hint">It’s on the listing, the driver’s door sticker, and the plate at the bottom of the windshield. No VIN handy? Leave it blank — pay now and we’ll get it from you after. Nothing stops your payment.</p>
           </div>
@@ -718,7 +718,7 @@ function toggleMobileMenu(open){
 
           <div class="form-field full">
             <label for="carStreet" id="carStreetLabel">Street Address — Where the Car Is (optional for a dealership)</label>
-            <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" required aria-required="true">
+            <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="carState">State</label>
@@ -726,7 +726,7 @@ function toggleMobileMenu(open){
           </div>
           <div class="form-field">
             <label for="carZip" id="carZipLabel">ZIP Code (optional for a dealership)</label>
-            <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" required aria-required="true">
+            <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" enterkeyhint="next">
           </div>
 
           <!-- ===== 4 · Seller block ===== -->
@@ -746,11 +746,11 @@ function toggleMobileMenu(open){
           <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
             <div class="form-field">
               <label for="dealer">Dealership name</label>
-              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization">
+              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="salesperson">Salesperson name (optional)</label>
-              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon">
+              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="salespersonPhone" class="required-label">Salesperson direct phone</label>
@@ -760,7 +760,7 @@ function toggleMobileMenu(open){
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
               <label for="sellerName" class="required-label">Seller name</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" required aria-required="true">
+              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" required aria-required="true" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="sellerPhone" class="required-label">Seller phone number</label>
@@ -769,26 +769,26 @@ function toggleMobileMenu(open){
           </div>
           <div class="form-field full">
             <label for="askingPrice">Seller's Asking Price (optional)</label>
-            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric">
+            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric" enterkeyhint="next">
           </div>
 
           </div></div>
         <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 3 of 4</span><span class="form-step-name">Your Information</span></div><div class="form-grid"><!-- ===== 1 · Client information ===== -->
           <div class="form-field">
             <label for="firstName" class="required-label">First Name</label>
-            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true">
+            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="lastName" class="required-label">Last Name</label>
-            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true">
+            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true">
+            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true">
+            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true" enterkeyhint="next">
           </div>
 
           <!-- ===== 5 · Notes ===== -->
@@ -2183,6 +2183,7 @@ function inspToggleReview(btn) {
     if(!effMake) out.push(['the car’s make', el('make').value === 'Other' ? 'makeOther' : 'make']);
     if(!effModel) out.push(['the car’s model', el('model').value === 'Other' ? 'modelOther' : 'model']);
     if(!el('city').value) out.push(['the car’s city', 'city']);
+    var isDealerNow = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
     if(!isDealerNow && !filled('carStreet')) out.push(['the car’s street address', 'carStreet']);
     if(!isDealerNow && !filled('carZip')) out.push(['the car’s ZIP code', 'carZip']);
     var isDealer = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
