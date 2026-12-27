@@ -1036,6 +1036,12 @@ function toggleMobileMenu(open){
           <div id="card-container"></div>
         </div>
         <div class="pay-btn-wrap" id="payBtnWrap"><button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button></div>
+        <div id="walletPay" class="wallet-pay" hidden>
+          <div class="wallet-or" aria-hidden="true"><span>or</span></div>
+          <button type="button" id="applePayButton" class="wallet-apple" aria-label="Pay with Apple Pay" hidden></button>
+          <div id="googlePayButton" class="wallet-google" hidden></div>
+          <p class="wallet-note">Secure wallet payment processed by Square.</p>
+        </div>
         <p class="mv-risk" style="margin:12px 0 0;padding:12px 14px;background:#101827;color:#fff;border-left:4px solid #C9A227;border-radius:10px;font-size:.93rem;line-height:1.55">Car sells or the seller refuses before we dispatch? Refunded to your original payment method. After payment, we contact your seller and schedule — you don't arrange anything.</p>
         <p id="payStatus" class="pay-status" role="alert"></p>
           <ul class="trust-row" aria-label="Why book with us"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>No hidden fees — the total you see is the total you pay</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Licensed &amp; insured in Florida</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours</span></li></ul>
@@ -1971,7 +1977,7 @@ function inspToggleReview(btn) {
     if (paying) return;
     if (!validateGate()) { try { reportFieldErrors(); } catch (e) {} showStatus('Please complete the required fields, pick the city where the car is, and accept the Terms & Conditions.'); return; }
     paying = true;
-    payAttemptBegan = true; payFailCat = 'unknown'; hidePayRescue(); trackPay('pay_attempt');
+    payAttemptBegan = true; payFailCat = 'unknown'; hidePayRescue(); trackPay('pay_attempt', 'card');
     payBtn.disabled = true; if (stickyBtn) stickyBtn.disabled = true;
     var label = payBtn.textContent;
     payBtn.textContent = 'Processing…'; if (stickyBtn) stickyBtn.textContent = 'Processing…';
@@ -2031,7 +2037,7 @@ function inspToggleReview(btn) {
         try {
           sessionStorage.setItem('inspConfirmation', JSON.stringify({
             name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
-            city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId
+            city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId, method: 'card'
           }));
         } catch (e3) {}
         // Payment confirmed: wipe the book page in the background
@@ -2051,7 +2057,7 @@ function inspToggleReview(btn) {
       }
     } catch (err) {
       showStatus((err && err.message) ? err.message : 'Something went wrong. Please try again, or text us at (239) 672-5543.');
-      if (payAttemptBegan) { trackPay('pay_failed', payFailCat); showPayRescue(); }
+      if (payAttemptBegan) { trackPay('pay_failed', 'card:' + payFailCat); showPayRescue(); }
       // Whatever failed, the Turnstile token that went out is consumed
       // (or worthless): reset the widget so the next press of Pay starts
       // from a fresh challenge instead of resending a dead token.
@@ -2475,7 +2481,7 @@ function inspToggleReview(btn) {
   <p class="op-line" data-owner-closed hidden>Our office is currently closed. Send us a text or email and we'll get back to you the next business day.</p>
   <p class="op-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text Us</a><span class="op-alt"><a href="tel:+12396725543">Call</a> · <a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you.">Email</a></span></p>
 </div>
-<script src="/assets/track.js?v=202612264" defer></script>
+<script src="/assets/track-202612271.js" defer></script>
 <script src="/assets/retention.js" defer></script>
 
 <script>
@@ -2497,6 +2503,384 @@ function inspToggleReview(btn) {
   document.querySelectorAll('input[name="sellerType"]').forEach(function(r){ r.addEventListener('change', mv2ToggleAddress); });
   mv2ToggleAddress();
 })();
+</script>
+<style>
+.wallet-pay{margin:14px 0 0}
+.wallet-pay[hidden]{display:none}
+.wallet-or{display:flex;align-items:center;gap:12px;margin:2px 0 12px;color:#5B6B82;font-size:.85rem;font-weight:700;letter-spacing:1px;text-transform:uppercase}
+.wallet-or::before,.wallet-or::after{content:"";flex:1;height:1px;background:#D8DEE8}
+.wallet-apple{-webkit-appearance:-apple-pay-button;-apple-pay-button-type:buy;-apple-pay-button-style:black;display:block;width:100%;height:50px;border:0;border-radius:10px;cursor:pointer;padding:0}
+.wallet-apple[hidden]{display:none}
+.wallet-google{width:100%;height:50px;margin-top:10px}
+.wallet-google[hidden]{display:none}
+.wallet-google button{width:100%;height:50px;border-radius:10px}
+.wallet-note{margin:10px 0 0;text-align:center;color:#5B6B82;font-size:.85rem}
+</style>
+<script>
+// Wallet layer (Dec 27, 2026): Apple Pay + Google Pay in /book/ Step 5,
+// alongside the proven card form. The card path above is untouched.
+//
+// State machine (Apple requires tokenize() synchronously inside the
+// click handler — no async work between click and tokenize):
+//   1. When the full gate passes (required fields + city + Terms
+//      checkbox), the inspection ORDER is pre-created against the
+//      worker (Terms acceptance version/timestamp/IP recorded, amount
+//      computed server-side from the city). Any later form change
+//      invalidates the pre-created order and the wallet buttons hide
+//      until a fresh order matches the current payload.
+//   2. Wallet buttons render only when: feature flag on (worker
+//      config wallets, or ?wallets=1 preview), the wallet is supported
+//      on this device/browser, the gate passes, and a fresh
+//      pre-created order exists for the exact current payload/amount.
+//   3. Click: synchronous gate + order re-check, then tokenize()
+//      immediately. Only after the wallet sheet authorizes do we do
+//      async work: fresh Turnstile token, then POST /inspection/pay
+//      with the wallet token against the pre-created order. The
+//      charge itself happens server-side at the server amount, exactly
+//      like the card path; a wallet authorization alone never charges.
+//   4. One in-flight lock across card + wallets: wallet flow disables
+//      the Pay buttons and blocks form submit; wallet click refuses
+//      while the card button shows Processing.
+// Measurement: pay_attempt detail = method, pay_failed detail =
+// method:reason (wallet_canceled is its own reason, never a failure
+// of the card kind), pay_success detail = method via inspConfirmation.
+(function () {
+  var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
+  var form = document.getElementById('payForm');
+  var wrap = document.getElementById('walletPay');
+  if (!form || !wrap) return;
+  var appleBtn = document.getElementById('applePayButton');
+  var googleBox = document.getElementById('googlePayButton');
+  var citySel = document.getElementById('city');
+  var terms = document.getElementById('terms');
+  var payBtn = document.getElementById('payButton');
+  var stickyBtn = document.getElementById('stickyPayButton');
+  var statusEl = document.getElementById('payStatus');
+  var preview = /[?&]wallets=1(&|$)/.test(window.location.search);
+  var cfg = null, payments = null;
+  var flags = { applePay: false, googlePay: false };
+  var wallets = { apple_pay: null, google_pay: null };
+  var walletAmount = 0; // cents the current wallet instances were built for
+  var preOrder = null;  // {orderId, accessToken, amount, hash, createdAt}
+  var preCreating = false, preTimer = null;
+  var paying = false;
+
+  function trackPay(t, d) { try { if (window.usaiTrack) window.usaiTrack(t, d); } catch (e) {} }
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function fieldFilled(id) { var el = document.getElementById(id); return !!el && el.value.trim() !== ''; }
+  function effectiveMake() {
+    var s = document.getElementById('make');
+    if (!s) return '';
+    return s.value === 'Other' ? val('makeOther') : (s.value || '').trim();
+  }
+  function effectiveModel() {
+    var s = document.getElementById('model');
+    if (!s) return '';
+    return s.value === 'Other' ? val('modelOther') : (s.value || '').trim();
+  }
+  function isDealer() {
+    var r = document.querySelector('input[name="sellerType"]:checked');
+    return !!r && r.value === 'Dealership';
+  }
+  // Mirrors the card gate in payform.js (live A8 rules) exactly.
+  function gateOk() {
+    var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make']
+      .concat(isDealer() ? ['salespersonPhone'] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
+    return !!citySel.value && terms.checked && effectiveMake() !== '' && effectiveModel() !== '' && requiredIds.every(fieldFilled);
+  }
+  function readGclid() {
+    try {
+      var parsed = JSON.parse(window.localStorage.getItem('usai_gclid') || 'null');
+      return parsed && parsed.value ? String(parsed.value) : '';
+    } catch (e) { return ''; }
+  }
+  function readFtAttribution() {
+    try {
+      var ft = JSON.parse(window.localStorage.getItem('usai_ft') || 'null');
+      if (!ft) return null;
+      return { source: ft.us || '', medium: ft.um || '', campaign: ft.uc || '', gclid: ft.g || '', referrer: ft.r || '', landing: ft.lp || '' };
+    } catch (e) { return null; }
+  }
+  // Same payload the card path sends to /inspection/order.
+  function buildPayload() {
+    return {
+      firstName: val('firstName'), lastName: val('lastName'),
+      name: (val('firstName') + ' ' + val('lastName')).trim(),
+      phone: val('phone'), email: val('email'),
+      year: val('year'), make: effectiveMake(), model: effectiveModel(), mileage: val('mileage'),
+      trim: val('trim'), listing: val('listing'), vin: val('vin'), city: citySel.value,
+      sellerType: isDealer() ? 'Dealership' : 'Private seller',
+      dealer: val('dealer'), salesperson: val('salesperson'), salespersonPhone: val('salespersonPhone'),
+      sellerName: val('sellerName'), sellerPhone: val('sellerPhone'),
+      carStreet: val('carStreet'), carState: 'FL', carZip: val('carZip'),
+      carAddress: [val('carStreet'), citySel.value + ', FL' + (val('carZip') ? ' ' + val('carZip') : '')].filter(Boolean).join(', '),
+      stockNumber: val('stockNumber'), askingPrice: val('askingPrice'),
+      notes: val('notes'), gclid: readGclid(), fieldRef: '',
+      termsAccepted: terms.checked === true, termsVersion: '2026-12', ft: readFtAttribution()
+    };
+  }
+  function payloadHash() { try { return JSON.stringify(buildPayload()); } catch (e) { return ''; } }
+  function cityAmount() {
+    if (!cfg || !cfg.prices || !citySel.value) return 0;
+    return Number(cfg.prices[citySel.value] || 0);
+  }
+  function preOrderFresh() {
+    return !!preOrder && preOrder.hash === payloadHash() &&
+      preOrder.amount === cityAmount() && (Date.now() - preOrder.createdAt) < 20 * 60 * 1000;
+  }
+  function anyWalletReady() { return !!(wallets.apple_pay || wallets.google_pay); }
+  function refreshVisibility() {
+    var show = (flags.applePay || flags.googlePay) && anyWalletReady() &&
+      gateOk() && preOrderFresh() && walletAmount === cityAmount() && !paying;
+    wrap.hidden = !show;
+    if (appleBtn) appleBtn.hidden = !(show && wallets.apple_pay);
+    if (googleBox) googleBox.hidden = !(show && wallets.google_pay);
+  }
+  function schedulePreCreate() {
+    if (!(flags.applePay || flags.googlePay)) return;
+    if (preTimer) clearTimeout(preTimer);
+    preTimer = setTimeout(preCreate, 700);
+  }
+  function preCreate() {
+    if (paying || preCreating || !gateOk()) { refreshVisibility(); return; }
+    if (preOrderFresh()) { refreshVisibility(); return; }
+    var payload = buildPayload();
+    var hash = JSON.stringify(payload);
+    preCreating = true;
+    fetch(WORKER + '/inspection/order', {
+      method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload)
+    }).then(function (r) { return r.json(); }).then(function (or) {
+      preCreating = false;
+      if (or && or.ok && or.orderId) {
+        preOrder = { orderId: or.orderId, accessToken: or.accessToken, amount: Number(or.amount || 0), hash: hash, createdAt: Date.now() };
+      } else {
+        preOrder = null;
+      }
+      refreshVisibility();
+    }).catch(function () { preCreating = false; preOrder = null; refreshVisibility(); });
+  }
+  function loadSquareSdk() {
+    return new Promise(function (resolve, reject) {
+      if (window.Square) return resolve();
+      var sc = document.createElement('script');
+      sc.src = 'https://web.squarecdn.com/v1/square.js';
+      sc.onload = resolve; sc.onerror = reject;
+      document.head.appendChild(sc);
+    });
+  }
+  function buildWallets() {
+    var amount = cityAmount();
+    if (!payments || !amount || amount === walletAmount) { refreshVisibility(); return; }
+    walletAmount = amount;
+    var dollars = (amount / 100).toFixed(2);
+    var request = payments.paymentRequest({
+      countryCode: 'US', currencyCode: 'USD',
+      total: { amount: dollars, label: 'Pre-Purchase Inspection' }
+    });
+    // Recreate instances for the new amount; destroy the old Google
+    // button so a stale total can never reach a wallet sheet.
+    if (wallets.google_pay && wallets.google_pay.destroy) { try { wallets.google_pay.destroy(); } catch (e) {} }
+    wallets.apple_pay = null; wallets.google_pay = null;
+    if (googleBox) googleBox.innerHTML = '';
+    refreshVisibility();
+    if (flags.applePay) {
+      payments.applePay(request).then(function (ap) {
+        if (walletAmount !== amount) return;
+        wallets.apple_pay = ap || null;
+        refreshVisibility();
+      }).catch(function () { wallets.apple_pay = null; refreshVisibility(); });
+    }
+    if (flags.googlePay && googleBox) {
+      payments.googlePay(request).then(function (gp) {
+        if (!gp || walletAmount !== amount) return null;
+        wallets.google_pay = gp;
+        return gp.attach('#googlePayButton', { buttonColor: 'black', buttonType: 'pay', buttonSizeMode: 'fill' });
+      }).then(function () { refreshVisibility(); })
+        .catch(function () { wallets.google_pay = null; refreshVisibility(); });
+    }
+  }
+  function showStatus(msg, kind) {
+    if (!statusEl) return;
+    statusEl.textContent = msg;
+    statusEl.className = 'pay-status show ' + (kind || 'error');
+    statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  function showRescue() { var r = document.getElementById('payRescue'); if (r) r.hidden = false; }
+  function hideRescue() { var r = document.getElementById('payRescue'); if (r) r.hidden = true; }
+  function setLock(on) {
+    paying = on;
+    window.__walletPaying = on;
+    if (on) {
+      if (payBtn) payBtn.disabled = true;
+      if (stickyBtn) stickyBtn.disabled = true;
+    } else {
+      // Hand the buttons back to the card gate state.
+      var ok = gateOk();
+      if (payBtn) payBtn.disabled = !ok;
+      if (stickyBtn) stickyBtn.disabled = !ok;
+    }
+    refreshVisibility();
+  }
+  // Block the card submit while a wallet payment is in flight.
+  form.addEventListener('submit', function (e) {
+    if (paying) { e.preventDefault(); e.stopPropagation(); e.stopImmediatePropagation(); }
+  }, true);
+  function wipePaidForm() {
+    try {
+      var els = form.elements;
+      for (var i = 0; i < els.length; i++) {
+        var fx = els[i];
+        if (!fx || !fx.tagName) continue;
+        var tg = fx.tagName.toLowerCase();
+        if (tg === 'select') { fx.selectedIndex = 0; }
+        else if (fx.type === 'checkbox' || fx.type === 'radio') { fx.checked = false; }
+        else if (tg === 'input' || tg === 'textarea') { fx.value = ''; }
+      }
+      var cardBox = document.getElementById('card-container');
+      if (cardBox) cardBox.innerHTML = '';
+      if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+    } catch (e) {}
+    try { window.localStorage.removeItem('bookFormState'); } catch (e) {}
+    try { window.sessionStorage.removeItem('bookLeaveShown'); } catch (e) {}
+  }
+  function failCategory(code) {
+    var c = String(code || '').toUpperCase();
+    if (c.indexOf('INSUFFICIENT') !== -1) return 'insufficient_funds';
+    if (c.indexOf('EXPIRED') !== -1) return 'card_expired';
+    if (c.indexOf('CVV') !== -1 || c.indexOf('VERIFICATION') !== -1 || c.indexOf('ADDRESS') !== -1) return 'verification_failed';
+    if (c.indexOf('DECLIN') !== -1) return 'card_declined';
+    if (c.indexOf('INVALID') !== -1) return 'invalid_card';
+    return 'unknown';
+  }
+  function finishFailure(method, reason, message, rescue) {
+    trackPay('pay_failed', method + ':' + reason);
+    if (message) showStatus(message);
+    if (rescue) showRescue();
+    if (typeof inspTsReset === 'function') { try { inspTsReset(); } catch (e) {} }
+    preOrder = null;
+    setLock(false);
+    schedulePreCreate();
+  }
+  function walletClick(method) {
+    // SYNCHRONOUS section: no await/fetch before tokenize() (Apple).
+    if (paying) return;
+    if (payBtn && payBtn.textContent === 'Processing…') return;
+    if (!gateOk() || !preOrderFresh() || walletAmount !== cityAmount() || !wallets[method]) {
+      refreshVisibility();
+      schedulePreCreate();
+      return;
+    }
+    var order = preOrder;
+    var payload = buildPayload();
+    window.__bookPayAttempt = true;
+    hideRescue();
+    trackPay('pay_attempt', method);
+    setLock(true);
+    var tokenPromise;
+    try {
+      tokenPromise = wallets[method].tokenize();
+    } catch (e) {
+      finishFailure(method, 'unknown', 'That payment method could not be opened. No charge was made — please try again or pay by card below.', true);
+      return;
+    }
+    Promise.resolve(tokenPromise).then(function (tok) {
+      var status = String((tok && tok.status) || '');
+      if (/cancel/i.test(status)) {
+        trackPay('pay_failed', method + ':wallet_canceled');
+        showStatus('Payment canceled — no charge was made.', 'info');
+        setLock(false);
+        refreshVisibility();
+        return null;
+      }
+      if (status !== 'OK' || !tok.token) {
+        var err = tok && tok.errors && tok.errors[0];
+        finishFailure(method, failCategory(err && err.code),
+          (err && err.message) || 'That payment could not be completed. No charge was made — please try again or pay by card below.', true);
+        return null;
+      }
+      var tsPromise = (typeof inspTsEnsureFresh === 'function')
+        ? inspTsEnsureFresh()
+        : Promise.resolve({ token: '', status: 'unavailable' });
+      return tsPromise.then(function (ts) {
+        return fetch(WORKER + '/inspection/pay', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            orderId: order.orderId, accessToken: order.accessToken, sourceId: tok.token,
+            turnstileToken: ts.token, turnstileStatus: ts.status, method: method
+          })
+        }).then(function (r) { return r.json(); }).then(function (pr) {
+          if (!pr || !pr.ok) {
+            if (pr && pr.error && /security verification/i.test(pr.error)) {
+              finishFailure(method, 'verification_failed',
+                'The security check expired before the payment went through — it has been refreshed. Please try again. No charge was made.', false);
+            } else {
+              finishFailure(method, 'unknown',
+                (pr && pr.error) || 'Payment could not be completed. No charge was made.', true);
+            }
+            return;
+          }
+          if (pr.state === 'paid') {
+            try {
+              window.dataLayer = window.dataLayer || [];
+              window.dataLayer.push({ event: 'inspection_paid', value: pr.amount / 100, currency: 'USD', order_id: pr.orderId });
+              if (typeof trackAction === 'function') trackAction('inspection_paid', 'payment', { value: pr.amount / 100 });
+            } catch (e2) {}
+            try {
+              sessionStorage.setItem('inspConfirmation', JSON.stringify({
+                name: payload.name,
+                vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
+                city: payload.city, total: pr.amount, travel: pr.amount - 28000, orderId: pr.orderId,
+                method: method
+              }));
+            } catch (e3) {}
+            try { localStorage.removeItem('bookFormState'); } catch (e4) {}
+            window.__bookPaid = true;
+            wipePaidForm();
+            window.location.href = '/booking-confirmed/';
+            return;
+          }
+          if (pr.state === 'processing') {
+            showStatus('Your payment is being confirmed — please do not pay again. If you do not hear from us shortly, text us at (239) 672-5543.', 'info');
+            preOrder = null;
+            setLock(false);
+            return;
+          }
+          finishFailure(method, 'unknown', 'Your payment was not completed and no charge was made. Please try again or pay by card below.', true);
+        });
+      });
+    }).catch(function () {
+      finishFailure(method, 'network_or_technical',
+        'We could not confirm the payment result. Please do not pay again yet — if a charge went through, we will confirm it by text and email. If you hear nothing shortly, text us at (239) 672-5543.', true);
+    });
+  }
+  if (appleBtn) appleBtn.addEventListener('click', function (e) { e.preventDefault(); walletClick('apple_pay'); });
+  if (googleBox) googleBox.addEventListener('click', function () { walletClick('google_pay'); }, true);
+
+  form.addEventListener('input', function () { refreshVisibility(); schedulePreCreate(); });
+  form.addEventListener('change', function () { buildWallets(); refreshVisibility(); schedulePreCreate(); });
+  window.addEventListener('pageshow', function () {
+    if (paying) setLock(false);
+    buildWallets();
+    refreshVisibility();
+    schedulePreCreate();
+  });
+
+  fetch(WORKER + '/inspection/config').then(function (r) { return r.json(); }).then(function (c) {
+    if (!c || !c.ok) return;
+    cfg = c;
+    var w = c.wallets || {};
+    flags.applePay = preview || w.applePay === true;
+    flags.googlePay = preview || w.googlePay === true;
+    if (!flags.applePay && !flags.googlePay) return;
+    return loadSquareSdk().then(function () {
+      payments = window.Square.payments(cfg.applicationId, cfg.locationId);
+      buildWallets();
+      schedulePreCreate();
+    });
+  }).catch(function () { /* wallets stay hidden; card path unaffected */ });
+})();
+
 </script>
 </body>
 </html>
