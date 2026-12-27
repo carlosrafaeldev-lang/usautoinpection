@@ -466,12 +466,27 @@ window.dataLayer = window.dataLayer || [];
   .sample-overlay p{margin:0;max-width:420px;line-height:1.5;font-weight:500;color:#475569}
 </style>
 <link rel="stylesheet" href="/assets/css/retention-202612271.css">
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zzg3qy7hjx");
+<script>
+/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
+   start so clarity() calls are preserved in order; the tag itself
+   loads on first interaction or shortly after window load — the
+   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
+   gclid) is captured immediately by /assets/track.js, untouched. */
+window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+(function(){
+  var done = false;
+  function loadClarity(){
+    if (done) return; done = true;
+    var t = document.createElement('script');
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
+    var y = document.getElementsByTagName('script')[0];
+    y.parentNode.insertBefore(t, y);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
+  setTimeout(loadClarity, 6000);
+})();
 </script>
 </head>
 <body>
@@ -1035,7 +1050,7 @@ function toggleMobileMenu(open){
         <div class="form-section"><div class="form-step"><span class="form-step-badge">Payment</span><span class="form-step-name">Card Payment</span></div><p class="secure-note"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="10" width="16" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>Your payment is encrypted and processed securely by Square. We never store your card details.</p>
         <div class="pay-card" aria-label="Secure Square card payment">
           <div class="sq-label"><span>Card payment</span><span class="sq-powered"><svg width="14" height="14" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2.2" y="2.2" width="19.6" height="19.6" rx="5" fill="none" stroke="#1a1a1a" stroke-width="2.4"/><rect x="9.2" y="9.2" width="5.6" height="5.6" fill="#1a1a1a"/></svg>Powered by Square</span></div>
-          <div id="card-container"></div>
+          <div id="card-container"><p class="sq-loading" style="margin:0;padding:14px 4px;color:#5B6B82;font-size:.93rem">The secure card form loads as you reach this step.</p></div>
         </div>
         <div class="pay-btn-wrap" id="payBtnWrap"><button id="payButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Pay</button></div>
         <div id="walletPay" class="wallet-pay" hidden>
@@ -1536,8 +1551,19 @@ function trackBookClick(
   );
 }
 
-initMetaPixel();
-initMicrosoftUet();
+/* Meta Pixel / UET init deferred to the same interaction/idle gate
+   as GTM/Ads and Clarity (Dec 27, 2026). */
+(function(){
+  var done = false;
+  function initDeferredTags(){
+    if (done) return; done = true;
+    initMetaPixel();
+    initMicrosoftUet();
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, initDeferredTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(initDeferredTags, 2500); });
+  setTimeout(initDeferredTags, 6000);
+})();
 
 </script>
 <script>
@@ -1842,8 +1868,15 @@ function inspToggleReview(btn) {
   // request goes out on the worker's flagged fallback path.
   setTimeout(function () { if (!inspTsToken && !inspTsStatus && !window.turnstile) inspTsStatus = 'unavailable'; }, 6000);
 
-  // Square Web Payments setup
-  var cfg = null, card = null;
+  // Square Web Payments setup — SDK lazy-loaded (Dec 27, 2026):
+  // the ~131 KB Square SDK no longer loads with the page. Config is
+  // fetched up front (small); the SDK + card attach happen when the
+  // payment step is approached (section near viewport, pointer/focus
+  // inside it, Terms focus) and are awaited again at submit, so a
+  // fast submit can never race an unloaded card form. A failed load
+  // resets the memo so the next approach/submit retries, and the
+  // container shows a plain fallback instead of an empty box.
+  var cfg = null, card = null, cardPromise = null, cfgPromise = null;
   function loadSquareSdk() {
     return new Promise(function (resolve, reject) {
       if (window.Square) return resolve();
@@ -1853,14 +1886,60 @@ function inspToggleReview(btn) {
       document.head.appendChild(sc);
     });
   }
-  fetch(WORKER + '/inspection/config').then(function (r) { return r.json(); }).then(function (c) {
-    if (!c.ok) return;
-    cfg = c;
-    return loadSquareSdk().then(function () {
-      var payments = window.Square.payments(cfg.applicationId, cfg.locationId);
-      return payments.card().then(function (cd) { card = cd; return card.attach('#card-container'); });
-    });
-  }).catch(function () { /* card setup failed; the pay click surfaces the error */ });
+  function ensureConfig() {
+    if (cfg) return Promise.resolve(cfg);
+    if (!cfgPromise) {
+      cfgPromise = fetch(WORKER + '/inspection/config').then(function (r) { return r.json(); }).then(function (c) {
+        if (!c.ok) throw new Error('config');
+        cfg = c;
+        return cfg;
+      }).catch(function (e) { cfgPromise = null; throw e; });
+    }
+    return cfgPromise;
+  }
+  function ensureCard() {
+    if (card) return Promise.resolve(card);
+    if (!cardPromise) {
+      var box = document.getElementById('card-container');
+      if (box && !box.querySelector('iframe')) {
+        box.innerHTML = '<p class="sq-loading" style="margin:0;padding:14px 4px;color:#5B6B82;font-size:.93rem">Loading the secure card form\u2026</p>';
+      }
+      cardPromise = ensureConfig().then(loadSquareSdk).then(function () {
+        var payments = window.Square.payments(cfg.applicationId, cfg.locationId);
+        return payments.card();
+      }).then(function (cd) {
+        card = cd;
+        return card.attach('#card-container').then(function () { return card; });
+      }).catch(function (e) {
+        card = null;
+        cardPromise = null;
+        var b = document.getElementById('card-container');
+        if (b) b.innerHTML = '<p class="sq-loading" style="margin:0;padding:14px 4px;color:#5B6B82;font-size:.93rem">The secure card form could not load. Check your connection and tap Pay to retry — or text us at (239) 672-5543 and we will complete your booking for you. No charge was made.</p>';
+        throw e;
+      });
+    }
+    return cardPromise;
+  }
+  ensureConfig().catch(function () { /* config retried at card approach/submit */ });
+  (function armCardLazyLoad() {
+    var box = document.getElementById('card-container');
+    var sec = box && box.closest ? (box.closest('.form-section') || box.parentElement) : null;
+    function arm() { ensureCard().catch(function () { /* fallback text already shown */ }); }
+    if (sec) {
+      sec.addEventListener('pointerdown', arm, true);
+      sec.addEventListener('focusin', arm);
+      if ('IntersectionObserver' in window) {
+        var io = new IntersectionObserver(function (entries) {
+          for (var i = 0; i < entries.length; i++) {
+            if (entries[i].isIntersecting) { arm(); io.disconnect(); break; }
+          }
+        }, { rootMargin: '800px 0px' });
+        io.observe(sec);
+      }
+    }
+    var terms = document.getElementById('terms');
+    if (terms) terms.addEventListener('focus', arm);
+  })();
 
   function showStatus(msg, kind) {
     statusEl.textContent = msg;
@@ -2011,6 +2090,7 @@ function inspToggleReview(btn) {
         termsAccepted: document.getElementById('terms').checked === true, termsVersion: '2026-12', ft: readFtAttribution()
       };
       payFailCat = 'network_or_technical';
+      try { await ensureCard(); } catch (e) { throw new Error('The secure card form could not load — please check your connection and try again, or text us at (239) 672-5543. No charge was made.'); }
       var or = await fetchJson(WORKER + '/inspection/order', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) },
         30000, 'We could not reach the checkout service. Please check your connection and try again — no charge was made.');
       if (!or.ok) { payFailCat = 'unknown'; throw new Error(or.error || 'Unable to start checkout. Please try again.'); }
