@@ -105,12 +105,27 @@ window.dataLayer = window.dataLayer || [];
 </script>
 
 <!-- Cloudflare Turnstile (booking form protection) -->
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zzg3qy7hjx");
+<script>
+/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
+   start so clarity() calls are preserved in order; the tag itself
+   loads on first interaction or shortly after window load — the
+   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
+   gclid) is captured immediately by /assets/track.js, untouched. */
+window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+(function(){
+  var done = false;
+  function loadClarity(){
+    if (done) return; done = true;
+    var t = document.createElement('script');
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
+    var y = document.getElementsByTagName('script')[0];
+    y.parentNode.insertBefore(t, y);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
+  setTimeout(loadClarity, 6000);
+})();
 </script>
 </head>
 <body>
