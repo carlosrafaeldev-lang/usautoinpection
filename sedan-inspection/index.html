@@ -62,12 +62,27 @@ window.dataLayer = window.dataLayer || [];
 <style>/* Photographic section backgrounds — real inspected cars only; one car, one appearance on this page. */#local{background-image:linear-gradient(rgba(255,255,255,.80),rgba(255,255,255,.80)),none;background-size:cover;background-position:center;background-color:#fff}#how-it-works{background-image:linear-gradient(rgba(238,244,255,.80),rgba(238,244,255,.80)),none;background-size:cover;background-position:center;background-color:#eef4ff}</style><style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
 .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.50) 0%,rgba(5,10,20,.34) 44%,rgba(5,10,20,.62) 100%)}.hero-media img{object-position:center 70%}</style>
 
-<script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zzg3qy7hjx");
+<script>
+/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
+   start so clarity() calls are preserved in order; the tag itself
+   loads on first interaction or shortly after window load — the
+   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
+   gclid) is captured immediately by /assets/track.js, untouched. */
+window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+(function(){
+  var done = false;
+  function loadClarity(){
+    if (done) return; done = true;
+    var t = document.createElement('script');
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
+    var y = document.getElementsByTagName('script')[0];
+    y.parentNode.insertBefore(t, y);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
+  setTimeout(loadClarity, 6000);
+})();
 </script>
 <link rel="preload" as="image" media="(max-width: 719px)" href="../assets/img/gal-gs350-main-m720.webp" fetchpriority="high">
 </head>
@@ -716,8 +731,19 @@ function trackBookClick(
   );
 }
 
-initMetaPixel();
-initMicrosoftUet();
+/* Meta Pixel / UET init deferred to the same interaction/idle gate
+   as GTM/Ads and Clarity (Dec 27, 2026). */
+(function(){
+  var done = false;
+  function initDeferredTags(){
+    if (done) return; done = true;
+    initMetaPixel();
+    initMicrosoftUet();
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, initDeferredTags, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(initDeferredTags, 2500); });
+  setTimeout(initDeferredTags, 6000);
+})();
 
 </script>
 <script>
