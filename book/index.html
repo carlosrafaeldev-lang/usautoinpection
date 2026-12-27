@@ -320,11 +320,6 @@ window.dataLayer = window.dataLayer || [];
   .pay-rescue .pr-title{margin:0 0 6px;font-size:1rem;color:var(--ink,#101827)}
   .pay-rescue .pr-body{margin:0 0 6px;color:var(--muted,#64748b);line-height:1.5}
   .pay-rescue .pr-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
-  .survey-card{position:relative;text-align:left;max-width:440px}
-  .survey-card h2{padding-right:30px}
-  .survey-x{position:absolute;top:6px;right:10px;background:none;border:0;font-size:1.6rem;line-height:1;cursor:pointer;padding:6px;color:var(--muted,#64748b)}
-  .survey-actions{display:flex;flex-direction:column;gap:10px;margin-top:18px}
-  .survey-actions .btn{width:100%;text-align:center}
 </style>
 <style id="sample-modal-css">
   .sample-modal{position:fixed;inset:0;z-index:320;background:rgba(15,23,42,.6);display:flex;align-items:center;justify-content:center}
@@ -1071,22 +1066,6 @@ function toggleMobileMenu(open){
     <h2 id="leaveTitle">Leave your order?</h2>
     <p>Your details are saved on this device.</p>
     <div class="leave-actions"><button type="button" class="btn btn-navy" id="leaveStay">Stay</button><button type="button" class="btn btn-outline" id="leaveLeave">Leave</button></div>
-  </div>
-</div>
-<div class="leave-modal survey-modal" id="surveyModal" hidden role="dialog" aria-modal="true" aria-labelledby="surveyTitle">
-  <div class="leave-card survey-card">
-    <button type="button" class="survey-x" id="surveyClose" aria-label="Dismiss">&times;</button>
-    <h2 id="surveyTitle">What stopped you from completing your booking?</h2>
-    <div class="survey-actions">
-      <button type="button" class="btn btn-outline survey-opt" data-key="price">The price</button>
-      <button type="button" class="btn btn-outline survey-opt" data-key="think">I need to think it over</button>
-      <button type="button" class="btn btn-outline survey-opt" data-key="seller">The seller has not confirmed yet</button>
-      <button type="button" class="btn btn-outline survey-opt" data-key="looking">I am just looking</button>
-    </div>
-    <div id="surveyVinStep" hidden style="margin-top:18px;padding:16px;background:#101827;color:#fff;border-left:4px solid #C9A227;border-radius:12px;text-align:left">
-      <p style="margin:0;line-height:1.6"><strong>Not ready for the full inspection?</strong> Start with the $25 VIN Review — history, accidents, title brands and red flags, analyzed in writing. If the car survives that check, the full inspection is one click away.</p>
-      <p style="margin:14px 0 0"><a class="btn btn-gold" href="https://www.usautoinspection.com/vin-review/#order">Order VIN Review — $25</a></p>
-    </div>
   </div>
 </div>
 <div class="sample-modal" id="sampleModal" hidden role="dialog" aria-modal="true" aria-labelledby="sampleTitle">
@@ -2264,12 +2243,11 @@ function inspToggleReview(btn) {
     return true;
   }
   function hideLeave(){ if (leaveModal) leaveModal.hidden = true; }
-  document.addEventListener('mouseleave', function(e){ if (e.clientY <= 0) { if (!showLeave('intent')) showSurvey('intent'); } });
+  document.addEventListener('mouseleave', function(e){ if (e.clientY <= 0) showLeave('intent'); });
   try { history.pushState({bookGuard: 1}, ''); } catch(e){}
   window.addEventListener('popstate', function(){
     if (leaving || window.__bookPaid) return;
     if (payStepEngaged()){ showLeave('back'); }
-    else if (showSurvey('back')) { try { history.pushState({bookGuard: 1}, ''); } catch(e){} }
     else { history.back(); }
     // Not engaged: the guard entry absorbed the press, so hand the
     // navigation back -- Back leaves silently, as at every
@@ -2288,56 +2266,6 @@ function inspToggleReview(btn) {
     hideLeave();
     if (leaveSrc === 'back'){ leaving = true; history.back(); }
   });
-  // One-question exit survey (Dec 25, 2026): shown ONCE per session
-  // to a visitor who STARTED the form and moves to leave WITHOUT
-  // engaging the payment step and without paying (exits from Steps
-  // 1–4, via exit intent or Back). Priority is hard-built: the
-  // Step-5 leave warning owns any exit once the payment step is
-  // engaged — showSurvey re-checks payStepEngaged() itself — and on
-  // /book/ the retention prompt can never be up for this population:
-  // its own show() is gated off once the form has started (the
-  // usai_fs flag), which is exactly the population the survey
-  // serves, so the two never stack. The survey also yields to the
-  // leave modal and the sample modal, and never appears after a
-  // payment. Answering fires survey_answer with the option key
-  // only; dismissing (× or backdrop) fires nothing.
-  var surveyModal = el('surveyModal'), surveyArmed = false;
-  var formTouchedBook = false;
-  ['pointerdown', 'focusin', 'input'].forEach(function(evName){
-    form.addEventListener(evName, function(){ formTouchedBook = true; }, { once: true });
-  });
-  function surveyFormStarted(){
-    if (formTouchedBook) return true;
-    try { return sessionStorage.getItem('usai_fs') === '1'; } catch(e){ return false; }
-  }
-  function surveySeenBefore(){ try { return sessionStorage.getItem('bookSurveyShown') === '1'; } catch(e){ return false; } }
-  function showSurvey(src){
-    if (!surveyModal || !surveyModal.hidden || surveyArmed || surveySeenBefore()) return false;
-    if (window.__bookPaid || !surveyFormStarted() || payStepEngaged()) return false;
-    if (leaveModal && !leaveModal.hidden) return false;
-    var sm = el('sampleModal'); if (sm && !sm.hidden) return false;
-    var op = el('ownerPrompt'); if (op && !op.hidden) return false;
-    surveyArmed = true;
-    try { sessionStorage.setItem('bookSurveyShown', '1'); } catch(e){}
-    surveyModal.hidden = false;
-    var x = el('surveyClose'); if (x) x.focus();
-    return true;
-  }
-  function hideSurvey(){ if (surveyModal) surveyModal.hidden = true; }
-  if (surveyModal){
-    surveyModal.addEventListener('click', function(e){ if (e.target === surveyModal) hideSurvey(); });
-    var surveyX = el('surveyClose');
-    if (surveyX) surveyX.addEventListener('click', hideSurvey);
-    surveyModal.querySelectorAll('.survey-opt').forEach(function(btn){
-      btn.addEventListener('click', function(){
-        var k = btn.getAttribute('data-key');
-        try { if (window.usaiTrack) window.usaiTrack('survey_answer', k); } catch(e){}
-        if (k === 'price' || k === 'think') { var vs = el('surveyVinStep'); var sa = surveyModal.querySelector('.survey-actions');
-          if (vs && sa) { sa.hidden = true; vs.hidden = false; var t = el('surveyTitle'); if (t) t.textContent = 'Start smaller'; return; } }
-        hideSurvey();
-      });
-    });
-  }
   // Sample views (Dec 25, 2026): opening the on-page sample modal is
   // a sample_view with source 'modal' — fire-and-forget via the
   // beacon, once per click (the digest counts sessions, not clicks).
