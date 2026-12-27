@@ -19,7 +19,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/logo.jpg">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/css/site-202612273.css">
+<link rel="stylesheet" href="../assets/css/site-202612274.css">
 <link rel="stylesheet" href="/assets/css/retention.css">
 <style>
   .ct-hero{background:linear-gradient(180deg,#f4f7fb 0%,#fff 88%);padding:52px 0 6px}
@@ -152,19 +152,19 @@ window.dataLayer = window.dataLayer || [];
         <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 1 of 4</span><span class="form-step-name">Your Information</span></div><div class="form-grid">
           <div class="form-field">
             <label for="firstName" class="required-label">First Name</label>
-            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true">
+            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="lastName" class="required-label">Last Name</label>
-            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true">
+            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true">
+            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true">
+            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true" enterkeyhint="next">
           </div>
         </div></div>
 
@@ -197,23 +197,23 @@ window.dataLayer = window.dataLayer || [];
           </div>
           <div class="form-field">
             <label for="mileage" class="required-label">Vehicle Mileage</label>
-            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" required aria-required="true">
+            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="trim">Trim / Version (optional)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD">
+            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="listing">Listing Link (optional)</label>
-            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it">
+            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it" enterkeyhint="next">
           </div>
           <div class="form-field">
             <label for="stockNumber">Stock Number (optional)</label>
-            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it">
+            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it" enterkeyhint="next">
           </div>
           <div class="form-field full vin-field">
             <label for="vin">VIN — Vehicle Identification Number (optional)</label>
-            <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it">
+            <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it" enterkeyhint="next">
             <p class="field-hint">It’s on the listing, the driver’s door sticker, and the plate at the bottom of the windshield. No VIN handy? Leave it blank — we’ll get it from you when we reply.</p>
           </div>
           <div class="form-field full">
@@ -258,11 +258,11 @@ window.dataLayer = window.dataLayer || [];
           <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
             <div class="form-field">
               <label for="dealer" class="required-label">Dealership name</label>
-              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" required aria-required="true">
+              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" required aria-required="true" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="salesperson">Salesperson name (optional)</label>
-              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon">
+              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="salespersonPhone">Salesperson direct phone (optional)</label>
@@ -272,7 +272,7 @@ window.dataLayer = window.dataLayer || [];
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
               <label for="sellerName" class="required-label">Seller name</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name">
+              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="sellerPhone" class="required-label">Seller phone number</label>
@@ -280,7 +280,7 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="form-field full">
               <label for="carStreet" class="required-label">Street Address — Where the Car Is</label>
-              <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address">
+              <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="carState">State</label>
@@ -288,12 +288,12 @@ window.dataLayer = window.dataLayer || [];
             </div>
             <div class="form-field">
               <label for="carZip" class="required-label">ZIP Code</label>
-              <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5">
+              <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" enterkeyhint="next">
             </div>
           </div>
           <div class="form-field full">
             <label for="askingPrice">Seller's Asking Price (optional)</label>
-            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric">
+            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric" enterkeyhint="next">
           </div>
         </div></div>
 
@@ -583,7 +583,19 @@ var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","
     submitBtn.textContent = 'Send Message';
   }
   function fieldVal(id) { var n = el(id); return n ? String(n.value || '').trim() : ''; }
-  function markInvalid(id, bad) { var n = el(id); if (n) n.classList.toggle('field-invalid', !!bad); return !bad; }
+  function markInvalid(id, bad) { var n = el(id); if (n) { n.classList.toggle('field-invalid', !!bad); if (bad) n.setAttribute('aria-invalid', 'true'); else n.removeAttribute('aria-invalid'); } return !bad; }
+  function focusFirstInvalid() {
+    var bad = form.querySelectorAll('.field-invalid');
+    if (!bad.length) return '';
+    var names = [];
+    for (var i = 0; i < bad.length; i++) {
+      var lab = form.querySelector('label[for="' + bad[i].id + '"]');
+      var name = lab ? lab.textContent.replace(/\s+/g, ' ').replace(/\(optional\)/i, '').trim() : bad[i].id;
+      if (name && names.indexOf(name) === -1) names.push(name);
+    }
+    try { bad[0].scrollIntoView({ behavior: 'smooth', block: 'center' }); bad[0].focus({ preventScroll: true }); } catch (e) { try { bad[0].focus(); } catch (e2) {} }
+    return names.join(', ');
+  }
 
   form.addEventListener('submit', function (ev) {
     ev.preventDefault();
@@ -609,7 +621,7 @@ var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","
     } else {
       ok = markInvalid('dealer', !fieldVal('dealer')) && ok;
     }
-    if (!ok) { showError('Please complete the highlighted fields and try again.'); submitBtn.disabled = false; return; }
+    if (!ok) { var miss = focusFirstInvalid(); showError(miss ? ('Almost there — we still need: ' + miss + '.') : 'Please complete the highlighted fields and try again.'); submitBtn.disabled = false; return; }
 
     var token = tsToken;
     try { if (window.turnstile && typeof window.turnstile.getResponse === 'function') token = window.turnstile.getResponse() || token; } catch (e) {}
