@@ -1,4 +1,7 @@
-/* U.S. Auto Inspection — first-party site measurement (Dec 24, 2026).
+/* U.S. Auto Inspection — first-party site measurement (Dec 24, 2026;
+   Round 3 Dec 26, 2026: CTA position, 404s, contact-form funnel,
+   scroll depth + dwell, return-visitor id, sample engagement,
+   outbound clicks).
    Sends tiny beacons to the booking worker's /track endpoint, which
    stores them in D1 `site_events`. Async and failure-silent: a
    tracking failure never affects the page. No personal data. */
@@ -55,6 +58,16 @@
       sid = 's-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
       set('usai_sid', sid);
     }
+    // Return-visitor id (Round 3, Dec 26, 2026): a random anonymous
+    // id persisted in localStorage beside the first-touch record, so
+    // reports can count sessions per visitor and visits before a
+    // booking. No fingerprinting, no personal data — deleting site
+    // data simply mints a fresh id.
+    var vid = lget('usai_vid');
+    if (!vid || !/^[A-Za-z0-9-]{8,64}$/.test(vid)) {
+      vid = 'v-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 12);
+      lset('usai_vid', vid);
+    }
     // First-touch attribution (Dec 25, 2026): the first source this
     // browser EVER arrived with, persisted in localStorage
     // (`usai_ft`) and never overwritten by a later visit — a later
@@ -96,7 +109,7 @@
     try { isWebdriver = navigator.webdriver === true; } catch (e) { isWebdriver = false; }
     function send(t, d) {
       try {
-        var o = { t: t, s: sid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0, w: isWebdriver ? 1 : 0 };
+        var o = { t: t, s: sid, v: vid, p: path, r: attr.r, us: attr.us, um: attr.um, uc: attr.uc, g: attr.g, i: isInternal ? 1 : 0, w: isWebdriver ? 1 : 0 };
         // Coarse qualifier for the event types that carry one (Dec 25,
         // 2026): failure category, step number, sample source, load ms,
         // content key or field id. The worker re-validates it against
@@ -112,7 +125,7 @@
     // Page-driven events (retention prompt, /book/ payment + step +
     // sample hooks, form field errors) come through this forwarder;
     // anything not on the list is ignored.
-    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer', 'contact_submit', 'finder_search', 'finder_view_dealer', 'finder_inspect_click'];
+    var PAGE_EVENTS = ['prompt_shown', 'prompt_dismissed', 'pay_step', 'pay_attempt', 'pay_failed', 'step_reached', 'sample_view', 'field_error', 'faq_open', 'read_more', 'survey_answer'];
     window.usaiTrack = function (t, d) { if (PAGE_EVENTS.indexOf(t) !== -1) send(t, d); };
 
     // Once-per-session guards for the repeatable content events.
@@ -129,7 +142,17 @@
       return String(s || '').toLowerCase().replace(/&[a-z]+;/g, ' ').replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '').slice(0, max || 40);
     }
 
-    if (path === '/book/') {
+    // Custom 404 page (Round 3): GitHub Pages serves 404.html AT the
+    // attempted URL, so `path` here IS the dead URL the visitor (or
+    // an ad) hit. The page marks itself with data-usai-404 on <body>;
+    // we fire not_found INSTEAD of pageview so pageview counts stay
+    // clean and the digest can list the dead paths hit.
+    var is404 = false;
+    try { is404 = !!(document.body && document.body.hasAttribute('data-usai-404')); } catch (e) { is404 = false; }
+
+    if (is404) {
+      send('not_found');
+    } else if (path === '/book/') {
       send('book_enter');
       var form = document.getElementById('payForm');
       if (form) {
@@ -152,9 +175,7 @@
     }
 
     // CTA clicks (delegated, capture phase): tel: -> cta_call,
-    // sms: -> cta_text, mailto: -> cta_email, the contact card's
-    // Message button (.oc-btn-mail, now a /contact/ link) -> cta_email,
-    // links into /book/ ->
+    // sms: -> cta_text, mailto: -> cta_email, links into /book/ ->
     // cta_book. The same handler watches the "Read more" expansion
     // buttons (review cards + findings cards): a click that EXPANDS
     // (aria-expanded not yet true) fires read_more once per card per
@@ -186,13 +207,56 @@
         var a = t && t.closest ? t.closest('a') : null;
         if (!a) return;
         var href = a.getAttribute('href') || '';
-        if (a.classList && a.classList.contains('oc-btn-mail')) send('cta_email');
-        else if (href.indexOf('tel:') === 0) send('cta_call');
-        else if (href.indexOf('sms:') === 0) send('cta_text');
-        else if (href.indexOf('mailto:') === 0) send('cta_email');
-        else if (path !== '/book/' && href.indexOf('/book') !== -1 && href.indexOf('/book-preview') === -1) send('cta_book');
+        if (href.indexOf('tel:') === 0) send('cta_call', ctaPosition(a));
+        else if (href.indexOf('sms:') === 0) send('cta_text', ctaPosition(a));
+        else if (href.indexOf('mailto:') === 0) send('cta_email', ctaPosition(a));
+        else if (path !== '/book/' && href.indexOf('/book') !== -1 && href.indexOf('/book-preview') === -1) send('cta_book', ctaPosition(a));
+        else if (/^https?:\/\//i.test(href)) {
+          // Outbound click (Round 3): a link leaving the site. Only a
+          // short destination key is sent — never the full URL or its
+          // query string.
+          var host = '';
+          try { host = new URL(href).hostname.toLowerCase(); } catch (e2) { host = ''; }
+          if (host && host !== location.hostname.toLowerCase()) send('outbound', outboundKey(host));
+        }
       } catch (e) { /* silent */ }
     }, true);
+
+    // CTA position (Round 3, Dec 26, 2026): WHERE on the page the
+    // tapped button lives, resolved from DOM ancestry so every page
+    // using the standard chrome inherits it with no markup change.
+    // An explicit data-cta-pos attribute on the link or an ancestor
+    // wins, for one-off placements. Most specific context first:
+    // the rescue card and the /book/ rail contain contact-card
+    // buttons, and the rail's own context is the honest answer.
+    // The retention soft prompt (#ownerPrompt) and the /book/
+    // "Not ready yet?" panel (.undecided-panel) count as contact-card:
+    // they are the same retention component family.
+    function ctaPosition(a) {
+      try {
+        var tagged = a.closest ? a.closest('[data-cta-pos]') : null;
+        if (tagged) return tagged.getAttribute('data-cta-pos');
+        if (a.closest('#payRescue, .pay-rescue')) return 'rescue-card';
+        if (a.closest('.book-rail')) return 'book-rail';
+        if (a.closest('.mobile-menu')) return 'menu';
+        if (a.closest('.sticky-bar, .sticky-pay')) return 'sticky-bar';
+        if (a.closest('.site-header')) return 'header';
+        if (a.closest('.hero-widget')) return 'hero-widget';
+        if (a.closest('.risk-bar')) return 'green-card';
+        if (a.closest('.oc-main, #ownerPrompt, .undecided-panel')) return 'contact-card';
+        if (a.closest('footer, .site-footer, .book-footer')) return 'footer';
+      } catch (e) { /* silent */ }
+      return 'other';
+    }
+    function outboundKey(host) {
+      if (host === 'share.google' || host === 'g.page' || host === 'maps.google.com') return 'google-reviews';
+      if (/(^|\.)facebook\.com$/.test(host)) return 'facebook';
+      if (/(^|\.)instagram\.com$/.test(host)) return 'instagram';
+      if (/(^|\.)tiktok\.com$/.test(host)) return 'tiktok';
+      if (/(^|\.)youtube\.com$/.test(host) || host === 'youtu.be') return 'youtube';
+      if (/(^|\.)google\.com$/.test(host)) return 'google';
+      return slug(host.replace(/^www\./, ''), 40) || 'other';
+    }
 
     // FAQ accordions (native <details>): one faq_open per question
     // per session, keyed by the slug of the question text itself.
@@ -209,6 +273,160 @@
             } catch (e) { /* silent */ }
           });
         })(details[di]);
+      }
+    } catch (e) { /* silent */ }
+
+    // Contact-form funnel (Round 3, Dec 26, 2026): /contact/ and the
+    // home #contact form (#leadForm) get the same treatment as
+    // /book/ — form_start on first interaction, step_reached per
+    // form section (1-4), field_error with the field's element id
+    // ONLY on a failed submit. The page's own validation marks bad
+    // fields with .field-invalid; we read exactly what the visitor
+    // sees marked, never a typed value. Path distinguishes the two
+    // entrances (/contact/ vs /).
+    try {
+      var leadForm = document.getElementById('leadForm');
+      if (leadForm) {
+        var leadStarted = false;
+        var markLead = function () { if (!leadStarted) { leadStarted = true; send('form_start'); } };
+        leadForm.addEventListener('pointerdown', markLead);
+        leadForm.addEventListener('focusin', markLead);
+        leadForm.addEventListener('input', markLead);
+        var sections = leadForm.querySelectorAll('.form-section');
+        if (sections.length && window.IntersectionObserver) {
+          var stepKey = 'usai_csteps_' + path;
+          var stepObs = new IntersectionObserver(function (entries) {
+            for (var i = 0; i < entries.length; i++) {
+              if (!entries[i].isIntersecting) continue;
+              var idx = Array.prototype.indexOf.call(sections, entries[i].target) + 1;
+              if (idx >= 1 && idx <= 4 && !firedOnce(stepKey, String(idx))) send('step_reached', String(idx));
+            }
+          }, { threshold: 0.2 });
+          for (var si = 0; si < sections.length; si++) stepObs.observe(sections[si]);
+        }
+        var lastErrCheck = 0;
+        var checkLeadErrors = function () {
+          var now = Date.now();
+          if (now - lastErrCheck < 600) return; // click + submit = one attempt
+          lastErrCheck = now;
+          setTimeout(function () {
+            try {
+              var bad = leadForm.querySelectorAll('.field-invalid');
+              for (var i = 0; i < bad.length; i++) {
+                if (bad[i].id) send('field_error', bad[i].id);
+              }
+            } catch (e) { /* silent */ }
+          }, 80);
+        };
+        leadForm.addEventListener('submit', checkLeadErrors, true);
+        var leadSubmit = document.getElementById('leadSubmit');
+        if (leadSubmit) leadSubmit.addEventListener('click', checkLeadErrors, true);
+      }
+    } catch (e) { /* silent */ }
+
+    // Scroll depth + dwell (Round 3, Dec 26, 2026): milestones at
+    // 25/50/75/100% of the page, each ONCE per pageview, plus ONE
+    // page_dwell event with the seconds bucket when the page is
+    // first hidden or left. Skipped on the funnel pages (/book/,
+    // /booking-confirmed/ — step_reached covers them) and on the
+    // 404 page. Volume: at most 5 extra events per pageview.
+    function dwellBucket(sec) {
+      if (sec < 10) return '0-10';
+      if (sec < 30) return '10-30';
+      if (sec < 60) return '30-60';
+      if (sec < 120) return '60-120';
+      if (sec < 300) return '120-300';
+      return '300+';
+    }
+    try {
+      if (!is404 && path !== '/book/' && path !== '/booking-confirmed/') {
+        var pageStart = Date.now();
+        var dwellSent = false;
+        var sendDwell = function () {
+          if (dwellSent) return;
+          dwellSent = true;
+          send('page_dwell', dwellBucket((Date.now() - pageStart) / 1000));
+        };
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'hidden') sendDwell();
+        });
+        window.addEventListener('pagehide', sendDwell);
+        var milestones = [25, 50, 75, 100];
+        var reached = {};
+        var checkScroll = function () {
+          try {
+            var doc = document.documentElement;
+            var total = Math.max(doc.scrollHeight, document.body ? document.body.scrollHeight : 0);
+            if (!total) return;
+            var seen = (window.scrollY + window.innerHeight) / total * 100;
+            for (var i = 0; i < milestones.length; i++) {
+              var m = milestones[i];
+              if (!reached[m] && seen >= m - 1) { reached[m] = true; send('scroll_depth', String(m)); }
+            }
+          } catch (e) { /* silent */ }
+        };
+        var scrollTick = false;
+        window.addEventListener('scroll', function () {
+          if (scrollTick) return;
+          scrollTick = true;
+          (window.requestAnimationFrame || setTimeout)(function () { scrollTick = false; checkScroll(); });
+        }, { passive: true });
+        checkScroll();
+      }
+    } catch (e) { /* silent */ }
+
+    // Sample engagement, modal side (Round 3): on /book/, watch the
+    // sample modal open/close from the host page — dwell bucket on
+    // close (or page exit while open) plus the deepest scroll
+    // fraction inside the sample iframe, sampled while open. The
+    // sample artifact itself is untouched; this is host-side only.
+    // (The standalone sample page carries its own snippet.)
+    try {
+      var sampleModal = document.getElementById('sampleModal');
+      if (sampleModal && window.MutationObserver) {
+        var sampleOpenAt = 0;
+        var sampleMaxScroll = 0;
+        var sampleTimer = null;
+        var sampleFrameEl = document.getElementById('sampleFrame');
+        var sampleScrollBucket = function (frac) {
+          if (frac < 0.25) return '0-25';
+          if (frac < 0.5) return '25-50';
+          if (frac < 0.75) return '50-75';
+          return '75-100';
+        };
+        var sampleTick = function () {
+          try {
+            var win = sampleFrameEl && sampleFrameEl.contentWindow;
+            var doc = win && win.document;
+            if (!doc || !doc.documentElement) return;
+            var total = Math.max(doc.documentElement.scrollHeight, doc.body ? doc.body.scrollHeight : 0);
+            if (!total) return;
+            var frac = (win.scrollY + win.innerHeight) / total;
+            if (frac > sampleMaxScroll) sampleMaxScroll = Math.min(frac, 1);
+          } catch (e) { /* silent */ }
+        };
+        var sampleClose = function () {
+          if (!sampleOpenAt) return;
+          var sec = (Date.now() - sampleOpenAt) / 1000;
+          sampleOpenAt = 0;
+          if (sampleTimer) { clearInterval(sampleTimer); sampleTimer = null; }
+          sampleTick();
+          send('sample_dwell', dwellBucket(sec));
+          send('sample_scroll', sampleScrollBucket(sampleMaxScroll));
+          sampleMaxScroll = 0;
+        };
+        new MutationObserver(function () {
+          try {
+            if (!sampleModal.hidden && !sampleOpenAt) {
+              sampleOpenAt = Date.now();
+              sampleMaxScroll = 0;
+              sampleTimer = setInterval(sampleTick, 2000);
+            } else if (sampleModal.hidden && sampleOpenAt) {
+              sampleClose();
+            }
+          } catch (e) { /* silent */ }
+        }).observe(sampleModal, { attributes: true, attributeFilter: ['hidden'] });
+        window.addEventListener('pagehide', sampleClose);
       }
     } catch (e) { /* silent */ }
 
