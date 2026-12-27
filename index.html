@@ -1329,7 +1329,62 @@ Anything we should know about the car or your questions:</textarea>
     {"@type":"Question","name":"How much does an inspection cost?","acceptedAnswer":{"@type":"Answer","text":"$280 flat in Cape Coral & Fort Myers \u2014 everything included: the full visual inspection, diagnostic scan and report, 100+ photos, inspection videos, a 30+ page report with a 1-page executive summary, and 30 days of written follow-up questions. A travel fee applies outside the local area: +$50 travel fee in Lehigh Acres, Punta Gorda and Estero; +$80 travel fee in Naples, Port Charlotte and Bonita Springs. You book and pay online \u2014 we contact the seller and schedule same-day or next-day."}},
     {"@type":"Question","name":"Do I need to be at the vehicle?","acceptedAnswer":{"@type":"Answer","text":"No. We go to the vehicle at the dealership or seller\u2019s location, perform the inspection, and you receive everything by text and email. Most buyers are never on site \u2014 many are in another state."}},
     {"@type":"Question","name":"What if the car sells before my inspection?","acceptedAnswer":{"@type":"Answer","text":"If the vehicle is sold before an inspector is dispatched, we refund you to your original payment method. Once an inspector has been dispatched, the visit is performed as scheduled."}},
-    {"@type":"Question","name":"What does the inspection include?","acceptedAnswer":{"@type":"Answer","text":"Exterior and body, interior and electronics, engine bay, undercarriage, tires, brakes and suspension, a full diagnostic scan, a road test when the seller authorizes it with a representative riding along, 100+ photos, a vehicle history summary and a 30+ page report with a Buyer Confidence rating."}},{"@type":"Question","name":"I just paid online. What happens next?","acceptedAnswer":{"@type":"Answer","text":"Your receipt arrives by email right after payment. We contact your seller to schedule — same-day or next-day, subject to availability — and your scheduling email follows with the date and arrival window, often the same day or the next day. On inspection day you get text updates while we work, and your personal report link arrives by text and email about two hours after the inspection is finished. If the seller refuses or the car sells before we dispatch, you are refunded to your original payment method under the Terms you accepted."}},{"@type":"Question","name":"After I get my report, can I ask questions?","acceptedAnswer":{"@type":"Answer","text":"Yes — questions about your report are answered in writing for 30 days after delivery. If you end up comparing a second car, returning clients get priority scheduling for the next inspection."}}: 5,
+    {"@type":"Question","name":"What does the inspection include?","acceptedAnswer":{"@type":"Answer","text":"Exterior and body, interior and electronics, engine bay, undercarriage, tires, brakes and suspension, a full diagnostic scan, a road test when the seller authorizes it with a representative riding along, 100+ photos, a vehicle history summary and a 30+ page report with a Buyer Confidence rating."}},{"@type":"Question","name":"I just paid online. What happens next?","acceptedAnswer":{"@type":"Answer","text":"Your receipt arrives by email right after payment. We contact your seller to schedule — same-day or next-day, subject to availability — and your scheduling email follows with the date and arrival window, often the same day or the next day. On inspection day you get text updates while we work, and your personal report link arrives by text and email about two hours after the inspection is finished. If the seller refuses or the car sells before we dispatch, you are refunded to your original payment method under the Terms you accepted."}},{"@type":"Question","name":"After I get my report, can I ask questions?","acceptedAnswer":{"@type":"Answer","text":"Yes — questions about your report are answered in writing for 30 days after delivery. If you end up comparing a second car, returning clients get priority scheduling for the next inspection."}}]}
+</script>
+<script>
+
+window.dataLayer = window.dataLayer || [];
+
+function gtag(){
+  dataLayer.push(arguments);
+}
+
+const TRACKING_CONFIG = {
+  googleAdsId: 'AW-16919642557',
+
+  ga4MeasurementId: '',
+  metaPixelId: '',
+  microsoftUetId: '',
+
+  googleAdsConversionLabels: {
+    booking: 'EfKyCOij1KccEL2D9YM_',
+    phone: '',
+    sms: '',
+    vinReview: '',
+    diyGuide: '',
+    bookClick: '',
+    sampleReport: '',
+    reviews: '',
+    photos: '',
+    email: ''
+  }
+};
+
+gtag('js', new Date());
+gtag('config', TRACKING_CONFIG.googleAdsId);
+
+if (TRACKING_CONFIG.ga4MeasurementId) {
+  gtag(
+    'config',
+    TRACKING_CONFIG.ga4MeasurementId,
+    {
+      send_page_view: true,
+      page_title: document.title,
+      page_location: window.location.href
+    }
+  );
+}
+
+function leadValue(labelKey) {
+
+  const values = {
+    booking: 200,
+    phone: 150,
+    sms: 125,
+    vinReview: 25,
+    diyGuide: 9.99,
+    bookClick: 20,
+
     reviews: 5,
     photos: 5,
     email: 25,
