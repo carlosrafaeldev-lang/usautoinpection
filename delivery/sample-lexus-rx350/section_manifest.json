@@ -1,0 +1,115 @@
+{
+ "version": 1,
+ "sections": [
+  {
+   "id": "summary",
+   "title": "Executive Buyer Summary",
+   "startPage": 4
+  },
+  {
+   "id": "info",
+   "title": "Vehicle / Client / Inspection Information",
+   "startPage": 6
+  },
+  {
+   "id": "listing",
+   "title": "Vehicle Listing Verification",
+   "startPage": 7
+  },
+  {
+   "id": "snapshot",
+   "title": "Condition Snapshot",
+   "startPage": 7
+  },
+  {
+   "id": "positives",
+   "title": "Positive Findings",
+   "startPage": 9
+  },
+  {
+   "id": "attention",
+   "title": "Items Requiring Attention",
+   "startPage": 10
+  },
+  {
+   "id": "concerns",
+   "title": "Client Concerns",
+   "startPage": 21
+  },
+  {
+   "id": "history",
+   "title": "Vehicle History Summary",
+   "startPage": 22
+  },
+  {
+   "id": "exterior",
+   "title": "Exterior & Body",
+   "startPage": 24
+  },
+  {
+   "id": "interior",
+   "title": "Interior / Cabin / Electronics",
+   "startPage": 33
+  },
+  {
+   "id": "trunk",
+   "title": "Trunk",
+   "startPage": 48
+  },
+  {
+   "id": "engine",
+   "title": "Engine Bay & Fluids",
+   "startPage": 51
+  },
+  {
+   "id": "tires",
+   "title": "Tires / Wheels / Brakes",
+   "startPage": 62
+  },
+  {
+   "id": "under",
+   "title": "Undercarriage",
+   "startPage": 72
+  },
+  {
+   "id": "scan",
+   "title": "Diagnostic Scan",
+   "startPage": 81
+  },
+  {
+   "id": "road",
+   "title": "Road Test",
+   "startPage": 83
+  },
+  {
+   "id": "video",
+   "title": "Video",
+   "startPage": 88
+  },
+  {
+   "id": "considerations",
+   "title": "Considerations",
+   "startPage": 88
+  },
+  {
+   "id": "recommendation",
+   "title": "Recommendation",
+   "startPage": 89
+  },
+  {
+   "id": "scope",
+   "title": "Scope of Inspection",
+   "startPage": 90
+  },
+  {
+   "id": "dealer-sheet",
+   "title": "What to Ask the Dealer to Address",
+   "startPage": 91
+  },
+  {
+   "id": "limitations",
+   "title": "Limitations / Disclaimer",
+   "startPage": 92
+  }
+ ]
+}
