@@ -210,6 +210,7 @@
         if (href.indexOf('tel:') === 0) send('cta_call', ctaPosition(a));
         else if (href.indexOf('sms:') === 0) send('cta_text', ctaPosition(a));
         else if (href.indexOf('mailto:') === 0) send('cta_email', ctaPosition(a));
+        else if (ctaPosition(a) === 'book-exit') send('cta_email', 'book-exit');
         else if (path !== '/book/' && href.indexOf('/book') !== -1 && href.indexOf('/book-preview') === -1) send('cta_book', ctaPosition(a));
         else if (/^https?:\/\//i.test(href)) {
           // Outbound click (Round 3): a link leaving the site. Only a
