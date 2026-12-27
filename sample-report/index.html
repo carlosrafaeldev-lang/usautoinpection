@@ -1056,6 +1056,450 @@ function sellerTypeValue() {
 })();
 </script>
 
+<script>
+
+window.dataLayer = window.dataLayer || [];
+
+function gtag(){
+  dataLayer.push(arguments);
+}
+
+const TRACKING_CONFIG = {
+  googleAdsId: 'AW-16919642557',
+
+  ga4MeasurementId: '',
+  metaPixelId: '',
+  microsoftUetId: '',
+
+  googleAdsConversionLabels: {
+    booking: 'EfKyCOij1KccEL2D9YM_',
+    phone: '',
+    sms: '',
+    vinReview: '',
+    diyGuide: '',
+    bookClick: '',
+    sampleReport: '',
+    reviews: '',
+    photos: '',
+    email: ''
+  }
+};
+
+gtag('js', new Date());
+gtag('config', TRACKING_CONFIG.googleAdsId);
+
+if (TRACKING_CONFIG.ga4MeasurementId) {
+  gtag(
+    'config',
+    TRACKING_CONFIG.ga4MeasurementId,
+    {
+      send_page_view: true,
+      page_title: document.title,
+      page_location: window.location.href
+    }
+  );
+}
+
+function leadValue(labelKey) {
+
+  const values = {
+    booking: 200,
+    phone: 150,
+    sms: 125,
+    vinReview: 25,
+    diyGuide: 9.99,
+    bookClick: 20,
+    sampleReport: 5,
+    reviews: 5,
+    photos: 5,
+    email: 25,
+    formStart: 10,
+    engagement: 1
+  };
+
+  return values[labelKey] || 1;
+}
+
+function sendGoogleAdsConversion(
+  labelKey,
+  params
+) {
+
+  const label =
+    TRACKING_CONFIG
+      .googleAdsConversionLabels[
+        labelKey
+      ];
+
+  if (!label) return;
+
+  gtag(
+    'event',
+    'conversion',
+    {
+      send_to:
+        TRACKING_CONFIG.googleAdsId +
+        '/' +
+        label,
+
+      value:
+        leadValue(labelKey),
+
+      currency:
+        'USD',
+
+      event_callback:
+        params &&
+        params.event_callback
+          ? params.event_callback
+          : undefined
+    }
+  );
+}
+
+function initMetaPixel() {
+
+  if (
+    !TRACKING_CONFIG.metaPixelId
+  ) {
+    return;
+  }
+
+  !function(
+    f,
+    b,
+    e,
+    v,
+    n,
+    t,
+    s
+  ){
+
+    if (f.fbq) return;
+
+    n = f.fbq = function(){
+
+      n.callMethod
+        ? n.callMethod.apply(
+            n,
+            arguments
+          )
+        : n.queue.push(
+            arguments
+          );
+    };
+
+    if (!f._fbq) {
+      f._fbq = n;
+    }
+
+    n.push = n;
+    n.loaded = true;
+    n.version = '2.0';
+    n.queue = [];
+
+    t = b.createElement(e);
+    t.async = true;
+    t.src = v;
+
+    s =
+      b.getElementsByTagName(
+        e
+      )[0];
+
+    s.parentNode.insertBefore(
+      t,
+      s
+    );
+
+  }(
+    window,
+    document,
+    'script',
+    'https://connect.facebook.net/en_US/fbevents.js'
+  );
+
+  fbq(
+    'init',
+    TRACKING_CONFIG.metaPixelId
+  );
+
+  fbq(
+    'track',
+    'PageView'
+  );
+}
+
+function initMicrosoftUet() {
+
+  if (
+    !TRACKING_CONFIG.microsoftUetId
+  ) {
+    return;
+  }
+
+  window.uetq =
+    window.uetq || [];
+
+  (
+    function(
+      w,
+      d,
+      t,
+      r,
+      u
+    ){
+
+      var f;
+      var n;
+      var i;
+
+      w[u] =
+        w[u] || [];
+
+      f = function(){
+
+        var o = {
+          ti:
+            TRACKING_CONFIG
+              .microsoftUetId
+        };
+
+        o.q = w[u];
+
+        w[u] =
+          new UET(o);
+
+        w[u].push(
+          'pageLoad'
+        );
+      };
+
+      n =
+        d.createElement(t);
+
+      n.src = r;
+      n.async = 1;
+
+      n.onload =
+      n.onreadystatechange =
+        function(){
+
+          var s =
+            this.readyState;
+
+          s &&
+          s !== 'loaded' &&
+          s !== 'complete' ||
+          (
+            f(),
+            n.onload =
+            n.onreadystatechange =
+              null
+          );
+        };
+
+      i =
+        d.getElementsByTagName(
+          t
+        )[0];
+
+      i.parentNode.insertBefore(
+        n,
+        i
+      );
+
+    }
+  )(
+    window,
+    document,
+    'script',
+    '//bat.bing.com/bat.js',
+    'uetq'
+  );
+}
+
+function trackAction(
+  actionName,
+  labelKey,
+  extraParams
+) {
+
+  const params =
+    Object.assign(
+      {
+        event_category:
+          'lead_generation',
+
+        event_label:
+          labelKey ||
+          actionName,
+
+        lead_type:
+          labelKey ||
+          'general',
+
+        page_location:
+          window.location.href,
+
+        page_title:
+          document.title,
+
+        value:
+          leadValue(
+            labelKey
+          ),
+
+        currency:
+          'USD'
+      },
+      extraParams || {}
+    );
+
+  window.dataLayer.push(
+    Object.assign(
+      {
+        event:
+          actionName
+      },
+      params
+    )
+  );
+
+  try {
+
+    gtag(
+      'event',
+      actionName,
+      params
+    );
+
+    if (
+      [
+        'booking',
+        'phone',
+        'sms',
+        'vinReview',
+        'diyGuide',
+        'email'
+      ].includes(labelKey)
+    ) {
+
+      gtag(
+        'event',
+        'generate_lead',
+        {
+          currency:
+            'USD',
+
+          value:
+            leadValue(
+              labelKey
+            ),
+
+          method:
+            labelKey,
+
+          lead_type:
+            labelKey
+        }
+      );
+    }
+
+    sendGoogleAdsConversion(
+      labelKey,
+      params
+    );
+
+    if (
+      window.fbq &&
+      [
+        'booking',
+        'phone',
+        'sms',
+        'vinReview',
+        'diyGuide'
+      ].includes(labelKey)
+    ) {
+
+      fbq(
+        'track',
+        'Lead',
+        {
+          content_name:
+            actionName,
+
+          value:
+            leadValue(
+              labelKey
+            ),
+
+          currency:
+            'USD'
+        }
+      );
+    }
+
+    if (
+      window.uetq &&
+      [
+        'booking',
+        'phone',
+        'sms',
+        'vinReview',
+        'diyGuide'
+      ].includes(labelKey)
+    ) {
+
+      window.uetq.push(
+        'event',
+        actionName,
+        {
+          event_category:
+            'lead_generation',
+
+          event_label:
+            labelKey,
+
+          revenue_value:
+            leadValue(
+              labelKey
+            ),
+
+          currency:
+            'USD'
+        }
+      );
+    }
+
+  } catch (error) {
+
+    console.warn(
+      'Tracking error:',
+      error
+    );
+  }
+}
+
+function trackBookClick(
+  source
+) {
+
+  trackAction(
+    'book_cta_click',
+    'bookClick',
+    {
+      cta_location:
+        source ||
+        'unknown'
+    }
+  );
+}
+
+initMetaPixel();
+initMicrosoftUet();
+
+</script>
 <script src="/assets/track.js?v=202612271" defer></script>
 <script src="/assets/retention-202612271.js" defer></script>
 </body>
