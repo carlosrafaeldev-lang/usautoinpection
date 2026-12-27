@@ -1,0 +1,11 @@
+{
+ "slug": "sample-audi-s5",
+ "sample": true,
+ "vehicle": "2025 Audi S5 Prestige Sportback",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-audi-s5/",
+ "publicPath": "/delivery/sample-audi-s5/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-audi-s5/",
+ "reportPdf": "report.pdf",
+ "summaryPdf": "summary.pdf",
+ "note": "Sample copy of a completed inspection delivery. Client, dealer, VIN, plates and prices hidden; identifying photos and the vehicle history document withheld."
+}
