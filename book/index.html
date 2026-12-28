@@ -731,7 +731,7 @@ function toggleMobileMenu(open){
           </div>
 
           <div class="form-field full">
-            <label for="carStreet" id="carStreetLabel">Street Address — Where the Car Is (optional for a dealership)</label>
+            <label for="carStreet" id="carStreetLabel">Street Address — Where the Car Is (optional)</label>
             <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
           </div>
           <div class="form-field">
@@ -773,12 +773,12 @@ function toggleMobileMenu(open){
           </div>
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
-              <label for="sellerName" class="required-label">Seller name</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" required aria-required="true" enterkeyhint="next">
+              <label for="sellerName">Seller name (optional)</label>
+              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
             </div>
             <div class="form-field">
-              <label for="sellerPhone" class="required-label">Seller phone number</label>
-              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Seller's phone number" required aria-required="true">
+              <label for="sellerPhone">Seller phone number (optional)</label>
+              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Seller's phone number">
             </div>
           </div>
           <div class="form-field full">
@@ -1487,7 +1487,7 @@ function inspToggleReview(btn) {
   function gateOk() {
     var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
     var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make']
-      .concat(isDealer ? [] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
+      .concat(isDealer ? [] : ['carZip']);
     return !!citySel.value && effectiveMake() !== '' && effectiveModel() !== '' && requiredIds.every(fieldFilled);
   }
   function validateGate() {
@@ -1603,7 +1603,7 @@ function inspToggleReview(btn) {
     var bad = [];
     var isDealerNow = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
     var req = ['firstName', 'lastName', 'phone', 'email', 'year']
-      .concat(isDealerNow ? [] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
+      .concat(isDealerNow ? [] : ['carZip']);
     req.forEach(function (id) { if (!fieldFilled(id)) bad.push(id); });
     if (!citySel.value) bad.push('city');
     if (effectiveMake() === '') bad.push(makeSel.value === 'Other' ? 'makeOther' : 'make');
@@ -1787,13 +1787,8 @@ function inspToggleReview(btn) {
     if(!effModel) out.push(['the car’s model', el('model').value === 'Other' ? 'modelOther' : 'model']);
     if(!el('city').value) out.push(['the car’s city', 'city']);
     var isDealerNow = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
-    if(!isDealerNow && !filled('carStreet')) out.push(['the car’s street address', 'carStreet']);
     if(!isDealerNow && !filled('carZip')) out.push(['the car’s ZIP code', 'carZip']);
     var isDealer = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
-    if(!isDealer){
-      if(!filled('sellerName')) out.push(['the seller’s name', 'sellerName']);
-      if(!filled('sellerPhone')) out.push(['the seller’s phone', 'sellerPhone']);
-    }
     if(!filled('firstName')) out.push(['your first name', 'firstName']);
     if(!filled('lastName')) out.push(['your last name', 'lastName']);
     if(!filled('phone')) out.push(['your phone', 'phone']);
@@ -1964,14 +1959,12 @@ function inspToggleReview(btn) {
   function mv2ToggleAddress(){
     var dealer = document.querySelector('input[name="sellerType"][value="Dealership"]');
     var isDealer = !dealer || dealer.checked;
-    ['carStreet','carZip'].forEach(function(id){
-      var el = document.getElementById(id);
-      if(el){ el.required = !isDealer; el.setAttribute('aria-required', String(!isDealer)); }
-    });
+    var zipEl = document.getElementById('carZip');
+    if(zipEl){ zipEl.required = !isDealer; zipEl.setAttribute('aria-required', String(!isDealer)); }
     var sl = document.getElementById('carStreetLabel'), zl = document.getElementById('carZipLabel');
-    if(sl) sl.textContent = isDealer ? 'Street Address — Where the Car Is (optional for a dealership)' : 'Street Address — Where the Car Is';
+    if(sl) sl.textContent = 'Street Address — Where the Car Is (optional)';
     if(zl) zl.textContent = isDealer ? 'ZIP Code (optional for a dealership)' : 'ZIP Code';
-    if(sl) sl.classList.toggle('required-label', !isDealer);
+    if(sl) sl.classList.remove('required-label');
     if(zl) zl.classList.toggle('required-label', !isDealer);
   }
   document.querySelectorAll('input[name="sellerType"]').forEach(function(r){ r.addEventListener('change', mv2ToggleAddress); });
