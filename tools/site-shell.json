@@ -1,5 +1,5 @@
 {
-  "css": "assets/css/site-202612293.css?v=295",
+  "css": "assets/css/site-202612293.css?v=296",
   "vehicle_models_js": "assets/vehicle-models-202612295.js?v=295",
   "desktop_nav_visible": [
     "Locations",
@@ -28,5 +28,5 @@
     "Company (accordion)"
   ],
   "source": "pagina-web/fase2/site_shell.py (apply_shell) - generators must import it, never embed header/menu/CSS",
-  "updated": "2026-12-27 Phase 2"
+  "updated": "2026-12-27 Phase 3 (CSS ?v=296, canonical English-only samples)"
 }
