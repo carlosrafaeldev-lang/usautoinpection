@@ -1325,7 +1325,7 @@ function toggleFindingText(btn){var p=btn.previousElementSibling;var expanded=p.
               <input id="carState" type="text" name="carState" value="FL" readonly tabindex="-1">
             </div>
             <div class="form-field">
-              <label for="carZip" class="required-label">ZIP Code</label>
+              <label for="carZip">ZIP Code (optional)</label>
               <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" enterkeyhint="next">
             </div>
           </div>
@@ -3152,7 +3152,7 @@ var VEHICLE_MODELS = HW_MODELS;
     ok = markInvalid('mileage', !fieldVal('mileage')) && ok;
     ok = markInvalid('city', !fieldVal('city')) && ok;
     if (sellerType === 'Private seller') {
-      ok = markInvalid('carZip', !/^\d{5}$/.test(fieldVal('carZip'))) && ok;
+      ok = markInvalid('carZip', fieldVal('carZip') !== '' && !/^\d{5}$/.test(fieldVal('carZip'))) && ok;
     } else {
       ok = markInvalid('dealer', !fieldVal('dealer')) && ok;
     }
