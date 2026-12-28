@@ -1309,15 +1309,15 @@ function toggleFindingText(btn){var p=btn.previousElementSibling;var expanded=p.
           </div>
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
-              <label for="sellerName" class="required-label">Seller name</label>
+              <label for="sellerName">Seller name (optional)</label>
               <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
             </div>
             <div class="form-field">
-              <label for="sellerPhone" class="required-label">Seller phone number</label>
+              <label for="sellerPhone">Seller phone number (optional)</label>
               <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Seller's phone number">
             </div>
             <div class="form-field full">
-              <label for="carStreet" class="required-label">Street Address — Where the Car Is</label>
+              <label for="carStreet">Street Address — Where the Car Is (optional)</label>
               <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
             </div>
             <div class="form-field">
@@ -3152,9 +3152,6 @@ var VEHICLE_MODELS = HW_MODELS;
     ok = markInvalid('mileage', !fieldVal('mileage')) && ok;
     ok = markInvalid('city', !fieldVal('city')) && ok;
     if (sellerType === 'Private seller') {
-      ok = markInvalid('sellerName', !fieldVal('sellerName')) && ok;
-      ok = markInvalid('sellerPhone', !fieldVal('sellerPhone')) && ok;
-      ok = markInvalid('carStreet', !fieldVal('carStreet')) && ok;
       ok = markInvalid('carZip', !/^\d{5}$/.test(fieldVal('carZip'))) && ok;
     } else {
       ok = markInvalid('dealer', !fieldVal('dealer')) && ok;
