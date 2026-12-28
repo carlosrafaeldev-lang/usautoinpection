@@ -434,10 +434,8 @@ window.dataLayer = window.dataLayer || [];
 .product-card h3{font-size:14px;font-weight:700;color:#fff}
 /* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
 .btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
-.pay-btn{background:#e11d2e;color:#fff;font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
-.pay-btn:hover:not(:disabled){background:#c91828}
-.pay-btn.is-ready{background:#15803d;color:#fff}
-.pay-btn.is-ready:hover:not(:disabled){background:#166534}
+.pay-btn{background:#15803d;color:#fff;font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
+.pay-btn:hover:not(:disabled){background:#166534}
 .trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
 .trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
 .trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
@@ -1478,18 +1476,12 @@ function inspToggleReview(btn) {
   }
   function validateGate() {
     var ok = gateOk();
-    // Owner rule (Dec 28, 2026): after Turnstile success the button is
-    // ENABLED and colored (red; green once every required field is in),
-    // never gray-disabled. Clicking with fields missing shows the hint
-    // and the submit handler still refuses to send until gateOk().
-    var tsOk = (typeof inspTsToken !== 'undefined' && !!inspTsToken);
-    requestBtn.disabled = !(ok || tsOk);
-    requestBtn.classList.toggle('is-ready', ok);
+    // Owner rule (Dec 28, 2026): gray and disabled while any required
+    // field is missing (Turnstile success alone does not enable it);
+    // green and enabled once every required field is filled.
+    requestBtn.disabled = !ok;
     return ok;
   }
-  window.onTurnstileSuccess = function () { validateGate(); };
-  window.onTurnstileExpired = function () { validateGate(); };
-  window.onTurnstileError = function () { validateGate(); };
   form.addEventListener('input', validateGate);
   form.addEventListener('change', validateGate);
   citySel.addEventListener('change', function () { updatePrice(); validateGate(); });
@@ -1789,6 +1781,7 @@ function inspToggleReview(btn) {
     return out;
   }
   function showHint(){
+    if(!requestBtn.disabled) return;
     var m = missing(); if(!m.length) return;
     var words = m.map(function(x){ return x[0]; });
     var list = words.length > 1 ? words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1] : words[0];
