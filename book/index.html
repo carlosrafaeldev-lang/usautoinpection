@@ -1650,7 +1650,7 @@ function inspToggleReview(btn) {
         sellerName: val('sellerName'), sellerPhone: val('sellerPhone'),
         carStreet: val('carStreet'), carState: 'FL', carZip: val('carZip'),
         stockNumber: val('stockNumber'), askingPrice: val('askingPrice'),
-        notes: val('notes'), gclid: readGclid(), fieldRef: val('fieldRef'),
+        notes: val('notes'), gclid: readGclid(), fieldRef: '' /* forced empty: autofill must never reject a real client */,
         turnstileToken: ts.token, turnstileStatus: ts.status,
         clientRequestId: clientRequestId(),
         source: '/book/', priceQuoted: 280 + travel,
@@ -1739,7 +1739,7 @@ function inspToggleReview(btn) {
 (function(){
   var form = document.getElementById('requestForm'); if(!form) return;
   var KEY = 'bookFormState';
-  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes'];
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
   function el(id){ return document.getElementById(id); }
   function setVal(id, v){ var e = el(id); if(e && v != null && v !== '') { e.value = v; } }
   function fire(e, type){ if(e) e.dispatchEvent(new Event(type, {bubbles:true})); }
@@ -2027,7 +2027,7 @@ function inspToggleReview(btn) {
   var form = document.getElementById('requestForm') || document.getElementById('leadForm');
   if (!form) return;
   var FORM = form.id === 'requestForm' ? 'book' : 'contact';
-  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes'];
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
   function el(id) { return document.getElementById(id); }
   function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
   function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -2065,9 +2065,10 @@ function inspToggleReview(btn) {
     return lastStep;
   }
   function worthSaving(f) {
-    var emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email || '');
-    var phoneOk = String(f.phone || '').replace(/\D/g, '').length >= 7;
-    return emailOk || phoneOk || !!((f.firstName || f.lastName) && (f.city || f.make || f.model));
+    // Dec 28, 2026 (owner order): save ANY typed field, even with
+    // no contact info yet — an abandoned form must never be
+    // invisible. sellerType alone (preselected) does not count.
+    return IDS.some(function (id) { return !!(f[id] && String(f[id]).trim()); });
   }
   function send(immediate) {
     if (!touched) return;
@@ -2103,12 +2104,12 @@ function inspToggleReview(btn) {
   form.addEventListener('pointerdown', function () { touched = true; }, true);
   form.addEventListener('keydown', function () { touched = true; }, true);
   form.addEventListener('input', function (ev) {
-    if (!touched) return;
+    touched = true;
     lastStep = Math.max(lastStep, stepOf(ev.target));
     schedule(1200);
   });
   form.addEventListener('change', function (ev) {
-    if (!touched) return;
+    touched = true;
     lastStep = Math.max(lastStep, stepOf(ev.target));
     schedule(400);
   });
