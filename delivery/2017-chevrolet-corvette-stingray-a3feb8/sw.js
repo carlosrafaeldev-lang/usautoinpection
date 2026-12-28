@@ -25,7 +25,7 @@
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
 const CACHE = 'usai-2017-chevrolet-corvette-stingray-a3feb8-vbbac491e';
-const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/inspection-report-d49b09a1.pdf", "assets/listing-1-3fe81c24.jpg", "assets/listing-2-dab2621d.jpg", "assets/listing-3-12d79377.jpg", "assets/manifest.webmanifest", "assets/profile-render-53d2a095.jpg", "assets/share-3ae120ba.jpg", "assets/summary-1-page-c2e5ed3d.pdf", "assets/vehicle-history-ab8655ce.pdf"];
+const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/inspection-report-d49b09a1.pdf", "assets/carousel-v2/photo-1-5dce1cdd.jpg", "assets/carousel-v2/photo-2-a34c0926.jpg", "assets/carousel-v2/photo-3-a5b49030.jpg", "assets/manifest.webmanifest", "assets/profile-render-53d2a095.jpg", "assets/share-3ae120ba.jpg", "assets/summary-1-page-c2e5ed3d.pdf", "assets/vehicle-history-ab8655ce.pdf"];
 
 self.addEventListener('install', e => {
   e.waitUntil(
