@@ -1,0 +1,37 @@
+{
+ "systemVersion": "6.1.0",
+ "vehicleType": "ev",
+ "slug": "sample-tesla-model-y",
+ "appUrl": "https://www.usautoinspection.com/delivery/sample-tesla-model-y/",
+ "publicPath": "/delivery/sample-tesla-model-y/",
+ "publicUrl": "https://www.usautoinspection.com/delivery/sample-tesla-model-y/",
+ "vehicle": "2021 Tesla Model Y Long Range AWD",
+ "date": "",
+ "assetsCopied": 86,
+ "pwaFiles": [
+  "icon-180.png",
+  "icon-192.png",
+  "icon-512.png",
+  "icon-512m.png",
+  "manifest.webmanifest"
+ ],
+ "shareImage": "share.jpg",
+ "pages": [
+  "index.html",
+  "documents.html",
+  "client-concerns.html",
+  "exterior.html",
+  "interior.html",
+  "tires-brakes.html",
+  "engine.html",
+  "underneath.html",
+  "trunk.html",
+  "scan.html",
+  "road-test.html"
+ ],
+ "clientConcerns": 5,
+ "galleryPhotos": 83,
+ "systemsListed": 14,
+ "documents": 4,
+ "sample": true
+}
