@@ -434,8 +434,10 @@ window.dataLayer = window.dataLayer || [];
 .product-card h3{font-size:14px;font-weight:700;color:#fff}
 /* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
 .btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
-.pay-btn{background:var(--pv-gold);color:var(--pv-navy);font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
-.pay-btn:hover:not(:disabled){background:var(--pv-gold-hover)}
+.pay-btn{background:#e11d2e;color:#fff;font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
+.pay-btn:hover:not(:disabled){background:#c91828}
+.pay-btn.is-ready{background:#15803d;color:#fff}
+.pay-btn.is-ready:hover:not(:disabled){background:#166534}
 .trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
 .trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
 .trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
@@ -816,15 +818,7 @@ function toggleMobileMenu(open){
           <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
         </div>
         <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Request My Inspection</button></div>
-        <div class="form-section value-section" id="includedSection"><h3 class="value-title">What&rsquo;s Included</h3>
-          <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>177-point inspection — engine, transmission &amp; drivetrain</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Diagnostic scan — engine, transmission, ABS &amp; airbag codes</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Steering, suspension &amp; brakes — pads measured</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Underbody check on a lift, when the dealer provides one</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Accident &amp; flood damage check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Tires measured, all four corners</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Fluid levels &amp; battery check</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Road test when the seller authorizes it</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>100+ photos &amp; videos taken during the inspection</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Independent, third-party — we don't sell or repair cars</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Text updates during the inspection</span></li></ul>
-          <h3 class="value-title value-sub">What You Receive</h3>
-          <ul class="check-list value-grid"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Full inspection report (30+ pages) with diagnostic results</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>1-page summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Short audio summary</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Vehicle history report — included</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Your personal report link, delivered by text and email</span></li></ul>
-        <p style="margin:16px 0 0"><button type="button" id="sampleOpen" class="btn btn-navy">See a Sample Report</button></p></div>
-        <div class="form-section next-section" id="nextSection" data-whatnext49="v1"><h3 class="value-title">What Happens Next</h3><div class="next-grid" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px"><div class="process-step"><div class="num">1</div><p><strong>Send your free request.</strong> You pay nothing to start.</p></div><div class="process-step"><div class="num">2</div><p><strong>We confirm with you and the seller</strong> — authorization and a same-day or next-day schedule. Only then do we send your invoice: you pay only once everything is confirmed.</p></div><div class="process-step"><div class="num">3</div><p><strong>177 points inspected.</strong> Your report arrives about 2 hours after the inspection ends. Rated 5.0 across 190 Google reviews.</p></div></div><p style="margin:14px 0 0;color:#334155;font-size:14px;line-height:1.625">If the car sells or the seller refuses before we dispatch, your payment is refunded under our Terms. You never pay for an inspection that never happened. We are local — Cape Coral/Fort Myers since 2019, not a national call center.</p></div>
-        <p class="mv-risk" style="margin:12px 0 0;padding:12px 14px;background:#101827;color:#fff;border-left:4px solid #C9A227;border-radius:10px;font-size:.93rem;line-height:1.55"><strong>Refund policy:</strong> request first — no payment in this form. We confirm your inspection, then send your invoice. Once that invoice is paid, if the car sells or the seller refuses before we dispatch, your payment is refunded to your original payment method, minus any Square processing fee actually charged on that payment, under our Terms &amp; Conditions.</p>
         <p id="requestStatus" class="pay-status" role="alert"></p>
-          <ul class="trust-row" aria-label="Why book with us"><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Booking &amp; contacting us are free — pay nothing until confirmed</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Locally based in Cape Coral &amp; Fort Myers since 2019</span></li><li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2.6" aria-hidden="true" focusable="false"><path d="M20 6L9 17l-5-5"/></svg><span>Report delivered in about 2 hours after the inspection ends</span></li></ul>
         <div id="gateHint" class="gate-hint" hidden role="alert"></div>
         <div id="requestRescue" class="pay-rescue" hidden role="alert">
           <h4 class="pr-title">Your request could not be sent.</h4>
@@ -854,13 +848,6 @@ function toggleMobileMenu(open){
 }
 </style>
 <footer class="book-footer"><div class="wrap"><p>&copy; 2026 MFL Automotive Group LLC &middot; U.S. Auto Inspection &middot; <a href="/contact/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Contact</a> &middot; <a href="/terms/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Terms &amp; Conditions</a></p></div></footer>
-<div class="sample-modal" id="sampleModal" hidden role="dialog" aria-modal="true" aria-labelledby="sampleTitle">
-  <div class="sample-modal-card">
-    <div class="sample-modal-head"><h2 id="sampleTitle">Sample Inspection Report</h2><span class="sample-pill">SAMPLE</span><button type="button" class="sample-x" id="sampleClose" aria-label="Close sample report">&times;</button></div>
-    <div class="sample-modal-body"><iframe id="sampleFrame" title="Sample Inspection Report" data-src="https://www.usautoinspection.com/delivery/sample-gallardo/"></iframe><div class="sample-overlay" id="sampleLoading" hidden role="status"><span class="sample-spinner" aria-hidden="true"></span><span>Loading sample&hellip;</span></div><div class="sample-overlay" id="sampleFailed" hidden role="alert"><p>The sample report is taking a moment to load. Please close this window and tap &ldquo;See a Sample Report&rdquo; again in a few seconds.</p></div></div>
-    <div class="sample-modal-foot"><button type="button" class="btn btn-navy btn-block" id="sampleContinue">Continue your request</button></div>
-  </div>
-</div>
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 
 window.dataLayer = window.dataLayer || [];
@@ -1491,9 +1478,18 @@ function inspToggleReview(btn) {
   }
   function validateGate() {
     var ok = gateOk();
-    requestBtn.disabled = !ok;
+    // Owner rule (Dec 28, 2026): after Turnstile success the button is
+    // ENABLED and colored (red; green once every required field is in),
+    // never gray-disabled. Clicking with fields missing shows the hint
+    // and the submit handler still refuses to send until gateOk().
+    var tsOk = (typeof inspTsToken !== 'undefined' && !!inspTsToken);
+    requestBtn.disabled = !(ok || tsOk);
+    requestBtn.classList.toggle('is-ready', ok);
     return ok;
   }
+  window.onTurnstileSuccess = function () { validateGate(); };
+  window.onTurnstileExpired = function () { validateGate(); };
+  window.onTurnstileError = function () { validateGate(); };
   form.addEventListener('input', validateGate);
   form.addEventListener('change', validateGate);
   citySel.addEventListener('change', function () { updatePrice(); validateGate(); });
@@ -1793,7 +1789,6 @@ function inspToggleReview(btn) {
     return out;
   }
   function showHint(){
-    if(!requestBtn.disabled) return;
     var m = missing(); if(!m.length) return;
     var words = m.map(function(x){ return x[0]; });
     var list = words.length > 1 ? words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1] : words[0];
