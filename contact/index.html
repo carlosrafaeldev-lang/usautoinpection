@@ -451,7 +451,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
-          <li><a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you." onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
+          <li><a href="/cdn-cgi/l/email-protection#eb868d878a9e9f8486849f829d8e8c99849e9bab8c868a8287c5888486d4989e89818e889fd6bb998ec6bb9e9988838a988eced9dba285989b8e889f828485ced9dba984848082858cced9dbb98e9a9e8e989fcd89848f92d6a38e878784ced9dbbec5b8c5ced9dbaa9e9f84ced9dba285989b8e889f828485ced9a8cedbaacedbaaa2ced9db9c849e878fced9db8782808eced9db9f84ced9db89848480ced9db8aced9db9b998ec69b9e9988838a988eced9db8285989b8e889f828485c5ced9dba692ced9db8f8e9f8a828798ced9db8a998eced9db898e87849cced8aacedbaacedbaaa58a868eced8aacedbaabd8e838288878eced9dbced9d3928e8a99ced9a8ced9db868a808eced9a8ced9db86848f8e87ced9d2ced8aacedbaaa8829f92ced9db9c838e998eced9db9f838eced9db9d8e838288878eced9db8298ced9db8784888a9f8e8fced8aacedbaabb998e8d8e99998e8fced9db8f8a9f8eced8aacedbaabb8384858eced8aacedbaacedbaabf838a8580ced9db92849ec5" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="dbb6bdb7baaeafb4b6b4afb2adbebca9b4aeab9bbcb6bab2b7f5b8b4b6">[email&#160;protected]</span></a></li>
           <li>Mon–Fri · 8 AM–4 PM ET</li>
           <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
           <li><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="Google">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>190 reviews</a></li>
@@ -498,7 +498,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
   <a class="text" href="sms:+12396725543?&amp;body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21" onclick="trackAction('sms_click_sticky','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
   <a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('sticky')">Book</a>
 </nav>
-<script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 // Fix 46: the sticky homepage header rests flat (hairline only);
 // its elevation shadow appears only once the page is scrolled, so
 // the bar never reads as a heavy band over the hero.
@@ -587,6 +587,7 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
     ok = markInvalid('vehicle', !fieldVal('vehicle')) && ok;
     ok = markInvalid('city', !fieldVal('city')) && ok;
     if (!ok) {
+      try { if (window.usaiTrack) window.usaiTrack('submit_error', 'validation'); } catch (e) {}
       var names = focusFirstInvalid();
       showError(emailBad
         ? 'Please enter a valid email address, or clear it and add a phone number instead.'
@@ -603,7 +604,7 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
       vehicle: fieldVal('vehicle'),
       city: fieldVal('city'),
       notes: fieldVal('notes'),
-      fieldRef: fieldVal('fieldRef'),
+      fieldRef: '',
       turnstileToken: tsToken, turnstileStatus: tsStatus,
       ft: ft,
       source: form.getAttribute('data-source') || '/contact/'
@@ -667,7 +668,7 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
   var form = document.getElementById('payForm') || document.getElementById('leadForm');
   if (!form) return;
   var FORM = form.id === 'payForm' ? 'book' : 'contact';
-  var IDS = ['firstName','lastName','phone','email','vehicle','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes'];
+  var IDS = ['firstName','lastName','phone','email','vehicle','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
   function el(id) { return document.getElementById(id); }
   function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
   function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -705,9 +706,10 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
     return lastStep;
   }
   function worthSaving(f) {
-    var emailOk = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(f.email || '');
-    var phoneOk = String(f.phone || '').replace(/\D/g, '').length >= 7;
-    return emailOk || phoneOk || !!((f.firstName || f.lastName) && (f.city || f.make || f.model));
+    // Dec 28, 2026 (owner order): save ANY typed field, even with
+    // no contact info yet — an abandoned form must never be
+    // invisible. sellerType alone (preselected) does not count.
+    return IDS.some(function (id) { return !!(f[id] && String(f[id]).trim()); });
   }
   function send(immediate) {
     if (!touched) return;
@@ -743,12 +745,12 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
   form.addEventListener('pointerdown', function () { touched = true; }, true);
   form.addEventListener('keydown', function () { touched = true; }, true);
   form.addEventListener('input', function (ev) {
-    if (!touched) return;
+    touched = true;
     lastStep = Math.max(lastStep, stepOf(ev.target));
     schedule(1200);
   });
   form.addEventListener('change', function (ev) {
-    if (!touched) return;
+    touched = true;
     lastStep = Math.max(lastStep, stepOf(ev.target));
     schedule(400);
   });
@@ -861,6 +863,81 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
       } catch (e) {}
     }
   } catch (e) {}
+})();
+</script>
+<script>
+/* Never-block submit wrapper (Dec 28, 2026, owner order after the
+   Paul DeLandra case): a complete form must always reach the
+   worker. Intercepts POST /contact from this page's form and:
+   - forces the honeypot empty (mobile autofill can fill it and a
+     real client must never be rejected as a bot for that),
+   - adds a clientRequestId so an automatic retry can never create
+     a duplicate lead (worker dedupes),
+   - times out a hung request at 20s instead of spinning forever,
+   - retries ONCE on the unverified path after any security /
+     network / timeout / server failure,
+   - beacons submit_error (coarse reason only, no user data) so a
+     blocked client is never invisible again. */
+(function () {
+  if (!window.fetch || window.__usaiNeverBlock) return;
+  window.__usaiNeverBlock = true;
+  var origFetch = window.fetch;
+  function trackErr(reason) {
+    try { if (window.usaiTrack) window.usaiTrack('submit_error', reason); } catch (e) {}
+  }
+  function newId() {
+    return (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+      : 'req-' + Date.now() + '-' + Math.random().toString(36).slice(2, 12);
+  }
+  function sendOnce(url, init, payload) {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = ctrl ? setTimeout(function () { try { ctrl.abort(); } catch (e) {} }, 20000) : null;
+    var opts = Object.assign({}, init, { body: JSON.stringify(payload) });
+    if (ctrl) opts.signal = ctrl.signal;
+    return origFetch.call(window, url, opts).then(function (res) {
+      if (timer) clearTimeout(timer);
+      return res;
+    }, function (err) {
+      if (timer) clearTimeout(timer);
+      if (err && err.name === 'AbortError') { var t = new Error('timeout'); t.timedOut = true; throw t; }
+      throw err;
+    });
+  }
+  window.fetch = function (input, init) {
+    var url = typeof input === 'string' ? input : (input && input.url) || '';
+    if (!init || typeof init.body !== 'string' || url.indexOf('/contact') === -1 ||
+        url.indexOf('/inspection/partial') !== -1) {
+      return origFetch.call(this, input, init);
+    }
+    var payload;
+    try { payload = JSON.parse(init.body); } catch (e) { return origFetch.call(this, input, init); }
+    if (!payload || typeof payload !== 'object') return origFetch.call(this, input, init);
+    payload.fieldRef = '';
+    if (!payload.clientRequestId) payload.clientRequestId = newId();
+    if (!payload.turnstileToken && !payload.turnstileStatus) payload.turnstileStatus = 'unverified';
+    if (!payload.turnstileToken) trackErr('turnstile-fallback');
+    return sendOnce(url, init, payload).then(function (res) {
+      if (res && res.ok) return res;
+      // Server/security rejection: one automatic retry unverified,
+      // same clientRequestId (worker dedupes if the first stored).
+      return res.clone().json().catch(function () { return {}; }).then(function (data) {
+        var msg = String((data && data.error) || '');
+        trackErr(/security|verification|turnstile/i.test(msg) ? 'turnstile-rejected' : 'server');
+        var retry = Object.assign({}, payload, { turnstileToken: '', turnstileStatus: 'unverified' });
+        return sendOnce(url, init, retry).then(function (res2) {
+          if (res2 && res2.ok) trackErr('retry-ok');
+          return res2;
+        });
+      });
+    }, function (err) {
+      trackErr(err && err.timedOut ? 'timeout' : 'network');
+      var retry = Object.assign({}, payload, { turnstileToken: '', turnstileStatus: 'unverified' });
+      return sendOnce(url, init, retry).then(function (res2) {
+        if (res2 && res2.ok) trackErr('retry-ok');
+        return res2;
+      });
+    });
+  };
 })();
 </script>
 </body>
