@@ -180,5 +180,21 @@
   ],
   "shareImage": "assets/share.jpg",
   "systemVersion": "2.0.0",
-  "buildId": "BLD-fabbae91f8a36050"
+  "buildId": "BLD-fabbae91f8a36050",
+  "audioSummary": "assets/audio-summary.mp3",
+  "audioSummarySeconds": 85.09,
+  "deliveryUrl": "https://www.usautoinspection.com/delivery/2019-lexus-rx-350-dc19c574/",
+  "qrCode": "assets/qr-delivery.png",
+  "stock": "TC165073A",
+  "checklist": {
+    "documents": 8,
+    "exterior": 35,
+    "interior": 48,
+    "engine": 20,
+    "tires": 17,
+    "under": 16,
+    "scan": 12,
+    "road": 15
+  },
+  "checklistTotal": 171
 }
