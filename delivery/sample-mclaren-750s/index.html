@@ -933,7 +933,8 @@ function buildSection(def){
   } else if(def.id==='exterior'){
     /* 360 spin + photo list are the same material: with neither, one
        compact placeholder; with photos but no spin, the list alone. */
-    const extList = stageList('exterior');
+    const spinFiles = new Set(L_SPIN.map(s=>s.f));
+    const extList = stageList('exterior').filter(p=>!spinFiles.has(p.f)); /* dedupe: spin photos never repeat in the list stage */
     if(L_SPIN.length) addStage('spin', 'spin');
     if(extList.length) addStage('list', 'exterior', extList);
     if(!L_SPIN.length && !extList.length) addStage('list', 'exterior', extList);
