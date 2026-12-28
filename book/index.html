@@ -1306,9 +1306,18 @@ initMicrosoftUet();
 // with "Security verification expired or failed." The submit handler
 // now calls inspTsEnsureFresh() before every submit attempt, and every
 // failed attempt resets the widget so the next try starts fresh.
-var inspTsToken = '', inspTsStatus = '', inspTsMintedAt = 0;
+var inspTsToken = '', inspTsStatus = '', inspTsMintedAt = 0, inspTsRefreshTimer = null;
 function inspTsSuccess(token) {
   inspTsToken = token || ''; inspTsStatus = ''; inspTsMintedAt = token ? Date.now() : 0;
+  // Slow-fill guard (Dec 28, 2026): a token lives ~5 minutes, but a
+  // careful client can take longer (Paul DeLandra: ~13). Refresh the
+  // widget in the background at 3.5 minutes so a fresh token is
+  // already waiting whenever they press Request — and if the refresh
+  // cannot solve, the submit still goes out unverified (never-block).
+  if (inspTsRefreshTimer) clearTimeout(inspTsRefreshTimer);
+  if (token) inspTsRefreshTimer = setTimeout(function () {
+    if (inspTsToken && (Date.now() - inspTsMintedAt) >= 200000) inspTsReset();
+  }, 210000);
   if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
   var s = document.getElementById('turnstileStatus');
   if (s) { s.textContent = '✓ Secure verification complete'; s.className = 'turnstile-status ok'; }
@@ -1340,14 +1349,18 @@ function inspTsReset() {
 function inspTsEnsureFresh() {
   function current() { return { token: inspTsToken, status: inspTsStatus }; }
   if (inspTsToken && (Date.now() - inspTsMintedAt) < 240000) return Promise.resolve(current());
-  if (!window.turnstile) return Promise.resolve(current());
+  // NEVER-BLOCK (Dec 28, 2026): no token is never a reason to stop
+  // the client. Whatever happens here resolves to either a fresh
+  // token or status 'unverified', which the worker accepts on its
+  // flagged fallback path (lead marked UNVERIFIED-TURNSTILE).
+  if (!window.turnstile) return Promise.resolve({ token: '', status: inspTsStatus || 'unverified' });
   inspTsReset();
   return new Promise(function (resolve) {
     var waited = 0;
     var iv = setInterval(function () {
       waited += 200;
       if (inspTsToken) { clearInterval(iv); resolve(current()); }
-      else if (waited >= 6000) { clearInterval(iv); resolve(current()); }
+      else if (waited >= 5000) { clearInterval(iv); resolve({ token: '', status: 'unverified' }); }
     }, 200);
   });
 }
@@ -1518,7 +1531,7 @@ function inspToggleReview(btn) {
   }
   function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
   // Mirrors the worker's isFallbackStatus (Fix 62 fallback statuses).
-  function isTsFallback(s) { return s === 'unavailable' || s === 'expired'; }
+  function isTsFallback(s) { return s === 'unavailable' || s === 'expired' || s === 'unverified'; }
   // JSON fetch with a hard timeout and PLAIN-WORDS failures only: a
   // non-JSON error page (e.g. a raw 500) or a network failure must never
   // surface a browser/SyntaxError string to a paying client.
@@ -1597,21 +1610,31 @@ function inspToggleReview(btn) {
     bad.forEach(function (id) { trackReq('field_error', id); });
   }
   var sending = false;
+  var _clientRequestId = '';
+  function clientRequestId() {
+    if (!_clientRequestId) {
+      _clientRequestId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+        : 'req-' + Date.now() + '-' + Math.random().toString(36).slice(2, 12);
+    }
+    return _clientRequestId;
+  }
   form.addEventListener('submit', async function (e) {
     e.preventDefault();
     window.__bookRequestAttempt = true;
     if (sending) return;
-    if (!validateGate()) { try { reportFieldErrors(); } catch (e) {} showStatus('Please complete the required fields and pick the city where the car is.'); return; }
+    if (!validateGate()) { try { reportFieldErrors(); } catch (e) {} trackReq('submit_error', 'validation'); showStatus('Please complete the required fields and pick the city where the car is.'); return; }
     sending = true;
     hideRequestRescue();
     requestBtn.disabled = true;
     requestBtn.textContent = 'Sending…';
     try {
       var ts = await inspTsEnsureFresh();
-      if (!ts.token && !isTsFallback(ts.status)) {
-        var gateErr = new Error('Please complete the security check above, then press Request My Inspection again.');
-        gateErr.noReset = true;
-        throw gateErr;
+      // NEVER-BLOCK: a missing/expired security token never stops a
+      // complete request — it goes out flagged 'unverified' and the
+      // worker stores it marked UNVERIFIED-TURNSTILE.
+      if (!ts.token) {
+        if (!isTsFallback(ts.status)) ts = { token: '', status: 'unverified' };
+        trackReq('submit_error', 'turnstile-fallback');
       }
       var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
       var opt = citySel.options[citySel.selectedIndex];
@@ -1629,12 +1652,38 @@ function inspToggleReview(btn) {
         stockNumber: val('stockNumber'), askingPrice: val('askingPrice'),
         notes: val('notes'), gclid: readGclid(), fieldRef: val('fieldRef'),
         turnstileToken: ts.token, turnstileStatus: ts.status,
+        clientRequestId: clientRequestId(),
         source: '/book/', priceQuoted: 280 + travel,
         ft: readFtAttribution()
       };
-      var r = await fetchJson(WORKER + '/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(payload) },
-        30000, 'We could not reach the request service. Please check your connection and try again — no payment was taken.');
-      if (!r.ok) throw new Error(r.error || 'Unable to send your request. Please try again.');
+      // Automatic one-time retry (never-block): a security rejection,
+      // a network drop, a timeout or a server error retries ONCE on
+      // the unverified path with the SAME clientRequestId (the worker
+      // dedupes, so a retry can never create a second lead). The
+      // client only ever sees an error if both attempts fail.
+      async function sendOnce(p) {
+        var rr = await fetchJson(WORKER + '/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(p) },
+          30000, 'We could not reach the request service. Please check your connection and try again — no payment was taken.');
+        if (!rr.ok) { var se = new Error(rr.error || 'Unable to send your request. Please try again.'); se.serverError = rr.error || ''; throw se; }
+        return rr;
+      }
+      function submitReason(err) {
+        var m = String((err && (err.serverError || err.message)) || '');
+        if (/security|verification|turnstile/i.test(m)) return 'turnstile-rejected';
+        if (err && err.timedOut) return 'timeout';
+        if (/could not reach/i.test(m)) return 'network';
+        return 'server';
+      }
+      var r;
+      try {
+        r = await sendOnce(payload);
+      } catch (firstErr) {
+        trackReq('submit_error', submitReason(firstErr));
+        await new Promise(function (res) { setTimeout(res, 1200); });
+        var retryPayload = Object.assign({}, payload, { turnstileToken: '', turnstileStatus: 'unverified' });
+        r = await sendOnce(retryPayload);
+        trackReq('submit_error', 'retry-ok');
+      }
       trackReq('request_submit', 'book');
       try {
         sessionStorage.setItem('inspConfirmation', JSON.stringify({
@@ -1649,9 +1698,13 @@ function inspToggleReview(btn) {
       window.location.href = '/booking-confirmed/';
       return;
     } catch (err) {
-      showStatus((err && err.message) ? err.message : 'Something went wrong. Please try again, or text us at (239) 672-5543.');
+      // Both attempts failed: instrument the coarse reason (never
+      // user data) and show the rescue path. No security-check
+      // instruction is ever shown to the client again.
+      try { trackReq('submit_error', /security|verification|turnstile/i.test(String((err && err.message) || '')) ? 'turnstile-rejected' : (err && err.timedOut) ? 'timeout' : 'server'); } catch (e) {}
+      showStatus('We could not send your request just now. Please press Request My Inspection once more, or text us at (239) 672-5543 and we will take your request directly.');
       showRequestRescue();
-      if (!(err && err.noReset)) inspTsReset();
+      inspTsReset();
     }
     sending = false;
     requestBtn.textContent = 'Request My Inspection';
