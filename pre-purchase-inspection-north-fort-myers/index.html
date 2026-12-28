@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg">
 <link rel="icon" href="../assets/img/logo-96.webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/css/site-202612293.css?v=300" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=300'">
+<link rel="stylesheet" href="../assets/css/site-202612293.css?v=301" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=301'">
 <link rel="stylesheet" href="/assets/css/retention-202612273.css?v=273">
 
 <!-- ===== MEASUREMENT CONFIG (single place to edit IDs) =====
@@ -60,43 +60,197 @@ window.dataLayer = window.dataLayer || [];
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Pre-Purchase Inspection in North Fort Myers, FL",
-  "serviceType": "Mobile pre-purchase vehicle inspection",
-  "provider": {
-    "@type": "AutoRepair",
-    "address": {"@type": "PostalAddress", "addressLocality": "Cape Coral", "addressRegion": "FL"},
-    "name": "U.S. Auto Inspection",
-    "url": "https://www.usautoinspection.com/",
-    "telephone": "+1-239-672-5543"
-  },
-  "areaServed": {
-    "@type": "City",
-    "name": "North Fort Myers, FL"
-  },
-  "description": "Mobile pre-purchase inspection in North Fort Myers, FL \u2014 independent lots and private sellers on US-41 & Bayshore Rd, inspected in person. Full diagnostic scan and a 30+ page report with 100+ photos in about 2 hours."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.usautoinspection.com/"
+      "@type": "AutoRepair",
+      "@id": "https://www.usautoinspection.com/#business",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cape Coral",
+        "addressRegion": "FL"
+      },
+      "name": "U.S. Auto Inspection",
+      "slogan": "Inspect Before You Invest!",
+      "url": "https://www.usautoinspection.com/",
+      "logo": "https://www.usautoinspection.com/assets/img/logo-96.webp",
+      "image": "https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg",
+      "telephone": "+1-239-672-5543",
+      "email": "mflautomotivegroup@gmail.com",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "190"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Cape Coral"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Naples"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs"
+        },
+        {
+          "@type": "City",
+          "name": "Estero"
+        },
+        {
+          "@type": "City",
+          "name": "Punta Gorda"
+        },
+        {
+          "@type": "City",
+          "name": "Port Charlotte"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Sanibel"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach"
+        }
+      ],
+      "sameAs": [
+        "https://share.google/1oUbB8XQR8v7MXddo",
+        "https://www.facebook.com/usautoinspection",
+        "https://www.instagram.com/usautoinspection",
+        "https://www.youtube.com/@u.s.autoinspection",
+        "https://www.tiktok.com/@usautoinspection"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "MFL Automotive Group LLC"
+      }
     },
     {
-      "@type": "ListItem",
-      "position": 2,
+      "@type": "WebSite",
+      "@id": "https://www.usautoinspection.com/#website",
+      "url": "https://www.usautoinspection.com/",
+      "name": "U.S. Auto Inspection",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.usautoinspection.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Used Car Inspection in North Fort Myers, FL — $280 Flat",
+      "url": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/",
+      "description": "Used car inspection in North Fort Myers, FL — $280 flat. 5.0★ (190 Google reviews). 100+ photos, full scan, report in about 2 hours.",
+      "@id": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/#webpage",
+      "isPartOf": {
+        "@id": "https://www.usautoinspection.com/#website"
+      },
+      "about": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
       "name": "Pre-Purchase Inspection in North Fort Myers, FL",
-      "item": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/"
+      "serviceType": "Mobile pre-purchase vehicle inspection",
+      "provider": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "North Fort Myers, FL"
+      },
+      "description": "Mobile pre-purchase inspection in North Fort Myers, FL — independent lots and private sellers on US-41 & Bayshore Rd, inspected in person. Full diagnostic scan and a 30+ page report with 100+ photos in about 2 hours.",
+      "@id": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/#service",
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.usautoinspection.com/book/",
+        "price": "280",
+        "priceCurrency": "USD",
+        "description": "$280 flat pre-purchase inspection in Cape Coral and Fort Myers. A travel fee applies outside the local area."
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.usautoinspection.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pre-Purchase Inspection in North Fort Myers, FL",
+          "item": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/"
+        }
+      ],
+      "@id": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "The car is older with high miles. Is an inspection still worth it?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It is where it matters most. A full diagnostic scan, measured tires and brakes, leak checks and a documented road test (when the seller authorizes it, with a representative riding along) separate a cheap car from an expensive mistake — and the verdict tells you plainly which one it is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do the small lots on US-41 allow inspections?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Most do. After you send your free request, we contact the seller to confirm the authorization. If a lot refuses an independent inspection, that refusal is worth knowing before you buy, not after."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How fast will I get my report, and what does it cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "About 2 hours after the inspection is completed — report, diagnostic scan and all photos by text and email. $280 flat in North Fort Myers — everything included: the full visual inspection, diagnostic scan and report, 100+ photos, inspection videos, a 30+ page report with a 1-page executive summary, and 30 days of written follow-up questions. You request your inspection free — we contact the seller and schedule same-day or next-day."
+          }
+        }
+      ],
+      "@id": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/#faq",
+      "isPartOf": {
+        "@id": "https://www.usautoinspection.com/pre-purchase-inspection-north-fort-myers/#webpage"
+      }
     }
   ]
 }
 </script>
+
 <style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
 .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.50) 0%,rgba(5,10,20,.34) 44%,rgba(5,10,20,.62) 100%)}.hero-media img{object-position:center 70%}</style>
 
@@ -520,17 +674,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
   <a class="text" href="sms:+12396725543?&amp;body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21" onclick="trackAction('sms_click_sticky','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
   <a class="book" href="https://www.usautoinspection.com/book/?city=North%20Fort%20Myers" onclick="trackBookClick('sticky')">Book</a>
 </nav>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {"@type":"Question","name":"The car is older with high miles. Is an inspection still worth it?","acceptedAnswer":{"@type":"Answer","text":"It is where it matters most. A full diagnostic scan, measured tires and brakes, leak checks and a documented road test (when the seller authorizes it, with a representative riding along) separate a cheap car from an expensive mistake \u2014 and the verdict tells you plainly which one it is."}},
-    {"@type":"Question","name":"Do the small lots on US-41 allow inspections?","acceptedAnswer":{"@type":"Answer","text":"Most do. After you send your free request, we contact the seller to confirm the authorization. If a lot refuses an independent inspection, that refusal is worth knowing before you buy, not after."}},
-    {"@type":"Question","name":"How fast will I get my report, and what does it cost?","acceptedAnswer":{"@type":"Answer","text":"About 2 hours after the inspection is completed \u2014 report, diagnostic scan and all photos by text and email. $280 flat in North Fort Myers — everything included: the full visual inspection, diagnostic scan and report, 100+ photos, inspection videos, a 30+ page report with a 1-page executive summary, and 30 days of written follow-up questions. You request your inspection free — we contact the seller and schedule same-day or next-day."}}
-  ]
-}
-</script>
+
 <script>
 
 window.dataLayer = window.dataLayer || [];

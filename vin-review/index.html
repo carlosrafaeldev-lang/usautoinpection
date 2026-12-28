@@ -274,41 +274,168 @@
   </style>
 
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "LocalBusiness",
-        "address": {"@type": "PostalAddress", "addressLocality": "Cape Coral", "addressRegion": "FL"},
-        "@id": "https://www.usautoinspection.com/#business",
-        "name": "U.S. Auto Inspection",
-        "url": "https://www.usautoinspection.com/",
-        "telephone": "+1-239-672-5543",
-        "areaServed": ["Cape Coral, FL", "Fort Myers, FL", "Lehigh Acres, FL"]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "AutoRepair",
+      "@id": "https://www.usautoinspection.com/#business",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cape Coral",
+        "addressRegion": "FL"
       },
-      {
-        "@type": "Product",
-        "name": "VIN Review",
-        "image": "https://www.usautoinspection.com/assets/img/vin-review-sample.png",
-        "description": "A vehicle-history review for a used car: the available history information for your VIN, explained in clear, simple language, delivered by email.",
-        "brand": {"@type": "Brand", "name": "U.S. Auto Inspection"},
-        "offers": {
-          "@type": "Offer",
-          "url": "https://www.usautoinspection.com/vin-review",
-          "priceCurrency": "USD",
-          "price": "25",
-          "availability": "https://schema.org/InStock",
-          "seller": {"@id": "https://www.usautoinspection.com/#business"},
-          "hasMerchantReturnPolicy": {
-            "@type": "MerchantReturnPolicy",
-            "applicableCountry": "US",
-            "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
-          }
+      "name": "U.S. Auto Inspection",
+      "slogan": "Inspect Before You Invest!",
+      "url": "https://www.usautoinspection.com/",
+      "logo": "https://www.usautoinspection.com/assets/img/logo-96.webp",
+      "image": "https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg",
+      "telephone": "+1-239-672-5543",
+      "email": "mflautomotivegroup@gmail.com",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "190"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Cape Coral"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Naples"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs"
+        },
+        {
+          "@type": "City",
+          "name": "Estero"
+        },
+        {
+          "@type": "City",
+          "name": "Punta Gorda"
+        },
+        {
+          "@type": "City",
+          "name": "Port Charlotte"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Sanibel"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach"
         }
+      ],
+      "sameAs": [
+        "https://share.google/1oUbB8XQR8v7MXddo",
+        "https://www.facebook.com/usautoinspection",
+        "https://www.instagram.com/usautoinspection",
+        "https://www.youtube.com/@u.s.autoinspection",
+        "https://www.tiktok.com/@usautoinspection"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "MFL Automotive Group LLC"
       }
-    ]
-  }
-  </script>
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://www.usautoinspection.com/#website",
+      "url": "https://www.usautoinspection.com/",
+      "name": "U.S. Auto Inspection",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.usautoinspection.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "VIN Check & History Review — $25 | U.S. Auto Inspection",
+      "url": "https://www.usautoinspection.com/vin-review/",
+      "description": "Get a clear, buyer-friendly vehicle history review before buying a used car. Submit your VIN and email, pay securely online, and receive your review by email.",
+      "@id": "https://www.usautoinspection.com/vin-review/#webpage",
+      "isPartOf": {
+        "@id": "https://www.usautoinspection.com/#website"
+      },
+      "about": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "name": "Pre-Purchase Used Car Inspection",
+      "serviceType": "Mobile pre-purchase vehicle inspection",
+      "description": "Mobile pre-purchase used car inspection with a 30+ page digital report, 100+ photos, full diagnostic scan report, road test notes and a clear Buyer Confidence verdict, delivered about 2 hours after the inspection.",
+      "@id": "https://www.usautoinspection.com/vin-review/#service",
+      "provider": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.usautoinspection.com/book/",
+        "price": "280",
+        "priceCurrency": "USD",
+        "description": "$280 flat pre-purchase inspection in Cape Coral and Fort Myers. A travel fee applies outside the local area."
+      }
+    },
+    {
+      "@type": "Product",
+      "name": "VIN Review",
+      "image": "https://www.usautoinspection.com/assets/img/vin-review-sample.png",
+      "description": "A vehicle-history review for a used car: the available history information for your VIN, explained in clear, simple language, delivered by email.",
+      "brand": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "offers": {
+        "@type": "Offer",
+        "url": "https://www.usautoinspection.com/vin-review/",
+        "priceCurrency": "USD",
+        "price": "25",
+        "availability": "https://schema.org/InStock",
+        "seller": {
+          "@id": "https://www.usautoinspection.com/#business"
+        },
+        "hasMerchantReturnPolicy": {
+          "@type": "MerchantReturnPolicy",
+          "applicableCountry": "US",
+          "returnPolicyCategory": "https://schema.org/MerchantReturnNotPermitted"
+        }
+      },
+      "@id": "https://www.usautoinspection.com/vin-review/#product"
+    }
+  ]
+}
+</script>
 <!-- Google Tag Manager -->
 <script>
 /* Fix 49 — third-party tags deferred off the critical path: GTM and

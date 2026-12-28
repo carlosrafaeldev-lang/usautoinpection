@@ -1,5 +1,5 @@
 {
-  "css": "assets/css/site-202612293.css?v=300",
+  "css": "assets/css/site-202612293.css?v=301",
   "vehicle_models_js": "assets/vehicle-models-202612295.js?v=295",
   "desktop_nav_visible": [
     "Locations",
@@ -12,8 +12,8 @@
     "VIN Review $25",
     "DIY Guide $9.99",
     "How It Works",
-    "Electric Vehicle Inspection",
-    "Buying From Out of State",
+    "EV & Hybrid Inspection",
+    "Out-of-State Buyers",
     "Gallery",
     "Licensed & Insured",
     "Free Buyer Tools",
@@ -28,5 +28,5 @@
     "Company (accordion)"
   ],
   "source": "pagina-web/fase2/site_shell.py (apply_shell) - generators must import it, never embed header/menu/CSS",
-  "updated": "2026-12-27 Samples-5 (CSS ?v=297, only Audi/Camry/Gallardo/McLaren/Camaro samples, no categories)"
+  "updated": "2026-12-27 Block2: EV & Hybrid label (/electric-vehicle-inspection/), Out-of-State Buyers (/out-of-state-buyers/) in More; CSS unchanged ?v=301"
 }

@@ -23,7 +23,7 @@
 <meta name="twitter:image" content="https://www.usautoinspection.com/tesla-ev-inspection/assets/tesla-ev-og.jpg">
 <link rel="icon" href="../assets/img/logo-96.webp">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="stylesheet" href="../assets/css/site-202612293.css?v=300" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=300'">
+<link rel="stylesheet" href="../assets/css/site-202612293.css?v=301" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=301'">
 <link rel="stylesheet" href="/assets/css/retention-202612273.css?v=273">
 
 <!-- ===== MEASUREMENT CONFIG (single place to edit IDs) =====
@@ -60,55 +60,251 @@ window.dataLayer = window.dataLayer || [];
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "Service",
-  "name": "Tesla & Electric Vehicle (EV) Pre-Purchase Inspection",
-  "serviceType": "Mobile Tesla and electric vehicle pre-purchase inspection",
-  "provider": {
-    "@type": "AutoRepair",
-    "address": {"@type": "PostalAddress", "addressLocality": "Cape Coral", "addressRegion": "FL"},
-    "name": "U.S. Auto Inspection",
-    "url": "https://www.usautoinspection.com/",
-    "telephone": "+1-239-672-5543"
-  },
-  "areaServed": [
-    { "@type": "City", "name": "Cape Coral, FL" },
-    { "@type": "City", "name": "Fort Myers, FL" },
-    { "@type": "City", "name": "Estero, FL" },
-    { "@type": "City", "name": "Bonita Springs, FL" },
-    { "@type": "City", "name": "Punta Gorda, FL" },
-    { "@type": "City", "name": "Naples, FL" },
-    { "@type": "City", "name": "Port Charlotte, FL" },
-    { "@type": "City", "name": "Lehigh Acres, FL" }
-  ],
-  "offers": {
-    "@type": "Offer",
-    "price": "280",
-    "priceCurrency": "USD",
-    "description": "Flat $280 pre-purchase inspection in Cape Coral and Fort Myers. Travel fee outside the local area: +$50 in Lehigh Acres, Estero and Punta Gorda; +$80 in Naples, Port Charlotte and Bonita Springs."
-  },
-  "description": "Mobile Tesla and EV pre-purchase inspection in Cape Coral and Fort Myers, FL. Full module scan, high-voltage battery status reviewed exactly as the car reports it, charging test when the car includes its charger, suspension and underbody review, tires and brakes measured, road test when the seller authorizes it, 100+ photos and a full report with a personal delivery app in about 2 hours."
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
+  "@graph": [
     {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://www.usautoinspection.com/"
+      "@type": "AutoRepair",
+      "@id": "https://www.usautoinspection.com/#business",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Cape Coral",
+        "addressRegion": "FL"
+      },
+      "name": "U.S. Auto Inspection",
+      "slogan": "Inspect Before You Invest!",
+      "url": "https://www.usautoinspection.com/",
+      "logo": "https://www.usautoinspection.com/assets/img/logo-96.webp",
+      "image": "https://www.usautoinspection.com/assets/img/professional_auto_inspection_banner_1200x630.jpg",
+      "telephone": "+1-239-672-5543",
+      "email": "mflautomotivegroup@gmail.com",
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday"
+        ],
+        "opens": "08:00",
+        "closes": "16:00"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5.0",
+        "reviewCount": "190"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Cape Coral"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Naples"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs"
+        },
+        {
+          "@type": "City",
+          "name": "Estero"
+        },
+        {
+          "@type": "City",
+          "name": "Punta Gorda"
+        },
+        {
+          "@type": "City",
+          "name": "Port Charlotte"
+        },
+        {
+          "@type": "City",
+          "name": "North Fort Myers"
+        },
+        {
+          "@type": "City",
+          "name": "Sanibel"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers Beach"
+        }
+      ],
+      "sameAs": [
+        "https://share.google/1oUbB8XQR8v7MXddo",
+        "https://www.facebook.com/usautoinspection",
+        "https://www.instagram.com/usautoinspection",
+        "https://www.youtube.com/@u.s.autoinspection",
+        "https://www.tiktok.com/@usautoinspection"
+      ],
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "MFL Automotive Group LLC"
+      }
     },
     {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Tesla & EV Pre-Purchase Inspection",
-      "item": "https://www.usautoinspection.com/tesla-ev-inspection/"
+      "@type": "WebSite",
+      "@id": "https://www.usautoinspection.com/#website",
+      "url": "https://www.usautoinspection.com/",
+      "name": "U.S. Auto Inspection",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://www.usautoinspection.com/#business"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "name": "Tesla & EV Inspection — $280 Flat | Cape Coral & Fort Myers",
+      "url": "https://www.usautoinspection.com/tesla-ev-inspection/",
+      "description": "Used Tesla & EV inspection in Cape Coral & Fort Myers — $280 flat. Battery status, charging test, full module scan. 5.0★ (190 Google reviews).",
+      "@id": "https://www.usautoinspection.com/tesla-ev-inspection/#webpage",
+      "isPartOf": {
+        "@id": "https://www.usautoinspection.com/#website"
+      },
+      "about": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "Service",
+      "name": "Tesla & Electric Vehicle (EV) Pre-Purchase Inspection",
+      "serviceType": "Mobile Tesla and electric vehicle pre-purchase inspection",
+      "provider": {
+        "@id": "https://www.usautoinspection.com/#business"
+      },
+      "areaServed": [
+        {
+          "@type": "City",
+          "name": "Cape Coral, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Fort Myers, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Estero, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Bonita Springs, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Punta Gorda, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Naples, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Port Charlotte, FL"
+        },
+        {
+          "@type": "City",
+          "name": "Lehigh Acres, FL"
+        }
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "280",
+        "priceCurrency": "USD",
+        "description": "Flat $280 pre-purchase inspection in Cape Coral and Fort Myers. Travel fee outside the local area: +$50 in Lehigh Acres, Estero and Punta Gorda; +$80 in Naples, Port Charlotte and Bonita Springs.",
+        "url": "https://www.usautoinspection.com/book/"
+      },
+      "description": "Mobile Tesla and EV pre-purchase inspection in Cape Coral and Fort Myers, FL. Full module scan, high-voltage battery status reviewed exactly as the car reports it, charging test when the car includes its charger, suspension and underbody review, tires and brakes measured, road test when the seller authorizes it, 100+ photos and a full report with a personal delivery app in about 2 hours.",
+      "@id": "https://www.usautoinspection.com/tesla-ev-inspection/#service"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.usautoinspection.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Tesla & EV Pre-Purchase Inspection",
+          "item": "https://www.usautoinspection.com/tesla-ev-inspection/"
+        }
+      ],
+      "@id": "https://www.usautoinspection.com/tesla-ev-inspection/#breadcrumb"
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can you check the battery health of a used Tesla or EV?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We review the high-voltage battery exactly as the car reports it: the battery and charging screens, the displayed range, and — on a Tesla — the Service Mode information for the battery, charging system, drive units and high-voltage interlock. You see the same data we see, explained in plain words in your report. What we do not do is a laboratory capacity test: no mobile inspection can remove the pack and measure it on a bench. We show you what the car reports — and what it means for your decision."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you test charging during the inspection?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — when the car includes its charger, such as a Tesla Mobile Connector, we plug in on site and test that the car accepts a charge, and we check the charge port and the charging screens. If the car is sold without a charger, we review the charging system and its reported status and document that no plug-in test was possible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which electric cars do you inspect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Tesla Model 3, Model Y, Model S, Model X and Cybertruck, and other electric cars including the Ford Mustang Mach-E, Hyundai Ioniq 5, Kia EV6 and EV9, Chevrolet Bolt EV, Nissan Leaf, Volkswagen ID.4, Rivian and Lucid — plus hybrids and plug-in hybrids. If your EV is not listed, send the request anyway and we will confirm."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you inspect a Tesla at a dealership or a private seller?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes — both. We inspect where the car sits: a franchise dealer, an independent lot, or a private seller’s driveway in Cape Coral, Fort Myers and surrounding areas. After you send your free request, we contact the seller to confirm the authorization, and you never need to be there."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is the underbody and battery pack inspected on a lift?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "When the dealer provides a lift, yes — the underbody, suspension and the battery pack’s underside are reviewed on the lift. When no lift is available, the underside is photographed and reviewed from ground level, and the report states exactly how it was inspected, so you always know what your report is based on."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does a Tesla or EV inspection cost, and how fast is the report?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "$280 flat in Cape Coral and Fort Myers — everything included: the full module scan, the battery and charging review, 100+ photos, a 30+ page report with a 1-page summary, and 30 days of written follow-up. A travel fee applies outside the local area: +$50 travel fee in Lehigh Acres, Estero and Punta Gorda; +$80 travel fee in Naples, Port Charlotte and Bonita Springs. You request your inspection free — we contact the seller and schedule same-day or next-day, and the report arrives in about 2 hours after the inspection."
+          }
+        }
+      ],
+      "@id": "https://www.usautoinspection.com/tesla-ev-inspection/#faq",
+      "isPartOf": {
+        "@id": "https://www.usautoinspection.com/tesla-ev-inspection/#webpage"
+      }
     }
   ]
 }
 </script>
+
 <style>/* Photographic section backgrounds — real inspected cars only; one car, one appearance on this page. */#local{background-image:linear-gradient(rgba(255,255,255,.80),rgba(255,255,255,.80)),none;background-size:cover;background-position:center;background-color:#fff}#how-it-works{background-image:linear-gradient(rgba(238,244,255,.80),rgba(238,244,255,.80)),none;background-size:cover;background-position:center;background-color:#eef4ff}</style><style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
 .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.50) 0%,rgba(5,10,20,.34) 44%,rgba(5,10,20,.62) 100%)}.hero-media img{object-position:center 70%}</style>
 
@@ -524,62 +720,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
   <a class="text" href="sms:+12396725543?&amp;body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21" onclick="trackAction('sms_click_sticky','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a>
   <a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('sticky')">Book</a>
 </nav>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "Can you check the battery health of a used Tesla or EV?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "We review the high-voltage battery exactly as the car reports it: the battery and charging screens, the displayed range, and \u2014 on a Tesla \u2014 the Service Mode information for the battery, charging system, drive units and high-voltage interlock. You see the same data we see, explained in plain words in your report. What we do not do is a laboratory capacity test: no mobile inspection can remove the pack and measure it on a bench. We show you what the car reports \u2014 and what it means for your decision."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Do you test charging during the inspection?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes \u2014 when the car includes its charger, such as a Tesla Mobile Connector, we plug in on site and test that the car accepts a charge, and we check the charge port and the charging screens. If the car is sold without a charger, we review the charging system and its reported status and document that no plug-in test was possible."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Which electric cars do you inspect?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Tesla Model 3, Model Y, Model S, Model X and Cybertruck, and other electric cars including the Ford Mustang Mach-E, Hyundai Ioniq 5, Kia EV6 and EV9, Chevrolet Bolt EV, Nissan Leaf, Volkswagen ID.4, Rivian and Lucid \u2014 plus hybrids and plug-in hybrids. If your EV is not listed, send the request anyway and we will confirm."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can you inspect a Tesla at a dealership or a private seller?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes \u2014 both. We inspect where the car sits: a franchise dealer, an independent lot, or a private seller\u2019s driveway in Cape Coral, Fort Myers and surrounding areas. After you send your free request, we contact the seller to confirm the authorization, and you never need to be there."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is the underbody and battery pack inspected on a lift?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "When the dealer provides a lift, yes \u2014 the underbody, suspension and the battery pack\u2019s underside are reviewed on the lift. When no lift is available, the underside is photographed and reviewed from ground level, and the report states exactly how it was inspected, so you always know what your report is based on."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How much does a Tesla or EV inspection cost, and how fast is the report?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "$280 flat in Cape Coral and Fort Myers \u2014 everything included: the full module scan, the battery and charging review, 100+ photos, a 30+ page report with a 1-page summary, and 30 days of written follow-up. A travel fee applies outside the local area: +$50 travel fee in Lehigh Acres, Estero and Punta Gorda; +$80 travel fee in Naples, Port Charlotte and Bonita Springs. You request your inspection free — we contact the seller and schedule same-day or next-day, and the report arrives in about 2 hours after the inspection."
-      }
-    }
-  ]
-}
-</script>
+
 <script>
 
 window.dataLayer = window.dataLayer || [];
