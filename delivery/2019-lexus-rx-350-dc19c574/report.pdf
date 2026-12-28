@@ -9,8 +9,8 @@
 endobj
 2 0 obj
 <<
-/Count 11
-/Kids [ 3 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R ]
+/Count 12
+/Kids [ 3 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 26 0 R 29 0 R 31 0 R ]
 /Type /Pages
 >>
 endobj
@@ -33,34 +33,36 @@ endobj
 >>
 endobj
 4 0 obj
-[ 32 0 R 33 0 R ]
+[ 36 0 R 37 0 R ]
 endobj
 5 0 obj
 <<
 /F1 6 0 R
-/F1-0 30 0 R
-/F1-1 30 0 R
-/F1-10 30 0 R
-/F1-2 30 0 R
-/F1-3 30 0 R
-/F1-4 30 0 R
-/F1-5 30 0 R
-/F1-6 30 0 R
-/F1-7 30 0 R
-/F1-8 30 0 R
-/F1-9 30 0 R
+/F1-0 34 0 R
+/F1-1 34 0 R
+/F1-10 34 0 R
+/F1-11 34 0 R
+/F1-2 34 0 R
+/F1-3 34 0 R
+/F1-4 34 0 R
+/F1-5 34 0 R
+/F1-6 34 0 R
+/F1-7 34 0 R
+/F1-8 34 0 R
+/F1-9 34 0 R
 /F2 7 0 R
-/F2-0 31 0 R
-/F2-1 31 0 R
-/F2-10 31 0 R
-/F2-2 31 0 R
-/F2-3 31 0 R
-/F2-4 31 0 R
-/F2-5 31 0 R
-/F2-6 31 0 R
-/F2-7 31 0 R
-/F2-8 31 0 R
-/F2-9 31 0 R
+/F2-0 35 0 R
+/F2-1 35 0 R
+/F2-10 35 0 R
+/F2-11 35 0 R
+/F2-2 35 0 R
+/F2-3 35 0 R
+/F2-4 35 0 R
+/F2-5 35 0 R
+/F2-6 35 0 R
+/F2-7 35 0 R
+/F2-8 35 0 R
+/F2-9 35 0 R
 >>
 endobj
 6 0 obj
@@ -112,7 +114,7 @@ endobj
 >>
 endobj
 10 0 obj
-[ 34 0 R 35 0 R ]
+[ 38 0 R 39 0 R ]
 endobj
 11 0 obj
 <<
@@ -130,7 +132,7 @@ endobj
 >>
 endobj
 12 0 obj
-[ 36 0 R 37 0 R ]
+[ 40 0 R 41 0 R ]
 endobj
 13 0 obj
 <<
@@ -148,7 +150,7 @@ endobj
 >>
 endobj
 14 0 obj
-[ 38 0 R 39 0 R ]
+[ 42 0 R 43 0 R ]
 endobj
 15 0 obj
 <<
@@ -166,7 +168,7 @@ endobj
 >>
 endobj
 16 0 obj
-[ 40 0 R 41 0 R ]
+[ 44 0 R 45 0 R ]
 endobj
 17 0 obj
 <<
@@ -184,7 +186,7 @@ endobj
 >>
 endobj
 18 0 obj
-[ 42 0 R 43 0 R ]
+[ 46 0 R 47 0 R ]
 endobj
 19 0 obj
 <<
@@ -202,7 +204,7 @@ endobj
 >>
 endobj
 20 0 obj
-[ 44 0 R 45 0 R ]
+[ 48 0 R 49 0 R ]
 endobj
 21 0 obj
 <<
@@ -220,11 +222,12 @@ endobj
 >>
 endobj
 22 0 obj
-[ 46 0 R 47 0 R ]
+[ 50 0 R 51 0 R ]
 endobj
 23 0 obj
 <<
-/Contents 24 0 R
+/Annots [ 24 0 R ]
+/Contents 25 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
@@ -238,34 +241,32 @@ endobj
 >>
 endobj
 24 0 obj
-[ 48 0 R 49 0 R ]
+<<
+/A <<
+/S /URI
+/Type /Action
+/URI (https\072\057\057www\056usautoinspection\056com\057delivery\0572019\055lexus\055rx\055350\055dc19c574\057)
+>>
+/Border [ 0 0 0 ]
+/Rect [ 52.8 129.6875 414.0105 143.6875 ]
+/Subtype /Link
+/Type /Annot
+>>
 endobj
 25 0 obj
-<<
-/Contents 26 0 R
-/MediaBox [ 0 0 612 792 ]
-/Parent 2 0 R
-/Resources <<
-/Font 5 0 R
-/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
->>
-/Rotate 0
-/Trans <<
->>
-/Type /Page
->>
+[ 52 0 R 53 0 R ]
 endobj
 26 0 obj
-[ 50 0 R 51 0 R ]
-endobj
-27 0 obj
 <<
-/Contents 28 0 R
+/Contents 27 0 R
 /MediaBox [ 0 0 612 792 ]
 /Parent 2 0 R
 /Resources <<
 /Font 5 0 R
 /ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+/XObject <<
+/FormXob.f097c8730bc61cc414638ad399735d3d 28 0 R
+>>
 >>
 /Rotate 0
 /Trans <<
@@ -273,23 +274,74 @@ endobj
 /Type /Page
 >>
 endobj
+27 0 obj
+[ 54 0 R 55 0 R ]
+endobj
 28 0 obj
-[ 52 0 R 53 0 R ]
+<<
+/BitsPerComponent 8
+/ColorSpace /DeviceRGB
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Height 328
+/Subtype /Image
+/Type /XObject
+/Width 328
+/Length 6135
+>>
+stream
+Gb"/c_6#7k&jflkj`iKY>M-9,]AIq:MCqX*<M3T'&Hi.1f3cEL%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:0FYiQ%)Xb-__;M:^VPF!qnJ$WWo)o6$]g00m>eQ&g'8AZ$\m_.j\H8FMEgKg[!p^6($l<_j?_m'$]g00m>eQ&g'8AZ$\m_.j\H8FMEgKg[!p^6($l<_j?_m'$]g00m>eQ&g'8AZ$\m_.j\H8FMEgKg[!p^6($l<_j?_m'$]g00m>eQ&g'8AZ$\m_.j\H8FMEgKg[!p^6'jPfcH<Ta26<_--oW,3&5GMl)?E^!>HMreoom4<#''o3HHIhETqFRd?cfeN8fBXfh?9b2t]j@n7`-VB@T(RECIM1u>1O@X<p%h7eoU>3%X4JgBqK(muq5KhKdR3o,_RK>+kD0%AH;o?nk.:33ri#='51',!5F3FVT;oFS4g[F'I%(XgId#+S8*-X`Y"K;mNsae,".^P1F6QQtWLE/$6i3Xq\+r;PL]1P)<.:k0](FAKW:4Xfd.sA"QQDEaWjs`FZp-$fRh'Uikg-(qjeljr9+UEN$LL$UoR*\=[*CN.?27@^;5)g$Zs6m&mn;t?oA>fTPo^[oI7VQ3(%f5Ic8>Q,q,-BRU"tL2>[9Ya9C#:Chj#:K*YmCW8B]NuoY.]X2#gkW;<^rOh1r@B>s[pPlV-p-Pol84(#"(,bLI@"^9l0Bs'>Ftku"/1LU:;l617J49_7/,+-dl^g3lN8%t2LlS6XsLc)(*3d-_"<7lC%`J"<Y"=3[T1kaG01;5)eN>*!FdQ2`mH`NP_'hpF<JetYRD&%!D.gaiDIY)6RDQbK510!.WtFrtB\Wju41lWb1>C+ap)f3DL?$LL%(H;nshr7AJ/Iaq^"Nioq"*YmCWT_58G?MUdG<W&l-oGq4YBg!rQq`sIEc+W[TkGn;WF6Pctk0eQTE6VDI8aE@Vf<c&@SSA(1Z!RGl4mb7Ol(n!Uf3UW-5.'M"V3BKF?@2@Pqp:p%QVL`aHL983mR)=2>rl]ula9ei]+=9hFQoUoYLd)Dm67o?d%urW^Ku9[[/84A6^LPOs*F(_F7nG`WI3ItmsLc$rMEp*qgrb_YkNMEb58R72uP5Y(OX\e^#/]ghPYe:kuY^8i0upsrSG<[54/5A^C'Z<ht1@Gp\pHPC#<k*<Nn.OV@S$gpTM5*qgR"tJpkHoIG"G1J)u+4pR?UHljLPl_qsk\/+:s$ht.FDTRH^e>c$O9:!_b:HG*VqT83)c]cK?Jlh,QeHlgl)om6BqXOle2n9J->fB_DeY[4Nb_r(!`]qG&1FJeTTF(tYYmZf]^F[oVbHVRc87f2(`YI(jC44<u[F4-41gAdIcV9O/=Ok/E]PErl/rjUZ5D6E2b[/Tch[,d5?^ZAd9F'X!cosa+[-#^0j/b_l,lae=C^HEqrH)(=V\Q@Kif,\T(m5\n&)sr-u]i8tH:[:lk=+SX-m6CQ[Huni)E8@)9UO'*FSL`EDqK)Jpih>>B40;$G?3NAk[/]d]o$,-@_f^0,O6XCcFKT<Wl-JI\Mhd&Qm^+%cHPPaLdJhUeb;U4J%G0EM4f\6+d(,nLVa$Md/fkq6]@2(*mo?$%7Jfl10&Knr1gG7&or-`J5j+$uTDi*0\Th(Mq<ZNsk=;A@hRCJMQFkL+1gE5Fo[#Ttl)48mn[%=01_1%^cRM)"%TWAiI9ZVc\I6YL_r\3s&"Q(QIX9le5?mPBo?_IPXO9K!:o0f@\&H[Z]?iYs>X#4\coG(iVtY&uZfNer%h4lO.Qqk`<Vks.>Pr<J$dD&Vjg.PiSO8ZkHJ]K&>OFiLUd9.D-T/Z5a-ATK:)1N::R]RpS>`YuYLi)_:/4bjYLi+53[Z:)XOle2HC^65("V^DHG.VGM$iSAHG*YJj@"^pHG*XgF)n"lHG*Xgf/Yk%l<!MSr,g2[5F2m5SLUT1X8$Bl.fCigZokC6kkh7A=6W[MV-h2;lVZnJnYG8L`C&NA9ts;u$7c!(IThe)^PXBjcRL"4^1mFD3`T#@=7Oac<;KTWBmEbLd.^8`YL9D%9#$7Uet^Zsi^q>"MMJoaRXUMs'ib$0r3RN1IMGX^SlIoFIFIhhFK2"^YMuJQW:[-8ddjL!U$nJJ?_p[)Q$sH4XX?h-mBc)k8rq,M(*8f\/j6R+.aUB.ri=nVo[#Tij)OnWdR3o,!pqf2^ZrL)&"Sn@*g^dt4g[F'cp#qXX59oLcoF\XEV\bF6i3V[m5+.ElFfe#SWblOQZ"K>Zp-%e51BM3hQ-:q3D&7Nq<$*mqkF5[1[VsB]h/g+P;F>ID_=2[5:Y#De,HE)X7Xb!8`Ogdk0cWodt1B?Ip*=^moB@sGZ8`ipMBruO,M&$GL^$"\S:e9c#qjO"ggKH*nT4JH`?/)h+KWWFl*t]rj[2XG?=1.R[\IReQg^S><r)Gic3d[[?kWGg:^I,?2&1:m>m1GFa)ABWjuj<;U'@?[fs-'/frX#<I:_-VVOm&f6,sdd/LP">^'9:V4*ls0@a=ZI;-(O1G*OJ4Lk*ro$HjSHuOYfhjt&f&"SK_4K%#_jb!rJrq8IQGj%8cjZ2^g/g">kosa*M`C&f3/^J-TFSXhrXhR"0.NUV]BmEIcUWWlYB`7=D;";nX8BZ).*F1k=5jN@7K8PH06X$)1mca5X"^6D&*`P7D*n'VLG"7l0T*gk`/jES4\*&bM%pXBbH<S\DMg#'d\QZ2Kd*dhqrU%.!YIi00Mg#'d\QZ2Kd*dhqrU%.!YIi00Mg#'d\QZ2Kd*dhqrU%.!YIi00Mg#'d\QZ2E8B[o'B?OQ6J(8l^Nsb:NYFosudb-CBp>;.uQMe,R^Ojar94uFQg4*1q>Op7;rsCeg/tFS8C&_IaDTP\4r[[2;\TG:(V>YW"\KsHlqQHQ5jjMg;QhK=%kEc%QkeD_pPtPc5>hX[/Sm1d7UAkQ]="^$qF(tY[H#C`"MgehWSS-P\Y.7W*[(Xo[X3e"JPs^fXf3YVjBt^2:gYNaUY!558:o24?QYUJB0BiDDpVj9#:XD+$l#H+PR[_k9]"dW\EU3H7F:M;s>^O$DVY,Q/DgPjH])Di'6^8_E?EUhQ]qG8WhA<Z(5=+I/V8p!1CMm</kl/$b`NAH%coG(iEUDkVS(7tY^[6Ghl_;aT0,7_PDs7k9a5u'Rk5=!-r=/)#efPXA8l(nJ1qmhahlpF&rDE*coVD:Sj4j;+%I:FQ*u2O_:R[n4^2;cbY[2,D;=U^ZV"mUBg\1RTla>:c'u*@:R\)FND;X6T?>KL:nZ2;Xq+9W$pAGHd[FQE7^Ih:jT@^d)GZ=EX]r1U)n[J9YmmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<,AgdhhHKJDo=+K[mmZ\<_mQ]5I2Yo8>["mW?e)(&6i0I8;fgsX8XiB==7*'b<-i4BBmaYj>Wc_AC&P&[<M)kom3dlhc&%?+D(_qt[BJjol(S'OnYnNgnYFF+orIddI4@CeT/8_h-SD!t\[6h9^8au*L\?qOVrkq:P;\cYYM*(NWV"PddeM=^\9QHadeZu@W]l[hg.rV>T<EQST!Vb1qg%:Cn^HAq^C"\%\Tm=d^Wk(TO,KY0Y52-hgWRQ'n,$sN??ofRoQSih6J>`u*dZ^^oCL,bihsPlIML<)Eq.NRI[cs2*Z%'>?1k7[[[2o-hY5e&]^iT-l0kWZKs\Nu4S6AFk3&#M`D:tbr@4W1jl3!.rAHmD4>)*Z]BZ:[lW!Q:qVF)2V3B2o/%7-[f=b.1?'0;#=$G)Td^aD[e&CdeQYN]SddH>AB:;RV=0?q^pg*Vlm<(kO*F8J7dn/`FPtr42lX$U)Y"61"/"^N:l!1dil/HpC9=<@dBm4[\1JK6f.p"o?r2tCGp:;I8Nimc,l(iC^b,:0TFYD9O=/=["Q-V:XFKSmEFRd!2V:t5BPoa![Y4(WDlC2NqRbsB7g4'jPb9'oKX/FSDoQTt&[4fenat<"qMVmM+XiJu@l[/K?qPMu5k',pQp0Yf-nqYfVlKRt)rEXhMm7[&_E_H;5ick2clZ)UiqO[\h^8^h&q-CP-rE&O$r1WenH?t!8IokN,qpPDFgsZ2&pg*mGH<`VH^8J`HDlS5"ITLE$s&JtLIqV!JSmL='hpj[9^,3ST\$Z/br_N4M3`j9rcY^d">!C^6\8lqM9>AXl3Y*\]<R0?GPbuKdgFHP*?2i2r;":K)hVP"a4g*RHiR72cLX(O08!W]>*i8+@jn9%JI[<9@*`P8%S@A5@9ogg6=1In7r1W_Ti_egM]gld_>e.PbV;LAFSHfmj.d-1^9%2hCm1h8P/q<(IW-D9%DspPl*`m5n[,fJsP:PkpV"HI%ho1e6oid:I4LapoGg`g&CXJa:G((6')V/[Ug@O+Fn)?pVHEBV_T%j'H4D@p$[:mm-426\$%I:D;m<NU4GO_J;^"/o@cgCW_Si!h8TDm:4V>4?X](B?Tda4.uqFfS0k&6[RdXU@M6VG_h05Y'b^LaQ@s-4r@/NK`D[!cZfQFSXH=.V7UjIH4tp8.Rhk.:1lH.('&F8APaQf`4SldC:E8OH.rkq?m\R_NF:9E18)%4sT<^U/E'rg()IrDt$Y/U(1M\(ufrri6R:rcXo>Ia\.s*4GX(`ddZ4f&,o%b>4SaQ,=@ZdeL"0d/)LFG54`$]5lQ`6Q6!T#?lVhcRqFrITI"`Hq<;4qEX@bpY"XUc0re`M[sP"=!),Sm68/[V"n:VD"/[.s69]g^YNOhT/=;5LFk]cnR$^;osaf\r4qFc\)kH60C=BB&&UVA]m^1OoeS_J&(^&ZY[0Q31]1XoIKo-21H`Pcf'?tQ?9c=`r*[3e#4(q<4Mq]\lY!G.5Jo;T@(h!nlh*%r.a\1DGBEZFb,<CSZoc_5Wnu2e.bG:1Afb3+[c]d?NqC&cpG@p<p-ZT_#FD(M3D[73]s$]ac(fmhcu8'_j_&qce*]cqX*RS5W*hj^RsAuKfq.fB44=#+hU=S:fFRpm*aF0&k</-loY.@"1li";6bf#oQ_3Y*:V.jbYNe9qUOrHkDs"mtB7%qQmRZfIH;F.2n>U_;o)G:cqL)@i>'/2:D"5&)c[,O-H!@J[HdQnK4mVcRjDDT]mR>HuorQc;Ogk!e],*Vsf!A\47c)^3m9]Ei>0hNn)0oGi[<p;BBg(eTBB3pCf'YuQV=gqAT96VU>.`DZ]uu3(l^rH-\[q(=^2Nh=o_'$WY4#BfVWkXChY51!]Qq7>]m[l/l[.0rBmQqTpV$,KDr0qSDdW&%qHgRJR[u%nIBPcVS+h9XgK/d7^/s]kVWS;4h^d%Dk5CnDp(cJfmoB7^l+)E&pWBhTH+t`?IDr\]He#iEHENq8^%*^mhX=$S?h*O[?F=^?Sh'#QY<:!tpNt?C=+%Wo=7)KCo<^Tjp2]ue\lW(,YAiShV+7AGk#&t&QcfWc^!cJ!Ke!Z`4Y!!ZNs`&'>X#[cQ'US`>^901;<am%<,h6do"fIPZoh^Sb(E<I8ghlYJnm$+&$C8UjnT6b*`RGb3b]WM>^O#/E8<#rcW@XIT[KU`8b8n=g<8T1lX":N^;?-?Poc2cRR[P5?7m=)pI`X#'s9ZtoXOV.^/s\jo;h#^qr%$J"Zj+Brj7*Wn([H2\pK>G/tZ.:F0":rg\:QY4`@@4\+nnP=Tpjq.fQf'YOC6;VRh,4%kaJSTQ@0n:YYX?^--D7]=7RnnlZ,W[jqBaIBW+oo;9*GM[qG4<M4E6i_S>'qS#+2Wk5b8i::"S3k$U<[!f.Hg[h;RH]&CeT2eG28`,6Kr5r8*s7G+.jIb=ZW]t3Df'E!ti;#9\de'WmlSZNMD>p?q=g-FmK'1nd8^k"PYL`p'\+u5bB>%WT$(c),-V_p5]j;@7hr[_'T(REC-@"8C8c,[e?2N&o;=UIDF+.jikFD63ofhbLbMiAH#B\7*+&q^Xm^4%[cZ_Y;SG#8A54)\"iV\'.FO"SB<:A<([2dK<G<k>]p-J@8m9[upr-S`kc=nA"n'g^4*6ulS5j+[261mG/?H_=**/7l=L1(pR@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2O`-(kuH9L1(pR@2T!(rrZkB$6f~>
+endstream
 endobj
 29 0 obj
 <<
+/Contents 30 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+30 0 obj
+[ 56 0 R 57 0 R ]
+endobj
+31 0 obj
+<<
+/Contents 32 0 R
+/MediaBox [ 0 0 612 792 ]
+/Parent 2 0 R
+/Resources <<
+/Font 5 0 R
+/ProcSet [ /ImageB /ImageC /ImageI /PDF /Text ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+>>
+endobj
+32 0 obj
+[ 58 0 R 59 0 R ]
+endobj
+33 0 obj
+<<
 /Author (U\056S\056 Auto Inspection)
-/CreationDate (D\07220261228144037\05300\04700\047)
+/CreationDate (D\07220261228145140\05300\04700\047)
 /Creator (\050unspecified\051)
 /Keywords ()
-/ModDate (D\07220261228144037\05300\04700\047)
+/ModDate (D\07220261228145140\05300\04700\047)
 /Producer (ReportLab PDF Library \055 \050opensource\051)
 /Subject (\050unspecified\051)
 /Title (U\056S\056 Auto Inspection)
 /Trapped /False
 >>
 endobj
-30 0 obj
+34 0 obj
 <<
 /BaseFont /Helvetica
 /Encoding /WinAnsiEncoding
@@ -298,7 +350,7 @@ endobj
 /Type /Font
 >>
 endobj
-31 0 obj
+35 0 obj
 <<
 /BaseFont /Helvetica-Bold
 /Encoding /WinAnsiEncoding
@@ -307,7 +359,7 @@ endobj
 /Type /Font
 >>
 endobj
-32 0 obj
+36 0 obj
 <<
 /Length 5803
 >>
@@ -481,7 +533,7 @@ q
 1 0 0 1 211.4 3 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (11) Tj T* -41.456 0 Td ET
+BT 1 0 0 1 0 2.5 Tm /F2 11.5 Tf 14 TL 41.456 0 Td (12) Tj T* -41.456 0 Td ET
 Q
 Q
 q
@@ -608,7 +660,7 @@ Q
 
 endstream
 endobj
-33 0 obj
+37 0 obj
 <<
 /Length 316
 >>
@@ -647,7 +699,7 @@ Q
 
 endstream
 endobj
-34 0 obj
+38 0 obj
 <<
 /Length 6001
 >>
@@ -940,7 +992,7 @@ Q
 
 endstream
 endobj
-35 0 obj
+39 0 obj
 <<
 /Length 921
 >>
@@ -1033,7 +1085,7 @@ Q
 
 endstream
 endobj
-36 0 obj
+40 0 obj
 <<
 /Length 5642
 >>
@@ -1394,7 +1446,7 @@ Q
 
 endstream
 endobj
-37 0 obj
+41 0 obj
 <<
 /Length 921
 >>
@@ -1487,9 +1539,9 @@ Q
 
 endstream
 endobj
-38 0 obj
+42 0 obj
 <<
-/Length 5859
+/Length 5096
 >>
 stream
 q
@@ -1656,188 +1708,140 @@ BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 it
 Q
 Q
 q
-1 0 0 1 52.8 420.5 cm
+1 0 0 1 52.8 427.5 cm
 Q
 q
-1 0 0 1 52.8 420.5 cm
+1 0 0 1 52.8 427.5 cm
 Q
 q
-1 0 0 1 52.8 420.5 cm
-Q
-q
-1 0 0 1 46.8 361 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 29 cm
+1 0 0 1 52.8 411.5 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Dealer / Seller Action Checklist) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Client Concerns) Tj T* ET
 Q
 Q
 q
-1 0 0 1 448.4 25.5 cm
-q
-.780392 .803922 .839216 rg
-BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (09) Tj T* -36.64 0 Td ET
-Q
+1 0 0 1 52.8 406.5 cm
 Q
 q
-1 0 0 1 0 8 cm
+1 0 0 1 52.8 390.5 cm
 q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (What to ask the seller to address, or to reflect in the price) Tj T* ET
-Q
-Q
-BT 1 0 0 1 448.4 10.25 Tm  T* ET
-q
-1 J
-1 j
-.690196 0 .12549 RG
-3 w
-n 0 0 m 518.4 0 l S
-Q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 1 \227 Undercarriage rust and salt-related corrosion) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 351 cm
-Q
-q
-1 0 0 1 52.8 336 cm
+1 0 0 1 52.8 370.5 cm
 q
 .2 .2 .2 rg
 BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 322 cm
+1 0 0 1 52.8 363.5 cm
 Q
 q
-1 0 0 1 52.8 322 cm
+1 0 0 1 52.8 363.5 cm
 Q
 q
-1 0 0 1 52.8 322 cm
-Q
-q
-1 0 0 1 46.8 262.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 29 cm
+1 0 0 1 52.8 347.5 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Vehicle History Summary) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 2 \227 Subframe and structural integrity) Tj T* ET
 Q
 Q
 q
-1 0 0 1 448.4 25.5 cm
-q
-.780392 .803922 .839216 rg
-BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (10) Tj T* -36.64 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 8 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Ownership, service and reported events on record) Tj T* ET
-Q
-Q
-BT 1 0 0 1 448.4 10.25 Tm  T* ET
-q
-1 J
-1 j
-.690196 0 .12549 RG
-3 w
-n 0 0 m 518.4 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 252.5 cm
-Q
-q
-1 0 0 1 52.8 207.5 cm
+1 0 0 1 52.8 327.5 cm
 q
 .2 .2 .2 rg
-BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (This section presents the vehicle's documented history exactly as reported in the history records) Tj T* (\(Documented \227 source: vehicle history report\). It is history, not inspection findings: what the inspection) Tj T* (itself will find will be reported in the inspection sections.) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 199.5 cm
+1 0 0 1 52.8 320.5 cm
 Q
 q
-1 0 0 1 52.8 199.5 cm
+1 0 0 1 52.8 320.5 cm
 Q
 q
-1 0 0 1 52.8 183.5 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Red Flags \227 Reported Accidents / Damage) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61 146 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (11/19/2020) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-.690196 .164706 .12549 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Minor damage reported \227 damage to right front of the vehicle) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Damage record \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 146 cm
-Q
-q
-1 0 0 1 52.8 130 cm
+1 0 0 1 52.8 304.5 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Title Status) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 3 \227 Brake lines and fuel lines) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 65 cm
+1 0 0 1 52.8 284.5 cm
 q
 .2 .2 .2 rg
-BT 1 0 0 1 0 49.2 Tm /F1 10.8 Tf 15 TL (Minor damage reported November 19, 2020 \(right front\); no total loss, no structural damage and no airbag) Tj T* (deployment reported in the history records; no indication of an odometer rollback; no open recalls) Tj T* (reported; title brands \(salvage, junk, rebuilt, fire, flood, hail, lemon\) and odometer brands guaranteed no) Tj T* (problem in the history records; personal vehicle, 1 previous owner, last owned in Florida; 17 service) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
+Q
+q
+1 0 0 1 52.8 277.5 cm
+Q
+q
+1 0 0 1 52.8 277.5 cm
+Q
+q
+1 0 0 1 52.8 261.5 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 4 \227 Evidence of previous accident damage or repairs) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 241.5 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 234.5 cm
+Q
+q
+1 0 0 1 52.8 234.5 cm
+Q
+q
+1 0 0 1 52.8 218.5 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 5 \227 Timing cover and water pump leaks) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 198.5 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 191.5 cm
+Q
+q
+1 0 0 1 52.8 191.5 cm
+Q
+q
+1 0 0 1 52.8 175.5 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 6 \227 Transmission and AWD system) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 155.5 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 148.5 cm
+Q
+q
+1 0 0 1 52.8 148.5 cm
 Q
  
 
@@ -1845,7 +1849,7 @@ Q
 
 endstream
 endobj
-39 0 obj
+43 0 obj
 <<
 /Length 921
 >>
@@ -1938,89 +1942,215 @@ Q
 
 endstream
 endobj
-40 0 obj
+44 0 obj
 <<
-/Length 9681
+/Length 5175
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 686 cm
+1 0 0 1 52.8 700 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 7 \227 Suspension, CV axles and wheel bearings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 680 cm
 q
 .2 .2 .2 rg
-BT 1 0 0 1 0 19.2 Tm /F1 10.8 Tf 15 TL (history records with regular oil changes; original basic warranty estimated to have expired \(Documented) Tj T* (\227 source: vehicle history report reviewed December 28, 2026\)) Tj T* ET
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 678 cm
+1 0 0 1 52.8 673 cm
 Q
 q
-1 0 0 1 52.8 678 cm
+1 0 0 1 52.8 673 cm
 Q
 q
-1 0 0 1 52.8 662 cm
+1 0 0 1 52.8 657 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Ownership History) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 8 \227 Computer diagnostic scan) Tj T* ET
 Q
 Q
 q
-1 0 0 1 61 611 cm
+1 0 0 1 52.8 637 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 630 cm
+Q
+q
+1 0 0 1 52.8 630 cm
+Q
+q
+1 0 0 1 52.8 614 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 9 \227 Remaining life of brakes and tires) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 594 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 587 cm
+Q
+q
+1 0 0 1 52.8 587 cm
+Q
+q
+1 0 0 1 52.8 571 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Concern 10 \227 Verification of recently completed 50,000-mile maintenance) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 551 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 544 cm
+Q
+q
+1 0 0 1 52.8 530 cm
+Q
+q
+1 0 0 1 52.8 530 cm
+Q
+q
+1 0 0 1 52.8 530 cm
+Q
+q
+1 0 0 1 46.8 470.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 30 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 1) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
+1 0 0 1 0 29 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, previously owned in Indiana and Florida; last owned in) Tj T* (Florida; estimated 7,520 miles driven per year) Tj T* ET
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Dealer / Seller Action Checklist) Tj T* ET
 Q
 Q
 q
-1 0 0 1 0 0 cm
+1 0 0 1 448.4 25.5 cm
+q
+.780392 .803922 .839216 rg
+BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (09) Tj T* -36.64 0 Td ET
+Q
+Q
+q
+1 0 0 1 0 8 cm
 q
 .419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: vehicle history report\).) Tj T* ET
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (What to ask the seller to address, or to reflect in the price) Tj T* ET
 Q
 Q
-q
-Q
-Q
-Q
+BT 1 0 0 1 448.4 10.25 Tm  T* ET
 q
 1 J
 1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
+.690196 0 .12549 RG
+3 w
+n 0 0 m 518.4 0 l S
 Q
 Q
 Q
 q
-1 0 0 1 52.8 611 cm
+1 0 0 1 52.8 460.5 cm
 Q
 q
-1 0 0 1 52.8 595 cm
+1 0 0 1 52.8 445.5 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 its photos and results appear here as the inspection progresses.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 431.5 cm
+Q
+q
+1 0 0 1 52.8 431.5 cm
+Q
+q
+1 0 0 1 52.8 431.5 cm
+Q
+q
+1 0 0 1 46.8 372 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 29 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Odometer Readings) Tj T* ET
+BT 1 0 0 1 0 4 Tm /F2 19 Tf 23 TL (Vehicle History Summary) Tj T* ET
 Q
 Q
 q
-1 0 0 1 61 557.5 cm
+1 0 0 1 448.4 25.5 cm
+q
+.780392 .803922 .839216 rg
+BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (10) Tj T* -36.64 0 Td ET
+Q
+Q
+q
+1 0 0 1 0 8 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (Ownership, service and reported events on record) Tj T* ET
+Q
+Q
+BT 1 0 0 1 448.4 10.25 Tm  T* ET
+q
+1 J
+1 j
+.690196 0 .12549 RG
+3 w
+n 0 0 m 518.4 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 362 cm
+Q
+q
+1 0 0 1 52.8 317 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 34.2 Tm /F1 10.8 Tf 15 TL (This section presents the vehicle's documented history exactly as reported in the history records) Tj T* (\(Documented \227 source: vehicle history report\). It is history, not inspection findings: what the inspection) Tj T* (itself will find will be reported in the inspection sections.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 309 cm
+Q
+q
+1 0 0 1 52.8 309 cm
+Q
+q
+1 0 0 1 52.8 293 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Red Flags \227 Reported Accidents / Damage) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 255.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2028,7 +2158,7 @@ q
 1 0 0 1 0 16.5 cm
 q
 .690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/03/2020) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (11/19/2020) Tj T* ET
 Q
 Q
 q
@@ -2039,15 +2169,15 @@ BT /F1 10 Tf 12 TL ET
 q
 1 0 0 1 0 13 cm
 q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (9,307 miles) Tj T* ET
+.690196 .164706 .12549 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (Minor damage reported \227 damage to right front of the vehicle) Tj T* ET
 Q
 Q
 q
 1 0 0 1 0 0 cm
 q
 .419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Damage record \(Documented \227 source: vehicle history report\).) Tj T* ET
 Q
 Q
 q
@@ -2064,586 +2194,27 @@ Q
 Q
 Q
 q
-1 0 0 1 61 525 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2021) Tj T* ET
-Q
+1 0 0 1 52.8 255.5 cm
 Q
 q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
+1 0 0 1 52.8 239.5 cm
 q
 0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (13,751 miles) Tj T* ET
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Title Status) Tj T* ET
 Q
 Q
 q
-1 0 0 1 0 0 cm
+1 0 0 1 52.8 144.5 cm
 q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+.2 .2 .2 rg
+BT 1 0 0 1 0 79.2 Tm /F1 10.8 Tf 15 TL (Minor damage reported November 19, 2020 \(right front\); no total loss, no structural damage and no airbag) Tj T* (deployment reported in the history records; no indication of an odometer rollback; no open recalls) Tj T* (reported; title brands \(salvage, junk, rebuilt, fire, flood, hail, lemon\) and odometer brands guaranteed no) Tj T* (problem in the history records; personal vehicle, 1 previous owner, last owned in Florida; 17 service) Tj T* (history records with regular oil changes; original basic warranty estimated to have expired \(Documented) Tj T* (\227 source: vehicle history report reviewed December 28, 2026\)) Tj T* ET
 Q
 Q
 q
+1 0 0 1 52.8 136.5 cm
 Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 492.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2022) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (23,630 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 460 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/07/2023) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (27,770 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 427.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2023) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (31,527 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 395 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/11/2024) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (36,526 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 362.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/22/2025) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (40,993 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 330 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/10/2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (46,451 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 297.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/24/2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (52,977 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 265 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/07/2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (53,736 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 232.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 16.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/17/2026) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (53,737 miles) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 232.5 cm
-Q
-q
-1 0 0 1 52.8 216.5 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Maintenance / Service History) Tj T* ET
-Q
-Q
-q
-1 0 0 1 61 152 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 43.5 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/03/2020) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Tom Wood Lexus, Indianapolis, IN \(9,307 miles\) \227) Tj T* (10,000 mile service performed, brakes checked, computer) Tj T* (reprogrammed, fuel pump replaced, oil and filter changed) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 106 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 30 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2021) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lexus of Fort Myers, FL \(13,751 miles\) \227 10,000 mile) Tj T* (service performed, inside door handle replaced) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 61 60 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 30 cm
-q
-.690196 0 .12549 rg
-BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2022) Tj T* ET
-Q
-Q
-q
-1 0 0 1 128 3 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 13 cm
-q
-0 .14902 .392157 rg
-BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Tom Wood Lexus, Indianapolis, IN \(23,630 miles\) \227) Tj T* (25,000 mile service performed, oil and filter changed) Tj T* ET
-Q
-Q
-q
-1 0 0 1 0 0 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 J
-1 j
-.866667 .835294 .760784 RG
-.5 w
-n 0 0 m 490 0 l S
-Q
-Q
+1 0 0 1 52.8 136.5 cm
 Q
  
 
@@ -2651,7 +2222,7 @@ Q
 
 endstream
 endobj
-41 0 obj
+45 0 obj
 <<
 /Length 921
 >>
@@ -2744,15 +2315,702 @@ Q
 
 endstream
 endobj
-42 0 obj
+46 0 obj
 <<
-/Length 7320
+/Length 10011
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 61 670 cm
+1 0 0 1 52.8 700 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Ownership History) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 649 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (Owner 1) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Personal vehicle, previously owned in Indiana and Florida; last owned in) Tj T* (Florida; estimated 7,520 miles driven per year) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Ownership record \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 649 cm
+Q
+q
+1 0 0 1 52.8 633 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Odometer Readings) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 595.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/03/2020) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (9,307 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 563 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2021) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (13,751 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 530.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (23,630 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 498 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (03/07/2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (27,770 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 465.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2023) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (31,527 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 433 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/11/2024) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (36,526 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 400.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/22/2025) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (40,993 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 368 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (04/10/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (46,451 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 335.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/24/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (52,977 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 303 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/07/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (53,736 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 270.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 16.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (12/17/2026) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3 Tm /F2 10.5 Tf 13.5 TL (53,737 miles) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Odometer reading \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 52.8 270.5 cm
+Q
+q
+1 0 0 1 52.8 254.5 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Maintenance / Service History) Tj T* ET
+Q
+Q
+q
+1 0 0 1 61 190 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 43.5 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (08/03/2020) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 30 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Tom Wood Lexus, Indianapolis, IN \(9,307 miles\) \227) Tj T* (10,000 mile service performed, brakes checked, computer) Tj T* (reprogrammed, fuel pump replaced, oil and filter changed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 144 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (06/03/2021) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Lexus of Fort Myers, FL \(13,751 miles\) \227 10,000 mile) Tj T* (service performed, inside door handle replaced) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 98 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 30 cm
+q
+.690196 0 .12549 rg
+BT 1 0 0 1 0 3.5 Tm /F2 9.5 Tf 13 TL (09/12/2022) Tj T* ET
+Q
+Q
+q
+1 0 0 1 128 3 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 13 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 16.5 Tm /F2 10.5 Tf 13.5 TL (Vehicle serviced at Tom Wood Lexus, Indianapolis, IN \(23,630 miles\) \227) Tj T* (25,000 mile service performed, oil and filter changed) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 0 cm
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3.5 Tm /F1 9.5 Tf 13 TL (Service record \(Documented \227 source: vehicle history report\).) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
+.866667 .835294 .760784 RG
+.5 w
+n 0 0 m 490 0 l S
+Q
+Q
+Q
+q
+1 0 0 1 61 52 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2795,8 +3053,114 @@ n 0 0 m 490 0 l S
 Q
 Q
 Q
+ 
+
+Q
+
+endstream
+endobj
+47 0 obj
+<<
+/Length 921
+>>
+stream
 q
-1 0 0 1 61 624 cm
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-5 12 Tf
+14.4 TL
+ET
+0 0.14902 0.392157 rg
+n
+0 748 612 44 re
+f*
+0.690196 0 0.12549 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-5 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+1 1 1 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-5 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-5 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-5 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.419608 0.447059 0.501961 rg
+BT
+/F1-5 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2019 Lexus RX 350 AWD \267 VIN 2T2BZMCA2KC203163) Tj
+T*
+ET
+BT
+1 0 0 1 538.2635 27 Tm
+(Page 6) Tj
+T*
+ET
+Q
+
+endstream
+endobj
+48 0 obj
+<<
+/Length 6673
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 61 670 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2840,7 +3204,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 564.5 cm
+1 0 0 1 61 610.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2884,7 +3248,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 518.5 cm
+1 0 0 1 61 564.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2928,7 +3292,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 472.5 cm
+1 0 0 1 61 518.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -2972,7 +3336,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 413 cm
+1 0 0 1 61 459 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -3016,7 +3380,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 367 cm
+1 0 0 1 61 413 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -3060,7 +3424,7 @@ Q
 Q
 Q
 q
-1 0 0 1 61 334.5 cm
+1 0 0 1 61 380.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -3104,17 +3468,17 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 334.5 cm
+1 0 0 1 52.8 380.5 cm
 Q
 q
-1 0 0 1 52.8 318.5 cm
+1 0 0 1 52.8 364.5 cm
 q
 0 .14902 .392157 rg
 BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Mileage, checked three ways) Tj T* ET
 Q
 Q
 q
-1 0 0 1 60 178.5 cm
+1 0 0 1 60 224.5 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
@@ -3213,10 +3577,10 @@ Q
 Q
 Q
 q
-1 0 0 1 52.8 172.5 cm
+1 0 0 1 52.8 218.5 cm
 Q
 q
-1 0 0 1 52.8 172.5 cm
+1 0 0 1 52.8 218.5 cm
 Q
  
 
@@ -3224,7 +3588,7 @@ Q
 
 endstream
 endobj
-43 0 obj
+49 0 obj
 <<
 /Length 921
 >>
@@ -3235,7 +3599,7 @@ W
 n
 1 0 0 1 0 0 cm
 BT
-/F1-5 12 Tf
+/F1-6 12 Tf
 14.4 TL
 ET
 0 0.14902 0.392157 rg
@@ -3248,7 +3612,7 @@ n
 f*
 1 1 1 rg
 BT
-/F2-5 11.5 Tf
+/F2-6 11.5 Tf
 13.8 TL
 ET
 BT
@@ -3264,7 +3628,7 @@ T*
 ET
 0.72549 0.760784 0.811765 rg
 BT
-/F1-5 8 Tf
+/F1-6 8 Tf
 9.6 TL
 ET
 BT
@@ -3274,7 +3638,7 @@ T*
 ET
 1 1 1 rg
 BT
-/F1-5 8.5 Tf
+/F1-6 8.5 Tf
 10.2 TL
 ET
 BT
@@ -3284,7 +3648,7 @@ T*
 ET
 0.72549 0.760784 0.811765 rg
 BT
-/F1-5 8 Tf
+/F1-6 8 Tf
 9.6 TL
 ET
 BT
@@ -3300,7 +3664,7 @@ n
 S
 0.419608 0.447059 0.501961 rg
 BT
-/F1-5 8.5 Tf
+/F1-6 8.5 Tf
 10.2 TL
 ET
 BT
@@ -3310,14 +3674,14 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 6) Tj
+(Page 7) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-44 0 obj
+50 0 obj
 <<
 /Length 4391
 >>
@@ -3616,7 +3980,7 @@ Q
 
 endstream
 endobj
-45 0 obj
+51 0 obj
 <<
 /Length 921
 >>
@@ -3627,7 +3991,7 @@ W
 n
 1 0 0 1 0 0 cm
 BT
-/F1-6 12 Tf
+/F1-7 12 Tf
 14.4 TL
 ET
 0 0.14902 0.392157 rg
@@ -3640,7 +4004,7 @@ n
 f*
 1 1 1 rg
 BT
-/F2-6 11.5 Tf
+/F2-7 11.5 Tf
 13.8 TL
 ET
 BT
@@ -3656,7 +4020,7 @@ T*
 ET
 0.72549 0.760784 0.811765 rg
 BT
-/F1-6 8 Tf
+/F1-7 8 Tf
 9.6 TL
 ET
 BT
@@ -3666,7 +4030,7 @@ T*
 ET
 1 1 1 rg
 BT
-/F1-6 8.5 Tf
+/F1-7 8.5 Tf
 10.2 TL
 ET
 BT
@@ -3676,7 +4040,7 @@ T*
 ET
 0.72549 0.760784 0.811765 rg
 BT
-/F1-6 8 Tf
+/F1-7 8 Tf
 9.6 TL
 ET
 BT
@@ -3692,7 +4056,7 @@ n
 S
 0.419608 0.447059 0.501961 rg
 BT
-/F1-6 8.5 Tf
+/F1-7 8.5 Tf
 10.2 TL
 ET
 BT
@@ -3702,16 +4066,16 @@ T*
 ET
 BT
 1 0 0 1 538.2635 27 Tm
-(Page 7) Tj
+(Page 8) Tj
 T*
 ET
 Q
 
 endstream
 endobj
-46 0 obj
+52 0 obj
 <<
-/Length 4828
+/Length 4997
 >>
 stream
 q
@@ -4004,10 +4368,17 @@ BT 1 0 0 1 0 4.2 Tm /F1 10.8 Tf 15 TL (This section is ready and waiting \227 it
 Q
 Q
 q
-1 0 0 1 52.8 134.5 cm
+1 0 0 1 52.8 141.5 cm
 Q
 q
-1 0 0 1 52.8 134.5 cm
+1 0 0 1 52.8 127.5 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 10.5 Tf 14 TL (https://www.usautoinspection.com/delivery/2019-lexus-rx-350-dc19c574/) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 119.5 cm
 Q
  
 
@@ -4015,304 +4386,7 @@ Q
 
 endstream
 endobj
-47 0 obj
-<<
-/Length 921
->>
-stream
-q
-0.0 0.0 612 792 re
-W
-n
-1 0 0 1 0 0 cm
-BT
-/F1-7 12 Tf
-14.4 TL
-ET
-0 0.14902 0.392157 rg
-n
-0 748 612 44 re
-f*
-0.690196 0 0.12549 rg
-n
-0 745 612 3 re
-f*
-1 1 1 rg
-BT
-/F2-7 11.5 Tf
-13.8 TL
-ET
-BT
-1 0 0 1 46.8 767 Tm
-(U\056S\056 AUTO ) Tj
-T*
-ET
-1 1 1 rg
-BT
-1 0 0 1 108.141 767 Tm
-(INSPECTION) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-7 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 46.8 755 Tm
-(Pre\055Purchase Inspection Report) Tj
-T*
-ET
-1 1 1 rg
-BT
-/F1-7 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 402.2125 767 Tm
-(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
-T*
-ET
-0.72549 0.760784 0.811765 rg
-BT
-/F1-7 8 Tf
-9.6 TL
-ET
-BT
-1 0 0 1 450.384 755 Tm
-(mflautomotivegroup\100gmail\056com) Tj
-T*
-ET
-0.866667 0.835294 0.760784 RG
-0.6 w
-n
-46.8 37.4 m
-565.2 37.4 l
-S
-0.419608 0.447059 0.501961 rg
-BT
-/F1-7 8.5 Tf
-10.2 TL
-ET
-BT
-1 0 0 1 46.8 27 Tm
-(2019 Lexus RX 350 AWD \267 VIN 2T2BZMCA2KC203163) Tj
-T*
-ET
-BT
-1 0 0 1 538.2635 27 Tm
-(Page 8) Tj
-T*
-ET
-Q
-
-endstream
-endobj
-48 0 obj
-<<
-/Length 6739
->>
-stream
-q
-1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
-q
-1 0 0 1 52.8 716 cm
-Q
-q
-1 0 0 1 46.8 656.5 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 0 29 cm
-q
-BT 1 0 0 1 0 4 Tm 23 TL /F2 19 Tf 0 .14902 .392157 rg (Disclaimers & Limitations) Tj T* ET
-Q
-Q
-q
-1 0 0 1 448.4 25.5 cm
-q
-.780392 .803922 .839216 rg
-BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (21) Tj T* -36.64 0 Td ET
-Q
-Q
-q
-1 0 0 1 0 8 cm
-q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (The legal scope of this report \227 please read) Tj T* ET
-Q
-Q
-BT 1 0 0 1 448.4 10.25 Tm  T* ET
-q
-1 J
-1 j
-.690196 0 .12549 RG
-3 w
-n 0 0 m 518.4 0 l S
-Q
-Q
-Q
-q
-1 0 0 1 52.8 646.5 cm
-Q
-q
-1 0 0 1 52.8 591.3 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (VISUAL, NON-INVASIVE INSPECTION:) Tj /F1 9.8 Tf ( this is a limited, visual, non-invasive, point-in-time inspection. No) Tj T* (components are disassembled; wheels, covers, panels, trim and underbody shields are not removed. Areas and) Tj T* (components that are not reasonably accessible are not inspected, and no certainty is offered beyond what was) Tj T* (visibly observed at inspection time.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 585.3 cm
-Q
-q
-1 0 0 1 52.8 516.3 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 83 re B*
-Q
-q
-BT 1 0 0 1 0 59.2 Tm -0.0402 Tw 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (PRIOR DAMAGE REPORTED IN THE HISTORY:) Tj /F1 9.8 Tf ( the vehicle history report records minor damage on November 19,) Tj T* 0 Tw (2020, to the right front of the vehicle \(Documented \227 source: vehicle history report\). The inspection documents) Tj T* (visible panel, paint, gap and repair evidence in that area on the surface; the true quality of any prior repair beneath) Tj T* (panels and paint, and the condition of hidden structure, wiring, sensors and reinforcements behind them, cannot be) Tj T* (verified by a visual inspection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 510.3 cm
-Q
-q
-1 0 0 1 52.8 455.1 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (UNDERBODY ACCESS:) Tj /F1 9.8 Tf ( the underbody is inspected on a lift only if the dealer places the vehicle on a lift at the) Tj T* (client's request; our inspector does not operate the lift or raise the vehicle. If no lift is provided, the underbody is) Tj T* (inspected from ground level only and the level of detail depends on the vehicle's ground clearance. Underbody) Tj T* (shields and covers are not removed either way, so components concealed above them are not verified.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 449.1 cm
-Q
-q
-1 0 0 1 52.8 393.9 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ENGINE \(3.5L V6 2GR-FKS\):) Tj /F1 9.8 Tf ( engine internals, compression, oil consumption, timing components and hidden seals) Tj T* (are NOT verified. Only the start, engine sound, visible leaks \227 including the timing cover and water pump areas) Tj T* -0.112413 Tw (where accessible \227 and accessible areas are documented; no conclusion is drawn about internal engine condition or) Tj T* 0 Tw (remaining engine life.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 387.9 cm
-Q
-q
-1 0 0 1 52.8 346.5 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (TRANSMISSION AND AWD:) Tj /F1 9.8 Tf ( transmission and AWD internals and remaining life cannot be measured in a visual) Tj T* (inspection, and sealed-transmission fluid condition is not checked. Only engagement and driving behavior observed) Tj T* (during any authorized road test, and any accessible scan data, are documented.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 340.5 cm
-Q
-q
-1 0 0 1 52.8 285.3 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (DIAGNOSTIC SCAN:) Tj /F1 9.8 Tf ( the scan reports only the data and codes the vehicle's modules allow our scanner to access at) Tj T* (that moment; some manufacturers limit access through a gateway module. The absence of diagnostic trouble codes) Tj T* (or warning lights does not mean the vehicle is free of defects, and intermittent faults may not present during a limited) Tj T* (inspection window.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 279.3 cm
-Q
-q
-1 0 0 1 52.8 224.1 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ROAD TEST:) Tj /F1 9.8 Tf ( the road test is performed only if the dealer authorizes it and a representative of the dealer rides along) Tj T* (with our inspector; our inspector never test-drives a vehicle alone. If the road test cannot be accompanied, it is not) Tj T* (performed and that is documented in this report. Observations are limited to the route and conditions the dealer) Tj T* (authorizes.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 218.1 cm
-Q
-q
-1 0 0 1 52.8 162.9 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 69.2 re B*
-Q
-q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ELECTRONICS AND SAFETY SYSTEMS:) Tj /F1 9.8 Tf ( electronic systems, cameras, parking sensors and driver-assistance) Tj T* (features are checked visually and functionally only where accessible, with no disassembly and no module-level) Tj T* (testing. Sensor and camera calibration is NOT verified by a visual inspection. Airbag system condition beyond) Tj T* (warning-light and accessible scan data is not verified; airbags are never deployed or opened for inspection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 156.9 cm
-Q
-q
-1 0 0 1 52.8 115.5 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BATTERY \(12V\):) Tj /F1 9.8 Tf ( the 12-volt battery is assessed by cranking performance, corrosion and accessible indicators,) Tj T* (without removing the battery hold-down for a CCA load test when the label is inaccessible. No battery load-test result) Tj T* (is claimed beyond what was actually measured.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 109.5 cm
-Q
-q
-1 0 0 1 52.8 68.1 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BRAKES:) Tj /F1 9.8 Tf ( inner brake pads and inner rotor faces are NOT verified without wheel removal, and wheels are not) Tj T* (removed in this inspection. Only the brake components visible and measurable with the wheels installed are) Tj T* (documented.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 62.1 cm
-Q
- 
-
-Q
-
-endstream
-endobj
-49 0 obj
+53 0 obj
 <<
 /Length 921
 >>
@@ -4405,135 +4479,133 @@ Q
 
 endstream
 endobj
-50 0 obj
+54 0 obj
 <<
-/Length 7555
+/Length 7002
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 674.6 cm
+1 0 0 1 46.8 586 cm
 q
+%begin table rect clip
+n 7 0 m 511.4 0 l 515.2696 0 518.4 3.1304 518.4 7 c 518.4 123 l 518.4 126.8696 515.2696 130 511.4 130 c 7 130 l 3.1304 130 0 126.8696 0 123 c 0 7 l 0 3.1304 3.1304 0 7 0 c h W* n
+%end table rect clip
+.937255 .952941 .976471 rg
+n 0 130 518.4 -130 re f*
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 12 10 cm
+q
+110 0 0 110 0 0 cm
+/FormXob.f097c8730bc61cc414638ad399735d3d Do
+Q
+Q
+q
+1 0 0 1 144 10.25 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 92 cm
+q
+0 .14902 .392157 rg
+BT 1 0 0 1 0 3.5 Tm /F2 12.5 Tf 16 TL (Everything for this vehicle, in one place) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 16.5 cm
+q
+.2 .2 .2 rg
+BT 1 0 0 1 0 62.2 Tm /F1 10.3 Tf 14.5 TL -0.084707 Tw (Scan to open your inspection page: the full report, all photos and the vehicle history) Tj T* 0 Tw (report will appear there as the inspection is completed. U.S. Auto Inspection does) Tj T* (not recommend buying or not buying any vehicle and does not provide a purchase) Tj T* (recommendation; the decision to purchase is the buyer's alone, based on the) Tj T* (information observed and documented, with its limits.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 0 1.5 cm
+q
+BT 1 0 0 1 0 3 Tm 12 TL /F1 9 Tf .419608 .447059 .501961 rg (Report No. pamela-downes-lexus-rx350  ) Tj (\267) Tj (  VIN 2T2BZMCA2KC203163) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 J
+1 j
 .866667 .835294 .760784 RG
 .7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
 Q
 q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (SUSPENSION AND STEERING:) Tj /F1 9.8 Tf ( bushings, ball joints, CV axles, wheel bearings and related components under load) Tj T* (cannot be lever-tested without lifting the vehicle. Only visible condition and behavior observed on site are) Tj T* (documented; play or wear that only appears under load or on a lift is not verified.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 668.6 cm
-Q
-q
-1 0 0 1 52.8 627.2 cm
-q
+1 J
+1 j
 .866667 .835294 .760784 RG
 .7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
+n 2.0489 127.9511 m 3.3152 129.2174 5.0652 130 7 130 c 511.4 130 l 513.3348 130 515.0848 129.2174 516.3511 127.9511 c
+S
+n 2.0489 2.0489 m 3.3152 .7826 5.0652 0 7 0 c 511.4 0 l 513.3348 0 515.0848 .7826 516.3511 2.0489 c
+S
+n 2.0489 2.0489 m .7826 3.3152 0 5.0652 0 7 c 0 123 l 0 124.9348 .7826 126.6848 2.0489 127.9511 c
+S
+n 516.3511 2.0489 m 517.6174 3.3152 518.4 5.0652 518.4 7 c 518.4 123 l 518.4 124.9348 517.6174 126.6848 516.3511 127.9511 c
+S
 Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BODY AND PRIOR REPAIRS:) Tj /F1 9.8 Tf ( only visible panel, paint and repair evidence on the surface is documented. The true) Tj T* (quality of any prior repair beneath panels and paint, and the condition of hidden structure behind them, cannot be) Tj T* (verified by a visual inspection.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 621.2 cm
-Q
-q
-1 0 0 1 52.8 579.8 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (FLUIDS:) Tj /F1 9.8 Tf ( the internal condition of engine oil, coolant and other fluids is NOT verified without laboratory samples, and) Tj T* (no laboratory analysis is performed. Only visible level, color and contamination signs where accessible are) Tj T* (documented. The cabin air filter is not checked.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 573.8 cm
+1 0 0 1 52.8 578 cm
 Q
 q
-1 0 0 1 52.8 532.4 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
+1 0 0 1 52.8 564 cm
 Q
 q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (AIR CONDITIONING:) Tj /F1 9.8 Tf ( A/C system pressures are not measured without gauges, and no gauge testing is performed;) Tj T* (only perceived cooling performance at inspection time is documented. Refrigerant charge level and hidden A/C) Tj T* (component condition are not verified.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 526.4 cm
+1 0 0 1 52.8 564 cm
 Q
 q
-1 0 0 1 52.8 498.8 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 41.6 re B*
+1 0 0 1 52.8 564 cm
 Q
 q
-BT 1 0 0 1 0 17.8 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (EXHAUST AND CATALYTIC CONVERTERS:) Tj /F1 9.8 Tf ( exhaust and catalytic converter internals are NOT verified; only) Tj T* (visible external condition, sound and accessible areas are documented.) Tj T* ET
+1 0 0 1 46.8 504.5 cm
+q
+0 0 0 rg
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 0 29 cm
+q
+BT 1 0 0 1 0 4 Tm 23 TL /F2 19 Tf 0 .14902 .392157 rg (Disclaimers & Limitations) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 492.8 cm
-Q
+1 0 0 1 448.4 25.5 cm
 q
-1 0 0 1 52.8 465.2 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 41.6 re B*
-Q
-q
-BT 1 0 0 1 0 17.8 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ALIGNMENT AND BALANCE:) Tj /F1 9.8 Tf ( wheel alignment and balance are not measured in a visual inspection. Only tire wear) Tj T* (patterns and behavior observed during any authorized road test are documented; alignment values are not verified.) Tj T* ET
+.780392 .803922 .839216 rg
+BT 1 0 0 1 0 2 Tm /F2 30 Tf 32 TL 36.64 0 Td (21) Tj T* -36.64 0 Td ET
 Q
 Q
 q
-1 0 0 1 52.8 459.2 cm
-Q
+1 0 0 1 0 8 cm
 q
-1 0 0 1 52.8 417.8 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (HISTORY LIMITS:) Tj /F1 9.8 Tf ( vehicle history information comes from third-party sources and is not guaranteed to be complete) Tj T* (or accurate; not all accidents, damage or service events are reported. Documented history facts in this report are) Tj T* (attributed to their source and are not on-site observations.) Tj T* ET
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 3 Tm /F1 9.5 Tf 12.5 TL (The legal scope of this report \227 please read) Tj T* ET
 Q
 Q
+BT 1 0 0 1 448.4 10.25 Tm  T* ET
 q
-1 0 0 1 52.8 411.8 cm
+1 J
+1 j
+.690196 0 .12549 RG
+3 w
+n 0 0 m 518.4 0 l S
 Q
-q
-1 0 0 1 52.8 370.4 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (EXTENDED WARRANTY:) Tj /F1 9.8 Tf ( the original basic warranty is estimated to have expired \(Documented \227 source: vehicle) Tj T* (history report\). We recommend obtaining an extended warranty quote before closing the purchase, so coverage and) Tj T* (cost are known before the decision is final.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 364.4 cm
+1 0 0 1 52.8 494.5 cm
 Q
 q
-1 0 0 1 52.8 309.2 cm
+1 0 0 1 52.8 439.3 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -4541,14 +4613,59 @@ q
 n -12 -7 530.4 69.2 re B*
 Q
 q
-BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (HIDDEN AND FUTURE DEFECTS:) Tj /F1 9.8 Tf ( hidden, concealed, inaccessible, intermittent, developing or future defects may) Tj T* (not be detected by a visual, non-invasive inspection. A component that operates normally during the inspection may) Tj T* (fail afterward, including the day after the inspection; no remaining useful life is guaranteed or estimated for any) Tj T* (component.) Tj T* ET
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (VISUAL, NON-INVASIVE INSPECTION:) Tj /F1 9.8 Tf ( this is a limited, visual, non-invasive, point-in-time inspection. No) Tj T* (components are disassembled; wheels, covers, panels, trim and underbody shields are not removed. Areas and) Tj T* (components that are not reasonably accessible are not inspected, and no certainty is offered beyond what was) Tj T* (visibly observed at inspection time.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 303.2 cm
+1 0 0 1 52.8 433.3 cm
 Q
 q
-1 0 0 1 52.8 261.8 cm
+1 0 0 1 52.8 364.3 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 83 re B*
+Q
+q
+BT 1 0 0 1 0 59.2 Tm -0.0402 Tw 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (PRIOR DAMAGE REPORTED IN THE HISTORY:) Tj /F1 9.8 Tf ( the vehicle history report records minor damage on November 19,) Tj T* 0 Tw (2020, to the right front of the vehicle \(Documented \227 source: vehicle history report\). The inspection documents) Tj T* (visible panel, paint, gap and repair evidence in that area on the surface; the true quality of any prior repair beneath) Tj T* (panels and paint, and the condition of hidden structure, wiring, sensors and reinforcements behind them, cannot be) Tj T* (verified by a visual inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 358.3 cm
+Q
+q
+1 0 0 1 52.8 303.1 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 69.2 re B*
+Q
+q
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (UNDERBODY ACCESS:) Tj /F1 9.8 Tf ( the underbody is inspected on a lift only if the dealer places the vehicle on a lift at the) Tj T* (client's request; our inspector does not operate the lift or raise the vehicle. If no lift is provided, the underbody is) Tj T* (inspected from ground level only and the level of detail depends on the vehicle's ground clearance. Underbody) Tj T* (shields and covers are not removed either way, so components concealed above them are not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 297.1 cm
+Q
+q
+1 0 0 1 52.8 241.9 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 69.2 re B*
+Q
+q
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ENGINE \(3.5L V6 2GR-FKS\):) Tj /F1 9.8 Tf ( engine internals, compression, oil consumption, timing components and hidden seals) Tj T* (are NOT verified. Only the start, engine sound, visible leaks \227 including the timing cover and water pump areas) Tj T* -0.112413 Tw (where accessible \227 and accessible areas are documented; no conclusion is drawn about internal engine condition or) Tj T* 0 Tw (remaining engine life.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 235.9 cm
+Q
+q
+1 0 0 1 52.8 194.5 cm
 q
 .866667 .835294 .760784 RG
 .7 w
@@ -4556,57 +4673,41 @@ q
 n -12 -7 530.4 55.4 re B*
 Q
 q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (NO WARRANTY OR GUARANTEE:) Tj /F1 9.8 Tf ( this inspection is not a warranty, guarantee, certification, appraisal or state) Tj T* (safety inspection, and it does not guarantee the vehicle's condition, value, or future performance or reliability. The) Tj T* (decision to purchase the vehicle is the customer's alone. No repair cost estimates are provided.) Tj T* ET
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (TRANSMISSION AND AWD:) Tj /F1 9.8 Tf ( transmission and AWD internals and remaining life cannot be measured in a visual) Tj T* (inspection, and sealed-transmission fluid condition is not checked. Only engagement and driving behavior observed) Tj T* (during any authorized road test, and any accessible scan data, are documented.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 255.8 cm
+1 0 0 1 52.8 188.5 cm
 Q
 q
-1 0 0 1 52.8 214.4 cm
-q
-.866667 .835294 .760784 RG
-.7 w
-.937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
-Q
-q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (NO PURCHASE RECOMMENDATION:) Tj /F1 9.8 Tf ( U.S. Auto Inspection does not recommend buying or not buying this vehicle.) Tj T* (This report provides only the information observed during the inspection and the documented vehicle history, so the) Tj T* (buyer can decide.) Tj T* ET
-Q
-Q
-q
-1 0 0 1 52.8 208.4 cm
-Q
-q
-1 0 0 1 52.8 167 cm
+1 0 0 1 52.8 133.3 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .937255 .952941 .976471 rg
-n -12 -7 530.4 55.4 re B*
+n -12 -7 530.4 69.2 re B*
 Q
 q
-BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (LIABILITY:) Tj /F1 9.8 Tf ( to the maximum extent permitted by Florida law, the total liability of U.S. Auto Inspection \(MFL) Tj T* (Automotive Group LLC\) for any claim arising from this inspection is limited to the amount paid for this inspection, as) Tj T* (stated in the signed service agreement, which governs in the event of any difference with this description.) Tj T* ET
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (DIAGNOSTIC SCAN:) Tj /F1 9.8 Tf ( the scan reports only the data and codes the vehicle's modules allow our scanner to access at) Tj T* (that moment; some manufacturers limit access through a gateway module. The absence of diagnostic trouble codes) Tj T* (or warning lights does not mean the vehicle is free of defects, and intermittent faults may not present during a limited) Tj T* (inspection window.) Tj T* ET
 Q
 Q
 q
-1 0 0 1 52.8 161 cm
+1 0 0 1 52.8 127.3 cm
 Q
 q
-1 0 0 1 52.8 153 cm
-Q
-q
-1 0 0 1 52.8 53 cm
+1 0 0 1 52.8 72.1 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .937255 .952941 .976471 rg
-n -12 -8 530.4 116 re B*
+n -12 -7 530.4 69.2 re B*
 Q
 q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 91.2 Tm /F1 8.8 Tf 12.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is scheduled to be a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component will be removed, opened or disassembled, and no repair,) Tj T* (adjustment or diagnosis to root cause will be performed. \(2\) What will be checked: the systems and areas recorded in the sections) Tj T* -0.100452 Tw (of this report, to the extent they can be observed, operated, measured or scanned under the conditions on site. \(3\) What will not be) Tj T* 0 Tw (checked: internal engine, transmission and differential components; components concealed by covers, shields, trim or other parts;) Tj T* (systems requiring manufacturer-level access that the scanner cannot obtain; and any test the seller does not authorize or the) Tj T* (location does not allow. Anything not checked will remain unevaluated. \(4\) Access limits: Lift access will depend on the seller: the) Tj T* (underside will be inspected on a lift only if the seller places the vehicle on one; if no lift is provided, it will be inspected from ground) Tj T* ET
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ROAD TEST:) Tj /F1 9.8 Tf ( the road test is performed only if the dealer authorizes it and a representative of the dealer rides along) Tj T* (with our inspector; our inspector never test-drives a vehicle alone. If the road test cannot be accompanied, it is not) Tj T* (performed and that is documented in this report. Observations are limited to the route and conditions the dealer) Tj T* (authorizes.) Tj T* ET
 Q
+Q
+q
+1 0 0 1 52.8 66.1 cm
 Q
  
 
@@ -4614,7 +4715,7 @@ Q
 
 endstream
 endobj
-51 0 obj
+55 0 obj
 <<
 /Length 922
 >>
@@ -4707,25 +4808,222 @@ Q
 
 endstream
 endobj
-52 0 obj
+56 0 obj
 <<
-/Length 3223
+/Length 7285
 >>
 stream
 q
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
 q
-1 0 0 1 52.8 441 cm
+1 0 0 1 52.8 660.8 cm
 q
 .866667 .835294 .760784 RG
 .7 w
 .937255 .952941 .976471 rg
-n -12 -8 530.4 291 re B*
+n -12 -7 530.4 69.2 re B*
 Q
 q
-.419608 .447059 .501961 rg
-BT 1 0 0 1 0 266.2 Tm /F1 8.8 Tf 12.5 TL -0.016 Tw (level only, which restricts viewing angles and reach. A diagnostic scan is scheduled to be performed during this inspection, subject) Tj T* 0 Tw (to the vehicle's connector, protocols and gateway permissions, and the systems and codes it returns will be recorded in the) Tj T* (Diagnostic Scan section. A road test is scheduled to be performed during this inspection, subject to seller authorization and route;) Tj T* (if it is not authorized or not possible, it will not be performed and that will be documented in this report. The inspection will take) Tj T* -0.001179 Tw (place at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits: measurements will be) Tj T* 0 Tw (point measurements; a diagnostic scan will record system state at one moment; a road test will be a short observation drive on an) Tj T* (authorized route; photographs will show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions that cannot be reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report will be labeled with its class \227) Tj T* (measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its basis. An estimate is) Tj T* (an approximation, not a measurement. \(7\) No certainty: nothing in this report will be a guarantee, warranty or certification of the) Tj T* (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision. \(9\) Purchase decision: U.S. Auto Inspection does not recommend) Tj T* (buying or not buying any vehicle and does not provide a purchase recommendation. This report will present the information) Tj T* (observed during the inspection and the documented history, with their limits, so the buyer can decide; no conclusion in this report) Tj T* -0.120211 Tw (will be a purchase recommendation or a guarantee of safety, condition or future performance. The decision to purchase the vehicle) Tj T* 0 Tw (is the buyer's alone. These limitations are part of the findings, not fine print: they mark exactly where observation stopped and) Tj T* (uncertainty begins. A buyer who needs certainty beyond these limits should arrange the additional access, testing or shop) Tj T* (evaluation named here before completing the purchase.) Tj T* ET
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ELECTRONICS AND SAFETY SYSTEMS:) Tj /F1 9.8 Tf ( electronic systems, cameras, parking sensors and driver-assistance) Tj T* (features are checked visually and functionally only where accessible, with no disassembly and no module-level) Tj T* (testing. Sensor and camera calibration is NOT verified by a visual inspection. Airbag system condition beyond) Tj T* (warning-light and accessible scan data is not verified; airbags are never deployed or opened for inspection.) Tj T* ET
 Q
+Q
+q
+1 0 0 1 52.8 654.8 cm
+Q
+q
+1 0 0 1 52.8 613.4 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BATTERY \(12V\):) Tj /F1 9.8 Tf ( the 12-volt battery is assessed by cranking performance, corrosion and accessible indicators,) Tj T* (without removing the battery hold-down for a CCA load test when the label is inaccessible. No battery load-test result) Tj T* (is claimed beyond what was actually measured.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 607.4 cm
+Q
+q
+1 0 0 1 52.8 566 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BRAKES:) Tj /F1 9.8 Tf ( inner brake pads and inner rotor faces are NOT verified without wheel removal, and wheels are not) Tj T* (removed in this inspection. Only the brake components visible and measurable with the wheels installed are) Tj T* (documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 560 cm
+Q
+q
+1 0 0 1 52.8 518.6 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (SUSPENSION AND STEERING:) Tj /F1 9.8 Tf ( bushings, ball joints, CV axles, wheel bearings and related components under load) Tj T* (cannot be lever-tested without lifting the vehicle. Only visible condition and behavior observed on site are) Tj T* (documented; play or wear that only appears under load or on a lift is not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 512.6 cm
+Q
+q
+1 0 0 1 52.8 471.2 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (BODY AND PRIOR REPAIRS:) Tj /F1 9.8 Tf ( only visible panel, paint and repair evidence on the surface is documented. The true) Tj T* (quality of any prior repair beneath panels and paint, and the condition of hidden structure behind them, cannot be) Tj T* (verified by a visual inspection.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 465.2 cm
+Q
+q
+1 0 0 1 52.8 423.8 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (FLUIDS:) Tj /F1 9.8 Tf ( the internal condition of engine oil, coolant and other fluids is NOT verified without laboratory samples, and) Tj T* (no laboratory analysis is performed. Only visible level, color and contamination signs where accessible are) Tj T* (documented. The cabin air filter is not checked.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 417.8 cm
+Q
+q
+1 0 0 1 52.8 376.4 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (AIR CONDITIONING:) Tj /F1 9.8 Tf ( A/C system pressures are not measured without gauges, and no gauge testing is performed;) Tj T* (only perceived cooling performance at inspection time is documented. Refrigerant charge level and hidden A/C) Tj T* (component condition are not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 370.4 cm
+Q
+q
+1 0 0 1 52.8 342.8 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 41.6 re B*
+Q
+q
+BT 1 0 0 1 0 17.8 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (EXHAUST AND CATALYTIC CONVERTERS:) Tj /F1 9.8 Tf ( exhaust and catalytic converter internals are NOT verified; only) Tj T* (visible external condition, sound and accessible areas are documented.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 336.8 cm
+Q
+q
+1 0 0 1 52.8 309.2 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 41.6 re B*
+Q
+q
+BT 1 0 0 1 0 17.8 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (ALIGNMENT AND BALANCE:) Tj /F1 9.8 Tf ( wheel alignment and balance are not measured in a visual inspection. Only tire wear) Tj T* (patterns and behavior observed during any authorized road test are documented; alignment values are not verified.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 303.2 cm
+Q
+q
+1 0 0 1 52.8 261.8 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (HISTORY LIMITS:) Tj /F1 9.8 Tf ( vehicle history information comes from third-party sources and is not guaranteed to be complete) Tj T* (or accurate; not all accidents, damage or service events are reported. Documented history facts in this report are) Tj T* (attributed to their source and are not on-site observations.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 255.8 cm
+Q
+q
+1 0 0 1 52.8 214.4 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (EXTENDED WARRANTY:) Tj /F1 9.8 Tf ( the original basic warranty is estimated to have expired \(Documented \227 source: vehicle) Tj T* (history report\). We recommend obtaining an extended warranty quote before closing the purchase, so coverage and) Tj T* (cost are known before the decision is final.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 208.4 cm
+Q
+q
+1 0 0 1 52.8 153.2 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 69.2 re B*
+Q
+q
+BT 1 0 0 1 0 45.4 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (HIDDEN AND FUTURE DEFECTS:) Tj /F1 9.8 Tf ( hidden, concealed, inaccessible, intermittent, developing or future defects may) Tj T* (not be detected by a visual, non-invasive inspection. A component that operates normally during the inspection may) Tj T* (fail afterward, including the day after the inspection; no remaining useful life is guaranteed or estimated for any) Tj T* (component.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 147.2 cm
+Q
+q
+1 0 0 1 52.8 105.8 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (NO WARRANTY OR GUARANTEE:) Tj /F1 9.8 Tf ( this inspection is not a warranty, guarantee, certification, appraisal or state) Tj T* (safety inspection, and it does not guarantee the vehicle's condition, value, or future performance or reliability. The) Tj T* (decision to purchase the vehicle is the customer's alone. No repair cost estimates are provided.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 99.8 cm
+Q
+q
+1 0 0 1 52.8 58.4 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (NO PURCHASE RECOMMENDATION:) Tj /F1 9.8 Tf ( U.S. Auto Inspection does not recommend buying or not buying this vehicle.) Tj T* (This report provides only the information observed during the inspection and the documented vehicle history, so the) Tj T* (buyer can decide.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 52.4 cm
 Q
  
 
@@ -4733,7 +5031,7 @@ Q
 
 endstream
 endobj
-53 0 obj
+57 0 obj
 <<
 /Length 928
 >>
@@ -4826,69 +5124,212 @@ Q
 
 endstream
 endobj
+58 0 obj
+<<
+/Length 4969
+>>
+stream
+q
+1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
+q
+1 0 0 1 52.8 674.6 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -7 530.4 55.4 re B*
+Q
+q
+BT 1 0 0 1 0 31.6 Tm 13.8 TL /F2 9.8 Tf .2 .2 .2 rg (LIABILITY:) Tj /F1 9.8 Tf ( to the maximum extent permitted by Florida law, the total liability of U.S. Auto Inspection \(MFL) Tj T* (Automotive Group LLC\) for any claim arising from this inspection is limited to the amount paid for this inspection, as) Tj T* (stated in the signed service agreement, which governs in the event of any difference with this description.) Tj T* ET
+Q
+Q
+q
+1 0 0 1 52.8 668.6 cm
+Q
+q
+1 0 0 1 52.8 660.6 cm
+Q
+q
+1 0 0 1 52.8 285.6 cm
+q
+.866667 .835294 .760784 RG
+.7 w
+.937255 .952941 .976471 rg
+n -12 -8 530.4 391 re B*
+Q
+q
+.419608 .447059 .501961 rg
+BT 1 0 0 1 0 366.2 Tm /F1 8.8 Tf 12.5 TL (General limitations of this inspection \227 read in full. \(1\) Nature of the service: this is scheduled to be a visual, non-invasive) Tj T* (pre-purchase inspection performed at one point in time. No component will be removed, opened or disassembled, and no repair,) Tj T* (adjustment or diagnosis to root cause will be performed. \(2\) What will be checked: the systems and areas recorded in the sections) Tj T* -0.100452 Tw (of this report, to the extent they can be observed, operated, measured or scanned under the conditions on site. \(3\) What will not be) Tj T* 0 Tw (checked: internal engine, transmission and differential components; components concealed by covers, shields, trim or other parts;) Tj T* (systems requiring manufacturer-level access that the scanner cannot obtain; and any test the seller does not authorize or the) Tj T* (location does not allow. Anything not checked will remain unevaluated. \(4\) Access limits: Lift access will depend on the seller: the) Tj T* (underside will be inspected on a lift only if the seller places the vehicle on one; if no lift is provided, it will be inspected from ground) Tj T* -0.016 Tw (level only, which restricts viewing angles and reach. A diagnostic scan is scheduled to be performed during this inspection, subject) Tj T* 0 Tw (to the vehicle's connector, protocols and gateway permissions, and the systems and codes it returns will be recorded in the) Tj T* (Diagnostic Scan section. A road test is scheduled to be performed during this inspection, subject to seller authorization and route;) Tj T* (if it is not authorized or not possible, it will not be performed and that will be documented in this report. The inspection will take) Tj T* -0.001179 Tw (place at the seller's location, under the space, lighting and time conditions available there. \(5\) Method limits: measurements will be) Tj T* 0 Tw (point measurements; a diagnostic scan will record system state at one moment; a road test will be a short observation drive on an) Tj T* (authorized route; photographs will show the surfaces and angles they capture. Intermittent faults, faults that appear only under) Tj T* (load, temperature or speed conditions that cannot be reproduced on site, and defects concealed by cleaning or cosmetic) Tj T* (preparation may not be detectable in this inspection. \(6\) Figures: every figure in this report will be labeled with its class \227) Tj T* (measured by the inspector, documented from a stated source, or derived and labeled as an estimate with its basis. An estimate is) Tj T* (an approximation, not a measurement. \(7\) No certainty: nothing in this report will be a guarantee, warranty or certification of the) Tj T* (vehicle or of any component, and no statement in this report should be read as excluding defects that are not observable under) Tj T* (this inspection's scope, access and method. The vehicle should be evaluated by a repair facility of the buyer's choice for any) Tj T* (concern that requires disassembly or shop testing. \(8\) Extended warranty: for a vehicle that is out of its factory warranty, the buyer) Tj T* (is advised to obtain an extended-warranty quote before completing the purchase, so the cost of protection against major) Tj T* (mechanical failures can be weighed as part of the decision. \(9\) Purchase decision: U.S. Auto Inspection does not recommend) Tj T* (buying or not buying any vehicle and does not provide a purchase recommendation. This report will present the information) Tj T* (observed during the inspection and the documented history, with their limits, so the buyer can decide; no conclusion in this report) Tj T* -0.120211 Tw (will be a purchase recommendation or a guarantee of safety, condition or future performance. The decision to purchase the vehicle) Tj T* 0 Tw (is the buyer's alone. These limitations are part of the findings, not fine print: they mark exactly where observation stopped and) Tj T* (uncertainty begins. A buyer who needs certainty beyond these limits should arrange the additional access, testing or shop) Tj T* (evaluation named here before completing the purchase.) Tj T* ET
+Q
+Q
+ 
+
+Q
+
+endstream
+endobj
+59 0 obj
+<<
+/Length 928
+>>
+stream
+q
+0.0 0.0 612 792 re
+W
+n
+1 0 0 1 0 0 cm
+BT
+/F1-11 12 Tf
+14.4 TL
+ET
+0 0.14902 0.392157 rg
+n
+0 748 612 44 re
+f*
+0.690196 0 0.12549 rg
+n
+0 745 612 3 re
+f*
+1 1 1 rg
+BT
+/F2-11 11.5 Tf
+13.8 TL
+ET
+BT
+1 0 0 1 46.8 767 Tm
+(U\056S\056 AUTO ) Tj
+T*
+ET
+1 1 1 rg
+BT
+1 0 0 1 108.141 767 Tm
+(INSPECTION) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-11 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 46.8 755 Tm
+(Pre\055Purchase Inspection Report) Tj
+T*
+ET
+1 1 1 rg
+BT
+/F1-11 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 402.2125 767 Tm
+(239\055672\0555543 \267 www\056usautoinspection\056com) Tj
+T*
+ET
+0.72549 0.760784 0.811765 rg
+BT
+/F1-11 8 Tf
+9.6 TL
+ET
+BT
+1 0 0 1 450.384 755 Tm
+(mflautomotivegroup\100gmail\056com) Tj
+T*
+ET
+0.866667 0.835294 0.760784 RG
+0.6 w
+n
+46.8 37.4 m
+565.2 37.4 l
+S
+0.419608 0.447059 0.501961 rg
+BT
+/F1-11 8.5 Tf
+10.2 TL
+ET
+BT
+1 0 0 1 46.8 27 Tm
+(2019 Lexus RX 350 AWD \267 VIN 2T2BZMCA2KC203163) Tj
+T*
+ET
+BT
+1 0 0 1 533.5375 27 Tm
+(Page 12) Tj
+T*
+ET
+Q
+
+endstream
+endobj
 xref
-0 54
+0 60
 0000000000 65535 f 
 0000000015 00000 n 
 0000000083 00000 n 
-0000000212 00000 n 
-0000000464 00000 n 
-0000000497 00000 n 
-0000000826 00000 n 
-0000000933 00000 n 
-0000001045 00000 n 
-0000060386 00000 n 
-0000060576 00000 n 
-0000060610 00000 n 
-0000060801 00000 n 
-0000060835 00000 n 
-0000061026 00000 n 
-0000061060 00000 n 
-0000061251 00000 n 
-0000061285 00000 n 
-0000061476 00000 n 
-0000061510 00000 n 
-0000061701 00000 n 
-0000061735 00000 n 
-0000061926 00000 n 
-0000061960 00000 n 
-0000062151 00000 n 
-0000062185 00000 n 
-0000062376 00000 n 
-0000062410 00000 n 
-0000062601 00000 n 
-0000062635 00000 n 
-0000062978 00000 n 
-0000063086 00000 n 
-0000063199 00000 n 
-0000069055 00000 n 
-0000069423 00000 n 
-0000075477 00000 n 
-0000076450 00000 n 
-0000082145 00000 n 
-0000083118 00000 n 
-0000089030 00000 n 
-0000090003 00000 n 
-0000099737 00000 n 
-0000100710 00000 n 
-0000108083 00000 n 
-0000109056 00000 n 
-0000113500 00000 n 
-0000114473 00000 n 
-0000119354 00000 n 
-0000120327 00000 n 
-0000127119 00000 n 
-0000128092 00000 n 
-0000135700 00000 n 
-0000136674 00000 n 
-0000139950 00000 n 
+0000000219 00000 n 
+0000000471 00000 n 
+0000000504 00000 n 
+0000000861 00000 n 
+0000000968 00000 n 
+0000001080 00000 n 
+0000060421 00000 n 
+0000060611 00000 n 
+0000060645 00000 n 
+0000060836 00000 n 
+0000060870 00000 n 
+0000061061 00000 n 
+0000061095 00000 n 
+0000061286 00000 n 
+0000061320 00000 n 
+0000061511 00000 n 
+0000061545 00000 n 
+0000061736 00000 n 
+0000061770 00000 n 
+0000061961 00000 n 
+0000061995 00000 n 
+0000062205 00000 n 
+0000062459 00000 n 
+0000062493 00000 n 
+0000062748 00000 n 
+0000062782 00000 n 
+0000069107 00000 n 
+0000069298 00000 n 
+0000069332 00000 n 
+0000069523 00000 n 
+0000069557 00000 n 
+0000069900 00000 n 
+0000070008 00000 n 
+0000070121 00000 n 
+0000075977 00000 n 
+0000076345 00000 n 
+0000082399 00000 n 
+0000083372 00000 n 
+0000089067 00000 n 
+0000090040 00000 n 
+0000095189 00000 n 
+0000096162 00000 n 
+0000101390 00000 n 
+0000102363 00000 n 
+0000112428 00000 n 
+0000113401 00000 n 
+0000120127 00000 n 
+0000121100 00000 n 
+0000125544 00000 n 
+0000126517 00000 n 
+0000131567 00000 n 
+0000132540 00000 n 
+0000139595 00000 n 
+0000140569 00000 n 
+0000147907 00000 n 
+0000148887 00000 n 
+0000153909 00000 n 
 trailer
 <<
-/Size 54
+/Size 60
 /Root 1 0 R
-/Info 29 0 R
-/ID [ <940c489dfaa16fa31ca394a965b32457> <940c489dfaa16fa31ca394a965b32457> ]
+/Info 33 0 R
+/ID [ <7bb41d62c1d7535de962d9caa4820cc8> <7bb41d62c1d7535de962d9caa4820cc8> ]
 >>
 startxref
-140930
+154889
 %%EOF
