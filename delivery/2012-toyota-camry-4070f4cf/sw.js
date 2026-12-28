@@ -24,8 +24,8 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-2012-toyota-camry-4070f4cf-v172aa211';
-const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/listing-1.jpg", "assets/listing-2.jpg", "assets/listing-3.jpg", "assets/manifest.webmanifest", "assets/profile-render.png", "assets/share.jpg", "assets/vehicle-history.pdf"];
+const CACHE = 'usai-2012-toyota-camry-4070f4cf-vanticache1';
+const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/listing-1-08cc59c5.jpg", "assets/listing-2-33e420ba.jpg", "assets/listing-3-8ab5d818.jpg", "assets/manifest.webmanifest", "assets/profile-render-89abb027.png", "assets/share.jpg", "assets/vehicle-history-50d86953.pdf"];
 
 self.addEventListener('install', e => {
   e.waitUntil(
