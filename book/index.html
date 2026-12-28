@@ -767,8 +767,8 @@ function toggleMobileMenu(open){
               <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" enterkeyhint="next">
             </div>
             <div class="form-field">
-              <label for="salespersonPhone" class="required-label">Salesperson direct phone</label>
-              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="e.g. 239-999-1416" required aria-required="true">
+              <label for="salespersonPhone">Salesperson direct phone (optional)</label>
+              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="e.g. 239-999-1416">
             </div>
           </div>
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
@@ -1487,7 +1487,7 @@ function inspToggleReview(btn) {
   function gateOk() {
     var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
     var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make']
-      .concat(isDealer ? ['salespersonPhone'] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
+      .concat(isDealer ? [] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
     return !!citySel.value && effectiveMake() !== '' && effectiveModel() !== '' && requiredIds.every(fieldFilled);
   }
   function validateGate() {
@@ -1603,7 +1603,7 @@ function inspToggleReview(btn) {
     var bad = [];
     var isDealerNow = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
     var req = ['firstName', 'lastName', 'phone', 'email', 'year']
-      .concat(isDealerNow ? ['salespersonPhone'] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
+      .concat(isDealerNow ? [] : ['sellerName', 'sellerPhone', 'carStreet', 'carZip']);
     req.forEach(function (id) { if (!fieldFilled(id)) bad.push(id); });
     if (!citySel.value) bad.push('city');
     if (effectiveMake() === '') bad.push(makeSel.value === 'Other' ? 'makeOther' : 'make');
@@ -1790,9 +1790,7 @@ function inspToggleReview(btn) {
     if(!isDealerNow && !filled('carStreet')) out.push(['the car’s street address', 'carStreet']);
     if(!isDealerNow && !filled('carZip')) out.push(['the car’s ZIP code', 'carZip']);
     var isDealer = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
-    if(isDealer){
-      if(!filled('salespersonPhone')) out.push(['the salesperson’s phone', 'salespersonPhone']);
-    } else {
+    if(!isDealer){
       if(!filled('sellerName')) out.push(['the seller’s name', 'sellerName']);
       if(!filled('sellerPhone')) out.push(['the seller’s phone', 'sellerPhone']);
     }
