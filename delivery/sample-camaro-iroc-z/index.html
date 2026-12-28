@@ -949,8 +949,10 @@ function buildSection(def){
     STAGES[stageId]=st; return st;
   };
   const addSubStage=(secNum, stageId)=>{
+    const list=stageList(stageId);
+    if(!list || !list.length) return null;
     const hd=document.createElement('div'); hd.innerHTML=subHeadHTML(secNum); sec.appendChild(hd.firstChild);
-    return addStage('list', stageId, stageList(stageId));
+    return addStage('list', stageId, list);
   };
   const addSummary=(key)=>{
     const html=summaryCard(key); if(!html) return;
