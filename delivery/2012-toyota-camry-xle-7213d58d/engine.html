@@ -509,6 +509,16 @@
   #navfade{width:76px;background:linear-gradient(to right,rgba(16,24,39,0),var(--navy) 55%)}
   #appnav{scroll-padding:0 64px}
 /*/LINK-FINAL2-2026-12-28-CSS*/
+
+/*LINK-FINAL3-2026-12-28-CSS — accent bar removed, nav edge masks*/
+  .doc,.codecard,.sumcard,.audiocard,.qrcard,.neg-verd{border:1px solid var(--line);border-radius:14px;box-shadow:none}
+  .doc::before,.codecard::before,.sumcard::before,.audiocard::before,.qrcard::before,.neg-verd::before{content:none}
+  @media (max-width:860px){
+    #appnav{scroll-padding:0 88px;
+      -webkit-mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%);
+      mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)}
+  }
+/*/LINK-FINAL3-2026-12-28-CSS*/
 </style>
 </head>
 <body>
