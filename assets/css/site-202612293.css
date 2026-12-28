@@ -2225,3 +2225,59 @@ body a.btn[href*="out-of-state"]::before{animation:none!important;opacity:0!impo
 body .hero-widget .btn{position:relative;isolation:isolate;animation:ctaNudge 4.8s ease-in-out infinite!important}
 body .hero-widget .btn::before{content:""!important;display:block!important;position:absolute;inset:-5px;border-radius:inherit;background:rgba(225,29,46,.18);z-index:-1;opacity:0;transform:scale(.96);animation:ctaRing 4.8s ease-in-out infinite!important;pointer-events:none}
 @media (prefers-reduced-motion:reduce){body .hero-widget .btn,body .hero-widget .btn::before{animation:none!important}}
+
+/* ===== Phase 2 (Dec 27, 2026): grouped nav — 5 visible + More dropdown,
+   grouped mobile menu. Single source: pagina-web/fase2/site_shell.py ===== */
+body .hq-nav{align-items:center}
+body .hq-drop{position:relative;display:inline-flex}
+body .hq-more{font:inherit;font-size:14px;font-weight:600;color:#101827;background:none;border:0;
+  cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:6px 2px;white-space:nowrap}
+body .hq-more:hover,body .hq-drop:focus-within .hq-more{color:#8A6D14}
+body .hq-caret{width:7px;height:7px;border-right:2px solid currentColor;border-bottom:2px solid currentColor;
+  transform:rotate(45deg) translateY(-1px);transition:transform .18s ease}
+body .hq-drop:hover .hq-caret,body .hq-drop:focus-within .hq-caret{transform:rotate(225deg) translateY(-1px)}
+body .hq-panel{position:absolute;top:calc(100% + 8px);right:0;min-width:272px;background:#FFFFFF;
+  border:1px solid #DBE1E8;border-top:3px solid #C9A227;border-radius:14px;padding:8px;
+  box-shadow:0 22px 44px rgba(11,18,32,.20);opacity:0;visibility:hidden;transform:translateY(6px);
+  transition:opacity .18s ease,transform .18s ease,visibility 0s linear .18s;z-index:90}
+body .hq-drop:hover .hq-panel,body .hq-drop:focus-within .hq-panel{opacity:1;visibility:visible;
+  transform:translateY(0);transition:opacity .18s ease,transform .18s ease}
+body .hq-nav .hq-panel a{display:flex;align-items:center;justify-content:space-between;gap:14px;
+  padding:10px 12px;border-radius:9px;font-size:14px;font-weight:600;color:#101827;text-decoration:none;white-space:nowrap}
+body .hq-nav .hq-panel a:hover,body .hq-nav .hq-panel a:focus-visible{background:#F4F6F9;color:#8A6D14;text-decoration:none}
+body .hq-price{color:#8A6D14;font-weight:800}
+@media(min-width:1024px){
+  body .site-header .menu-btn{display:none!important}
+  body .hq-nav>a{display:inline-flex}
+}
+@media(min-width:1024px) and (max-width:1366px){
+  body .hdr-social{display:none!important}
+  body .hq-nav{gap:15px;margin-left:20px}
+}
+@media(min-width:1024px) and (max-width:1279px){
+  body .hq-nav{gap:13px;margin-left:14px}
+  body .hq-nav a,body .hq-more{font-size:13.5px}
+  body .hdr-call,body .hdr-text,body .hp-header .hp-book{padding:12px 13px}
+}
+body .mm-group-t{color:#C9A227;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;margin:6px 10px 2px}
+body .mm-cards{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0 6px}
+body .mm-card{display:flex;flex-direction:column;gap:3px;padding:14px;border:1px solid rgba(201,162,39,.55);
+  border-radius:14px;background:rgba(201,162,39,.10);color:#FFFFFF;text-decoration:none}
+body .mm-card strong{font-size:17px}
+body .mm-card span{font-size:13px;color:#E9CE7A;font-weight:600}
+body .mm-card:hover,body .mm-card:focus-visible{background:rgba(201,162,39,.20)}
+body .mm-details{background:transparent!important;border:0!important;border-bottom:1px solid rgba(255,255,255,.12)!important;border-radius:0!important;padding:0!important;margin:0!important;box-shadow:none!important}
+body .mm-details summary::after{content:none}
+body .mm-details summary{display:flex;align-items:center;justify-content:space-between;cursor:pointer;
+  list-style:none;color:#FFFFFF;font-size:20px;font-weight:700;padding:15px 10px}
+body .mm-details summary::-webkit-details-marker{display:none}
+body .mm-caret{width:9px;height:9px;border-right:2px solid #C9A227;border-bottom:2px solid #C9A227;
+  transform:rotate(45deg);transition:transform .18s ease;flex:none;margin-right:4px}
+body .mm-details[open] .mm-caret{transform:rotate(225deg)}
+body .mm-details a.mm-link{font-size:17px;padding:11px 10px 11px 22px}
+body .mobile-menu.open .mm-cards,body .mobile-menu.open .mm-details,body .mobile-menu.open .mm-group-t{
+  animation:mmCascade .30s cubic-bezier(.22,.8,.36,1) both}
+@media (prefers-reduced-motion: reduce){
+  body .hq-panel,body .hq-caret,body .mm-caret{transition:none}
+  body .mobile-menu.open .mm-cards,body .mobile-menu.open .mm-details{animation:none}
+}

@@ -1,0 +1,9 @@
+# Site shell — single source
+
+CSS: `assets/css/site-202612293.css?v=295` · Vehicle models: `assets/vehicle-models-202612295.js?v=295`
+
+Desktop nav: Locations · Prices · Sample Report · Reviews · More ▾ (VIN Review $25, DIY Guide $9.99, How It Works, Electric Vehicle Inspection, Buying From Out of State, Gallery, Licensed & Insured, Free Buyer Tools, Become an Inspector, FAQ, Contact). Header actions: Call / Text / Book only. No Blog in menu.
+
+Mobile menu: Inspection group + VIN/DIY cards + More services / Company accordions.
+
+Generators must not embed their own header/menu/CSS version: import `apply_shell()` from `pagina-web/fase2/site_shell.py` (workspace) — see `tools/site-shell.json`.

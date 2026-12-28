@@ -1,0 +1,32 @@
+{
+  "css": "assets/css/site-202612293.css?v=295",
+  "vehicle_models_js": "assets/vehicle-models-202612295.js?v=295",
+  "desktop_nav_visible": [
+    "Locations",
+    "Prices",
+    "Sample Report",
+    "Reviews",
+    "More (dropdown)"
+  ],
+  "more_dropdown": [
+    "VIN Review $25",
+    "DIY Guide $9.99",
+    "How It Works",
+    "Electric Vehicle Inspection",
+    "Buying From Out of State",
+    "Gallery",
+    "Licensed & Insured",
+    "Free Buyer Tools",
+    "Become an Inspector",
+    "FAQ",
+    "Contact"
+  ],
+  "mobile_menu_groups": [
+    "Inspection (Prices, Sample Report, Google Reviews, Locations)",
+    "VIN Review $25 + DIY Guide $9.99 cards",
+    "More services (accordion)",
+    "Company (accordion)"
+  ],
+  "source": "pagina-web/fase2/site_shell.py (apply_shell) - generators must import it, never embed header/menu/CSS",
+  "updated": "2026-12-27 Phase 2"
+}
