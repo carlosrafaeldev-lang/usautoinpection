@@ -484,6 +484,14 @@
   .qrcard img{width:180px;height:180px;display:block;margin:10px auto 6px}
   .qrcard .qu{color:var(--mut);font-size:var(--t12);overflow-wrap:anywhere}
 /*/LINK-DELTA-2026-12-28-CSS*/
+
+/*LINK-FIX-2026-12-28-PM-CSS*/
+  .ptitle{padding:0 calc(14px + var(--sar)) 0 calc(14px + var(--sal));box-sizing:border-box}
+  .doc{border-left:1px solid var(--line);box-shadow:inset 4px 0 0 var(--navy)}
+  #navfade{width:54px}
+  #navfade::after{content:'\203A';position:absolute;right:8px;top:50%;transform:translateY(-58%);color:var(--gold);font-size:26px;font-weight:700;line-height:1}
+  @media (max-width:560px){ .stagebox{margin:0 8px} .stage{border:1px solid var(--line);border-radius:12px} .ptitle{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))} }
+/*/LINK-FIX-2026-12-28-PM-CSS*/
 </style>
 </head>
 <body>
@@ -516,7 +524,7 @@
   <main id="main">
     <div id="insthow" class="insthow" role="note"></div>
     
-<section id="hero"><div class="h-yr">2012 · TOYOTA</div><h1>Camry XLE</h1><img class="h-render" src="assets/profile-render-89abb027.png" alt="2012 Toyota Camry XLE inspected vehicle"><div class="h-loc">Inspection scheduled at Germain Lexus of Naples — Naples, Florida · <span id="inspDate">December 29, 2026</span></div><div class="h-id"><div class="h-idrow"><span class="k">Client</span><span class="v">Paul DeLandra</span></div><div class="h-idrow"><span class="k">VIN</span><span class="v">4T1BK1FK6CU520116</span></div><div class="h-idrow"><span class="k">Dealer</span><span class="v">Germain Lexus of Naples — 13491 N. Tamiami Trail, Naples, FL 34110</span></div><div class="h-idrow"><span class="k">Dealer contact</span><span class="v">Ask for Mark Lee · 239-307-0559</span></div><div class="h-idrow"><span class="k">Arrival window</span><span class="v">10:00–10:30 AM</span></div></div><div class="vchips"><span class="vchip"><span>INSPECTION SCHEDULED</span></span></div><div class="actrow"><button class="actbtn" id="shareBtn" type="button" data-i="shareBtn">Share this inspection</button></div></section>
+<section id="hero"><div class="h-yr">2012 · TOYOTA</div><h1>Camry XLE</h1><img class="h-render" src="assets/profile-render-fe8d2e65.jpg" alt="2012 Toyota Camry XLE inspected vehicle"><div class="h-loc">Inspection scheduled at Germain Lexus of Naples — Naples, Florida · <span id="inspDate">December 29, 2026</span></div><div class="h-id"><div class="h-idrow"><span class="k">Client</span><span class="v">Paul DeLandra</span></div><div class="h-idrow"><span class="k">VIN</span><span class="v">4T1BK1FK6CU520116</span></div><div class="h-idrow"><span class="k">Dealer</span><span class="v">Germain Lexus of Naples — 13491 N. Tamiami Trail, Naples, FL 34110</span></div><div class="h-idrow"><span class="k">Dealer contact</span><span class="v">Ask for Mark Lee · 239-307-0559</span></div><div class="h-idrow"><span class="k">Arrival window</span><span class="v">10:00–10:30 AM</span></div></div><div class="vchips"><span class="vchip"><span>INSPECTION SCHEDULED</span></span></div><div class="actrow"><button class="actbtn" id="shareBtn" type="button" data-i="shareBtn">Share this inspection</button></div></section>
     
     <div id="flow"></div>
   </main>
@@ -585,9 +593,9 @@ en: {
   nav_engine_s:'Engine', nav_engine_f:'Engine',
   nav_under_s:'Underneath', nav_under_f:'Underneath',
   nav_trunk_s:'Trunk', nav_trunk_f:'Trunk',
-  nav_scan_s:'Scan', nav_scan_f:'Scan',
+  nav_scan_s:'Computer Scan', nav_scan_f:'Computer Scan',
   nav_road_s:'Road Test', nav_road_f:'Road Test',
-  nav_concerns_s:'Concerns', nav_concerns_f:'Client Concerns',
+  nav_concerns_s:'Client Concerns', nav_concerns_f:'Client Concerns',
   concernsIntro:'You asked us to check these points. Each result below states what was covered and what was found.',
   concernsIntroPre:'You asked us to check these points. Each one is scheduled to be checked during the inspection, and its result will appear here.',
   concernsChecked:'Checked', concernsAttention:'Attention', concernsPending:'To be checked on site', concernsSeeItem:'See Item ',
@@ -914,7 +922,7 @@ function summaryCard(key){
     head=((ex&&ex.label)||(def&&def.label)||key).toUpperCase();
   }
   const cls = (typeof SECTIONSTATUS!=='undefined' && SECTIONSTATUS[key]) ? ' st-'+SECTIONSTATUS[key] : '';
-  return '<div class="sumcard'+cls+'"><div class="sum-t">'+head+'</div><div class="sum-x">'+txt+'</div></div>';
+  return '<div class="sumcard'+cls+'"><div class="sum-x">'+txt+'</div></div>';
 }
 
 /* ================= STAGE — fitted photo, caption below, arrows only =======
