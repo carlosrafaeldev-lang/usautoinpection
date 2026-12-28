@@ -24,7 +24,7 @@
      every older usai-* cache; the page reloads itself once when a new
      worker takes control (see the registration in the page template), so
      an already-open delivery swaps to the new build on its own. */
-const CACHE = 'usai-2017-chevrolet-corvette-3lt-kemel-9f2c41-v2fix2';
+const CACHE = 'usai-2017-chevrolet-corvette-3lt-kemel-9f2c41-v2fix3';
 const PRECACHE = ["./", "client-concerns.html", "documents.html", "engine.html", "exterior.html", "index.html", "interior.html", "road-test.html", "scan.html", "tires-brakes.html", "trunk.html", "underneath.html", "vehicle-history.html", "video.html", "assets/display.woff2", "assets/icon-180.png", "assets/icon-192.png", "assets/icon-512.png", "assets/icon-512m.png", "assets/listing-1-0194e46a.jpg", "assets/listing-2-dab2621d.jpg", "assets/listing-3-12d79377.jpg", "assets/manifest.webmanifest", "assets/profile-render-53d2a095.jpg", "assets/share.jpg", "assets/vehicle-history-ab8655ce.pdf"];
 
 self.addEventListener('install', e => {
