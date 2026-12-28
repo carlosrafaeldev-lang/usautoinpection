@@ -1295,8 +1295,8 @@ function toggleFindingText(btn){var p=btn.previousElementSibling;var expanded=p.
           </div>
           <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
             <div class="form-field">
-              <label for="dealer" class="required-label">Dealership name</label>
-              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" required aria-required="true" enterkeyhint="next">
+              <label for="dealer">Dealership name (optional)</label>
+              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="salesperson">Salesperson name (optional)</label>
@@ -3079,9 +3079,8 @@ var VEHICLE_MODELS = HW_MODELS;
     var inputs = container.querySelectorAll('input');
     for (var i = 0; i < inputs.length; i++) {
       var id = inputs[i].id;
-      if (['dealer','sellerName','sellerPhone','carStreet','carZip'].indexOf(id) !== -1) {
-        if (on) { inputs[i].setAttribute('required', ''); inputs[i].setAttribute('aria-required', 'true'); }
-        else { inputs[i].removeAttribute('required'); inputs[i].removeAttribute('aria-required'); }
+      if (['dealer','salesperson','salespersonPhone','sellerName','sellerPhone','carStreet','carZip'].indexOf(id) !== -1) {
+        inputs[i].removeAttribute('required'); inputs[i].removeAttribute('aria-required');
       }
     }
   }
@@ -3153,8 +3152,6 @@ var VEHICLE_MODELS = HW_MODELS;
     ok = markInvalid('city', !fieldVal('city')) && ok;
     if (sellerType === 'Private seller') {
       ok = markInvalid('carZip', fieldVal('carZip') !== '' && !/^\d{5}$/.test(fieldVal('carZip'))) && ok;
-    } else {
-      ok = markInvalid('dealer', !fieldVal('dealer')) && ok;
     }
     if (!ok) { var miss = focusFirstInvalid(); showError(miss ? ('Almost there — we still need: ' + miss + '.') : 'Please complete the highlighted fields and try again.'); submitBtn.disabled = false; return; }
 
