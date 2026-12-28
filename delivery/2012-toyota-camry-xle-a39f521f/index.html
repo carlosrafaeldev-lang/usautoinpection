@@ -498,7 +498,7 @@
   .doc::before,.codecard::before,.sumcard::before,.audiocard::before,.qrcard::before,.neg-verd::before{content:'';position:absolute;left:-1px;top:-1px;bottom:-1px;width:10px;flex:none;background:var(--accent,var(--navy))}
   .sumcard{--accent:var(--gold)} .sumcard.st-bad{--accent:#b02a20} .sumcard.st-amber{--accent:#d99a17} .sumcard.st-good{--accent:#1e7d46} .sumcard.st-gray{--accent:#9aa3ad}
   .note b{margin-right:.28em}
-  #navfade{width:92px;background:linear-gradient(to right,rgba(16,24,39,0),var(--navy) 32%)}
+  #navfade{width:56px;background:linear-gradient(to right,rgba(16,24,39,0),var(--navy) 32%)}
   #navfade::after{right:6px;background:var(--navy);padding:2px 7px;border-radius:999px}
   #appnav{scroll-padding:0 76px}
 /*/LINK-FINAL-FIX-2026-12-28-CSS*/
@@ -519,6 +519,20 @@
       mask-image:linear-gradient(to right,transparent 0,#000 34px,#000 calc(100% - 34px),transparent 100%)}
   }
 /*/LINK-FINAL3-2026-12-28-CSS*/
+/*LINK-FINAL4-2026-12-28-CSS — bottom nav fully opaque, no fade masks*/
+  @media (max-width:860px){
+    #appnav{background:var(--navy);-webkit-backdrop-filter:none;backdrop-filter:none;
+      -webkit-mask-image:none;mask-image:none;
+      scroll-padding:0 64px 0 8px;scroll-snap-type:x mandatory}
+    #appnav .tab{scroll-snap-align:start}
+    #navfade{width:56px;background:var(--navy)}
+    #appnav{padding-right:56px;box-sizing:border-box}
+    #appnav .tab{flex:0 0 calc((100vw - 56px)/4 - 2px);min-width:0;padding:6px 2px 5px;font-size:11px}
+    #navfade::after{right:5px;background:var(--navy);border:1.5px solid var(--gold);
+      padding:1px 8px;border-radius:999px}
+  }
+/*/LINK-FINAL4-2026-12-28-CSS*/
+
 </style>
 </head>
 <body>
@@ -616,13 +630,13 @@ en: {
   nav_documents_s:'Documents', nav_documents_f:'Documents',
   nav_exterior_s:'Exterior', nav_exterior_f:'Exterior',
   nav_interior_s:'Interior', nav_interior_f:'Interior',
-  nav_tires_s:'Tires & Brakes', nav_tires_f:'Tires & Brakes',
+  nav_tires_s:'Tires', nav_tires_f:'Tires & Brakes',
   nav_engine_s:'Engine', nav_engine_f:'Engine',
   nav_under_s:'Underneath', nav_under_f:'Underneath',
   nav_trunk_s:'Trunk', nav_trunk_f:'Trunk',
-  nav_scan_s:'Computer Scan', nav_scan_f:'Computer Scan',
+  nav_scan_s:'Scan', nav_scan_f:'Computer Scan',
   nav_road_s:'Road Test', nav_road_f:'Road Test',
-  nav_concerns_s:'Client Concerns', nav_concerns_f:'Client Concerns',
+  nav_concerns_s:'Concerns', nav_concerns_f:'Client Concerns',
   concernsIntro:'You asked us to check these points. Each result below states what was covered and what was found.',
   concernsIntroPre:'You asked us to check these points. Each one is scheduled to be checked during the inspection, and its result will appear here.',
   concernsChecked:'Checked', concernsAttention:'Attention', concernsPending:'To be checked on site', concernsSeeItem:'See Item ',
@@ -732,7 +746,7 @@ function refreshExtraTabs(){
       if (anchor) anchor.after(a); else nav.appendChild(a);
     }
     const lbl = (LANG === 'es' && x.labelEs) ? x.labelEs : x.label;
-    a.querySelector('.nl-s').textContent = lbl;
+    a.querySelector('.nl-s').textContent = lbl.replace(/^Vehicle /,'');
     a.querySelector('.nl-f').textContent = lbl;
     a.classList.toggle('on', PAGE_KIND === x.id);
   });
@@ -871,8 +885,8 @@ function railify(el, opts){
 function refreshRails(){ document.querySelectorAll('.rail, #appnav, .fluids').forEach(el=>{ if(el.__upd) el.__upd(); }); }
 function centerInRail(el, child, smooth){
   if(!el || !child || !el.clientWidth) return;
-  const er=el.getBoundingClientRect(), cr=child.getBoundingClientRect();
-  const target=el.scrollLeft + (cr.left-er.left) - (el.clientWidth-cr.width)/2;
+  const target=(el===navEl) ? child.offsetLeft-8
+    : el.scrollLeft + (child.getBoundingClientRect().left-el.getBoundingClientRect().left) - (el.clientWidth-child.getBoundingClientRect().width)/2;
   el.scrollTo({left:Math.max(0,target), behavior: smooth?'smooth':'auto'});
 }
 function chipRow(el, items, activeIdx, cls, onclick, itemClasses){
