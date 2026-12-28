@@ -491,7 +491,7 @@
 @media(max-width:1023px){#appnav .tab{flex-direction:column;justify-content:center;gap:3px;min-width:58px;min-height:54px;padding:6px 6px 5px}#appnav .tab .nl-f{display:none}#appnav .tab .nl-s{display:inline;font-size:10px;font-weight:600}}
 @media(min-width:1024px){#appnav{position:static;display:flex;flex-direction:column;gap:2px;overflow:visible;background:transparent;border:none;padding:10px}#appnav .tab{flex-direction:row;justify-content:flex-start;min-width:0;min-height:44px;padding:10px 12px;border-radius:10px}}
 </style>
-</head>
+<style id="bottom-nav-fix">#appnav{z-index:1000!important}.brb-bar{display:none!important}@media(max-width:1023px){#appnav{display:flex!important;position:fixed!important;left:0;right:0;bottom:0}body{padding-bottom:78px}}</style></head>
 <body>
 <p class="brb-top"><a class="brb-btn" href="https://www.usautoinspection.com/book/">Book</a></p>
 <div id="app">
@@ -1764,7 +1764,7 @@ if('serviceWorker' in navigator){
   .brb-top{margin:16px 0}
   @media(min-width:900px){.brb-bar{left:auto;right:22px;bottom:22px;background:transparent;padding:0}.brb-btn{box-shadow:0 10px 30px rgba(0,0,0,.35)}}
 </style>
-<div class="brb-bar"><a class="brb-btn" href="https://www.usautoinspection.com/book/">&larr; Book</a></div>
+
 <script>
 /* Sample measurement (Dec 25, 2026; engagement added Round 3,
    Dec 26, 2026): this page intentionally carries NO site beacon

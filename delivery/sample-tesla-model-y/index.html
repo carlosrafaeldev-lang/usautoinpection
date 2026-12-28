@@ -435,7 +435,7 @@
 @media(max-width:1023px){#appnav .tab{flex-direction:column;justify-content:center;gap:3px;min-width:58px;min-height:54px;padding:6px 6px 5px}#appnav .tab .nl-f{display:none}#appnav .tab .nl-s{display:inline;font-size:10px;font-weight:600}}
 @media(min-width:1024px){#appnav{position:static;display:flex;flex-direction:column;gap:2px;overflow:visible;background:transparent;border:none;padding:10px}#appnav .tab{flex-direction:row;justify-content:flex-start;min-width:0;min-height:44px;padding:10px 12px;border-radius:10px}}
 </style>
-</head>
+<style id="bottom-nav-fix">#appnav{z-index:1000!important}.brb-bar{display:none!important}@media(max-width:1023px){#appnav{display:flex!important;position:fixed!important;left:0;right:0;bottom:0}body{padding-bottom:78px}}</style></head>
 <body><style>.brb-top{margin:0;padding:10px 14px;background:#101827}.brb-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 22px;border-radius:10px;background:#E11D2E;color:#fff;font-weight:700;text-decoration:none;font-family:inherit}</style><p class="brb-top"><a class="brb-btn" href="https://www.usautoinspection.com/book/">Book</a></p>
 <div id="app">
   <aside id="side">
@@ -470,7 +470,7 @@
     <section id="hero">
       <div class="h-yr">2021 · TESLA</div>
       <h1>Model Y Long Range AWD</h1>
-      <img class="h-render" src="assets/hero.jpg" alt="">
+      <img class="h-render" src="assets/hero.jpg" alt=""><div class="h-loc">SAMPLE REPORT — a real inspection, anonymized. Client, VIN, plate, seller and identifying documents are hidden.</div>
       <div class="h-loc"><span data-i="inspectedAt">Inspected on site at</span> the seller · <span id="inspDate"></span></div>
       <div class="vchips">
         <button class="vchip" id="ovChip" type="button" title="Why this car earned its overall rating"><span data-i="overallC">OVERALL CONDITION</span> <span class="st good" id="ovVal">GOOD</span><span class="go" aria-hidden="true">›</span></button>

@@ -468,7 +468,7 @@
 @media(max-width:1023px){#appnav .tab{flex-direction:column;justify-content:center;gap:3px;min-width:58px;min-height:54px;padding:6px 6px 5px}#appnav .tab .nl-f{display:none}#appnav .tab .nl-s{display:inline;font-size:10px;font-weight:600}}
 @media(min-width:1024px){#appnav{position:static;display:flex;flex-direction:column;gap:2px;overflow:visible;background:transparent;border:none;padding:10px}#appnav .tab{flex-direction:row;justify-content:flex-start;min-width:0;min-height:44px;padding:10px 12px;border-radius:10px}}
 </style>
-</head>
+<style id="bottom-nav-fix">#appnav{z-index:1000!important}.brb-bar{display:none!important}@media(max-width:1023px){#appnav{display:flex!important;position:fixed!important;left:0;right:0;bottom:0}body{padding-bottom:78px}}</style></head>
 <body>
 <div id="app">
   <aside id="side">
@@ -497,7 +497,7 @@
       <a class="tab" data-page="road" href="road-test.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.6"/><circle cx="12" cy="12" r="2.5"/><path d="M3.5 10.6h6M14.5 10.6h6M12 14.5v6"/></svg><span class="nl-s" data-i="nav_road_s">Road Test</span><span class="nl-f" data-i="nav_road_f">Road Test</span></a>
     </nav>
   </aside>
-  <main id="main"><div style="background:#101827;color:#f4e9c8;text-align:center;padding:9px 14px;font:600 13px/1.45 system-ui,sans-serif;letter-spacing:.02em">SAMPLE REPORT — a real inspection, anonymized. Client, VIN, seller and identifying photos/documents are hidden.</div>
+  <main id="main">
     <div id="insthow" class="insthow" role="note"></div>
     
 
