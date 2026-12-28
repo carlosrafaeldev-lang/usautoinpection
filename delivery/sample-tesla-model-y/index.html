@@ -24,10 +24,8 @@
 <link rel="manifest" href="assets/manifest.webmanifest">
 <link rel="apple-touch-icon" href="assets/icon-180.png">
 <link rel="icon" type="image/png" sizes="192x192" href="assets/icon-192.png">
-<style>
-  @font-face{font-family:'USAI Display';src:url('assets/display.woff2') format('woff2');
-             font-weight:700 800;font-display:swap}
-  :root{
+<style>@font-face{font-family:'USAI Display';src:url('assets/display.woff2') format('woff2');
+             font-weight:700 800;font-display:swap}:root{
     /* closed type scale — every text size on the page is one of these six;
        the A+ control re-maps the whole scale at once (~+17%) */
     --t12:12px; --t14:14px; --t16:16px; --t20:20px; --t26:26px; --t34:34px;
@@ -41,381 +39,122 @@
     --sal:env(safe-area-inset-left, 0px);
     --sar:env(safe-area-inset-right, 0px);
     --barh:68px; /* phone bottom app bar height, before the bottom inset */
-  }
-  body.bigtext{--t12:14px; --t14:16px; --t16:19px; --t20:24px; --t26:31px; --t34:40px}
-  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
-  html,body{height:100%}
-  html{background:var(--navy)}
-  body{font-family:Arial,Helvetica,sans-serif;background:var(--navy);color:var(--ink);
-       min-height:100dvh;overscroll-behavior:none}
-  a{color:var(--navy)}
-  #app{display:block;background:var(--cream)}
-  #side{flex:0 0 auto;display:flex;flex-direction:column}
-  #main{min-width:0;padding-top:var(--hdrh,0px);
-        padding-bottom:calc(var(--barh) + var(--sab) + 28px)}
-  /* stage views: an equal growing space above the group (this ::before) and
+  }body.bigtext{--t12:14px; --t14:16px; --t16:19px; --t20:24px; --t26:31px; --t34:40px}*{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}html,body{height:100%}html{background:var(--navy)}body{font-family:Arial,Helvetica,sans-serif;background:var(--navy);color:var(--ink);
+       min-height:100dvh;overscroll-behavior:none}a{color:var(--navy)}#app{display:block;background:var(--cream)}#side{flex:0 0 auto;display:flex;flex-direction:column}#main{min-width:0;padding-top:var(--hdrh,0px);
+        padding-bottom:calc(var(--barh) + var(--sab) + 28px)}/* stage views: an equal growing space above the group (this ::before) and
      below it (the .spacer) centers photo + caption + controls vertically when
-     the group is shorter than the stage area; when it is taller, both spaces
+     the group is shorter than the stage area; when it is taller,both spaces
      shrink to their minimum and the column simply scrolls from the top */
   header{background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);color:#fff;border-bottom:3px solid var(--gold);flex:0 0 auto;
          display:flex;align-items:center;gap:8px;
-         padding:calc(7px + var(--sat)) calc(14px + var(--sar)) 6px calc(14px + var(--sal))}
-  header .hbrand{flex:1 1 auto;min-width:0}
-  header .brand{font-weight:700;font-size:var(--t14);letter-spacing:.4px}
-  header .brand span{color:var(--gold)}
-  header .sub{font-size:var(--t12);letter-spacing:1px;color:#aeb9c9;margin-top:1px;white-space:nowrap}
-  .instbtn{flex:0 0 auto;display:flex;align-items:center;gap:6px;background:transparent;color:var(--gold);
+         padding:calc(7px + var(--sat)) calc(14px + var(--sar)) 6px calc(14px + var(--sal))}header .hbrand{flex:1 1 auto;min-width:0}header .brand{font-weight:700;font-size:var(--t14);letter-spacing:.4px}header .brand span{color:var(--gold)}header .sub{font-size:var(--t12);letter-spacing:1px;color:#aeb9c9;margin-top:1px;white-space:nowrap}.instbtn{flex:0 0 auto;display:flex;align-items:center;gap:6px;background:transparent;color:var(--gold);
            border:1.5px solid var(--gold);border-radius:999px;padding:6px 11px;min-height:44px;
-           font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}
-  .instbtn:active{background:rgba(201,162,39,.18)}
-  .instbtn[hidden]{display:none}
-  /* ------- verdict chips: part of the one compact title block (no separate
+           font-family:inherit;font-weight:700;font-size:13px;cursor:pointer;white-space:nowrap}.instbtn:active{background:rgba(201,162,39,.18)}.instbtn[hidden]{display:none}/* ------- verdict chips: part of the one compact title block (no separate
      welcome card — its prose repeated the title line and explained the
-     interface; a first-time client needs the verdict, not a paragraph) ------- */
-  .vchips{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}
-  .vchip{display:flex;align-items:center;gap:7px;background:var(--cream2);border:1px solid var(--line);
-         border-radius:999px;padding:5px 14px;min-height:44px;font-size:var(--t12);font-weight:700;color:var(--mut);letter-spacing:.4px}
-  .vchip .st{font-size:var(--t12);padding:2px 9px}
-  button.vchip{font-family:inherit;cursor:pointer}
-  button.vchip .go{font-size:var(--t16);color:var(--gold-d);font-weight:700;line-height:1}
-  button.vchip:active{background:var(--gold);color:var(--navy)}
-  /* compact verdict strip — replaces the full welcome card in photo views (phone only),
-     so the stage, both chip rails and the data card always fit above the app bar */
+     interface; a first-time client needs the verdict,not a paragraph) ------- */
+  .vchips{display:flex;gap:7px;flex-wrap:wrap;margin-top:9px}.vchip{display:flex;align-items:center;gap:7px;background:var(--cream2);border:1px solid var(--line);
+         border-radius:999px;padding:5px 14px;min-height:44px;font-size:var(--t12);font-weight:700;color:var(--mut);letter-spacing:.4px}.vchip .st{font-size:var(--t12);padding:2px 9px}button.vchip{font-family:inherit;cursor:pointer}button.vchip .go{font-size:var(--t16);color:var(--gold-d);font-weight:700;line-height:1}button.vchip:active{background:var(--gold);color:var(--navy)}/* compact verdict strip — replaces the full welcome card in photo views (phone only),so the stage,both chip rails and the data card always fit above the app bar */
   /* ------- app navigation: fixed bottom app bar (phone) / left sidebar (desktop) ------- */
   #appnav{position:fixed;left:0;right:0;bottom:0;z-index:60;display:flex;gap:2px;overflow-x:auto;
           background:rgba(13,19,32,.97);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);
           border-top:2.5px solid var(--gold);scrollbar-width:none;-webkit-overflow-scrolling:touch;
-          padding:6px calc(6px + var(--sar)) calc(6px + var(--sab)) calc(6px + var(--sal))}
-  #appnav::-webkit-scrollbar{display:none}
-  #appnav .tab{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
+          padding:6px calc(6px + var(--sar)) calc(6px + var(--sab)) calc(6px + var(--sal))}#appnav::-webkit-scrollbar{display:none}#appnav .tab{flex:0 0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;
        min-width:58px;min-height:54px;padding:6px 6px 5px;border:none;background:transparent;color:#9fb0c3;
-       font-family:inherit;font-weight:700;font-size:var(--t12);letter-spacing:.2px;cursor:pointer;border-radius:12px;white-space:nowrap}
-  #appnav .tab svg{width:23px;height:23px;flex:0 0 auto}
-  #appnav .tab .nl-f{display:none}
-  #appnav .tab.on{color:var(--gold);background:rgba(201,162,39,.14)}
-  #appnav .tab[data-page="main"]{position:sticky;left:0;z-index:2;background:var(--navy2);
-       box-shadow:3px 0 10px rgba(0,0,0,.35)}
-  #appnav .tab[data-page="main"].on{background:var(--navy2);box-shadow:inset 0 0 0 1.5px var(--gold),3px 0 10px rgba(0,0,0,.35)}
-  #navfade{position:fixed;right:0;bottom:0;width:36px;height:calc(var(--barh) + var(--sab));z-index:61;pointer-events:none;
-           background:linear-gradient(to right, rgba(16,24,39,0), var(--navy) 78%);transition:opacity .2s}
-  #navfade.off{opacity:0}
-  /* ------- photo stage ------- */
-  .stagebox{position:relative;margin:0 12px}
-  .stage{position:relative;border:1px solid var(--line);border-radius:14px;
+       font-family:inherit;font-weight:700;font-size:var(--t12);letter-spacing:.2px;cursor:pointer;border-radius:12px;white-space:nowrap}#appnav .tab svg{width:23px;height:23px;flex:0 0 auto}#appnav .tab .nl-f{display:none}#appnav .tab.on{color:var(--gold);background:rgba(201,162,39,.14)}#appnav .tab[data-page="main"]{position:sticky;left:0;z-index:2;background:var(--navy2);
+       box-shadow:3px 0 10px rgba(0,0,0,.35)}#appnav .tab[data-page="main"].on{background:var(--navy2);box-shadow:inset 0 0 0 1.5px var(--gold),3px 0 10px rgba(0,0,0,.35)}#navfade{position:fixed;right:0;bottom:0;width:36px;height:calc(var(--barh) + var(--sab));z-index:61;pointer-events:none;
+           background:linear-gradient(to right, rgba(16,24,39,0), var(--navy) 78%);transition:opacity .2s}#navfade.off{opacity:0}/* ------- photo stage ------- */
+  .stagebox{position:relative;margin:0 12px}.stage{position:relative;border:1px solid var(--line);border-radius:14px;
          overflow:hidden;background:#0d1420;touch-action:pan-y;user-select:none;-webkit-user-select:none;
-         aspect-ratio:4/3;max-height:60vh}
-  .wrap{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
-  .wrap img{position:absolute;left:10px;top:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:contain;pointer-events:none;background:#0d1420}
-  .spot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;
+         aspect-ratio:4/3;max-height:60vh}.wrap{position:absolute;inset:0;transform-origin:0 0;will-change:transform}.wrap img{position:absolute;left:10px;top:10px;width:calc(100% - 20px);height:calc(100% - 20px);object-fit:contain;pointer-events:none;background:#0d1420}.spot{position:absolute;width:44px;height:44px;margin:-22px 0 0 -22px;border-radius:50%;
         background:var(--navy);color:#fff;border:2.5px solid var(--gold);font-weight:700;font-size:var(--t16);
         display:flex;align-items:center;justify-content:center;cursor:pointer;z-index:5;
-        box-shadow:0 2px 8px rgba(0,0,0,.45);animation:pulse 2s infinite;font-family:inherit}
-  @keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,162,39,.5)}70%{box-shadow:0 0 0 11px rgba(201,162,39,0)}100%{box-shadow:0 0 0 0 rgba(201,162,39,0)}}
-  .framelabel{position:absolute;left:0;right:0;bottom:0;z-index:6;pointer-events:none;text-align:center;
+        box-shadow:0 2px 8px rgba(0,0,0,.45);animation:pulse 2s infinite;font-family:inherit}@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(201,162,39,.5)}70%{box-shadow:0 0 0 11px rgba(201,162,39,0)}100%{box-shadow:0 0 0 0 rgba(201,162,39,0)}}.framelabel{position:absolute;left:0;right:0;bottom:0;z-index:6;pointer-events:none;text-align:center;
               padding:8px calc(14px + var(--sar)) 8px calc(14px + var(--sal));
               font-size:var(--t14);color:#fff;font-weight:700;background:rgba(13,20,32,.85);
-              -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
-  /* ------- view-chip rails: ONE row, horizontally scrollable, never wrap ------- */
+              -webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}/* ------- view-chip rails: ONE row,horizontally scrollable,never wrap ------- */
   .chips{flex:0 0 auto;display:none;gap:8px;justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;
          padding:2px calc(12px + var(--sar)) 10px calc(12px + var(--sal));
-         scrollbar-width:none;-webkit-overflow-scrolling:touch}
-  .chips.show{display:flex}
-  .chips::-webkit-scrollbar{display:none}
-  .chip{flex:0 0 auto;white-space:nowrap;border:1.5px solid var(--gold-d);background:var(--cream2);color:var(--navy);
+         scrollbar-width:none;-webkit-overflow-scrolling:touch}.chips.show{display:flex}.chips::-webkit-scrollbar{display:none}.chip{flex:0 0 auto;white-space:nowrap;border:1.5px solid var(--gold-d);background:var(--cream2);color:var(--navy);
         transition:background .15s ease,color .15s ease}
-        font-size:var(--t14);font-weight:700;padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer;font-family:inherit}
-  .chip.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}
-  .chip.alt{border-color:var(--navy);background:#fff}
-  .chip.alt.on{background:var(--navy);color:#fff}
-  /* corner selector: the SELECTED corner's button carries its tire's
+        font-size:var(--t14);font-weight:700;padding:10px 14px;min-height:44px;border-radius:999px;cursor:pointer;font-family:inherit}.chip.on{background:var(--gold);border-color:var(--gold);color:var(--navy)}.chip.alt{border-color:var(--navy);background:#fff}.chip.alt.on{background:var(--navy);color:#fff}/* corner selector: the SELECTED corner's button carries its tire's
      status color (report bands) and keeps it while that corner is viewed */
-  .chip.on.st-good{background:var(--greenbg);border-color:var(--green);color:#17653a}
-  .chip.on.st-fair{background:var(--amberbg);border-color:var(--amber);color:#7d5a0a}
-  .chip.on.st-bad{background:#fbe9e7;border-color:#b3261e;color:#a31d16}
-  .chip.on.st-na{background:var(--graybg);border-color:#9aa3ad;color:#45536b}
-  /* scroll-hint fades on rails (classes toggled from scroll position) */
+  .chip.on.st-good{background:var(--greenbg);border-color:var(--green);color:#17653a}.chip.on.st-fair{background:var(--amberbg);border-color:var(--amber);color:#7d5a0a}.chip.on.st-bad{background:#fbe9e7;border-color:#b3261e;color:#a31d16}.chip.on.st-na{background:var(--graybg);border-color:#9aa3ad;color:#45536b}/* scroll-hint fades on rails (classes toggled from scroll position) */
   .rail.fr{-webkit-mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 26px),transparent 100%);
-           mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 26px),transparent 100%)}
-  .rail.fl{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 100%);
-           mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 100%)}
-  .rail.fl.fr{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%);
-           mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%)}
-  /* ------- info panel (data cards under the stage) ------- */
-  .secpanel{padding:2px 0 0}
-  .dcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:640px;margin:0 auto 9px}
-  .dcard-hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
-  .dcard-hd .t{font-weight:700;color:var(--navy);font-size:var(--t14);letter-spacing:.4px}
-  .drow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:var(--t14)}
-  .drow:last-child{border-bottom:none}
-  .drow .k{color:var(--mut)} .drow .v{font-weight:700;color:var(--navy);text-align:right}
-  .drow .v.big{font-size:var(--t20);font-family:'USAI Display',Arial,Helvetica,sans-serif}
-  .st{display:inline-block;padding:3px 10px;border-radius:999px;font-size:var(--t12);font-weight:700;letter-spacing:.8px;white-space:nowrap}
-  .st.good{background:var(--greenbg);color:var(--green)}
-  .st.amber{background:var(--amberbg);color:var(--amber)}
-  .st.gray{background:var(--graybg);color:var(--mut)}
-  .st.bad{background:#f9e9e7;color:#b02a20}
-  .ptitle{max-width:640px;margin:2px auto 8px;color:var(--navy);font-weight:700;font-size:var(--t14);letter-spacing:.8px;text-align:left}
-  .fluids{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;max-width:640px;margin:0 auto;
-          scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}
-  .fluids::-webkit-scrollbar{display:none}
-  .fcard{flex:1 1 0;min-width:112px;max-width:210px;background:#fff;border:1.5px solid var(--gold-d);border-radius:12px;padding:10px 11px;cursor:pointer;font-family:inherit;text-align:left}
-  .fcard .fn{font-weight:700;color:var(--navy);font-size:var(--t14)}
-  .fcard .fs{color:var(--green);font-weight:700;font-size:var(--t14);margin-top:2px}
-  .fcard .fh{color:var(--mut);font-size:var(--t12);margin-top:3px;line-height:1.4}
-  .codecard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:12px;padding:12px 14px;max-width:640px;margin:0 auto 9px}
-  .codecard .ch{display:flex;justify-content:space-between;align-items:center;gap:10px}
-  .codecard .code{font-weight:700;color:var(--navy);font-size:var(--t16);letter-spacing:.5px;font-family:'USAI Display',Arial,Helvetica,sans-serif}
-  .codecard .sys{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:1.4px;margin-top:1px}
-  .codecard .ttl{font-weight:700;color:var(--ink);font-size:var(--t14);margin-top:7px}
-  .codecard .txt{color:var(--mut);font-size:var(--t14);line-height:1.5;margin-top:3px}
-  .note{max-width:640px;margin:0 auto;color:var(--mut);font-size:var(--t14);line-height:1.5;background:var(--cream2);
-        border:1px solid var(--line);border-radius:12px;padding:11px 14px}
-  .note b{color:var(--navy)}
-  /* ------- scan: native systems list + original report ------- */
-  .sysrow{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:var(--t16)}
-  .sysrow:last-child{border-bottom:none}
-  .sysrow .nm{flex:1 1 auto;color:var(--ink);line-height:1.3}
-  .sysrow .okck{flex:0 0 auto;width:21px;height:21px;border-radius:50%;background:var(--green);color:#fff;
-        font-size:var(--t14);font-weight:700;display:flex;align-items:center;justify-content:center}
-  .sysrow .cnt0{flex:0 0 auto;font-weight:700;color:var(--navy);min-width:14px;text-align:right}
-  .sysrow.coded{background:var(--cream2);border-radius:8px;padding-left:8px;padding-right:8px}
-  .sysrow .cntpill{flex:0 0 auto;font-weight:700;font-size:var(--t14);padding:4px 10px;border-radius:999px;white-space:nowrap}
-  .sysrow .cntpill.amber{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}
-  .sysrow .cntpill.gray{background:var(--graybg);color:var(--mut);border:1px solid var(--line)}
-  .origbtns{display:flex;gap:8px;flex-wrap:nowrap;margin-top:9px}
-  .pgbtn{flex:1 1 0;border:1.5px solid var(--gold-d);background:var(--cream2);color:var(--navy);font-weight:700;
-        font-size:var(--t14);padding:12px 8px;min-height:44px;border-radius:999px;cursor:pointer;font-family:inherit;white-space:nowrap}
-  .pgbtn:active{background:var(--gold)}
-  /* ------- documents ------- */
+           mask-image:linear-gradient(to right,#000 0,#000 calc(100% - 26px),transparent 100%)}.rail.fl{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 100%);
+           mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 100%)}.rail.fl.fr{-webkit-mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%);
+           mask-image:linear-gradient(to right,transparent 0,#000 18px,#000 calc(100% - 26px),transparent 100%)}/* ------- info panel (data cards under the stage) ------- */
+  .secpanel{padding:2px 0 0}.dcard{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;max-width:640px;margin:0 auto 9px}.dcard-hd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}.dcard-hd .t{font-weight:700;color:var(--navy);font-size:var(--t14);letter-spacing:.4px}.drow{display:flex;justify-content:space-between;align-items:baseline;gap:12px;padding:5px 0;border-bottom:1px dashed var(--line);font-size:var(--t14)}.drow:last-child{border-bottom:none}.drow .k{color:var(--mut)}.drow .v{font-weight:700;color:var(--navy);text-align:right}.drow .v.big{font-size:var(--t20);font-family:'USAI Display',Arial,Helvetica,sans-serif}.st{display:inline-block;padding:3px 10px;border-radius:999px;font-size:var(--t12);font-weight:700;letter-spacing:.8px;white-space:nowrap}.st.good{background:var(--greenbg);color:var(--green)}.st.amber{background:var(--amberbg);color:var(--amber)}.st.gray{background:var(--graybg);color:var(--mut)}.st.bad{background:#f9e9e7;color:#b02a20}.ptitle{max-width:640px;margin:2px auto 8px;color:var(--navy);font-weight:700;font-size:var(--t14);letter-spacing:.8px;text-align:left}.fluids{display:flex;gap:8px;flex-wrap:nowrap;overflow-x:auto;max-width:640px;margin:0 auto;
+          scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px}.fluids::-webkit-scrollbar{display:none}.fcard{flex:1 1 0;min-width:112px;max-width:210px;background:#fff;border:1.5px solid var(--gold-d);border-radius:12px;padding:10px 11px;cursor:pointer;font-family:inherit;text-align:left}.fcard .fn{font-weight:700;color:var(--navy);font-size:var(--t14)}.fcard .fs{color:var(--green);font-weight:700;font-size:var(--t14);margin-top:2px}.fcard .fh{color:var(--mut);font-size:var(--t12);margin-top:3px;line-height:1.4}.codecard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:12px;padding:12px 14px;max-width:640px;margin:0 auto 9px}.codecard .ch{display:flex;justify-content:space-between;align-items:center;gap:10px}.codecard .code{font-weight:700;color:var(--navy);font-size:var(--t16);letter-spacing:.5px;font-family:'USAI Display',Arial,Helvetica,sans-serif}.codecard .sys{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:1.4px;margin-top:1px}.codecard .ttl{font-weight:700;color:var(--ink);font-size:var(--t14);margin-top:7px}.codecard .txt{color:var(--mut);font-size:var(--t14);line-height:1.5;margin-top:3px}.note{max-width:640px;margin:0 auto;color:var(--mut);font-size:var(--t14);line-height:1.5;background:var(--cream2);
+        border:1px solid var(--line);border-radius:12px;padding:11px 14px}.note b{color:var(--navy)}/* ------- scan: native systems list + original report ------- */
+  .sysrow{display:flex;align-items:center;gap:10px;padding:8px 0;border-bottom:1px dashed var(--line);font-size:var(--t16)}.sysrow:last-child{border-bottom:none}.sysrow .nm{flex:1 1 auto;color:var(--ink);line-height:1.3}.sysrow .okck{flex:0 0 auto;width:21px;height:21px;border-radius:50%;background:var(--green);color:#fff;
+        font-size:var(--t14);font-weight:700;display:flex;align-items:center;justify-content:center}.sysrow .cnt0{flex:0 0 auto;font-weight:700;color:var(--navy);min-width:14px;text-align:right}.sysrow.coded{background:var(--cream2);border-radius:8px;padding-left:8px;padding-right:8px}.sysrow .cntpill{flex:0 0 auto;font-weight:700;font-size:var(--t14);padding:4px 10px;border-radius:999px;white-space:nowrap}.sysrow .cntpill.amber{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}.sysrow .cntpill.gray{background:var(--graybg);color:var(--mut);border:1px solid var(--line)}.origbtns{display:flex;gap:8px;flex-wrap:nowrap;margin-top:9px}.pgbtn{flex:1 1 0;border:1.5px solid var(--gold-d);background:var(--cream2);color:var(--navy);font-weight:700;
+        font-size:var(--t14);padding:12px 8px;min-height:44px;border-radius:999px;cursor:pointer;font-family:inherit;white-space:nowrap}.pgbtn:active{background:var(--gold)}/* ------- documents ------- */
   .doc{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;
-       padding:12px 16px;max-width:640px;margin:0 auto 10px;border-left:5px solid var(--navy)}
-  .doc .ic{flex:0 0 auto;width:44px;height:44px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center}
-  .doc .inf{flex:1;min-width:0}
-  .doc .dt{font-weight:700;color:var(--navy);font-size:var(--t16)}
-  .doc .dd{color:var(--ink);font-size:var(--t14);margin-top:1px}
-  .doc .dm{color:var(--mut);font-size:var(--t12);margin-top:2px}
-  .doc .btn{flex:0 0 auto;background:var(--navy);color:#fff;font-weight:700;font-size:var(--t14);text-decoration:none;
-            padding:12px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--navy);white-space:nowrap}
-  /* ------- install instructions (header pill fallback, shown on demand) ------- */
+       padding:12px 16px;max-width:640px;margin:0 auto 10px;border-left:5px solid var(--navy)}.doc .ic{flex:0 0 auto;width:44px;height:44px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center}.doc .inf{flex:1;min-width:0}.doc .dt{font-weight:700;color:var(--navy);font-size:var(--t16)}.doc .dd{color:var(--ink);font-size:var(--t14);margin-top:1px}.doc .dm{color:var(--mut);font-size:var(--t12);margin-top:2px}.doc .btn{flex:0 0 auto;background:var(--navy);color:#fff;font-weight:700;font-size:var(--t14);text-decoration:none;
+            padding:12px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--navy);white-space:nowrap}/* ------- install instructions (header pill fallback,shown on demand) ------- */
   .insthow{display:none;background:var(--navy2);border:1px solid var(--gold-d);border-radius:10px;
-           padding:10px 12px;font-size:var(--t14);line-height:1.5;color:#fff;max-width:640px;margin:10px auto}
-  .insthow.show{display:block}
-  .insthow b{color:var(--gold)}
-  /* ------- documents action row: negotiation + share, first screen ------- */
-  .actrow{display:flex;gap:10px;max-width:640px;margin:10px auto 4px}
-  .actbtn{flex:1 1 0;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;
+           padding:10px 12px;font-size:var(--t14);line-height:1.5;color:#fff;max-width:640px;margin:10px auto}.insthow.show{display:block}.insthow b{color:var(--gold)}/* ------- documents action row: negotiation + share,first screen ------- */
+  .actrow{display:flex;gap:10px;max-width:640px;margin:10px auto 4px}.actbtn{flex:1 1 0;font-family:inherit;font-weight:700;font-size:15px;cursor:pointer;
           padding:8px 10px;min-height:48px;border-radius:999px;border:1.5px solid var(--navy);
-          background:#fff;color:var(--navy)}
-  .actbtn.gold{background:var(--gold);border-color:var(--gold-d)}
-  .actbtn:active{filter:brightness(.94)}
-  /* ------- audio summary card ------- */
+          background:#fff;color:var(--navy)}.actbtn.gold{background:var(--gold);border-color:var(--gold-d)}.actbtn:active{filter:brightness(.94)}/* ------- audio summary card ------- */
   .audiocard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);border-radius:14px;
-             padding:13px 14px;max-width:640px;margin:0 auto 10px}
-  .audiocard .at{font-weight:700;color:var(--navy);font-size:var(--t16)}
-  .audiocard .ax{color:var(--ink);font-size:var(--t14);margin-top:1px;line-height:1.45}
-  .audiocard audio{width:100%;margin-top:10px;height:44px;display:block}
-  /* ------- negotiation mode: one clean screen to show the seller ------- */
+             padding:13px 14px;max-width:640px;margin:0 auto 10px}.audiocard .at{font-weight:700;color:var(--navy);font-size:var(--t16)}.audiocard .ax{color:var(--ink);font-size:var(--t14);margin-top:1px;line-height:1.45}.audiocard audio{width:100%;margin-top:10px;height:44px;display:block}/* ------- negotiation mode: one clean screen to show the seller ------- */
   #neg{position:fixed;inset:0;z-index:95;background:var(--cream);transform:translateY(103%);
-       transition:transform .3s ease;display:flex;flex-direction:column;visibility:hidden}
-  #neg.open{transform:translateY(0);visibility:visible}
-  .neg-top{flex:0 0 auto;display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);
+       transition:transform .3s ease;display:flex;flex-direction:column;visibility:hidden}#neg.open{transform:translateY(0);visibility:visible}.neg-top{flex:0 0 auto;display:flex;align-items:center;gap:12px;background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);
            border-bottom:3px solid var(--gold);
-           padding:calc(10px + var(--sat)) calc(14px + var(--sar)) 10px calc(14px + var(--sal))}
-  .neg-back{flex:0 0 auto;background:var(--gold);color:var(--navy);border:1.5px solid var(--gold-d);
+           padding:calc(10px + var(--sat)) calc(14px + var(--sar)) 10px calc(14px + var(--sal))}.neg-back{flex:0 0 auto;background:var(--gold);color:var(--navy);border:1.5px solid var(--gold-d);
             font-family:inherit;font-weight:700;font-size:var(--t16);padding:11px 20px;min-height:48px;
-            border-radius:999px;cursor:pointer}
-  .neg-tt{color:#fff;font-weight:700;font-size:var(--t14);letter-spacing:1.6px}
-  .neg-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
-            padding:18px calc(16px + var(--sar)) calc(30px + var(--sab)) calc(16px + var(--sal))}
-  .neg-in{max-width:640px;margin:0 auto}
-  .neg-in h2{font-size:var(--t26);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}
-  .neg-loc{color:var(--mut);font-size:var(--t16);margin-top:4px}
-  .neg-verd{margin-top:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);
-            border-radius:14px;padding:8px 16px}
-  .neg-vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0}
-  .neg-vrow + .neg-vrow{border-top:1px dashed var(--line)}
-  .neg-vrow .k{font-size:var(--t14);font-weight:700;color:var(--mut);letter-spacing:.5px}
-  .neg-vrow .st{font-size:var(--t20);padding:8px 18px;font-family:'USAI Display',Arial,Helvetica,sans-serif}
-  .neg-sec{margin:24px 0 10px;font-size:var(--t16);font-weight:700;color:var(--navy);letter-spacing:.8px}
-  .neg-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}
-  .neg-item .nh{display:flex;gap:11px;align-items:center;margin-bottom:9px}
-  .neg-num{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;
-           border:2.5px solid var(--gold);font-weight:700;font-size:var(--t16);display:flex;align-items:center;justify-content:center}
-  .neg-item .nt{font-weight:700;font-size:var(--t16);color:var(--navy);line-height:1.25}
-  .neg-item img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#0d1420;border-radius:10px;display:block}
-  .neg-item .nc{font-size:var(--t16);line-height:1.5;color:var(--ink);margin-top:9px}
-  .neg-none{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
-            font-size:var(--t16);line-height:1.5;color:var(--ink)}
-  .neg-sum{display:block;text-align:center;background:var(--gold);color:var(--navy);font-weight:700;
+            border-radius:999px;cursor:pointer}.neg-tt{color:#fff;font-weight:700;font-size:var(--t14);letter-spacing:1.6px}.neg-body{flex:1 1 auto;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
+            padding:18px calc(16px + var(--sar)) calc(30px + var(--sab)) calc(16px + var(--sal))}.neg-in{max-width:640px;margin:0 auto}.neg-in h2{font-size:var(--t26);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}.neg-loc{color:var(--mut);font-size:var(--t16);margin-top:4px}.neg-verd{margin-top:16px;background:#fff;border:1px solid var(--line);border-left:5px solid var(--navy);
+            border-radius:14px;padding:8px 16px}.neg-vrow{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:9px 0}.neg-vrow + .neg-vrow{border-top:1px dashed var(--line)}.neg-vrow .k{font-size:var(--t14);font-weight:700;color:var(--mut);letter-spacing:.5px}.neg-vrow .st{font-size:var(--t20);padding:8px 18px;font-family:'USAI Display',Arial,Helvetica,sans-serif}.neg-sec{margin:24px 0 10px;font-size:var(--t16);font-weight:700;color:var(--navy);letter-spacing:.8px}.neg-item{background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:12px}.neg-item .nh{display:flex;gap:11px;align-items:center;margin-bottom:9px}.neg-num{flex:0 0 auto;width:36px;height:36px;border-radius:50%;background:var(--navy);color:#fff;
+           border:2.5px solid var(--gold);font-weight:700;font-size:var(--t16);display:flex;align-items:center;justify-content:center}.neg-item .nt{font-weight:700;font-size:var(--t16);color:var(--navy);line-height:1.25}.neg-item img{width:100%;aspect-ratio:4/3;object-fit:contain;background:#0d1420;border-radius:10px;display:block}.neg-item .nc{font-size:var(--t16);line-height:1.5;color:var(--ink);margin-top:9px}.neg-none{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;
+            font-size:var(--t16);line-height:1.5;color:var(--ink)}.neg-sum{display:block;text-align:center;background:var(--gold);color:var(--navy);font-weight:700;
            font-size:var(--t16);text-decoration:none;padding:16px 18px;min-height:56px;border-radius:999px;
-           border:1.5px solid var(--gold-d);margin-top:20px}
-  .neg-audio{margin-top:16px}
-  .neg-audio .audiocard{margin:0;max-width:none}
-  /* ------- verdict explanation sheet (same pattern as the finding sheet) ------- */
+           border:1.5px solid var(--gold-d);margin-top:20px}.neg-audio{margin-top:16px}.neg-audio .audiocard{margin:0;max-width:none}/* ------- verdict explanation sheet (same pattern as the finding sheet) ------- */
   #vsheet,#asheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
          border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35);transform:translateY(105%);
          transition:transform .28s ease;z-index:85;max-height:82vh;display:flex;flex-direction:column;
-         padding:0 var(--sar) var(--sab) var(--sal)}
-  #vsheet.open,#asheet.open{transform:translateY(0)}
-  #vsheet .hd,#asheet .hd{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}
-  #vsheet h2,#asheet h2{font-size:var(--t16);color:var(--navy);flex:1;line-height:1.25}
-  #vsheet .x,#asheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;
-            font-size:var(--t16);cursor:pointer;color:var(--navy);font-family:inherit}
-  #vsheet .bd,#asheet .bd{padding:6px 18px 4px;overflow-y:auto}
-  #vsheet .bd p{font-size:var(--t16);line-height:1.55;color:var(--ink)}
-  .vbul{list-style:none}
-  .vbul li{font-size:var(--t16);line-height:1.5;color:var(--ink);padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed var(--line)}
-  .vbul li:last-child{border-bottom:none}
-  .vbul li::before{content:"";position:absolute;left:2px;top:15px;width:9px;height:9px;border-radius:50%;background:var(--gold)}
-  #vsheet .gotit{margin:12px 16px calc(16px + var(--sab));background:var(--gold);color:var(--navy);
+         padding:0 var(--sar) var(--sab) var(--sal)}#vsheet.open,#asheet.open{transform:translateY(0)}#vsheet .hd,#asheet .hd{display:flex;align-items:center;gap:10px;padding:14px 16px 6px}#vsheet h2,#asheet h2{font-size:var(--t16);color:var(--navy);flex:1;line-height:1.25}#vsheet .x,#asheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:44px;height:44px;border-radius:50%;
+            font-size:var(--t16);cursor:pointer;color:var(--navy);font-family:inherit}#vsheet .bd,#asheet .bd{padding:6px 18px 4px;overflow-y:auto}#vsheet .bd p{font-size:var(--t16);line-height:1.55;color:var(--ink)}.vbul{list-style:none}.vbul li{font-size:var(--t16);line-height:1.5;color:var(--ink);padding:7px 0 7px 24px;position:relative;border-bottom:1px dashed var(--line)}.vbul li:last-child{border-bottom:none}.vbul li::before{content:"";position:absolute;left:2px;top:15px;width:9px;height:9px;border-radius:50%;background:var(--gold)}#vsheet .gotit{margin:12px 16px calc(16px + var(--sab));background:var(--gold);color:var(--navy);
             border:1.5px solid var(--gold-d);font-family:inherit;font-weight:700;font-size:var(--t16);
-            padding:13px 20px;min-height:50px;border-radius:999px;cursor:pointer}
-  /* ------- share toast ------- */
+            padding:13px 20px;min-height:50px;border-radius:999px;cursor:pointer}/* ------- share toast ------- */
   #toast{position:fixed;left:50%;bottom:calc(var(--barh) + var(--sab) + 18px);transform:translate(-50%,16px);
          background:var(--navy);color:#fff;font-size:var(--t16);font-weight:700;padding:13px 20px;border-radius:999px;
          border:1.5px solid var(--gold);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:96;
-         max-width:calc(100vw - 32px);text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}
-  #toast.on{opacity:1;transform:translate(-50%,0)}
-  @media (min-width:1024px){
-    #toast{bottom:34px}
-  }
-  /* ------- header controls: text size (A+) + language (EN/ES) ------- */
-  header{flex-wrap:wrap}
-  .hctlrow{flex:0 0 auto;display:flex;gap:6px;align-items:center}
-  .hctl{min-width:44px;min-height:44px;padding:6px 9px;background:transparent;color:var(--gold);
+         max-width:calc(100vw - 32px);text-align:center;box-shadow:0 6px 24px rgba(0,0,0,.35)}#toast.on{opacity:1;transform:translate(-50%,0)}@media (min-width:1024px){#toast{bottom:34px}
+  }/* ------- header controls: text size (A+) + language (EN/ES) ------- */
+  header{flex-wrap:wrap}.hctlrow{flex:0 0 auto;display:flex;gap:6px;align-items:center}.hctl{min-width:44px;min-height:44px;padding:6px 9px;background:transparent;color:var(--gold);
         border:1.5px solid var(--gold);border-radius:999px;font-family:inherit;font-weight:700;
-        font-size:13px;cursor:pointer;white-space:nowrap}
-  .hctl.on{background:var(--gold);color:var(--navy)}
-  .hctl:active{background:rgba(201,162,39,.18)}
-  /* ------- confidence mini gauge — the PDF gauge's little brother ------- */
-  .vchip .gauge{flex:0 0 auto;display:block}
-  /* ------- urgency chips (from the report's Action Plan) ------- */
+        font-size:13px;cursor:pointer;white-space:nowrap}.hctl.on{background:var(--gold);color:var(--navy)}.hctl:active{background:rgba(201,162,39,.18)}/* ------- confidence mini gauge — the PDF gauge's little brother ------- */
+  .vchip .gauge{flex:0 0 auto;display:block}/* ------- urgency chips (from the report's Action Plan) ------- */
   .urg{display:inline-block;padding:4px 12px;border-radius:999px;font-size:var(--t12);font-weight:700;
-       letter-spacing:.6px;white-space:nowrap}
-  .urg.now{background:var(--amber);color:#fff}
-  .urg.soon{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}
-  .urg.watch{background:var(--graybg);color:var(--mut);border:1px solid var(--line)}
-  .urgrow{margin-top:8px}
-  /* ------- engine cold-start video (Engine view, only when the job has one) ------- */
-  .videocard{background:#0d1420;border-radius:14px;max-width:640px;margin:0 auto 10px;overflow:hidden}
-  .videocard .vt{color:#fff;font-weight:700;font-size:var(--t14);padding:10px 16px 2px;letter-spacing:.4px}
-  .videocard .vx{color:#c7d0dd;font-size:var(--t12);line-height:1.45;padding:0 16px 10px}
-  .videocard video{width:100%;display:block;aspect-ratio:16/9;background:#000}
-  /* ------- videos section (extra section carrying video entries): the caption sits BELOW each video ------- */
-  .vidwrap{max-width:640px;margin:0 auto 16px}
-  .vidwrap video{width:100%;display:block;border-radius:12px;background:#000;aspect-ratio:16/9}
-  .vidcap{max-width:760px;margin:9px auto 0;padding:0 8px;font-size:var(--t14);line-height:1.5;color:var(--ink);text-align:center}
-  /* bottom sheet — slides like an app sheet; bottom padding clears the gesture bar / home indicator */
+       letter-spacing:.6px;white-space:nowrap}.urg.now{background:var(--amber);color:#fff}.urg.soon{background:var(--amberbg);color:var(--amber);border:1px solid var(--amber)}.urg.watch{background:var(--graybg);color:var(--mut);border:1px solid var(--line)}.urgrow{margin-top:8px}/* ------- engine cold-start video (Engine view,only when the job has one) ------- */
+  .videocard{background:#0d1420;border-radius:14px;max-width:640px;margin:0 auto 10px;overflow:hidden}.videocard .vt{color:#fff;font-weight:700;font-size:var(--t14);padding:10px 16px 2px;letter-spacing:.4px}.videocard .vx{color:#c7d0dd;font-size:var(--t12);line-height:1.45;padding:0 16px 10px}.videocard video{width:100%;display:block;aspect-ratio:16/9;background:#000}/* ------- videos section (extra section carrying video entries): the caption sits BELOW each video ------- */
+  .vidwrap{max-width:640px;margin:0 auto 16px}.vidwrap video{width:100%;display:block;border-radius:12px;background:#000;aspect-ratio:16/9}.vidcap{max-width:760px;margin:9px auto 0;padding:0 8px;font-size:var(--t14);line-height:1.5;color:var(--ink);text-align:center}/* bottom sheet — slides like an app sheet; bottom padding clears the gesture bar / home indicator */
   #sheet{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:3px solid var(--gold);
          border-radius:16px 16px 0 0;box-shadow:0 -6px 30px rgba(0,0,0,.35);transform:translateY(105%);
          transition:transform .28s ease;z-index:80;max-height:82vh;display:flex;flex-direction:column;
-         padding:0 var(--sar) var(--sab) var(--sal)}
-  #sheet.open{transform:translateY(0)}
-  #sheet .hd{display:flex;align-items:center;gap:10px;padding:12px 16px 8px}
-  #sheet .num{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;
-              border:2.5px solid var(--gold);font-weight:700;display:flex;align-items:center;justify-content:center}
-  #sheet h2{font-size:var(--t16);color:var(--navy);flex:1}
-  #sheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:40px;height:40px;border-radius:50%;
-            font-size:var(--t16);cursor:pointer;color:var(--navy);font-family:inherit}
-  #sheet img{width:100%;aspect-ratio:4/3;max-height:52vh;object-fit:contain;display:block;background:#0d1420}
-  #sheet .cap{padding:10px 16px calc(16px + var(--sab));color:var(--ink);font-size:var(--t14);line-height:1.45;overflow-y:auto}
-  #sheet .cap .tag{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:1.2px;display:block;margin-bottom:3px}
-  #scrim{position:fixed;inset:0;background:rgba(10,15,25,.45);opacity:0;pointer-events:none;transition:opacity .28s;z-index:70}
-  #scrim.on{opacity:1;pointer-events:auto}
-  /* ------- phone: full-bleed — the client's screen is filled edge to edge ------- */
-  @media (max-width:560px){
-    header{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}
-      .stagebox{margin:0}
-    .stage{border-left:none;border-right:none;border-radius:0}
-    .framelabel{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
-    .chips{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
-  }
-  /* ------- desktop: the same app, as a desktop app — left sidebar, wide stage ------- */
-  @media (min-width:1024px){
-    #app{display:flex;flex-direction:row}
-    #side{flex:0 0 278px;width:278px;background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);overflow-y:auto;overscroll-behavior:contain;position:sticky;top:0;height:100dvh;align-self:flex-start;
-          padding-top:var(--sat);padding-left:var(--sal)}
-    header{border-bottom:none;padding-bottom:2px}
-    #appnav{position:static;flex-direction:column;align-items:stretch;overflow:visible;gap:4px;
-            background:transparent;border-top:none;padding:10px 12px calc(16px + var(--sab))}
-    #appnav .tab{flex-direction:row;justify-content:flex-start;gap:12px;min-width:0;min-height:48px;width:100%;
-            padding:10px 14px;font-size:var(--t14);letter-spacing:0;color:#c7d0dd;border-radius:12px}
-    #appnav .tab svg{width:22px;height:22px}
-    #appnav .tab .nl-s{display:none}
-    #appnav .tab .nl-f{display:inline}
-    #appnav .tab.on{background:var(--gold);color:var(--navy)}
-    #appnav .tab[data-page="main"]{position:static;background:transparent;box-shadow:none}
-    #appnav .tab[data-page="main"].on{background:var(--gold);box-shadow:none}
-    #navfade{display:none}
-    #main{padding-top:0;padding-bottom:28px}
-    .stagebox{margin:12px 18px 0}
-    .stage{border-radius:14px;max-height:66vh}
-    .framelabel{padding:8px 18px}
-    .chips{padding-left:18px;padding-right:18px}
-    .dcard,.codecard,.note,.fluids{max-width:780px}
-  }
-
-
-  /* ------- photo stage v2: caption below, arrows-only navigation ------- */
-  .stagecap{max-width:760px;margin:9px auto 0;padding:0 16px;font-size:var(--t14);line-height:1.5;color:var(--ink);text-align:center}
-  .stagecap b{color:var(--gold-d)}
-  .stagenav{display:flex;align-items:center;justify-content:center;gap:16px;padding:9px 0 3px}
-  .stagenav.off{display:none}
-  .navbtn{font-family:inherit;font-weight:700;font-size:var(--t14);cursor:pointer;min-height:44px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--gold-d);background:var(--gold);color:var(--navy)}
-  .navbtn:active{filter:brightness(.94)}
-  .navbtn.dim{opacity:.32;background:var(--cream2);border-color:var(--line);color:var(--mut)}
-  .posctr{font-weight:700;color:var(--mut);font-size:var(--t14);min-width:56px;text-align:center}
-  .backrow{display:flex;justify-content:center;padding:8px 0 0}
-  .sumcard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 14px;max-width:640px;margin:12px auto 9px}
-  .sumcard .sum-t{font-weight:700;color:var(--navy);font-size:var(--t12);letter-spacing:1.2px;margin-bottom:4px}
-  .sumcard .sum-x{color:var(--ink);font-size:var(--t14);line-height:1.55}
-  .asitem{display:flex;gap:11px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:9px;cursor:pointer;font-family:inherit}
-  .asitem .neg-num{width:32px;height:32px;font-size:var(--t14)}
-  .asitem .at-t{font-weight:700;color:var(--navy);font-size:var(--t14);line-height:1.3}
-  .asitem .at-s{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:.6px;margin-top:2px}
-  .asitem img{flex:0 0 auto;width:64px;height:48px;object-fit:cover;border-radius:8px;background:#0d1420}
-  @media (min-width:1024px){ .sumcard{max-width:780px} }
-  /* ------- landing flow: hero + stacked sections, the document scrolls ------- */
-  html{scroll-behavior:smooth}
-  #flow{padding-bottom:8px}
-  .sec{padding:18px 0 8px;max-width:1080px;margin:0 auto}
-  .sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
-            padding:0 calc(14px + var(--sar)) 0 calc(14px + var(--sal));margin-bottom:9px}
-  .sec-head .st-t{font-weight:700;color:var(--navy);font-size:var(--t14);letter-spacing:1.2px;text-transform:uppercase}
-  .sec-link{font-size:var(--t12);font-weight:700;color:var(--gold-d);text-decoration:none;white-space:nowrap;letter-spacing:.4px;padding:6px 0}
-  .secbody{padding:0 calc(12px + var(--sar)) 0 calc(12px + var(--sal))}
-  .stagebox.off{display:none}
-  #appnav .tab{text-decoration:none}
-  /* hero — the whole story on the first screen, in a deliberately smaller
-     format than the rest of the page: compact type and spacing up top, only
+         padding:0 var(--sar) var(--sab) var(--sal)}#sheet.open{transform:translateY(0)}#sheet .hd{display:flex;align-items:center;gap:10px;padding:12px 16px 8px}#sheet .num{flex:0 0 auto;width:32px;height:32px;border-radius:50%;background:var(--navy);color:#fff;
+              border:2.5px solid var(--gold);font-weight:700;display:flex;align-items:center;justify-content:center}#sheet h2{font-size:var(--t16);color:var(--navy);flex:1}#sheet .x{flex:0 0 auto;background:var(--cream2);border:1px solid var(--line);width:40px;height:40px;border-radius:50%;
+            font-size:var(--t16);cursor:pointer;color:var(--navy);font-family:inherit}#sheet img{width:100%;aspect-ratio:4/3;max-height:52vh;object-fit:contain;display:block;background:#0d1420}#sheet .cap{padding:10px 16px calc(16px + var(--sab));color:var(--ink);font-size:var(--t14);line-height:1.45;overflow-y:auto}#sheet .cap .tag{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:1.2px;display:block;margin-bottom:3px}#scrim{position:fixed;inset:0;background:rgba(10,15,25,.45);opacity:0;pointer-events:none;transition:opacity .28s;z-index:70}#scrim.on{opacity:1;pointer-events:auto}/* ------- phone: full-bleed — the client's screen is filled edge to edge ------- */
+  @media (max-width:560px){header{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}.stagebox{margin:0}.stage{border-left:none;border-right:none;border-radius:0}.framelabel{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}.chips{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
+  }/* ------- desktop: the same app,as a desktop app — left sidebar,wide stage ------- */
+  @media (min-width:1024px){#app{display:flex;flex-direction:row}#side{flex:0 0 278px;width:278px;background:linear-gradient(180deg,#16233a 0%,#0d1522 100%);overflow-y:auto;overscroll-behavior:contain;position:sticky;top:0;height:100dvh;align-self:flex-start;
+          padding-top:var(--sat);padding-left:var(--sal)}header{border-bottom:none;padding-bottom:2px}#appnav{position:static;flex-direction:column;align-items:stretch;overflow:visible;gap:4px;
+            background:transparent;border-top:none;padding:10px 12px calc(16px + var(--sab))}#appnav .tab{flex-direction:row;justify-content:flex-start;gap:12px;min-width:0;min-height:48px;width:100%;
+            padding:10px 14px;font-size:var(--t14);letter-spacing:0;color:#c7d0dd;border-radius:12px}#appnav .tab svg{width:22px;height:22px}#appnav .tab .nl-s{display:none}#appnav .tab .nl-f{display:inline}#appnav .tab.on{background:var(--gold);color:var(--navy)}#appnav .tab[data-page="main"]{position:static;background:transparent;box-shadow:none}#appnav .tab[data-page="main"].on{background:var(--gold);box-shadow:none}#navfade{display:none}#main{padding-top:0;padding-bottom:28px}.stagebox{margin:12px 18px 0}.stage{border-radius:14px;max-height:66vh}.framelabel{padding:8px 18px}.chips{padding-left:18px;padding-right:18px}.dcard,.codecard,.note,.fluids{max-width:780px}
+  }/* ------- photo stage v2: caption below,arrows-only navigation ------- */
+  .stagecap{max-width:760px;margin:9px auto 0;padding:0 16px;font-size:var(--t14);line-height:1.5;color:var(--ink);text-align:center}.stagecap b{color:var(--gold-d)}.stagenav{display:flex;align-items:center;justify-content:center;gap:16px;padding:9px 0 3px}.stagenav.off{display:none}.navbtn{font-family:inherit;font-weight:700;font-size:var(--t14);cursor:pointer;min-height:44px;padding:10px 20px;border-radius:999px;border:1.5px solid var(--gold-d);background:var(--gold);color:var(--navy)}.navbtn:active{filter:brightness(.94)}.navbtn.dim{opacity:.32;background:var(--cream2);border-color:var(--line);color:var(--mut)}.posctr{font-weight:700;color:var(--mut);font-size:var(--t14);min-width:56px;text-align:center}.backrow{display:flex;justify-content:center;padding:8px 0 0}.sumcard{background:#fff;border:1px solid var(--line);border-left:5px solid var(--gold);border-radius:12px;padding:12px 14px;max-width:640px;margin:12px auto 9px}.sumcard .sum-t{font-weight:700;color:var(--navy);font-size:var(--t12);letter-spacing:1.2px;margin-bottom:4px}.sumcard .sum-x{color:var(--ink);font-size:var(--t14);line-height:1.55}.asitem{display:flex;gap:11px;align-items:center;width:100%;text-align:left;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 12px;margin-bottom:9px;cursor:pointer;font-family:inherit}.asitem .neg-num{width:32px;height:32px;font-size:var(--t14)}.asitem .at-t{font-weight:700;color:var(--navy);font-size:var(--t14);line-height:1.3}.asitem .at-s{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:.6px;margin-top:2px}.asitem img{flex:0 0 auto;width:64px;height:48px;object-fit:cover;border-radius:8px;background:#0d1420}@media (min-width:1024px){.sumcard{max-width:780px} }/* ------- landing flow: hero + stacked sections,the document scrolls ------- */
+  html{scroll-behavior:smooth}#flow{padding-bottom:8px}.sec{padding:18px 0 8px;max-width:1080px;margin:0 auto}.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+            padding:0 calc(14px + var(--sar)) 0 calc(14px + var(--sal));margin-bottom:9px}.sec-head .st-t{font-weight:700;color:var(--navy);font-size:var(--t14);letter-spacing:1.2px;text-transform:uppercase}.sec-link{font-size:var(--t12);font-weight:700;color:var(--gold-d);text-decoration:none;white-space:nowrap;letter-spacing:.4px;padding:6px 0}.secbody{padding:0 calc(12px + var(--sar)) 0 calc(12px + var(--sal))}.stagebox.off{display:none}#appnav .tab{text-decoration:none}/* hero — the whole story on the first screen,in a deliberately smaller
+     format than the rest of the page: compact type and spacing up top,only
      the buttons that explain (verdict chips) or act (seller / share) */
-  #hero{max-width:760px;margin:0 auto;padding:10px calc(14px + var(--sar)) 2px calc(14px + var(--sal))}
-  #hero .h-yr{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:2px}
-  #hero h1{font-size:var(--t20);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}
-  #hero .h-render{display:block;width:100%;height:140px;object-fit:contain;background:#fff;
-                  border:1px solid var(--line);border-radius:12px;margin:7px 0 5px;padding:4px;box-sizing:border-box}
-  #hero .h-loc{color:var(--mut);font-size:var(--t12)}
-  #hero .vchips{margin-top:8px}
-  /* section-page slim bar: back to the main page + the car, one line */
+  #hero{max-width:760px;margin:0 auto;padding:10px calc(14px + var(--sar)) 2px calc(14px + var(--sal))}#hero .h-yr{color:var(--gold-d);font-weight:700;font-size:var(--t12);letter-spacing:2px}#hero h1{font-size:var(--t20);color:var(--navy);line-height:1.15;font-family:'USAI Display',Arial,Helvetica,sans-serif;letter-spacing:.2px}#hero .h-render{display:block;width:100%;height:140px;object-fit:contain;background:#fff;
+                  border:1px solid var(--line);border-radius:12px;margin:7px 0 5px;padding:4px;box-sizing:border-box}#hero .h-loc{color:var(--mut);font-size:var(--t12)}#hero .vchips{margin-top:8px}/* section-page slim bar: back to the main page + the car,one line */
   .backbar{flex:0 0 100%;display:flex;align-items:center;justify-content:space-between;gap:10px;
-           border-top:1px solid rgba(201,162,39,.35);margin-top:7px;padding-top:5px}
-  .backbar .backlink{color:var(--gold);font-weight:700;font-size:var(--t14);text-decoration:none;white-space:nowrap;padding:7px 2px}
-  .backbar .carline{color:#c7d0dd;font-size:var(--t12);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-  @media (max-width:1023px){
-    header{position:fixed;top:0;left:0;right:0;z-index:64}
-  }
-  @media (max-width:560px){
-    .secbody{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}
-    .sec-head{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}
-    #hero{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}
-  }
-  @media (min-width:1024px){
-    #hero{max-width:860px;padding-top:16px}
-    #hero .h-render{height:150px}
-    #hero h1{font-size:var(--t26)}
-    .sec[data-id="documents"] .secbody{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
-    .sec[data-id="documents"] .doc,
-    .sec[data-id="documents"] .audiocard{margin:0;max-width:none}
+           border-top:1px solid rgba(201,162,39,.35);margin-top:7px;padding-top:5px}.backbar .backlink{color:var(--gold);font-weight:700;font-size:var(--t14);text-decoration:none;white-space:nowrap;padding:7px 2px}.backbar .carline{color:#c7d0dd;font-size:var(--t12);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media (max-width:1023px){header{position:fixed;top:0;left:0;right:0;z-index:64}
+  }@media (max-width:560px){.secbody{padding-left:calc(8px + var(--sal));padding-right:calc(8px + var(--sar))}.sec-head{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}#hero{padding-left:calc(10px + var(--sal));padding-right:calc(10px + var(--sar))}
+  }@media (min-width:1024px){#hero{max-width:860px;padding-top:16px}#hero .h-render{height:150px}#hero h1{font-size:var(--t26)}.sec[data-id="documents"] .secbody{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}.sec[data-id="documents"] .doc,.sec[data-id="documents"] .audiocard{margin:0;max-width:none}
   }
 </style>
 <style id="sample-hero-v1">
@@ -435,7 +174,24 @@
 @media(max-width:1023px){#appnav .tab{flex-direction:column;justify-content:center;gap:3px;min-width:58px;min-height:54px;padding:6px 6px 5px}#appnav .tab .nl-f{display:none}#appnav .tab .nl-s{display:inline;font-size:10px;font-weight:600}}
 @media(min-width:1024px){#appnav{position:static;display:flex;flex-direction:column;gap:2px;overflow:visible;background:transparent;border:none;padding:10px}#appnav .tab{flex-direction:row;justify-content:flex-start;min-width:0;min-height:44px;padding:10px 12px;border-radius:10px}}
 </style>
-<style id="bottom-nav-fix">#appnav{z-index:1000!important}.brb-bar{display:none!important}@media(max-width:1023px){#appnav{display:flex!important;position:fixed!important;left:0;right:0;bottom:0}body{padding-bottom:78px}}</style></head>
+<style id="bottom-nav-fix">#appnav{z-index:1000!important}.brb-bar{display:none!important}@media(max-width:1023px){#appnav{display:flex!important;position:fixed!important;left:0;right:0;bottom:0}body{padding-bottom:78px}}</style><style id="docs-header-unify-v300">
+header .hbrand{flex:1 1 auto;min-width:0}
+header .brand{font-weight:700;font-size:14px;letter-spacing:.4px;white-space:nowrap}
+header .brand span{color:var(--gold)}
+header .sub{font-size:12px;letter-spacing:1px;color:#aeb9c9;margin-top:1px;white-space:nowrap}
+header .instbtn{font-size:13px;white-space:nowrap}
+.sec-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.sec-head .st-t{font-weight:700;color:var(--navy);font-size:14px;letter-spacing:1.2px;text-transform:uppercase}
+.doc{display:flex;gap:12px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 16px;max-width:640px;margin:0 auto 10px;border-left:5px solid var(--navy)}
+.doc .ic{flex:0 0 auto;width:44px;height:44px;border-radius:10px;background:var(--navy);display:flex;align-items:center;justify-content:center}
+.doc .inf{flex:1;min-width:0}
+.doc .dt{font-weight:700;color:var(--navy);font-size:16px}
+.doc .dd{color:var(--ink);font-size:14px;margin-top:1px}
+.doc .dm{color:var(--mut);font-size:12px;margin-top:2px}
+.doc .btn{flex:0 0 auto;background:var(--navy);color:#fff;font-weight:700;font-size:14px;text-decoration:none;padding:12px 18px;min-height:44px;border-radius:999px;border:1.5px solid var(--navy);white-space:nowrap;display:inline-flex;align-items:center;justify-content:center}
+.audiocard .at{font-weight:700;color:var(--navy);font-size:16px}
+.audiocard .ax{color:var(--ink);font-size:14px;margin-top:1px;line-height:1.45}
+</style></head>
 <body><style>.brb-top{margin:0;padding:10px 14px;background:#101827}.brb-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:10px 22px;border-radius:10px;background:#E11D2E;color:#fff;font-weight:700;text-decoration:none;font-family:inherit}</style><p class="brb-top"><a class="brb-btn" href="https://www.usautoinspection.com/book/">Book</a></p>
 <div id="app">
   <aside id="side">
@@ -524,7 +280,7 @@ const SUMMARIES = {"exterior": "The white body is straight and clean all around,
 const CORNERS = [{"id": "FL", "name": "Front driver", "tread": "5.5/32″", "pad": "8 mm", "chip": "REPLACE SOON", "chipClass": "fair", "photos": {"wheel": "tires-fl-wheel.jpg", "dot": "tires-fl-dot.jpg", "gauge": "tires-fl-gauge.jpg", "rotor": "tires-fl-brake.jpg"}}, {"id": "FR", "name": "Front passenger", "tread": "5.5/32″", "pad": "8 mm", "chip": "REPLACE SOON", "chipClass": "fair", "photos": {"wheel": "tires-fr-wheel.jpg", "dot": "tires-fr-dot.jpg", "gauge": "tires-fr-gauge.jpg"}}, {"id": "LR", "name": "Rear driver", "tread": "3.5/32″", "pad": "8 mm", "chip": "REPLACE NOW", "chipClass": "bad", "photos": {"wheel": "tires-lr-wheel.jpg", "dot": "tires-lr-dot.jpg", "gauge": "tires-lr-gauge.jpg", "rotor": "tires-lr-brake.jpg"}}, {"id": "RR", "name": "Rear passenger", "tread": "5/32″", "pad": "8 mm", "chip": "REPLACE SOON", "chipClass": "fair", "photos": {"wheel": "tires-rr-wheel.jpg", "dot": "tires-rr-dot.jpg", "gauge": "tires-rr-gauge.jpg"}}];
 const CODES = [{"code": "TPMS", "sys": "TIRE PRESSURE · ALL FOUR CORNERS", "st": "STORED", "cls": "gray", "ttl": "Tire-pressure soft warnings on all four corners", "txt": "The car recorded low-pressure soft warnings on each corner in the days around the inspection — pressure drifted below the car's comfort line, consistent with an aged tire set sitting at a dealer. Pressures were not measured at this inspection."}, {"code": "KEY", "sys": "VEHICLE ACCESS", "st": "STORED", "cls": "gray", "ttl": "“Key missing in drive” notice, December 11", "txt": "Recorded while the car was being moved during the inspection appointment. It ties to the key situation in Item 6, not to a fault."}, {"code": "CAMERA", "sys": "DRIVER ASSISTANCE", "st": "STORED", "cls": "gray", "ttl": "“Camera blocked / Autopilot limited” notice, December 11", "txt": "A stored notice from the morning of the inspection. At inspection, every camera showed a live image and the Driver Assist screen reported both computers NOMINAL with all cameras green."}];
 const SYSTEMS = [["Service alerts", 0], ["High-voltage battery", 0], ["Charging system", 0], ["Driver assistance", 0], ["Steering", 0], ["Low-voltage battery", 0], ["High-voltage interlock", 0], ["HomeLink", 0], ["Body and seats", 0], ["Maintenance summary", 0], ["Wheel configuration", 0], ["Self-driving", 0], ["Cameras", 0], ["Tire pressure monitoring", 1, "STORED", "gray"]];
-const DOCS = [{"t": "Inspection Report", "d": "The full pre-purchase inspection report", "m": "PDF · 46 pages · 7.9 MB", "u": "assets/2021-Tesla-Model-Y-Long-Range-Inspection-Report-Customer-Customer.pdf"}, {"t": "1-Page Summary", "d": "The one-page summary of this inspection", "m": "PDF · 1 page", "u": "assets/2021-Tesla-Model-Y-Long-Range-1-Page-Summary-Customer-Customer.pdf"}];
+const DOCS = [{"t": "Inspection Report", "d": "The full pre-purchase inspection report", "m": "PDF · 46 pages · Sample copy — client, dealer and VIN hidden", "u": "assets/2021-Tesla-Model-Y-Long-Range-Inspection-Report-Customer-Customer.pdf"}, {"t": "1-Page Summary", "d": "The one-page summary of this inspection", "m": "PDF · 1 page · Sample copy — client, dealer and VIN hidden", "u": "assets/2021-Tesla-Model-Y-Long-Range-1-Page-Summary-Customer-Customer.pdf"}];
 const GALLERY = [{"sec": 4, "title": "Documents — Vehicle Listing Verification", "photos": []}, {"sec": 11, "title": "Exterior", "photos": [{"f": "exterior-front-three-quarter-passenger.jpg", "n": 21, "cap": "Front three-quarter view, passenger side"}, {"f": "exterior-front-view.jpg", "n": 22, "cap": "Front view"}, {"f": "exterior-front-three-quarter-driver.jpg", "n": 23, "cap": "Front three-quarter view, driver side"}, {"f": "exterior-driver-side-profile.jpg", "n": 24, "cap": "Driver side profile"}, {"f": "exterior-passenger-side-profile.jpg", "n": 25, "cap": "Passenger side profile"}, {"f": "exterior-paint-chip-rear-hatch.jpg", "n": 29, "cap": "Paint chip at the rear hatch and bumper seam, driver side (Item 8)"}, {"f": "exterior-cover-front-trunk-open.jpg", "n": 1, "cap": "The Model Y at the seller with the front trunk open — cover photo"}]}, {"sec": 12, "title": "Interior", "photos": [{"f": "interior-front-cabin-driver.jpg", "n": 30, "cap": "Front cabin from the driver door — white seats, steering wheel and center screen"}, {"f": "interior-front-cabin-passenger.jpg", "n": 31, "cap": "Front cabin from the passenger door"}, {"f": "interior-driver-seat.jpg", "n": 32, "cap": "Driver seat and front cabin"}, {"f": "interior-cockpit.jpg", "n": 33, "cap": "Cockpit — steering wheel and center touchscreen"}, {"f": "interior-front-passenger-door.jpg", "n": 34, "cap": "Front passenger door panel"}, {"f": "interior-front-driver-door.jpg", "n": 35, "cap": "Front driver door panel"}, {"f": "interior-rear-seats.jpg", "n": 36, "cap": "Rear seats, white upholstery"}, {"f": "interior-rear-seats-passenger.jpg", "n": 37, "cap": "Rear seats from the passenger side"}, {"f": "interior-rear-seats-driver.jpg", "n": 38, "cap": "Rear seats from the driver side"}, {"f": "interior-rear-door-passenger.jpg", "n": 39, "cap": "Rear door panel, passenger side"}, {"f": "interior-rear-door-driver.jpg", "n": 40, "cap": "Rear door panel, driver side — scuffs visible on the door edge"}, {"f": "interior-glass-roof.jpg", "n": 41, "cap": "Glass roof from inside the cabin"}, {"f": "interior-glovebox.jpg", "n": 42, "cap": "Glovebox open — empty"}]}, {"sec": 13, "title": "Electric Drive & Charging", "photos": [{"f": "ev-hv-battery.jpg", "n": 49, "cap": "High Voltage screen — battery charge 61.9%, pack temperatures 31.5–32.5 °C, contactors closed, HVIL OK"}, {"f": "ev-hv-diagram.jpg", "n": 50, "cap": "High-voltage system diagram — drive units, power conversion and compressor all reporting normally"}, {"f": "scan-low-voltage.jpg", "n": 57, "cap": "Low-voltage system — lead-acid battery health OK at 13.42 V; HV pack contactors closed, DC-DC support active"}, {"f": "ev-charging-check.jpg", "n": 53, "cap": "Charging system check in Service Mode — “No Issues Detected”"}, {"f": "ev-charge-port-status.jpg", "n": 52, "cap": "Charge port status — latch engaged, no faults"}, {"f": "ev-battery-graphic.jpg", "n": 13, "cap": "Battery pack graphic — average cell state of charge 67.1%; the State of Health field shows “--” (not calculated)"}, {"f": "ev-charging-screen.jpg", "n": 54, "cap": "Charging screen — 170 miles shown, charge limit set to 100%, and “Paid charging unavailable — check unpaid balance” (Item 7)"}, {"f": "ev-charge-port-open-1.jpg", "n": 55, "cap": "Charge port open, first view — pins clean, door working"}, {"f": "ev-charge-port-open-2.jpg", "n": 56, "cap": "Charge port open, second view — no damage seen"}, {"f": "ev-controls-screen.jpg", "n": 58, "cap": "Controls screen — 170 miles of range shown, with the alert banner: paid charging unavailable, unpaid balance on the account (Item 7)"}]}, {"sec": 14, "title": "Tires & Brakes", "photos": [{"f": "tires-fl-wheel.jpg", "n": 59, "cap": "Front driver wheel and tire — Continental ProContact RX on the 19-inch Gemini wheel"}, {"f": "tires-fl-gauge.jpg", "n": 60, "cap": "Front driver tread depth — gauge reads 5.5/32 in"}, {"f": "tires-fl-dot.jpg", "n": 61, "cap": "Front driver tire date code 2720 (week 27, 2020) — light curb marks on the wheel edge"}, {"f": "tires-fl-brake.jpg", "n": 62, "cap": "Front driver brake caliper and pad — pad measured 8 mm"}, {"f": "tires-lr-wheel.jpg", "n": 63, "cap": "Rear driver wheel and tire"}, {"f": "tires-lr-gauge.jpg", "n": 64, "cap": "Rear driver tread depth — gauge reads 3.5/32 in (Item 1)"}, {"f": "tires-lr-dot.jpg", "n": 65, "cap": "Rear driver tire date code 2620 (week 26, 2020)"}, {"f": "tires-lr-brake.jpg", "n": 66, "cap": "Rear driver brake pad, seen through the wheel — pad measured 8 mm"}, {"f": "tires-rr-wheel.jpg", "n": 67, "cap": "Rear passenger wheel and tire"}, {"f": "tires-rr-gauge.jpg", "n": 68, "cap": "Rear passenger tread depth — gauge reads 5/32 in"}, {"f": "tires-rr-dot.jpg", "n": 69, "cap": "Rear passenger tire date code 2920 (week 29, 2020) — curb rash with yellow paint transfer on the wheel edge"}, {"f": "tires-rr-cracking.jpg", "n": 70, "cap": "Rear passenger sidewall — dry cracking in the sidewall rubber (Item 3)"}, {"f": "tires-fr-wheel.jpg", "n": 71, "cap": "Front passenger wheel and tire"}, {"f": "tires-fr-gauge.jpg", "n": 72, "cap": "Front passenger tread depth — gauge reads 5.5/32 in"}, {"f": "tires-fr-dot.jpg", "n": 73, "cap": "Front passenger tire date code 2620 (week 26, 2020)"}, {"f": "tires-fr-gouge.jpg", "n": 74, "cap": "Front passenger sidewall — a chunk of rubber gouged out of the sidewall (Item 2)"}]}, {"sec": 15, "title": "Underneath", "photos": [{"f": "under-front-under-driver.jpg", "n": 75, "cap": "Front suspension and steering from underneath, driver side — arms and CV boot intact and dry"}, {"f": "under-front-under-passenger.jpg", "n": 76, "cap": "Front suspension from underneath, passenger side"}, {"f": "under-front-rack.jpg", "n": 77, "cap": "Front suspension, CV boot and steering rack from underneath"}, {"f": "under-front-suspension-driver.jpg", "n": 78, "cap": "Front suspension, driver side — upper control arm and ball joint"}, {"f": "under-front-suspension-passenger.jpg", "n": 79, "cap": "Front suspension, passenger side — upper control arm and ball joint"}, {"f": "under-rear-suspension-driver.jpg", "n": 80, "cap": "Rear suspension link and aero cover, driver side"}, {"f": "under-rear-subframe.jpg", "n": 81, "cap": "Rear suspension and subframe from underneath"}, {"f": "under-rear-suspension-spring.jpg", "n": 82, "cap": "Rear suspension — coil spring and links"}, {"f": "under-front-aero-panel.jpg", "n": 83, "cap": "Front underbody aero panel — edge bent and misaligned at the seam, with a gap open (Item 9)"}, {"f": "under-pack-underside-1.jpg", "n": 84, "cap": "Battery pack underside — flat floor with light surface scratches (Item 9)"}, {"f": "under-pack-underside-2.jpg", "n": 85, "cap": "Battery pack underside and front subframe area — surface scuffing, no puncture or dent seen"}, {"f": "under-pack-underside-close.jpg", "n": 86, "cap": "Battery pack underside, close view — fine scratches across the surface, no puncture (Item 9)"}]}, {"sec": 11, "title": "Trunk", "photos": [{"f": "trunk-rear-trunk-open.jpg", "n": 43, "cap": "Rear trunk open — cargo area with the charging case and items as presented"}, {"f": "trunk-underfloor-well.jpg", "n": 44, "cap": "Under-floor storage well in the rear trunk — empty and clean"}, {"f": "trunk-frunk-open.jpg", "n": 45, "cap": "Front trunk (frunk) open at the dealer"}, {"f": "trunk-frunk-tub.jpg", "n": 46, "cap": "Frunk tub with its fitted mat — clean and empty"}, {"f": "trunk-seats-folded.jpg", "n": 47, "cap": "Rear seats folded flat — full cargo floor, charging case visible"}, {"f": "trunk-charging-case.jpg", "n": 48, "cap": "Charging cable case in the trunk — the only adapter visible is a UK-type plug; no U.S. 120V adapter was seen in the case"}]}, {"sec": 16, "title": "Scan", "photos": [{"f": "scan-alerts-1.jpg", "n": 87, "cap": "Service alerts, first screen — no active alerts; recent stored alerts listed"}, {"f": "scan-alerts-2.jpg", "n": 88, "cap": "Service alerts, second screen — recent alerts are minor stored events (tire pressure soft warnings, key and camera notices)"}, {"f": "scan-driver-assist.jpg", "n": 89, "cap": "Driver Assist status — both computers NOMINAL, all cameras green, GPS position valid"}, {"f": "scan-cameras.jpg", "n": 90, "cap": "Cameras in live view — rear and side repeater cameras working"}, {"f": "scan-hvil.jpg", "n": 91, "cap": "High-voltage interlock (HVIL) screen — HVIL status OK; front and rear drive-interface HVIL voltages shown"}, {"f": "scan-steering.jpg", "n": 92, "cap": "Steering system — rack and column status normal"}, {"f": "scan-maintenance.jpg", "n": 93, "cap": "Maintenance summary — tire rotation recorded at 39,284 miles; wiper blades, cabin filter and brake service February 2026"}, {"f": "scan-wheel-config.jpg", "n": 94, "cap": "Wheel configuration — 19-inch Gemini, matching the wheels on the car"}, {"f": "scan-self-driving.jpg", "n": 95, "cap": "Self-Driving settings — Traffic-Aware Cruise Control and Autosteer (Beta) shown; Full Self-Driving Computer 3 hardware reported in Service Mode"}, {"f": "scan-drive-units.jpg", "n": 51, "cap": "Drive unit overview — HV battery pyro state green, power state Accessory; front and rear drive unit states shown"}, {"f": "scan-homelink.jpg", "n": 97, "cap": "HomeLink — Americas region, no devices paired"}, {"f": "scan-steering-column.jpg", "n": 98, "cap": "Steering column — EPAS (electric power assisted steering) status and column calibration screen"}, {"f": "scan-body-seats.jpg", "n": 96, "cap": "Body and seat systems status screen"}]}, {"sec": 17, "title": "Road Test", "photos": []}];
 const SECTIONS = [{"sec": 1, "title": "The Vehicle"}, {"sec": 2, "title": "Executive Buyer Summary"}, {"sec": 3, "title": "Vehicle / Client / Inspection Information"}, {"sec": 4, "title": "Vehicle Listing Verification"}, {"sec": 5, "title": "Scope of Inspection"}, {"sec": 6, "title": "Condition Snapshot"}, {"sec": 7, "title": "Dealer / Seller Action Checklist"}, {"sec": 8, "title": "Positive Findings"}, {"sec": 9, "title": "Items Requiring Attention"}, {"sec": 10, "title": "Vehicle History Summary"}, {"sec": 11, "title": "Exterior & Body"}, {"sec": 12, "title": "Interior / Cabin / Electronics"}, {"sec": 13, "title": "Electric Drive, Battery & Charging"}, {"sec": 14, "title": "Tires / Wheels / Brakes"}, {"sec": 15, "title": "Underneath"}, {"sec": 16, "title": "Diagnostic Review — Tesla Service Mode"}, {"sec": 17, "title": "Road Test & Drivability"}, {"sec": 18, "title": "Main Buyer Considerations & Negotiation Points"}, {"sec": 19, "title": "Final Recommendation"}, {"sec": 20, "title": "Full Photo Album Link"}, {"sec": 21, "title": "Limitations / Disclaimer"}];
 const CLAIMS = null;
