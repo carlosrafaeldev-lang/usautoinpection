@@ -31,6 +31,15 @@
 .map-card{margin-top:30px;background:#fff;border:1px solid var(--line-soft);border-radius:24px;box-shadow:var(--shadow-lg);overflow:hidden}
 .map-embed iframe{display:block;width:100%;height:520px;border:0}
 @media(max-width:760px){.map-embed iframe{height:430px}}
+#serviceMap{width:100%;height:520px;z-index:0;background:#e8eef2}
+@media(max-width:760px){#serviceMap{height:430px}}
+.city-pin{background:none;border:0}
+.city-pin svg{display:block;filter:drop-shadow(0 2px 3px rgba(0,0,0,.35))}
+.city-label{font:700 12px/1.2 'Plus Jakarta Sans',system-ui,sans-serif;color:#0b1f3a;background:rgba(255,255,255,.92);border:1px solid rgba(11,31,58,.25);border-radius:999px;padding:2px 8px;box-shadow:none}
+.city-label:before{display:none}
+.city-pop{font:600 14px/1.35 'Plus Jakarta Sans',system-ui,sans-serif;color:#0b1f3a;text-align:center}
+.city-pop a{color:#b8860b;font-weight:800;text-decoration:none}
+#serviceMap .leaflet-control-attribution{font-size:10px}
 .map-fallback{background:var(--bg-soft);padding:46px 28px 42px;text-align:center}
 .map-fallback .map-pin{display:inline-flex;width:62px;height:62px;border-radius:50%;background:var(--red-soft);align-items:center;justify-content:center;margin-bottom:16px}
 .map-fallback h3{font-size:1.32rem;margin-bottom:8px}
@@ -406,14 +415,15 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
     <p class="mv2-loc-hero" style="margin-top:16px"><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="/assets/img/google-logo.svg" width="16" height="16" alt="" aria-hidden="true">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>· 190 reviews</a></p>
     <p style="margin-top:12px;font-weight:700">Booking &amp; contacting us are free · Same-day or next-day · Report in about 2 hours</p>
     <p style="margin-top:14px"><a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('locations_hero')">Book My Inspection</a></p>
-    <div class="grid c3 reveal-stagger"><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><p>The 12 cities below are the cities we serve in person — franchise dealers, independent lots, private sellers.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><p>Find your city on the map, or tap below for local details, inspections done there and city-specific answers.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><p>Wherever the car sits, you request your inspection free — we then confirm the seller's authorization and your day and arrival window.</p></div></div>
+    <div class="grid c3 reveal-stagger"><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><p>Each red pin is a city we serve in person — franchise dealers, independent lots, private sellers.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></div><p>Find your city on the map, or tap below for local details, inspections done there and city-specific answers.</p></div><div class="card"><div class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></div><p>Wherever the car sits, you request your inspection free — we then confirm the seller's authorization and your day and arrival window.</p></div></div>
     <div class="map-card">
       <div class="map-card-head">
         <h2>We Inspect Cars Across Cape Coral, Fort Myers and Surrounding Areas</h2>
         <p>From Cape Coral and Fort Myers to Naples and Port Charlotte — and out to Sanibel and Fort Myers Beach — if the car sits in one of these 12 cities, we go to it and inspect it in person.</p>
       </div>
       <div class="map-embed" id="mapEmbed">
-        <iframe id="mapFrame" title="U.S. Auto Inspection service area map — Cape Coral, Fort Myers and surrounding areas (12 cities)" src="https://maps.google.com/maps?ll=26.60,-81.93&amp;z=9&amp;output=embed" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+        <div id="serviceMap" role="application" aria-label="U.S. Auto Inspection service area map — red pins mark the 12 cities we serve, from Naples to North Port"></div>
+        <noscript><p style="padding:18px;text-align:center">Our coverage is the 12 cities below — tap your city for local inspection details.</p></noscript>
       </div>
       <div class="map-fallback" id="mapFallback" hidden>
         <span class="map-pin" aria-hidden="true"><svg width="30" height="30" viewBox="0 0 24 24" fill="#E11D2E" aria-hidden="true"><path d="M12 2C8.13 2 5 5.13 5 8.5c0 5.25 7 13 7 13s7-7.75 7-13C19 5.13 15.87 2 12 2z"/><circle cx="12" cy="8.6" r="2.6" fill="#fff"/></svg></span>
@@ -424,7 +434,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <p class="map-open"><a class="btn btn-outline" href="https://www.google.com/maps/@26.60,-81.93,9z" target="_blank" rel="noopener">Open the interactive map in Google Maps</a></p>
       </div>
     </div>
-    <p class="map-note">Coverage is by city — we inspect the vehicle wherever it sits inside the city: the dealership, the seller’s home, or your office.</p>
+    <p class="map-note">Pins mark city coverage — we inspect the vehicle wherever it sits inside the city: the dealership, the seller’s home, or your office.</p>
   </div>
 </section>
 <div class="wrap" style="padding-bottom:28px"><form class="hero-widget" onsubmit="event.preventDefault(); return heroVehicleGo();">
@@ -535,27 +545,71 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </script>
 
 <script>
-/* Locations map: load-event watchdog (Fix 16). The red-pin coverage
-   fallback appears ONLY if the Google embed has not fired its load
-   event within 20s; the timer is cancelled the moment the embed
-   loads, and if the embed loads after the fallback appeared, the
-   map is restored — a loaded map can never be replaced by the
-   fallback. */
+/* Locations map: self-hosted Leaflet + OpenStreetMap, 12 red city pins
+   (Maikel Dec 30, 2026). Lazy-loaded when the map nears the viewport;
+   fitBounds frames Naples..North Port with every pin inside. The
+   coverage fallback appears only if Leaflet cannot load. */
 (function () {
-  var frame = document.getElementById('mapFrame');
   var embed = document.getElementById('mapEmbed');
   var fb = document.getElementById('mapFallback');
-  if (!frame || !embed || !fb) return;
-  var loaded = false;
-  var timer = setTimeout(function () {
-    if (!loaded) { embed.hidden = true; fb.hidden = false; }
-  }, 20000);
-  frame.addEventListener('load', function () {
-    loaded = true;
-    clearTimeout(timer);
-    embed.hidden = false;
-    fb.hidden = true;
-  });
+  var el = document.getElementById('serviceMap');
+  if (!embed || !fb || !el) return;
+  var CITIES = [
+    ['Cape Coral', 26.5629, -81.9495, '/pre-purchase-inspection-cape-coral/'],
+    ['Fort Myers', 26.6406, -81.8723, '/pre-purchase-inspection-fort-myers/'],
+    ['Naples', 26.1420, -81.7948, '/pre-purchase-inspection-naples/'],
+    ['Lehigh Acres', 26.6126, -81.6248, '/pre-purchase-inspection-lehigh-acres/'],
+    ['Bonita Springs', 26.3398, -81.7787, '/pre-purchase-inspection-bonita-springs/'],
+    ['Estero', 26.4381, -81.8068, '/pre-purchase-inspection-estero/'],
+    ['Punta Gorda', 26.9298, -82.0454, '/pre-purchase-inspection-punta-gorda/'],
+    ['Port Charlotte', 26.9762, -82.0906, '/pre-purchase-inspection-port-charlotte/'],
+    ['North Port', 27.0442, -82.2359, '/pre-purchase-inspection-north-port/'],
+    ['North Fort Myers', 26.7098, -81.8815, '/pre-purchase-inspection-north-fort-myers/'],
+    ['Sanibel', 26.4434, -82.1115, '/pre-purchase-inspection-sanibel/'],
+    ['Fort Myers Beach', 26.4520, -81.9500, '/pre-purchase-inspection-fort-myers-beach/']
+  ];
+  var started = false;
+  function fail() { embed.hidden = true; fb.hidden = false; }
+  function init() {
+    if (!window.L) { fail(); return; }
+    var map = L.map(el, { scrollWheelZoom: false, zoomControl: true });
+    map.zoomControl.setPosition('topright');
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      maxZoom: 18,
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a> contributors'
+    }).addTo(map);
+    var pin = L.divIcon({
+      className: 'city-pin', iconSize: [30, 40], iconAnchor: [15, 38], popupAnchor: [0, -36],
+      html: '<svg width="30" height="40" viewBox="0 0 24 32" aria-hidden="true"><path d="M12 1C6.48 1 2 5.48 2 11c0 7.25 10 20 10 20s10-12.75 10-20C22 5.48 17.52 1 12 1z" fill="#E11D2E" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="11" r="3.6" fill="#fff"/></svg>'
+    });
+    var pts = [];
+    CITIES.forEach(function (c) {
+      pts.push([c[1], c[2]]);
+      L.marker([c[1], c[2]], { icon: pin, title: c[0], keyboard: true })
+        .addTo(map)
+        .bindTooltip(c[0], { direction: 'top', offset: [0, -38], className: 'city-label' })
+        .bindPopup('<div class="city-pop">' + c[0] + '<br><a href="' + c[3] + '">Inspection in ' + c[0] + ' \u2192</a></div>');
+    });
+    map.fitBounds(pts, { padding: [34, 34], maxZoom: 10 });
+    el.setAttribute('data-pins', String(CITIES.length));
+  }
+  function load() {
+    if (started) return; started = true;
+    var css = document.createElement('link');
+    css.rel = 'stylesheet'; css.href = '/assets/vendor/leaflet-1.9.4.css';
+    document.head.appendChild(css);
+    var js = document.createElement('script');
+    js.src = '/assets/vendor/leaflet-1.9.4.js';
+    js.onload = init; js.onerror = fail;
+    document.head.appendChild(js);
+    setTimeout(function () { if (!window.L && !el.getAttribute('data-pins')) fail(); }, 20000);
+  }
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (e) { if (e.isIntersecting) { io.disconnect(); load(); } });
+    }, { rootMargin: '600px 0px' });
+    io.observe(embed);
+  } else { load(); }
 })();
 </script>
 
