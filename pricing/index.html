@@ -236,7 +236,7 @@ window.dataLayer = window.dataLayer || [];
    start so clarity() calls are preserved in order; the tag itself
    loads on first interaction or shortly after window load — the
    same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by /assets/track.js, untouched. */
+   gclid) is captured immediately by //assets/track-202612301.js, untouched. */
 window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
 (function(){
   var done = false;
@@ -265,6 +265,7 @@ div[style*="border:1px solid #d9dee8"]{border:1px solid #e3e8f0!important;border
 div[style*="border:1px solid #d9dee8"] h3{letter-spacing:-.01em;line-height:1.3}
 div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </style>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-SM76CMWV9C');</script>
 </head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -479,8 +480,8 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 <h3>Travel fees</h3>
 <ul>
 <li><strong>Cape Coral / Fort Myers / North Fort Myers</strong> — $280 flat, no travel fee</li>
-<li><strong>Estero / Punta Gorda / Lehigh Acres / Fort Myers Beach / Pine Island</strong> — $280 + $50 travel fee</li>
-<li><strong>Bonita Springs / Naples / Port Charlotte / Sanibel / North Port / Captiva Island</strong> — $280 + $80 travel fee</li>
+<li><strong>Estero / Bonita Springs / Punta Gorda / Lehigh Acres / Fort Myers Beach / Pine Island</strong> — $280 + $50 travel fee</li>
+<li><strong>Naples / Port Charlotte / Sanibel / North Port / Captiva Island</strong> — $280 + $80 travel fee</li>
 </ul>
 <p data-price-fixed-v1 style="margin:16px 0;padding:14px 16px;background:#101827;color:#fff;border-left:4px solid #C9A227;border-radius:10px;line-height:1.6"><strong>What never changes the price:</strong> the vehicle's value, its make or model, its mileage, or what the inspection finds. The inspection is $280 flat. The only thing that can add to it is a travel fee, and that depends on the city where the car sits — nothing else.</p><p>Request your inspection first — no payment in the form. We confirm the details and the total with you, then send your invoice. Scheduling is same-day or next-day, subject to availability.</p>
 <p><a class="btn btn-gold" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('pricing-inspection')">Book My Inspection</a></p>
@@ -715,7 +716,7 @@ updateDealerLabels();
 </script>
 <script>(function(){document.documentElement.classList.add('js');var els=document.querySelectorAll('.reveal');if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('is-visible')});return;}var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add('is-visible');io.unobserve(en.target);}});},{threshold:.08});els.forEach(function(e){io.observe(e);});})();</script>
 
-<script src="/assets/track.js?v=202612272" defer></script>
+<script src="//assets/track-202612301.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 <div class="owner-prompt" id="ownerPrompt" hidden role="dialog" aria-label="Questions? Contact us — we're here to help.">
   <button type="button" class="op-close" id="ownerPromptClose" aria-label="Dismiss">&times;</button>
