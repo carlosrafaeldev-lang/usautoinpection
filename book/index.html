@@ -853,9 +853,11 @@ function toggleMobileMenu(open){
             <textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
           </div>
         </div></div>        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 4 of 4</span><span class="form-step-name">Review &amp; Send Your Free Request</span></div>
+        <style id="turnstile-fallback-css">.turnstile-status{margin:8px 0 0;font-size:.92rem;color:#475569}.turnstile-status.ok{color:#166534;font-weight:700}.turnstile-status.fallback{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.45}#turnstileRetry{margin-top:8px;background:#fff;border:1.5px solid #0f2040;color:#0f2040;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}#turnstileRetry[hidden]{display:none}</style>
         <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError"></div>
-          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError" data-timeout-callback="inspTsError" data-unsupported-callback="inspTsError"></div>
+          <p id="turnstileStatus" class="turnstile-status" role="status">Automatic security verification</p>
+          <button type="button" id="turnstileRetry" hidden>Retry security check</button>
         </div>
         <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled aria-describedby="bookReadyHint">Request My Inspection</button><p id="bookReadyHint" class="book-ready-hint">Fill the required fields above — the button turns green when your request is ready. Requesting is free; you pay nothing until your inspection is confirmed.</p></div>
         <p id="requestStatus" class="pay-status" role="alert"></p>
@@ -924,6 +926,22 @@ function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { ct
 // now calls inspTsEnsureFresh() before every submit attempt, and every
 // failed attempt resets the widget so the next try starts fresh.
 var inspTsToken = '', inspTsStatus = '', inspTsMintedAt = 0, inspTsRefreshTimer = null;
+// Visible never-block fallback (Dec 30, 2026, D20261230-01): if the
+// automatic security check fails, times out or never loads, the client
+// SEES that the request can still be sent (same pattern as the VIN/DIY
+// checkouts) instead of a bare "Verification failed" widget. The submit
+// button is gated only by the required fields, never by Turnstile.
+function inspTsShowFallback(msg) {
+  var s = document.getElementById('turnstileStatus');
+  if (s) { s.textContent = msg; s.className = 'turnstile-status fallback'; }
+  var r = document.getElementById('turnstileRetry');
+  if (r) r.hidden = false;
+}
+function inspTsHideFallback() {
+  var r = document.getElementById('turnstileRetry');
+  if (r) r.hidden = true;
+}
+
 function inspTsSuccess(token) {
   inspTsToken = token || ''; inspTsStatus = ''; inspTsMintedAt = token ? Date.now() : 0;
   // Slow-fill guard (Dec 28, 2026): a token lives ~5 minutes, but a
@@ -938,13 +956,16 @@ function inspTsSuccess(token) {
   if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
   var s = document.getElementById('turnstileStatus');
   if (s) { s.textContent = '✓ Secure verification complete'; s.className = 'turnstile-status ok'; }
+  inspTsHideFallback();
 }
 function inspTsExpired() {
   inspTsToken = ''; inspTsStatus = 'expired'; inspTsMintedAt = 0;
+  inspTsShowFallback('The security verification expired and is refreshing — you can still send your request below. It will not be blocked.');
   if (typeof onTurnstileExpired === 'function') { try { onTurnstileExpired(); } catch (e) {} }
 }
 function inspTsError() {
   inspTsToken = ''; inspTsStatus = 'unavailable'; inspTsMintedAt = 0;
+  inspTsShowFallback('The automatic security check could not finish here — you can still send your request below. It will not be blocked.');
   if (typeof onTurnstileError === 'function') { try { onTurnstileError(); } catch (e) {} }
 }
 // Reset the widget so it mints a brand-new token. Only ever touches live
@@ -957,6 +978,7 @@ function inspTsReset() {
   try { window.turnstile.reset(); } catch (e) {}
   var s = document.getElementById('turnstileStatus');
   if (s) { s.textContent = 'Automatic security verification'; s.className = 'turnstile-status'; }
+  inspTsHideFallback();
 }
 // Resolve with a token that is fresh for THIS pay attempt: reuse the
 // current one only if it is under 4 minutes old; otherwise reset the
@@ -1129,9 +1151,38 @@ function inspToggleReview(btn) {
   updatePrice();
   validateGate();
 
-  // Turnstile watchdog: if the challenge API never loads, the request
-  // request goes out on the worker's flagged fallback path.
-  setTimeout(function () { if (!inspTsToken && !inspTsStatus && !window.turnstile) inspTsStatus = 'unavailable'; }, 6000);
+  // Turnstile watchdog (Dec 30, 2026, D20261230-01; same pattern as
+  // the VIN/DIY checkouts): poll every 600 ms and adopt the widget
+  // response if the success callback was lost; if the challenge API
+  // never loads (6 s) or no token arrives within 15 s, show the
+  // visible never-block fallback and mark the request to go out on
+  // the worker's flagged UNVERIFIED-TURNSTILE path. The submit
+  // button stays gated only by the required fields.
+  var tsStartedAt = Date.now(), tsFallbackShown = false;
+  var tsRetryBtn = document.getElementById('turnstileRetry');
+  if (tsRetryBtn) tsRetryBtn.addEventListener('click', function () {
+    tsStartedAt = Date.now(); tsFallbackShown = false;
+    inspTsReset();
+  });
+  setInterval(function () {
+    if (!inspTsToken && !inspTsStatus && window.turnstile) {
+      try {
+        var adopted = window.turnstile.getResponse();
+        if (adopted) inspTsSuccess(adopted);
+      } catch (e) {}
+    }
+    if (inspTsToken || tsFallbackShown) return;
+    var waited = Date.now() - tsStartedAt;
+    if (!window.turnstile && waited >= 6000) {
+      if (!inspTsStatus) inspTsStatus = 'unavailable';
+      tsFallbackShown = true;
+      inspTsShowFallback('The automatic security check could not load here — you can still send your request below. It will not be blocked.');
+    } else if (waited >= 15000) {
+      if (!inspTsStatus) inspTsStatus = 'unavailable';
+      tsFallbackShown = true;
+      inspTsShowFallback('The automatic security check did not finish here — you can still send your request below. It will not be blocked.');
+    }
+  }, 600);
 
   function showStatus(msg, kind) {
     statusEl.textContent = msg;
