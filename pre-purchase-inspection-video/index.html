@@ -407,11 +407,23 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
   </div>
 </section>
 <script>
-(function(){var v=document.getElementById('commercialVideo');if(!v)return;var sent={};
-function send(name){if(sent[name])return;sent[name]=1;try{if(window.usaiTrack)window.usaiTrack(name,'commercial');}catch(e){}try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,video:'commercial'});}catch(e){}}
-v.addEventListener('play',function(){send('video_play');});
-v.addEventListener('timeupdate',function(){if(v.duration&&v.currentTime/v.duration>=0.5)send('video_50');});
-v.addEventListener('ended',function(){send('video_complete');});})();
+(function(){var v=document.getElementById('commercialVideo');if(!v)return;var sent={},watched=0,lastT=null,lastSent=0;
+function send(name,detail){try{if(window.usaiTrack)window.usaiTrack(name,detail||'commercial');}catch(e){}try{window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:name,video:'commercial'});}catch(e){}}
+function once(name){if(sent[name])return;sent[name]=1;send(name);}
+/* Seconds actually watched: accumulated play time (seeks excluded),
+   reported on pause/end/hide and as a light 30s heartbeat while
+   playing, so the daily digest can show median/average watch time. */
+function progress(force){var s=Math.round(watched);if(s<=0||s===lastSent)return;if(!force&&s-lastSent<30)return;lastSent=s;send('video_progress','commercial:'+s);}
+v.addEventListener('play',function(){once('video_play');lastT=v.currentTime;});
+v.addEventListener('timeupdate',function(){
+if(lastT!==null&&!v.paused&&!v.seeking){var d=v.currentTime-lastT;if(d>0&&d<2)watched+=d;}
+lastT=v.currentTime;
+if(v.duration){var r=v.currentTime/v.duration;if(r>=0.25)once('video_25');if(r>=0.5)once('video_50');if(r>=0.75)once('video_75');}
+progress(false);});
+v.addEventListener('pause',function(){lastT=null;progress(true);});
+v.addEventListener('ended',function(){once('video_complete');progress(true);});
+document.addEventListener('visibilitychange',function(){if(document.visibilityState==='hidden')progress(true);});
+window.addEventListener('pagehide',function(){progress(true);});})();
 </script>
 </main>
 
@@ -2069,7 +2081,7 @@ document.querySelectorAll('details > summary').forEach(function(sum){
 </script>
 
 
-<script src="/assets/track-202612302.js" defer></script>
+<script src="/assets/track-202612304.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 </body>
 </html>
