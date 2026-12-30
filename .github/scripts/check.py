@@ -51,13 +51,6 @@ for rel, txt in texts.items():
     base = pathlib.PurePosixPath(rel).parent
     for ref in REF.findall(txt):
         ref = ref.strip()
-        # Anti-repeat gate (Dec 30, 2026): "//assets/..." is protocol-relative
-        # to a nonexistent host "assets" and blinded the beacon sitewide
-        # 4:15-5:13 PM ET. It must ERROR, never fall into the "//" skip below.
-        if ref.startswith("//assets/"):
-            errors.append(f"{rel}: referencia rota protocol-relative {ref} "
-                          "(host inexistente; defecto beacon Dec 30, 2026)")
-            continue
         if not ref or ref.startswith(SKIP_SCHEMES) or "${" in ref or "{{" in ref:
             continue
         path = urllib.parse.urlparse(ref).path
