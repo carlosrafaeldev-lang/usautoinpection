@@ -17,7 +17,7 @@
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <!-- critical: /book/ trust row must render even if external CSS fails/propagates -->
 <style id="book-trust-critical">.book-hdr-trust{display:none}@media(max-width:720px){.book-hdr-trust{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px;padding:9px 16px;background:#FFFFFF;border-top:1px solid #DBE1E8;font-size:13px;line-height:1.35;font-weight:600;color:#101827;text-align:center}.book-hdr-trust .hdr-rating-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #C9A227;border-radius:999px;padding:4px 12px;font-weight:700;color:#101827;white-space:nowrap;background:#FFFFFF}.book-hdr-trust .hdr-rating-pill .stars{color:#8A6D14;letter-spacing:1px}.book-hdr-trust .book-hdr-sep{color:#C9A227;font-weight:800}.book-hdr-trust .book-hdr-price{white-space:normal}}@media(max-width:430px){.book-hdr-trust .book-hdr-sep{display:none}}</style>
-<link rel="stylesheet" href="../assets/css/site-202612293.css?v=307" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=307'">
+<link rel="stylesheet" href="../assets/css/site-202612293.css?v=308" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=308'">
 <script>
 /* Third-party tags deferred off the critical path (Fix 49), with
    internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
@@ -65,7 +65,7 @@ window.dataLayer = window.dataLayer || [];
   "@context": "https://schema.org",
   "@graph": [
     {
-      "@type": "AutoRepair",
+      "@type": "ProfessionalService",
       "@id": "https://www.usautoinspection.com/#business",
       "address": {
         "@type": "PostalAddress",
@@ -194,6 +194,7 @@ window.dataLayer = window.dataLayer || [];
         "Estero",
         "Punta Gorda",
         "Port Charlotte",
+        "North Port",
         "North Fort Myers",
         "Sanibel",
         "Fort Myers Beach"
@@ -814,7 +815,7 @@ function toggleMobileMenu(open){
           </div>
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
-              <label for="sellerName">Seller name (optional)</label>
+              <label for="sellerName">Seller name (optional — recommended, it speeds up scheduling)</label>
               <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
             </div>
             <div class="form-field">
@@ -856,11 +857,11 @@ function toggleMobileMenu(open){
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError"></div>
           <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
         </div>
-        <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Request My Inspection</button></div>
+        <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled aria-describedby="bookReadyHint">Request My Inspection</button><p id="bookReadyHint" class="book-ready-hint">Fill the required fields above — the button turns green when your request is ready. Requesting is free; you pay nothing until your inspection is confirmed.</p></div>
         <p id="requestStatus" class="pay-status" role="alert"></p>
         <div id="gateHint" class="gate-hint" hidden role="alert"></div>
         <div id="requestRescue" class="pay-rescue" hidden role="alert">
-          <h4 class="pr-title">Your request could not be sent.</h4>
+          <h2 class="pr-title">Your request could not be sent.</h2>
           <p class="pr-body">Contact us and we will take your request directly.</p>
           <p class="pr-body">Your information is saved — there is no need to start over.</p>
           <p class="pr-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20my%20inspection%20request%20could%20not%20be%20sent%20on%20the%20booking%20page.%20Please%20help%20me%20complete%20my%20request.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a></p>
@@ -1606,7 +1607,7 @@ function inspToggleReview(btn) {
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !modal.hidden) close(); });
 })();
 </script>
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612305.js" defer></script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612306.js" defer></script>
 
 <script>
 /* Round 2 (A8): street/ZIP required only for a private seller. */

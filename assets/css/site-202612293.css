@@ -2306,3 +2306,21 @@ h1,h2,h3,h4,h5,h6,strong,b,.btn{word-spacing:.08em}
    Restore a normal ~0.25em word gap sitewide. Headings need em (body px inherits fixed). */
 body{word-spacing:.09em}
 h1,h2,h3,h4,h5,h6,strong,b,.btn{word-spacing:.08em!important}
+
+/* Fase2-A Dec 30 2026: contrast, tap targets, reflow 320, tablet hero form, popular vehicles */
+.hero-trust-card .hero-trust-stars{color:#8a6d14}
+.rv-agg .stars,.stars{color:#8a6d14}
+footer a{display:inline-block;padding-top:6px;padding-bottom:6px}
+.hq-nav>a,.hq-more{padding-top:8px;padding-bottom:8px}
+.popular-vehicles{margin:18px 0}
+.popular-vehicles ul{display:flex;flex-wrap:wrap;gap:8px 18px;list-style:none;padding:0;margin:8px 0 0}
+.popular-vehicles a{display:inline-block;padding:6px 0;font-weight:700}
+.book-ready-hint{font-size:14px;line-height:1.5;margin:10px 0 0;color:#334155}
+@media(max-width:380px){
+  .hdr-brand-name{font-size:15px}
+  .hdr-call,.hdr-text,.hp-book{padding-left:10px;padding-right:10px}
+  body{overflow-x:hidden}
+}
+@media(min-width:700px) and (max-width:1023px){
+  .hero-widget form,.hero-widget .hw-grid{grid-template-columns:1fr 1fr!important}
+}
