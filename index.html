@@ -1979,11 +1979,11 @@ async function submitBookingRequest() {
     // at page load rides along when one exists.
     try {
       window.dataLayer = window.dataLayer || [];
-      const conversionPush = { event: 'inspection_form_submitted' };
+      const conversionPush = { event: 'inspection_form_submitted', value: 280, currency: 'USD' };
       const storedGclid = readStoredGclid();
       if (storedGclid) conversionPush.gclid = storedGclid;
       window.dataLayer.push(conversionPush);
-      if (!usaiIsInternal()) window.dataLayer.push({ event: 'request_submit', form_source: 'booking-form', page_location: location.origin + location.pathname });
+      if (!usaiIsInternal()) window.dataLayer.push({ event: 'request_submit', form_source: 'booking-form', value: 280, currency: 'USD', page_location: location.origin + location.pathname });
     } catch (e) {
       console.error('Booking conversion push error:', e);
     }
