@@ -57,8 +57,17 @@ window.dataLayer = window.dataLayer || [];
 <!-- Cloudflare Turnstile (booking form protection — preserved) -->
 
 
-<style>/* Photographic section backgrounds — real inspected cars only; one car, one appearance on this page. */#local{background-image:linear-gradient(rgba(255,255,255,.80),rgba(255,255,255,.80)),none;background-size:cover;background-position:center;background-color:#fff}#how-it-works{background-image:linear-gradient(rgba(238,244,255,.80),rgba(238,244,255,.80)),none;background-size:cover;background-position:center;background-color:#eef4ff}</style><style>/* Hero overlay lightened (owner: city hero photo too dark on mobile; shared .88/.80/.91 navy overlay over the city cover photos hid the car). Text stays white on navy; bottom stop kept deeper for legibility. */
-.hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.50) 0%,rgba(5,10,20,.34) 44%,rgba(5,10,20,.62) 100%)}.hero-media img{object-position:center 70%}</style>
+<style>/* Photographic section backgrounds — real inspected cars only; one car, one appearance on this page. */#local{background-image:linear-gradient(rgba(255,255,255,.80),rgba(255,255,255,.80)),none;background-size:cover;background-position:center;background-color:#fff}#how-it-works{background-image:linear-gradient(rgba(238,244,255,.80),rgba(238,244,255,.80)),none;background-size:cover;background-position:center;background-color:#eef4ff}</style><style>/* hero-ev-layout-v1 (Dec 30, 2026): EV hero layout only, same render/photo bytes untouched. Approved out-of-state pattern: desktop full-bleed whole car low in frame with navy veil (no dead side bars); tablet/phone-desktop and phone get the whole car in a feathered band on top with headline/buttons/Rated below on navy, so nothing mounts dirty on the car and Rated clears the sticky bar. */
+body .hero{background:linear-gradient(180deg,#0B1526 0%,#081020 58%,#050B16 100%)}
+body .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.74) 0%,rgba(5,10,20,.46) 42%,rgba(5,10,20,.30) 68%,rgba(5,10,20,.58) 100%)}
+body .hero-media{left:0;right:0;width:100%;transform:none}
+body .hero-media picture{display:block;width:100%;height:100%}
+body .hero-media img{object-fit:cover;object-position:center 52%}
+body .hero-in{padding-bottom:118px}
+body .hero h1{letter-spacing:-.015em;word-spacing:.03em}
+@media(min-width:761px) and (max-width:1199px){body .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.16) 0%,rgba(5,10,20,0) 26%)}body .hero-media{left:50%;right:auto;width:min(1200px,100%);height:min(36vw,432px);bottom:auto;transform:translateX(-50%);-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%)}body .hero-media img{object-fit:cover;object-position:center 78%}body .hero-in{padding-top:calc(min(36vw,432px) - 18px);padding-bottom:64px}}
+@media(max-width:760px){body .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.16) 0%,rgba(5,10,20,0) 26%)}body .hero-media{height:216px;bottom:auto;-webkit-mask-image:linear-gradient(180deg,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 72%,transparent 100%)}body .hero-media img{object-fit:cover;object-position:center 88%}body .hero-in{padding-top:186px;padding-bottom:56px}body .hero .eyebrow{font-size:10.5px;letter-spacing:.1em;margin-bottom:8px}body .hero h1{font-size:33px;line-height:1.08}body .hero-in>h1+p{margin-top:10px!important}body .hero-in>p[data-early-cta-v1]{margin-top:12px!important;gap:8px!important}body .hero-in>p[data-early-cta-v1] a{min-height:52px!important;padding:10px 20px!important}body .hero-in>p[data-early-cta-v1]+p{margin-top:10px!important;font-size:.95rem}}
+</style>
 
 <script>
 /* Clarity deferred (Dec 27, 2026): the queue stub exists from the
