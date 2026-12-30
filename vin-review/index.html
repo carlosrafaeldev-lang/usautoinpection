@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://web.squarecdn.com https://challenges.cloudflare.com; frame-src 'self' https://web.squarecdn.com https://challenges.cloudflare.com; connect-src 'self' https://usautoinspection-booking.mflautomotivegroup.workers.dev https://web.squarecdn.com https://pci-connect.squareup.com https://o160250.ingest.sentry.io https://challenges.cloudflare.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://web.squarecdn.com; font-src 'self' https://square-fonts-production-f.squarecdn.com https://d1g145x70srn7h.cloudfront.net; img-src 'self' data: https://www.google-analytics.com;">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://web.squarecdn.com https://challenges.cloudflare.com; frame-src 'self' https://web.squarecdn.com https://challenges.cloudflare.com; connect-src 'self' https://usautoinspection-booking.mflautomotivegroup.workers.dev https://web.squarecdn.com https://pci-connect.squareup.com https://o160250.ingest.sentry.io https://challenges.cloudflare.com https://www.google-analytics.com; style-src 'self' 'unsafe-inline' https://web.squarecdn.com; font-src 'self' https://square-fonts-production-f.squarecdn.com https://cash-f.squarecdn.com https://d1g145x70srn7h.cloudfront.net; img-src 'self' data: https://www.google-analytics.com https://web.squarecdn.com;">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0B1220">
@@ -204,8 +204,8 @@
     .step p{margin:0;color:var(--slate);font-size:.94rem}
 
     .buy{background:linear-gradient(180deg,#F4F6F9,#F4F6F9);padding:78px 0}
-    .buygrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:start}
-    .pricebox{background:var(--navy);color:#fff;border-radius:16px;padding:32px}
+    .buygrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:30px;align-items:stretch}
+    .pricebox{background:var(--navy);color:#fff;border-radius:16px;padding:32px;display:flex;flex-direction:column}.pricebox>p:last-child{margin-top:auto;padding-top:26px}
     .pricebox h2{margin:0;font-size:2rem;letter-spacing:-.05em}
     .price{font-size:4.4rem;line-height:1;font-weight:900;color:#fff;margin:22px 0 6px;letter-spacing:-.08em}
     .pricebox p{color:#DBE1E8}
@@ -216,8 +216,8 @@
     label{font-weight:800;font-size:.92rem;display:block;margin:16px 0 7px}
     input{width:100%;border:1px solid #5B6B82;border-radius:12px;padding:14px 15px;color:var(--ink);font:inherit;outline:none}
     input:focus{border-color:var(--blue);box-shadow:0 0 0 3px rgba(16,24,39,.14)}
-    .turnstile-wrap{margin:20px 0 14px}
-    .payment{margin:20px 0 10px;padding:16px;border:1px solid var(--line);border-radius:12px;min-height:88px;background:#fff}
+    .turnstile-wrap{margin:20px 0 14px;min-height:65px}
+    .payment{margin:20px 0 10px;padding:16px;border:1px solid var(--line);border-radius:12px;min-height:88px;background:#fff}.payment:empty::before{content:"Loading secure card form\2026";display:flex;align-items:center;justify-content:center;min-height:56px;color:var(--muted);font-size:.92rem;font-weight:700}
     .button{width:100%;border:0;border-radius:12px;background:var(--red);color:#fff;padding:16px;font:800 1rem Plus Jakarta Sans,sans-serif;cursor:pointer;transition:transform .18s,background .18s}
     .button:hover:not(:disabled){background:#c91628;transform:translateY(-1px)}
     .button:disabled{background:#DBE1E8;cursor:not-allowed}
@@ -634,7 +634,7 @@ header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16p
    start so clarity() calls are preserved in order; the tag itself
    loads on first interaction or shortly after window load — the
    same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by //assets/track-202612302.js, untouched. */
+   gclid) is captured immediately by /assets/track-202612302.js, untouched. */
 window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
 (function(){
   var done = false;
@@ -861,7 +861,7 @@ body .mobile-menu.open .mm-cards,body .mobile-menu.open .mm-details,body .mobile
 
             <button class="button" id="payButton" type="submit" disabled>Loading secure checkout…</button>
 
-            <p class="status" id="status" aria-live="polite"></p>
+            <p class="status" id="status" aria-live="polite">Loading the secure checkout\u2026</p>
 
             <p class="secure"><b>●</b> Secure payment processed by Square. Your card details are never sent to us.</p>
           </form>
@@ -1237,6 +1237,12 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
     const state = {
       config: null,
       card: null,
+      cardReady: false,
+      checkoutFailed: false,
+      busySetup: false,
+      busySubmit: false,
+      widgetId: null,
+      widgetRenderedAt: 0,
       turnstileToken: "",
       turnstileFailed: "",
       order: null
@@ -1258,12 +1264,22 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
       return /^[^\s@<>]+@[^\s@<>]+\.[^\s@<>]+$/.test(email);
     }
 
-    async function request(path, body) {
-      const response = await fetch(API + path, {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(body)
-      });
+    async function request(path, body, timeoutMs) {
+      const controller = new AbortController();
+      const timer = setTimeout(() => controller.abort(), timeoutMs || 20000);
+      let response;
+      try {
+        response = await fetch(API + path, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(body),
+          signal: controller.signal
+        });
+      } catch (e) {
+        throw new Error("The connection timed out. Please check your connection and try again.");
+      } finally {
+        clearTimeout(timer);
+      }
 
       const data = await response.json().catch(() => ({}));
 
@@ -1274,93 +1290,213 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
       return data;
     }
 
-    function loadScript(src) {
+    function loadScript(src, timeoutMs) {
       return new Promise((resolve, reject) => {
         const script = document.createElement("script");
+        const timer = setTimeout(
+          () => reject(new Error("Secure checkout took too long to load.")),
+          timeoutMs || 12000
+        );
         script.src = src;
-        script.onload = resolve;
-        script.onerror = () => reject(new Error("Unable to load secure checkout."));
+        script.onload = () => { clearTimeout(timer); resolve(); };
+        script.onerror = () => {
+          clearTimeout(timer);
+          reject(new Error("Unable to load secure checkout."));
+        };
         document.head.appendChild(script);
       });
     }
 
-    async function setup() {
-      try {
-        const response = await fetch(API + "/vin/config");
-        state.config = await response.json();
+    function withTimeout(promise, ms, label) {
+      return Promise.race([
+        promise,
+        new Promise((unused, reject) =>
+          setTimeout(() => reject(new Error(label)), ms))
+      ]);
+    }
 
+    // Fix G3 (Dec 30, 2026): Turnstile and Square initialise in
+    // parallel, every step has a timeout, and a watchdog reconciles
+    // the button state. Before, one sequential await chain rendered
+    // Turnstile only after Square attached and enabled the button
+    // only from the Turnstile callback, so any hang or lost callback
+    // stranded the button disabled in a Loading state forever with
+    // no error and no retry, even when the widget showed Success.
+    async function initTurnstile() {
+      try {
+        await loadScript(
+          "https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit",
+          12000
+        );
+      } catch (e) {
+        state.turnstileFailed = "unavailable";
+        enable();
+        return;
+      }
+      if (!window.turnstile) {
+        state.turnstileFailed = "unavailable";
+        enable();
+        return;
+      }
+      try {
+        state.widgetId = window.turnstile.render("#turnstile-container", {
+          sitekey: state.config.siteKey,
+          action: "vin_review",
+          theme: "light",
+          callback: tokenValue => {
+            state.turnstileToken = tokenValue;
+            state.turnstileFailed = "";
+            enable();
+          },
+          "expired-callback": () => {
+            state.turnstileToken = "";
+            state.turnstileFailed = "expired";
+            enable();
+          },
+          "error-callback": () => {
+            state.turnstileToken = "";
+            state.turnstileFailed = "unavailable";
+            enable();
+          },
+          "timeout-callback": () => {
+            state.turnstileToken = "";
+            state.turnstileFailed = "unavailable";
+            enable();
+          },
+          "unsupported-callback": () => {
+            state.turnstileToken = "";
+            state.turnstileFailed = "unavailable";
+            enable();
+          }
+        });
+        state.widgetRenderedAt = Date.now();
+      } catch (e) {
+        state.turnstileFailed = "unavailable";
+      }
+      enable();
+    }
+
+    async function initCard() {
+      await loadScript(
+        state.config.environment === "production"
+          ? "https://web.squarecdn.com/v1/square.js"
+          : "https://sandbox.web.squarecdn.com/v1/square.js",
+        15000
+      );
+      if (!window.Square) {
+        throw new Error("Unable to load secure checkout.");
+      }
+      const payments = window.Square.payments(
+        state.config.applicationId,
+        state.config.locationId
+      );
+      state.card = await withTimeout(
+        payments.card(), 15000, "Secure card form took too long to load.");
+      document.getElementById("card-container").innerHTML = "";
+      await withTimeout(
+        state.card.attach("#card-container"), 15000,
+        "Secure card form took too long to load.");
+      state.cardReady = true;
+    }
+
+    async function setup() {
+      if (state.busySetup) return;
+      state.busySetup = true;
+      state.checkoutFailed = false;
+      state.cardReady = false;
+      button.disabled = true;
+      button.textContent = "Loading secure checkout\u2026";
+      message("Loading the secure checkout\u2026");
+      try {
+        const controller = new AbortController();
+        const timer = setTimeout(() => controller.abort(), 10000);
+        let response;
+        try {
+          response = await fetch(API + "/vin/config", { signal: controller.signal });
+        } finally {
+          clearTimeout(timer);
+        }
+        state.config = await response.json();
         if (!response.ok || !state.config.ok) {
           throw new Error(state.config.error || "Online checkout is not available yet.");
         }
-
-        // Fix 62: the security check must never take the checkout
-        // down with it. If the challenge script cannot load (in-app
-        // webviews, blocked domains), continue without it and let
-        // the order through the worker's flagged fallback path.
-        try {
-          await loadScript("https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit");
-        } catch (e) {
-          state.turnstileFailed = "unavailable";
+        // Neither side blocks the other: the security widget renders
+        // immediately, Square loads beside it.
+        const turnstileReady = initTurnstile();
+        await initCard();
+        await Promise.race([
+          turnstileReady,
+          new Promise(resolve => setTimeout(resolve, 4000))
+        ]);
+        if (state.turnstileFailed && !state.turnstileToken) {
+          message("The automatic security check could not load here \u2014 you can still check out below.");
+        } else if (!state.turnstileToken) {
+          message("Complete the security verification to continue.");
         }
-
-        await loadScript(
-          state.config.environment === "production"
-            ? "https://web.squarecdn.com/v1/square.js"
-            : "https://sandbox.web.squarecdn.com/v1/square.js"
-        );
-
-        const payments = window.Square.payments(
-          state.config.applicationId,
-          state.config.locationId
-        );
-
-        state.card = await payments.card();
-        await state.card.attach("#card-container");
-
-        if (window.turnstile) {
-          try {
-            window.turnstile.render("#turnstile-container", {
-              sitekey: state.config.siteKey,
-              action: "vin_review",
-              theme: "light",
-              callback: token => {
-                state.turnstileToken = token;
-                state.turnstileFailed = "";
-                enable();
-              },
-              "expired-callback": () => {
-                state.turnstileToken = "";
-                state.turnstileFailed = "expired";
-                enable();
-              },
-              "error-callback": () => {
-                state.turnstileToken = "";
-                state.turnstileFailed = "unavailable";
-                enable();
-              }
-            });
-          } catch (e) {
-            state.turnstileFailed = "unavailable";
-          }
-        } else {
-          state.turnstileFailed = "unavailable";
-        }
-
-        message(state.turnstileFailed
-          ? "The automatic security check could not load here \u2014 you can still check out below."
-          : "Complete the security verification to continue.");
         enable();
       } catch (error) {
-        message(error.message, "error");
-        button.textContent = "Checkout unavailable";
+        state.checkoutFailed = true;
+        state.cardReady = false;
+        message(
+          (error && error.message ? error.message : "Secure checkout could not load.") +
+          " Tap Retry secure checkout, or call or text us at (239) 672-5543.",
+          "error"
+        );
+        button.disabled = false;
+        button.textContent = "Retry secure checkout";
+      } finally {
+        state.busySetup = false;
       }
     }
 
     function enable() {
-      const ready = state.card && (state.turnstileToken || state.turnstileFailed);
+      if (state.busySubmit) return;
+      if (state.checkoutFailed) {
+        button.disabled = false;
+        button.textContent = "Retry secure checkout";
+        return;
+      }
+      const ready = state.cardReady &&
+        (state.turnstileToken || state.turnstileFailed);
       button.disabled = !ready;
-      button.textContent = ready ? "Pay $25 securely" : "Complete security verification";
+      button.textContent = ready
+        ? "Pay $25 securely"
+        : (state.cardReady
+            ? "Complete security verification"
+            : "Loading secure checkout\u2026");
+      if (ready && /Loading the secure checkout|Complete the security verification/.test(status.textContent)) {
+        message(state.turnstileFailed && !state.turnstileToken
+          ? "The automatic security check could not load here \u2014 you can still check out below."
+          : "");
+      }
     }
+
+    // Watchdog: a lost Turnstile callback can never strand the
+    // button. Poll the widget response, and if no token arrives
+    // within 15s of rendering, fall back to the worker's flagged
+    // unverified path (turnstileStatus unavailable) and enable.
+    setInterval(() => {
+      if (state.busySubmit || state.checkoutFailed) return;
+      if (!state.turnstileToken && window.turnstile &&
+          state.widgetId !== null && state.widgetId !== undefined) {
+        try {
+          const responseValue = window.turnstile.getResponse(state.widgetId);
+          if (responseValue) {
+            state.turnstileToken = responseValue;
+            state.turnstileFailed = "";
+          }
+        } catch (e) { /* widget not ready yet */ }
+      }
+      if (!state.turnstileToken && !state.turnstileFailed &&
+          state.widgetRenderedAt &&
+          Date.now() - state.widgetRenderedAt > 15000) {
+        state.turnstileFailed = "unavailable";
+        if (state.cardReady) {
+          message("The automatic security check did not finish here \u2014 you can still check out below.");
+        }
+      }
+      enable();
+    }, 600);
 
     document.getElementById("vin").addEventListener("input", event => {
       event.target.value = event.target.value
@@ -1370,6 +1506,16 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
 
     document.getElementById("vinForm").addEventListener("submit", async event => {
       event.preventDefault();
+
+      if (state.busySubmit) return;
+      if (state.checkoutFailed) {
+        setup();
+        return;
+      }
+      if (!state.cardReady) {
+        message("The secure checkout is still loading. Please wait a moment and try again.", "error");
+        return;
+      }
 
       const vin = document.getElementById("vin").value.trim();
       const email = document.getElementById("email").value.trim();
@@ -1389,8 +1535,9 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
         return;
       }
 
+      state.busySubmit = true;
       button.disabled = true;
-      button.textContent = "Preparing secure payment…";
+      button.textContent = "Preparing secure payment\u2026";
       message("");
 
       try {
@@ -1401,7 +1548,8 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
           turnstileStatus: state.turnstileToken ? "passed" : (state.turnstileFailed || "unavailable")
         });
 
-        const token = await state.card.tokenize();
+        const token = await withTimeout(state.card.tokenize(), 20000,
+          "The card form did not respond. Please check the card information and try again.");
 
         if (token.status !== "OK") {
           throw new Error("Check the card information and try again.");
@@ -1413,27 +1561,32 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
           orderId: state.order.orderId,
           accessToken: state.order.accessToken,
           sourceId: token.token
-        });
+        }, 45000);
 
         if (paid.state === "paid") {
+          state.busySubmit = false;
           success();
           return;
         }
 
         if (paid.state === "processing") {
           message("Your payment is processing. Please do not pay again; we will email you once it is confirmed.", "ok");
+          button.textContent = "Payment processing\u2026";
           return;
         }
 
         throw new Error("Payment was not completed. Please try again.");
       } catch (error) {
+        state.busySubmit = false;
         message(error.message, "error");
-
-        if (window.turnstile) {
-          window.turnstile.reset();
-        }
-
         state.turnstileToken = "";
+        state.turnstileFailed = "";
+        state.widgetRenderedAt = Date.now();
+        try {
+          if (window.turnstile) window.turnstile.reset(state.widgetId);
+        } catch (e) {
+          state.turnstileFailed = "unavailable";
+        }
         enable();
       }
     });
@@ -1448,7 +1601,7 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
         </div>
       `;
 
-      track("vin_review_purchase", {
+      if (typeof track === "function") track("vin_review_purchase", {
         value: 25,
         currency: "USD"
       });
