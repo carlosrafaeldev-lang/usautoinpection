@@ -2289,3 +2289,8 @@ body .mobile-menu.open .mm-cards,body .mobile-menu.open .mm-details,body .mobile
 @media (max-width:640px){#reviews .rc-viewport{margin:0 48px}#reviews .rc-slide .review-card{height:auto;min-height:292px}}
 #recent-inspections .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
 #recent-inspections figure{margin:0}
+
+/* G1 Dec 30 2026: Plus Jakarta Sans space advance is only 0.17em; with negative
+   letter-spacing on headings words visually glue (Reporton, pagebypage).
+   Restore a normal ~0.25em word gap sitewide. */
+body{word-spacing:.09em}
