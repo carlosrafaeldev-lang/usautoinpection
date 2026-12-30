@@ -12,7 +12,7 @@
     "VIN Review $25",
     "DIY Guide $9.99",
     "How It Works",
-    "EV & Hybrid Inspection",
+    "EV & Hybrid Pre-Purchase Inspection",
     "Out-of-State Buyers",
     "Watch: How It Works (video)",
     "Gallery",
@@ -29,5 +29,5 @@
     "Company (accordion)"
   ],
   "source": "pagina-web/fase2/site_shell.py (apply_shell) - generators must import it, never embed header/menu/CSS",
-  "updated": "2026-12-30: Watch: How It Works (video) (/pre-purchase-inspection-video/) in desktop More (before Gallery) + mobile menu (after Locations) on every page with site menu; CSS unchanged"
+  "updated": "2026-12-30: EV consolidated to one canonical /electric-vehicle-inspection/ named EV & Hybrid Pre-Purchase Inspection in menu/breadcrumb/title/H1; /ev-hybrid-inspection/ is a redirect stub, out of sitemap"
 }
