@@ -82,13 +82,32 @@
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "name": "Used Kia Telluride for Sale in Cape Coral, FL | Smart Car Finder \u2014 U.S. Auto Inspection", "url": "https://www.usautoinspection.com/car-finder/kia-telluride-cape-coral/", "description": "Used Kia Telluride for sale in Cape Coral, FL \u2014 live dealer listings with prices and miles, compared side by side by the Smart Car Finder. Inspect the one you pick before you buy."}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.usautoinspection.com/"}, {"@type": "ListItem", "position": 2, "name": "Smart Car Finder", "item": "https://www.usautoinspection.com/car-finder/"}, {"@type": "ListItem", "position": 3, "name": "Used Kia Telluride for Sale in Cape Coral, FL", "item": "https://www.usautoinspection.com/car-finder/kia-telluride-cape-coral/"}]}</script>
 <script>
-/* Fix 49 — third-party tags deferred off the critical path: GTM and
-   Google Ads load on the first interaction or shortly after window
-   load, whichever comes first. dataLayer exists from the start and
-   every event fired before the tags arrive stays queued in order, so
-   Ads conversion tracking and GTM triggers are fully preserved. */
+/* Third-party tags deferred off the critical path (Fix 49), with
+   internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
+   marked internal (?internal=1 once, stored in localStorage) never
+   loads GTM, Google Ads or GA4, so the owner's own visits cannot
+   become ad/GA4 conversions. ?internal=0 removes the mark. A
+   ?resume= token is moved to sessionStorage and stripped from the
+   URL before any tag can see it. dataLayer exists from the start;
+   events fired before the tags arrive stay queued in order. */
 window.dataLayer = window.dataLayer || [];
 (function(){
+  var internal = false;
+  try {
+    var p = new URLSearchParams(location.search);
+    var ip = p.get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = localStorage.getItem('usai_internal') === '1';
+    var resume = p.get('resume');
+    if (resume && /^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(resume)) {
+      sessionStorage.setItem('usai_resume', resume);
+      p.delete('resume');
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p.toString() : '') + location.hash);
+    }
+  } catch (e) {}
+  window.__usaiInternal = internal;
+  if (internal) return;
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -104,11 +123,33 @@ window.dataLayer = window.dataLayer || [];
 })();
 </script>
 <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zzg3qy7hjx");
+    /* Clarity deferred + internal exclusion (Fase 2, Dec 30, 2026):
+   loads on first interaction or shortly after window load, never
+   in a browser marked internal. Form controls are masked by the
+   first-party beacon (data-clarity-mask) before this can load. */
+window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+(function(){
+  var internal = false;
+  try {
+    var ip = new URLSearchParams(location.search).get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1';
+  } catch (e) {}
+  if (internal) return;
+  var done = false;
+  function loadClarity(){
+    if (done) return; done = true;
+    var t = document.createElement('script');
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
+    var y = document.getElementsByTagName('script')[0];
+    y.parentNode.insertBefore(t, y);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
+  setTimeout(loadClarity, 6000);
+})();
 </script>
 </head>
 <body>
@@ -271,8 +312,9 @@ function toggleMobileMenu(force){
   if (open) m.scrollTop = 0;
 }
 window.dataLayer = window.dataLayer || [];
-function trackAction(name, type){ window.dataLayer.push({event:'site_action', action:name, action_type:type||''}); }
-function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:src||''}); }
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
+function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
 (function(){
   document.documentElement.classList.add('js');var els = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('is-visible')}); return; }
@@ -282,7 +324,7 @@ function trackBookClick(src){ window.dataLayer.push({event:'book_click', source:
   els.forEach(function(e){ io.observe(e); });
 })();
 </script>
-<script src="/assets/track-202612302.js" defer></script>
+<script src="/assets/track-202612305.js" defer></script>
 <script src="/assets/retention.js" defer></script>
 <script src="/car-finder/finder.js?v=20261226" defer></script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>

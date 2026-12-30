@@ -331,8 +331,11 @@
 <script>
 function trackCallClick(){}
 function trackTextClick(){}
-function trackBookClick(){}
-function trackAction(){}
+/* trackBookClick defined above (Fase 2) */
+window.dataLayer = window.dataLayer || [];
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
+function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
 function toggleMobileMenu(open){
   var menu=document.getElementById('mobileMenu');
   if(!menu)return;

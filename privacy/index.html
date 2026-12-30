@@ -45,13 +45,32 @@ body{padding-bottom:76px}
 </style>
 <!-- Google Tag Manager -->
 <script>
-/* Fix 49 — third-party tags deferred off the critical path: GTM and
-   Google Ads load on the first interaction or shortly after window
-   load, whichever comes first. dataLayer exists from the start and
-   every event fired before the tags arrive stays queued in order, so
-   Ads conversion tracking and GTM triggers are fully preserved. */
+/* Third-party tags deferred off the critical path (Fix 49), with
+   internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
+   marked internal (?internal=1 once, stored in localStorage) never
+   loads GTM, Google Ads or GA4, so the owner's own visits cannot
+   become ad/GA4 conversions. ?internal=0 removes the mark. A
+   ?resume= token is moved to sessionStorage and stripped from the
+   URL before any tag can see it. dataLayer exists from the start;
+   events fired before the tags arrive stay queued in order. */
 window.dataLayer = window.dataLayer || [];
 (function(){
+  var internal = false;
+  try {
+    var p = new URLSearchParams(location.search);
+    var ip = p.get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = localStorage.getItem('usai_internal') === '1';
+    var resume = p.get('resume');
+    if (resume && /^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(resume)) {
+      sessionStorage.setItem('usai_resume', resume);
+      p.delete('resume');
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p.toString() : '') + location.hash);
+    }
+  } catch (e) {}
+  window.__usaiInternal = internal;
+  if (internal) return;
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -237,13 +256,20 @@ header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16p
 </style>
 <link rel="stylesheet" href="/assets/css/retention-202612273.css?v=273">
 <script>
-/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
-   start so clarity() calls are preserved in order; the tag itself
-   loads on first interaction or shortly after window load — the
-   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by //assets/track-202612302.js, untouched. */
+/* Clarity deferred + internal exclusion (Fase 2, Dec 30, 2026):
+   loads on first interaction or shortly after window load, never
+   in a browser marked internal. Form controls are masked by the
+   first-party beacon (data-clarity-mask) before this can load. */
 window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
 (function(){
+  var internal = false;
+  try {
+    var ip = new URLSearchParams(location.search).get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1';
+  } catch (e) {}
+  if (internal) return;
   var done = false;
   function loadClarity(){
     if (done) return; done = true;
@@ -786,7 +812,7 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
 
 <main>
   <h1>Privacy Policy</h1>
-  <p><strong>Effective date:</strong> November 17, 2026</p>
+  <p><strong>Effective date:</strong> December 30, 2026</p>
   <p>This Privacy Policy explains how MFL Automotive Group LLC, doing business as U.S. Auto Inspection ("U.S. Auto Inspection," "we," "us," or "our"), collects, uses, and protects your information when you use our website (www.usautoinspection.com), request our services, or communicate with us, including through the messaging features of our Google Business Profile.</p>
 
   <h2>1. Information We Collect</h2>
@@ -795,7 +821,9 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
     <li><strong>Vehicle and service information:</strong> vehicle details you provide (such as year, make, model, VIN, and mileage), the vehicle location, seller or dealership information, and your notes or concerns about the vehicle.</li>
     <li><strong>Communications:</strong> messages you send us by email, text message, website form, or messaging on platforms such as Google Search and Google Maps.</li>
     <li><strong>Payment information:</strong> payments are processed by Square. We do not receive or store your full card number; Square handles your payment information under its own privacy policy.</li>
-    <li><strong>Website usage data:</strong> our website may collect standard technical data, such as pages visited and device or browser information, through cookies or similar technologies.</li>
+    <li><strong>Website usage data:</strong> our website collects standard technical data — pages visited, buttons tapped, form progress, approximate city/region, and device or browser information — through cookies or similar technologies and a first-party measurement beacon. The beacon records page and event names, the referring site, and advertising campaign identifiers (such as a Google Ads click ID); it does not record what you type into a form.</li>
+    <li><strong>Analytics and advertising measurement:</strong> we use Google Tag Manager, Google Ads, and Google Analytics to measure visits and advertising results, and Microsoft Clarity for heatmaps and session recordings that show how pages are used. Form fields are masked in Clarity recordings. Cloudflare provides website hosting, security (including the Turnstile security check on our forms), and storage for form submissions and measurement records.</li>
+    <li><strong>Form autosave:</strong> as you fill in our request or contact form, the fields you have entered are saved automatically — in your browser and on our server — so an unfinished request is not lost if the page closes. This happens before you press send. Unfinished (abandoned) saved requests are deleted after 90 days.</li>
   </ul>
 
   <h2>2. How We Use Your Information</h2>
@@ -807,16 +835,16 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
   </ul>
 
   <h2>3. How We Share Your Information</h2>
-  <p>We do not sell your personal information. We share information only as needed to provide our services, for example with payment processing (Square), document and report delivery (such as a private Google Drive folder shared with you), and messaging platforms you use to contact us. We may also disclose information when required by law.</p>
+  <p>We do not sell your personal information. We share information only as needed to provide our services and measure our website and advertising, for example with payment processing (Square), document and report delivery (such as a private Google Drive folder shared with you), messaging platforms you use to contact us, and the analytics, advertising, session-recording, hosting, and security providers named in section 1 (Google, Microsoft Clarity, and Cloudflare), each under its own privacy policy. We may also disclose information when required by law.</p>
 
   <h2>4. Text Messaging</h2>
   <p>If you provide your mobile number, we may send you text messages about your request, appointment, payment, and report. Message and data rates may apply. You can opt out at any time by replying STOP. Automated messaging tools may assist in answering common questions; conversations are monitored by our team, and you can ask to communicate with a person at any time.</p>
 
   <h2>5. Data Retention and Security</h2>
-  <p>We keep inspection records, reports, and related communications for as long as needed for business, legal, and tax purposes. We use reasonable administrative and technical measures to protect your information, but no method of transmission or storage is completely secure.</p>
+  <p>Unfinished saved form requests are deleted after 90 days, as described in section 1. We keep inspection records, reports, related communications, and website measurement records for as long as needed for business, legal, and tax purposes. We use reasonable administrative and technical measures to protect your information, but no method of transmission or storage is completely secure.</p>
 
   <h2>6. Your Choices</h2>
-  <p>You may request access to, correction of, or deletion of your personal information by contacting us at mflautomotivegroup@gmail.com. We will respond within a reasonable time, subject to records we must retain by law.</p>
+  <p>You may request access to, correction of, or deletion of your personal information by contacting us at mflautomotivegroup@gmail.com. We will respond within a reasonable time, subject to records we must retain by law. You can also control cookies and similar technologies through your browser settings, and manage Google advertising personalization in your Google account settings.</p>
 
   <h2>7. Children's Privacy</h2>
   <p>Our services are intended for adults purchasing vehicles. We do not knowingly collect information from children under 13.</p>
@@ -846,9 +874,12 @@ body.hw-all-done #bookingSubmit:not(.form-ready){background:#E11D2E;box-shadow:0
 <footer><div style="display:flex;gap:12px;justify-content:center;margin-bottom:10px"><a href="https://www.facebook.com/usautoinspection" aria-label="U.S. Auto Inspection on Facebook" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2.1-.1-2.1 0-3.6 1.3-3.6 3.7V11H8.3v3h2.4v7h2.8z"/></svg></a><a href="https://www.instagram.com/usautoinspection" aria-label="U.S. Auto Inspection on Instagram" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 8.8A3.2 3.2 0 1 0 12 15.2 3.2 3.2 0 0 0 12 8.8zm0-2.1a5.3 5.3 0 1 1 0 10.6 5.3 5.3 0 0 1 0-10.6zm6.8-.3a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0zM12 4.2c-2.5 0-2.8 0-3.8.1-1 .1-1.5.2-1.9.4-.5.2-.8.4-1.1.7-.3.3-.5.6-.7 1.1-.2.4-.3.9-.4 1.9-.1 1-.1 1.3-.1 3.8s0 2.8.1 3.8c.1 1 .2 1.5.4 1.9.2.5.4.8.7 1.1.3.3.6.5 1.1.7.4.2.9.3 1.9.4 1 .1 1.3.1 3.8.1s2.8 0 3.8-.1c1-.1 1.5-.2 1.9-.4.5-.2.8-.4 1.1-.7.3-.3.6-.5 1.1-.7.4-.2.9-.3 1.9-.4-1-.1-1.3-.1-3.8-.1zM12 2.6c2.6 0 2.9 0 3.9.1 1 .1 1.7.2 2.3.5.6.2 1.1.5 1.6 1 .5.5.8 1 1 1.6.3.6.4 1.3.5 2.3.1 1 .1 1.3.1 3.9s0 2.9-.1 3.9c-.1-1-.2-1.7-.5-2.3-.2-.6-.5-1.1-1-1.6-.5-.5-1-.8-1.6-1-.6-.3-1.3-.4-2.3-.5-1-.1-1.3-.1-3.9-.1z"/></svg></a><a href="https://www.youtube.com/@u.s.autoinspection" aria-label="U.S. Auto Inspection on YouTube" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21.6 7.2a2.5 2.5 0 0 0-1.8-1.8C18.2 5 12 5 12 5s-6.2 0-7.8.4A2.5 2.5 0 0 0 2.4 7.2 26 26 0 0 0 2 12a26 26 0 0 0 .4 4.8 2.5 2.5 0 0 0 1.8 1.8c1.6.4 7.8.4 7.8.4s6.2 0 7.8-.4a2.5 2.5 0 0 0 1.8-1.8A26 26 0 0 0 22 12a26 26 0 0 0-.4-4.8zM10 15.2V8.8L15.5 12 10 15.2z"/></svg></a><a href="https://www.tiktok.com/@usautoinspection" aria-label="U.S. Auto Inspection on TikTok" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 3c.4 2.1 1.8 3.6 3.9 3.9v3c-1.5 0-2.9-.5-3.9-1.3v6.1c0 3.4-2.6 6.1-6 6.1a5.9 5.9 0 0 1-6-5.9c0-3.4 2.7-6 6-6 .4 0 .7 0 1.1.1v3.1c-.4-.2-.7-.2-1.1-.2-1.6 0-2.9 1.3-2.9 2.9 0 1.7 1.3 3 2.9 3 1.7 0 3-1.3 3-3.1V3h3z"/></svg></a></div><div style="margin-bottom:10px"><a href="/contact/">Contact</a> · <a href="/privacy/">Privacy</a> · <a href="/terms/">Terms</a></div>© 2026 MFL Automotive Group LLC d/b/a U.S. Auto Inspection. All rights reserved.</footer>
 <script>
 /* Standard header behavior (same definitions the standard pages carry). */
-function trackAction(){}
+window.dataLayer = window.dataLayer || [];
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
+function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
 
- function trackBookClick(){}
+ /* trackBookClick defined above (Fase 2) */
  function toggleMobileMenu(open){
  var menu=document.getElementById('mobileMenu');
  if(!menu)return;
@@ -863,7 +894,7 @@ function trackAction(){}
 }
  document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
 </script>
-<script src="/assets/track-202612302.js" defer></script>
+<script src="/assets/track-202612305.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
 <script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */

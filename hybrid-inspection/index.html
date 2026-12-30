@@ -32,13 +32,32 @@
      every event on the site starts reporting. See measurement-plan.md -->
 <!-- Google Tag Manager -->
 <script>
-/* Fix 49 — third-party tags deferred off the critical path: GTM and
-   Google Ads load on the first interaction or shortly after window
-   load, whichever comes first. dataLayer exists from the start and
-   every event fired before the tags arrive stays queued in order, so
-   Ads conversion tracking and GTM triggers are fully preserved. */
+/* Third-party tags deferred off the critical path (Fix 49), with
+   internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
+   marked internal (?internal=1 once, stored in localStorage) never
+   loads GTM, Google Ads or GA4, so the owner's own visits cannot
+   become ad/GA4 conversions. ?internal=0 removes the mark. A
+   ?resume= token is moved to sessionStorage and stripped from the
+   URL before any tag can see it. dataLayer exists from the start;
+   events fired before the tags arrive stay queued in order. */
 window.dataLayer = window.dataLayer || [];
 (function(){
+  var internal = false;
+  try {
+    var p = new URLSearchParams(location.search);
+    var ip = p.get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = localStorage.getItem('usai_internal') === '1';
+    var resume = p.get('resume');
+    if (resume && /^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(resume)) {
+      sessionStorage.setItem('usai_resume', resume);
+      p.delete('resume');
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p.toString() : '') + location.hash);
+    }
+  } catch (e) {}
+  window.__usaiInternal = internal;
+  if (internal) return;
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -61,13 +80,20 @@ window.dataLayer = window.dataLayer || [];
 .hero:not(.hero-home)::before{background:linear-gradient(180deg,rgba(5,10,20,.50) 0%,rgba(5,10,20,.34) 44%,rgba(5,10,20,.62) 100%)}.hero-media img{object-position:center 70%}</style>
 
 <script>
-/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
-   start so clarity() calls are preserved in order; the tag itself
-   loads on first interaction or shortly after window load — the
-   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by //assets/track-202612302.js, untouched. */
+/* Clarity deferred + internal exclusion (Fase 2, Dec 30, 2026):
+   loads on first interaction or shortly after window load, never
+   in a browser marked internal. Form controls are masked by the
+   first-party beacon (data-clarity-mask) before this can load. */
 window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
 (function(){
+  var internal = false;
+  try {
+    var ip = new URLSearchParams(location.search).get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1';
+  } catch (e) {}
+  if (internal) return;
   var done = false;
   function loadClarity(){
     if (done) return; done = true;
@@ -477,457 +503,21 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </nav>
 <script>
 
+/* Measurement actions (Fase 2, Dec 30, 2026): one dataLayer event
+   per action — GTM is the single channel to GA4/Google Ads (no
+   duplicate gtag event, no invented lead values, no Meta Pixel /
+   Microsoft UET code). Internal browsers push nothing. */
 window.dataLayer = window.dataLayer || [];
-
-function gtag(){
-  dataLayer.push(arguments);
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(actionName, labelKey, extraParams){
+  if (usaiIsInternal()) return;
+  var p = { event: actionName, action: actionName, action_type: labelKey || '',
+    event_category: 'lead_generation', event_label: labelKey || actionName,
+    page_location: location.origin + location.pathname, page_title: document.title };
+  if (extraParams) for (var k in extraParams) p[k] = extraParams[k];
+  window.dataLayer.push(p);
 }
-
-const TRACKING_CONFIG = {
-  googleAdsId: 'AW-16919642557',
-
-  ga4MeasurementId: '',
-  metaPixelId: '',
-  microsoftUetId: '',
-
-  googleAdsConversionLabels: {
-    booking: 'EfKyCOij1KccEL2D9YM_',
-    phone: '',
-    sms: '',
-    vinReview: '',
-    diyGuide: '',
-    bookClick: '',
-    sampleReport: '',
-    reviews: '',
-    photos: '',
-    email: ''
-  }
-};
-
-gtag('js', new Date());
-gtag('config', TRACKING_CONFIG.googleAdsId);
-
-if (TRACKING_CONFIG.ga4MeasurementId) {
-  gtag(
-    'config',
-    TRACKING_CONFIG.ga4MeasurementId,
-    {
-      send_page_view: true,
-      page_title: document.title,
-      page_location: window.location.href
-    }
-  );
-}
-
-function leadValue(labelKey) {
-
-  const values = {
-    booking: 200,
-    phone: 150,
-    sms: 125,
-    vinReview: 25,
-    diyGuide: 9.99,
-    bookClick: 20,
-    sampleReport: 5,
-    reviews: 5,
-    photos: 5,
-    email: 25,
-    formStart: 10,
-    engagement: 1
-  };
-
-  return values[labelKey] || 1;
-}
-
-function sendGoogleAdsConversion(
-  labelKey,
-  params
-) {
-
-  const label =
-    TRACKING_CONFIG
-      .googleAdsConversionLabels[
-        labelKey
-      ];
-
-  if (!label) return;
-
-  gtag(
-    'event',
-    'conversion',
-    {
-      send_to:
-        TRACKING_CONFIG.googleAdsId +
-        '/' +
-        label,
-
-      value:
-        leadValue(labelKey),
-
-      currency:
-        'USD',
-
-      event_callback:
-        params &&
-        params.event_callback
-          ? params.event_callback
-          : undefined
-    }
-  );
-}
-
-function initMetaPixel() {
-
-  if (
-    !TRACKING_CONFIG.metaPixelId
-  ) {
-    return;
-  }
-
-  !function(
-    f,
-    b,
-    e,
-    v,
-    n,
-    t,
-    s
-  ){
-
-    if (f.fbq) return;
-
-    n = f.fbq = function(){
-
-      n.callMethod
-        ? n.callMethod.apply(
-            n,
-            arguments
-          )
-        : n.queue.push(
-            arguments
-          );
-    };
-
-    if (!f._fbq) {
-      f._fbq = n;
-    }
-
-    n.push = n;
-    n.loaded = true;
-    n.version = '2.0';
-    n.queue = [];
-
-    t = b.createElement(e);
-    t.async = true;
-    t.src = v;
-
-    s =
-      b.getElementsByTagName(
-        e
-      )[0];
-
-    s.parentNode.insertBefore(
-      t,
-      s
-    );
-
-  }(
-    window,
-    document,
-    'script',
-    'https://connect.facebook.net/en_US/fbevents.js'
-  );
-
-  fbq(
-    'init',
-    TRACKING_CONFIG.metaPixelId
-  );
-
-  fbq(
-    'track',
-    'PageView'
-  );
-}
-
-function initMicrosoftUet() {
-
-  if (
-    !TRACKING_CONFIG.microsoftUetId
-  ) {
-    return;
-  }
-
-  window.uetq =
-    window.uetq || [];
-
-  (
-    function(
-      w,
-      d,
-      t,
-      r,
-      u
-    ){
-
-      var f;
-      var n;
-      var i;
-
-      w[u] =
-        w[u] || [];
-
-      f = function(){
-
-        var o = {
-          ti:
-            TRACKING_CONFIG
-              .microsoftUetId
-        };
-
-        o.q = w[u];
-
-        w[u] =
-          new UET(o);
-
-        w[u].push(
-          'pageLoad'
-        );
-      };
-
-      n =
-        d.createElement(t);
-
-      n.src = r;
-      n.async = 1;
-
-      n.onload =
-      n.onreadystatechange =
-        function(){
-
-          var s =
-            this.readyState;
-
-          s &&
-          s !== 'loaded' &&
-          s !== 'complete' ||
-          (
-            f(),
-            n.onload =
-            n.onreadystatechange =
-              null
-          );
-        };
-
-      i =
-        d.getElementsByTagName(
-          t
-        )[0];
-
-      i.parentNode.insertBefore(
-        n,
-        i
-      );
-
-    }
-  )(
-    window,
-    document,
-    'script',
-    '//bat.bing.com/bat.js',
-    'uetq'
-  );
-}
-
-function trackAction(
-  actionName,
-  labelKey,
-  extraParams
-) {
-
-  const params =
-    Object.assign(
-      {
-        event_category:
-          'lead_generation',
-
-        event_label:
-          labelKey ||
-          actionName,
-
-        lead_type:
-          labelKey ||
-          'general',
-
-        page_location:
-          window.location.href,
-
-        page_title:
-          document.title,
-
-        value:
-          leadValue(
-            labelKey
-          ),
-
-        currency:
-          'USD'
-      },
-      extraParams || {}
-    );
-
-  window.dataLayer.push(
-    Object.assign(
-      {
-        event:
-          actionName
-      },
-      params
-    )
-  );
-
-  try {
-
-    gtag(
-      'event',
-      actionName,
-      params
-    );
-
-    if (
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide',
-        'email'
-      ].includes(labelKey)
-    ) {
-
-      gtag(
-        'event',
-        'generate_lead',
-        {
-          currency:
-            'USD',
-
-          value:
-            leadValue(
-              labelKey
-            ),
-
-          method:
-            labelKey,
-
-          lead_type:
-            labelKey
-        }
-      );
-    }
-
-    sendGoogleAdsConversion(
-      labelKey,
-      params
-    );
-
-    if (
-      window.fbq &&
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide'
-      ].includes(labelKey)
-    ) {
-
-      fbq(
-        'track',
-        'Lead',
-        {
-          content_name:
-            actionName,
-
-          value:
-            leadValue(
-              labelKey
-            ),
-
-          currency:
-            'USD'
-        }
-      );
-    }
-
-    if (
-      window.uetq &&
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide'
-      ].includes(labelKey)
-    ) {
-
-      window.uetq.push(
-        'event',
-        actionName,
-        {
-          event_category:
-            'lead_generation',
-
-          event_label:
-            labelKey,
-
-          revenue_value:
-            leadValue(
-              labelKey
-            ),
-
-          currency:
-            'USD'
-        }
-      );
-    }
-
-  } catch (error) {
-
-    console.warn(
-      'Tracking error:',
-      error
-    );
-  }
-}
-
-function trackBookClick(
-  source
-) {
-
-  trackAction(
-    'book_cta_click',
-    'bookClick',
-    {
-      cta_location:
-        source ||
-        'unknown'
-    }
-  );
-}
-
-/* Meta Pixel / UET init deferred to the same interaction/idle gate
-   as GTM/Ads and Clarity (Dec 27, 2026). */
-(function(){
-  var done = false;
-  function initDeferredTags(){
-    if (done) return; done = true;
-    initMetaPixel();
-    initMicrosoftUet();
-  }
-  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, initDeferredTags, {once:true, passive:true}); });
-  window.addEventListener('load', function(){ setTimeout(initDeferredTags, 2500); });
-  setTimeout(initDeferredTags, 6000);
-})();
+function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
 
 </script>
 <script>
@@ -1436,6 +1026,7 @@ async function submitBookingRequest() {
       const storedGclid = readStoredGclid();
       if (storedGclid) conversionPush.gclid = storedGclid;
       window.dataLayer.push(conversionPush);
+      if (!usaiIsInternal()) window.dataLayer.push({ event: 'request_submit', form_source: 'booking-form', page_location: location.origin + location.pathname });
     } catch (e) {
       console.error('Booking conversion push error:', e);
     }
@@ -2055,7 +1646,7 @@ document.querySelectorAll('details > summary').forEach(function(sum){
 </script>
 
 
-<script src="/assets/track-202612302.js" defer></script>
+<script src="/assets/track-202612305.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
 <script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */

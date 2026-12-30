@@ -19,13 +19,32 @@
 <style id="book-trust-critical">.book-hdr-trust{display:none}@media(max-width:720px){.book-hdr-trust{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:6px 10px;padding:9px 16px;background:#FFFFFF;border-top:1px solid #DBE1E8;font-size:13px;line-height:1.35;font-weight:600;color:#101827;text-align:center}.book-hdr-trust .hdr-rating-pill{display:inline-flex;align-items:center;gap:6px;border:1px solid #C9A227;border-radius:999px;padding:4px 12px;font-weight:700;color:#101827;white-space:nowrap;background:#FFFFFF}.book-hdr-trust .hdr-rating-pill .stars{color:#8A6D14;letter-spacing:1px}.book-hdr-trust .book-hdr-sep{color:#C9A227;font-weight:800}.book-hdr-trust .book-hdr-price{white-space:normal}}@media(max-width:430px){.book-hdr-trust .book-hdr-sep{display:none}}</style>
 <link rel="stylesheet" href="../assets/css/site-202612293.css?v=307" onerror="this.onerror=null;this.href='../assets/css/site-202612293.css?v=307'">
 <script>
-/* Fix 49 — third-party tags deferred off the critical path: GTM and
-   Google Ads load on the first interaction or shortly after window
-   load, whichever comes first. dataLayer exists from the start and
-   every event fired before the tags arrive stays queued in order, so
-   Ads conversion tracking and GTM triggers are fully preserved. */
+/* Third-party tags deferred off the critical path (Fix 49), with
+   internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
+   marked internal (?internal=1 once, stored in localStorage) never
+   loads GTM, Google Ads or GA4, so the owner's own visits cannot
+   become ad/GA4 conversions. ?internal=0 removes the mark. A
+   ?resume= token is moved to sessionStorage and stripped from the
+   URL before any tag can see it. dataLayer exists from the start;
+   events fired before the tags arrive stay queued in order. */
 window.dataLayer = window.dataLayer || [];
 (function(){
+  var internal = false;
+  try {
+    var p = new URLSearchParams(location.search);
+    var ip = p.get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = localStorage.getItem('usai_internal') === '1';
+    var resume = p.get('resume');
+    if (resume && /^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(resume)) {
+      sessionStorage.setItem('usai_resume', resume);
+      p.delete('resume');
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p.toString() : '') + location.hash);
+    }
+  } catch (e) {}
+  window.__usaiInternal = internal;
+  if (internal) return;
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -463,11 +482,33 @@ window.dataLayer = window.dataLayer || [];
   .sample-overlay p{margin:0;max-width:420px;line-height:1.5;font-weight:500;color:#475569}
 </style>
 <script type="text/javascript">
-    (function(c,l,a,r,i,t,y){
-        c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};
-        t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;
-        y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);
-    })(window, document, "clarity", "script", "zzg3qy7hjx");
+    /* Clarity deferred + internal exclusion (Fase 2, Dec 30, 2026):
+   loads on first interaction or shortly after window load, never
+   in a browser marked internal. Form controls are masked by the
+   first-party beacon (data-clarity-mask) before this can load. */
+window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
+(function(){
+  var internal = false;
+  try {
+    var ip = new URLSearchParams(location.search).get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1';
+  } catch (e) {}
+  if (internal) return;
+  var done = false;
+  function loadClarity(){
+    if (done) return; done = true;
+    var t = document.createElement('script');
+    t.async = 1;
+    t.src = 'https://www.clarity.ms/tag/zzg3qy7hjx';
+    var y = document.getElementsByTagName('script')[0];
+    y.parentNode.insertBefore(t, y);
+  }
+  ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadClarity, {once:true, passive:true}); });
+  window.addEventListener('load', function(){ setTimeout(loadClarity, 2500); });
+  setTimeout(loadClarity, 6000);
+})();
 </script>
 <style id="book-single-column-css">
 /* Point 50 (owner Dec 27, 2026): right rail removed — premium single
@@ -848,446 +889,21 @@ function toggleMobileMenu(open){
 <footer class="book-footer"><div class="wrap"><p>&copy; 2026 MFL Automotive Group LLC &middot; U.S. Auto Inspection &middot; <a href="/contact/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Contact</a> &middot; <a href="/terms/" style="color:inherit;text-decoration:underline;text-underline-offset:3px">Terms &amp; Conditions</a></p></div></footer>
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
 
+/* Measurement actions (Fase 2, Dec 30, 2026): one dataLayer event
+   per action — GTM is the single channel to GA4/Google Ads (no
+   duplicate gtag event, no invented lead values, no Meta Pixel /
+   Microsoft UET code). Internal browsers push nothing. */
 window.dataLayer = window.dataLayer || [];
-
-function gtag(){
-  dataLayer.push(arguments);
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(actionName, labelKey, extraParams){
+  if (usaiIsInternal()) return;
+  var p = { event: actionName, action: actionName, action_type: labelKey || '',
+    event_category: 'lead_generation', event_label: labelKey || actionName,
+    page_location: location.origin + location.pathname, page_title: document.title };
+  if (extraParams) for (var k in extraParams) p[k] = extraParams[k];
+  window.dataLayer.push(p);
 }
-
-const TRACKING_CONFIG = {
-  googleAdsId: 'AW-16919642557',
-
-  ga4MeasurementId: '',
-  metaPixelId: '',
-  microsoftUetId: '',
-
-  googleAdsConversionLabels: {
-    booking: 'EfKyCOij1KccEL2D9YM_',
-    phone: '',
-    sms: '',
-    vinReview: '',
-    diyGuide: '',
-    bookClick: '',
-    sampleReport: '',
-    reviews: '',
-    photos: '',
-    email: ''
-  }
-};
-
-gtag('js', new Date());
-gtag('config', TRACKING_CONFIG.googleAdsId);
-
-if (TRACKING_CONFIG.ga4MeasurementId) {
-  gtag(
-    'config',
-    TRACKING_CONFIG.ga4MeasurementId,
-    {
-      send_page_view: true,
-      page_title: document.title,
-      page_location: window.location.href
-    }
-  );
-}
-
-function leadValue(labelKey) {
-
-  const values = {
-    booking: 200,
-    phone: 150,
-    sms: 125,
-    vinReview: 25,
-    diyGuide: 9.99,
-    bookClick: 20,
-    sampleReport: 5,
-    reviews: 5,
-    photos: 5,
-    email: 25,
-    formStart: 10,
-    engagement: 1
-  };
-
-  return values[labelKey] || 1;
-}
-
-function sendGoogleAdsConversion(
-  labelKey,
-  params
-) {
-
-  const label =
-    TRACKING_CONFIG
-      .googleAdsConversionLabels[
-        labelKey
-      ];
-
-  if (!label) return;
-
-  gtag(
-    'event',
-    'conversion',
-    {
-      send_to:
-        TRACKING_CONFIG.googleAdsId +
-        '/' +
-        label,
-
-      value:
-        leadValue(labelKey),
-
-      currency:
-        'USD',
-
-      event_callback:
-        params &&
-        params.event_callback
-          ? params.event_callback
-          : undefined
-    }
-  );
-}
-
-function initMetaPixel() {
-
-  if (
-    !TRACKING_CONFIG.metaPixelId
-  ) {
-    return;
-  }
-
-  !function(
-    f,
-    b,
-    e,
-    v,
-    n,
-    t,
-    s
-  ){
-
-    if (f.fbq) return;
-
-    n = f.fbq = function(){
-
-      n.callMethod
-        ? n.callMethod.apply(
-            n,
-            arguments
-          )
-        : n.queue.push(
-            arguments
-          );
-    };
-
-    if (!f._fbq) {
-      f._fbq = n;
-    }
-
-    n.push = n;
-    n.loaded = true;
-    n.version = '2.0';
-    n.queue = [];
-
-    t = b.createElement(e);
-    t.async = true;
-    t.src = v;
-
-    s =
-      b.getElementsByTagName(
-        e
-      )[0];
-
-    s.parentNode.insertBefore(
-      t,
-      s
-    );
-
-  }(
-    window,
-    document,
-    'script',
-    'https://connect.facebook.net/en_US/fbevents.js'
-  );
-
-  fbq(
-    'init',
-    TRACKING_CONFIG.metaPixelId
-  );
-
-  fbq(
-    'track',
-    'PageView'
-  );
-}
-
-function initMicrosoftUet() {
-
-  if (
-    !TRACKING_CONFIG.microsoftUetId
-  ) {
-    return;
-  }
-
-  window.uetq =
-    window.uetq || [];
-
-  (
-    function(
-      w,
-      d,
-      t,
-      r,
-      u
-    ){
-
-      var f;
-      var n;
-      var i;
-
-      w[u] =
-        w[u] || [];
-
-      f = function(){
-
-        var o = {
-          ti:
-            TRACKING_CONFIG
-              .microsoftUetId
-        };
-
-        o.q = w[u];
-
-        w[u] =
-          new UET(o);
-
-        w[u].push(
-          'pageLoad'
-        );
-      };
-
-      n =
-        d.createElement(t);
-
-      n.src = r;
-      n.async = 1;
-
-      n.onload =
-      n.onreadystatechange =
-        function(){
-
-          var s =
-            this.readyState;
-
-          s &&
-          s !== 'loaded' &&
-          s !== 'complete' ||
-          (
-            f(),
-            n.onload =
-            n.onreadystatechange =
-              null
-          );
-        };
-
-      i =
-        d.getElementsByTagName(
-          t
-        )[0];
-
-      i.parentNode.insertBefore(
-        n,
-        i
-      );
-
-    }
-  )(
-    window,
-    document,
-    'script',
-    '//bat.bing.com/bat.js',
-    'uetq'
-  );
-}
-
-function trackAction(
-  actionName,
-  labelKey,
-  extraParams
-) {
-
-  const params =
-    Object.assign(
-      {
-        event_category:
-          'lead_generation',
-
-        event_label:
-          labelKey ||
-          actionName,
-
-        lead_type:
-          labelKey ||
-          'general',
-
-        page_location:
-          window.location.href,
-
-        page_title:
-          document.title,
-
-        value:
-          leadValue(
-            labelKey
-          ),
-
-        currency:
-          'USD'
-      },
-      extraParams || {}
-    );
-
-  window.dataLayer.push(
-    Object.assign(
-      {
-        event:
-          actionName
-      },
-      params
-    )
-  );
-
-  try {
-
-    gtag(
-      'event',
-      actionName,
-      params
-    );
-
-    if (
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide',
-        'email'
-      ].includes(labelKey)
-    ) {
-
-      gtag(
-        'event',
-        'generate_lead',
-        {
-          currency:
-            'USD',
-
-          value:
-            leadValue(
-              labelKey
-            ),
-
-          method:
-            labelKey,
-
-          lead_type:
-            labelKey
-        }
-      );
-    }
-
-    sendGoogleAdsConversion(
-      labelKey,
-      params
-    );
-
-    if (
-      window.fbq &&
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide'
-      ].includes(labelKey)
-    ) {
-
-      fbq(
-        'track',
-        'Lead',
-        {
-          content_name:
-            actionName,
-
-          value:
-            leadValue(
-              labelKey
-            ),
-
-          currency:
-            'USD'
-        }
-      );
-    }
-
-    if (
-      window.uetq &&
-      [
-        'booking',
-        'phone',
-        'sms',
-        'vinReview',
-        'diyGuide'
-      ].includes(labelKey)
-    ) {
-
-      window.uetq.push(
-        'event',
-        actionName,
-        {
-          event_category:
-            'lead_generation',
-
-          event_label:
-            labelKey,
-
-          revenue_value:
-            leadValue(
-              labelKey
-            ),
-
-          currency:
-            'USD'
-        }
-      );
-    }
-
-  } catch (error) {
-
-    console.warn(
-      'Tracking error:',
-      error
-    );
-  }
-}
-
-function trackBookClick(
-  source
-) {
-
-  trackAction(
-    'book_cta_click',
-    'bookClick',
-    {
-      cta_location:
-        source ||
-        'unknown'
-    }
-  );
-}
-
-initMetaPixel();
-initMicrosoftUet();
+function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
 
 </script>
 <script>
@@ -1596,7 +1212,7 @@ function inspToggleReview(btn) {
     try {
       var ft = JSON.parse(window.localStorage.getItem('usai_ft') || 'null');
       if (!ft) return null;
-      return { source: ft.us || '', medium: ft.um || '', campaign: ft.uc || '', gclid: ft.g || '', referrer: ft.r || '', landing: ft.lp || '' };
+      return { source: ft.us || '', medium: ft.um || '', campaign: ft.uc || '', term: ft.ut || '', content: ft.un || '', gclid: ft.g || '', wbraid: ft.wb || '', gbraid: ft.gb || '', referrer: ft.r || '', landing: ft.lp || '' };
     } catch (e) { return null; }
   }
   function reportFieldErrors() {
@@ -1684,7 +1300,8 @@ function inspToggleReview(btn) {
         r = await sendOnce(retryPayload);
         trackReq('submit_error', 'retry-ok');
       }
-      trackReq('form_start', 'book'); trackReq('step_reached', '5'); trackReq('request_submit', 'book');
+      trackReq('request_submit', 'book');
+      try { if (!usaiIsInternal()) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'request_submit', form_source: 'book', page_location: location.origin + location.pathname }); window.dataLayer.push({ event: 'inspection_form_submitted', form_source: 'book' }); } } catch (e4) {}
       try {
         sessionStorage.setItem('inspConfirmation', JSON.stringify({
           name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
@@ -1989,7 +1606,7 @@ function inspToggleReview(btn) {
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && !modal.hidden) close(); });
 })();
 </script>
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612302.js" defer></script>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612305.js" defer></script>
 
 <script>
 /* Round 2 (A8): street/ZIP required only for a private seller. */
@@ -2198,6 +1815,7 @@ function inspToggleReview(btn) {
   // any device, then strip the token from the address bar.
   try {
     var resume = new URLSearchParams(window.location.search).get('resume') || '';
+    if (!resume) { try { resume = sessionStorage.getItem('usai_resume') || ''; sessionStorage.removeItem('usai_resume'); } catch (e) {} }
     var m = resume.match(/^([a-f0-9-]{36})\.([a-f0-9-]{36})$/);
     if (m) {
       fetch(WORKER + '/inspection/resume', {

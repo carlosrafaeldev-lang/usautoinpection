@@ -174,13 +174,32 @@ body{padding-bottom:76px}
 </script>
 <!-- Google Tag Manager -->
 <script>
-/* Fix 49 — third-party tags deferred off the critical path: GTM and
-   Google Ads load on the first interaction or shortly after window
-   load, whichever comes first. dataLayer exists from the start and
-   every event fired before the tags arrive stays queued in order, so
-   Ads conversion tracking and GTM triggers are fully preserved. */
+/* Third-party tags deferred off the critical path (Fix 49), with
+   internal-browser exclusion (Fase 2, Dec 30, 2026): a browser
+   marked internal (?internal=1 once, stored in localStorage) never
+   loads GTM, Google Ads or GA4, so the owner's own visits cannot
+   become ad/GA4 conversions. ?internal=0 removes the mark. A
+   ?resume= token is moved to sessionStorage and stripped from the
+   URL before any tag can see it. dataLayer exists from the start;
+   events fired before the tags arrive stay queued in order. */
 window.dataLayer = window.dataLayer || [];
 (function(){
+  var internal = false;
+  try {
+    var p = new URLSearchParams(location.search);
+    var ip = p.get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = localStorage.getItem('usai_internal') === '1';
+    var resume = p.get('resume');
+    if (resume && /^[a-f0-9-]{36}\.[a-f0-9-]{36}$/.test(resume)) {
+      sessionStorage.setItem('usai_resume', resume);
+      p.delete('resume');
+      history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p.toString() : '') + location.hash);
+    }
+  } catch (e) {}
+  window.__usaiInternal = internal;
+  if (internal) return;
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -529,13 +548,20 @@ header .hdr-call,header .hdr-text{font-size:14px;font-weight:600;padding:9px 16p
 </style>
 <link rel="stylesheet" href="/assets/css/retention-202612273.css?v=273">
 <script>
-/* Clarity deferred (Dec 27, 2026): the queue stub exists from the
-   start so clarity() calls are preserved in order; the tag itself
-   loads on first interaction or shortly after window load — the
-   same gate as GTM/Ads (Fix 49). First-touch attribution (usai_ft /
-   gclid) is captured immediately by /assets/track-202612302.js, untouched. */
+/* Clarity deferred + internal exclusion (Fase 2, Dec 30, 2026):
+   loads on first interaction or shortly after window load, never
+   in a browser marked internal. Form controls are masked by the
+   first-party beacon (data-clarity-mask) before this can load. */
 window.clarity = window.clarity || function(){ (window.clarity.q = window.clarity.q || []).push(arguments); };
 (function(){
+  var internal = false;
+  try {
+    var ip = new URLSearchParams(location.search).get('internal');
+    if (ip === '1') localStorage.setItem('usai_internal', '1');
+    else if (ip === '0') localStorage.removeItem('usai_internal');
+    internal = window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1';
+  } catch (e) {}
+  if (internal) return;
   var done = false;
   function loadClarity(){
     if (done) return; done = true;
@@ -1002,9 +1028,12 @@ setup();
 </script>
 <script>
 /* Standard header behavior (same definitions the standard pages carry). */
-function trackAction(){}
+window.dataLayer = window.dataLayer || [];
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
+function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
 
- function trackBookClick(){}
+ /* trackBookClick defined above (Fase 2) */
  function toggleMobileMenu(open){
  var menu=document.getElementById('mobileMenu');
  if(!menu)return;
@@ -1019,7 +1048,7 @@ function trackAction(){}
 }
  document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
 </script>
-<script src="/assets/track-202612302.js" defer></script>
+<script src="/assets/track-202612305.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
 <script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */
