@@ -230,5 +230,24 @@ function toggleMobileMenu(open){
 })();
 </script>
 <script src="/assets/track-202612302.js" defer></script>
+<style>/* h1-sticky */@media(max-width:959px){body{padding-bottom:76px}}</style><nav class="sticky-bar" aria-label="Quick actions"><a class="call" href="tel:+12396725543" onclick="trackAction('phone_click_sticky','phone')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Call</a><a class="text" href="sms:+12396725543?&amp;body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21" onclick="trackAction('sms_click_sticky','sms')"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true" focusable="false"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>Text</a><a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('sticky')">Book</a></nav>
+<style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
+<script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */
+(function(){document.querySelectorAll('.hq-drop').forEach(function(drop,i){
+ var btn=drop.querySelector('.hq-more'),panel=drop.querySelector('.hq-panel');if(!btn)return;
+ if(panel&&!panel.id){panel.id='hqPanel'+i;btn.setAttribute('aria-controls',panel.id);}
+ function set(o){btn.setAttribute('aria-expanded',o?'true':'false');}
+ function open(){drop.classList.remove('hq-closed');set(true);}
+ function close(){drop.classList.add('hq-closed');set(false);}
+ drop.addEventListener('mouseenter',open);
+ drop.addEventListener('mouseleave',function(){drop.classList.remove('hq-closed');set(false);});
+ drop.addEventListener('focusin',function(e){if(!drop.contains(e.relatedTarget))open();});
+ drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
+ btn.addEventListener('click',function(){
+   if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
+ drop.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+ document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
+});})();
+</script>
 </body>
 </html>

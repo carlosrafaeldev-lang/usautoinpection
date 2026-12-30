@@ -7,3 +7,5 @@ Desktop nav: Locations · Prices · Sample Report · Reviews · More ▾ (VIN Re
 Mobile menu: Inspection group (Prices, Sample Report, Google Reviews, Locations, ▶ Watch: How It Works (video)) + VIN/DIY cards + More services / Company accordions.
 
 Generators must not embed their own header/menu/CSS version: import `apply_shell()` from `pagina-web/fase2/site_shell.py` (workspace) — see `tools/site-shell.json`.
+
+More dropdown a11y (Dec 30, 2026, h1-more-a11y): inline script on every hq-more page — Escape closes the panel, aria-expanded tracks hover/focus/click, aria-controls wired to the panel id. Generators must keep it (site_shell.py MENU_JS).

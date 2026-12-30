@@ -740,5 +740,23 @@ updateDealerLabels();
   <p class="op-line" data-owner-closed hidden>Our office is currently closed. Send us a text and we'll get back to you the next business day.</p>
   <p class="op-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hello%2C%20U.S.%20Auto%20Inspection.%20I%20would%20like%20to%20book%20a%20pre-purchase%20inspection%20for%20a%20%5Byear%20%2F%20make%20%2F%20model%5D%20located%20in%20%5Bcity%5D.%20Thank%20you%21">Text Us</a><span class="op-alt"><a href="tel:+12396725543">Call</a> · <a href="https://www.usautoinspection.com/book/" onclick="trackBookClick(\'owner_prompt\')">Book</a></span></p>
 </div>
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script></body>
+<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
+<script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */
+(function(){document.querySelectorAll('.hq-drop').forEach(function(drop,i){
+ var btn=drop.querySelector('.hq-more'),panel=drop.querySelector('.hq-panel');if(!btn)return;
+ if(panel&&!panel.id){panel.id='hqPanel'+i;btn.setAttribute('aria-controls',panel.id);}
+ function set(o){btn.setAttribute('aria-expanded',o?'true':'false');}
+ function open(){drop.classList.remove('hq-closed');set(true);}
+ function close(){drop.classList.add('hq-closed');set(false);}
+ drop.addEventListener('mouseenter',open);
+ drop.addEventListener('mouseleave',function(){drop.classList.remove('hq-closed');set(false);});
+ drop.addEventListener('focusin',function(e){if(!drop.contains(e.relatedTarget))open();});
+ drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
+ btn.addEventListener('click',function(){
+   if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
+ drop.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+ document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
+});})();
+</script>
+</body>
 </html>
