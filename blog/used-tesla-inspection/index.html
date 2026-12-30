@@ -351,7 +351,7 @@ div[style*="border:1px solid #d9dee8"]{border:1px solid #e3e8f0!important;border
 div[style*="border:1px solid #d9dee8"] h3{letter-spacing:-.01em;line-height:1.3}
 div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </style>
-<style>/* h1-blog-contrast: final CTA link was navy on navy (ratio 1.0), carousel caption #DBE1E8 on light */.blog-final-cta a:not(.btn){color:#E9CE7A!important;font-weight:700;text-decoration:underline}#blogCarousel .hc-slide figcaption{color:#334155!important}</style></head>
+<style>/* h1-blog-contrast: final CTA link was navy on navy (ratio 1.0), carousel caption #DBE1E8 on light */.blog-final-cta a:not(.btn){color:#E9CE7A!important;font-weight:700;text-decoration:underline}#blogCarousel .hc-slide figcaption{color:#E7ECF3!important}</style></head>
 <body class="loc-page">
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript><div class="blog-progress" id="blogProgress" aria-hidden="true"></div>
 <header class="site-header hp-header">
@@ -694,7 +694,7 @@ document.querySelectorAll('.faq-q').forEach(function(btn){btn.addEventListener('
  drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
  btn.addEventListener('click',function(){
    if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
- drop.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){var inside=drop.contains(document.activeElement);close();if(inside)btn.focus();}});
  document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
 });})();
 </script>

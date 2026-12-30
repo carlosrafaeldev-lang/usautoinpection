@@ -2252,7 +2252,7 @@ document.querySelectorAll('details > summary').forEach(function(sum){
  drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
  btn.addEventListener('click',function(){
    if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
- drop.addEventListener('keydown',function(e){if(e.key==='Escape'){close();btn.focus();}});
+ document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){var inside=drop.contains(document.activeElement);close();if(inside)btn.focus();}});
  document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
 });})();
 </script>
