@@ -2284,6 +2284,8 @@ body .mobile-menu.open .mm-cards,body .mobile-menu.open .mm-details,body .mobile
 
 /* luxury-final v302: whitespace + premium cards */
 .section{padding-top:clamp(56px,8vw,96px);padding-bottom:clamp(56px,8vw,96px)}
-#reviews .reviews-carousel{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
+#reviews .reviews-carousel{display:block}
+#reviews .rc-viewport{margin:0 54px}
+@media (max-width:640px){#reviews .rc-viewport{margin:0 48px}#reviews .rc-slide .review-card{height:auto;min-height:292px}}
 #recent-inspections .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}
 #recent-inspections figure{margin:0}
