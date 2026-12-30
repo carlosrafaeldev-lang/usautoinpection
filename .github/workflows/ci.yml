@@ -1,0 +1,53 @@
+# CI minima (Fase 2 D, 2026-12-30): NO bloquea el deploy de Pages
+# (static.yml sigue independiente). Detecta enlaces rotos, secretos,
+# precio en /book/, sintaxis JS y dependencias vulnerables.
+# Para convertirla en compuerta: branch protection con required check
+# "ci" (decision del dueno; hoy varios agentes publican directo a main).
+name: CI
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  ci:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            *
+            !delivery/
+            !sample-report/
+            !assets/img/
+          sparse-checkout-cone-mode: false
+      - name: Enlaces, peso, secretos, sitemap, cero-precio
+        run: python3 .github/scripts/check.py .
+      - name: Sintaxis JS de assets
+        run: |
+          for f in assets/*.js; do node --check "$f" || exit 1; done
+          echo "JS OK"
+      - name: Sintaxis Python del checker
+        run: python3 -m py_compile .github/scripts/check.py
+
+  npm-audit:
+    runs-on: ubuntu-latest
+    continue-on-error: true
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            package.json
+            package-lock.json
+          sparse-checkout-cone-mode: false
+      - name: npm audit (solo devDeps de build)
+        run: npm audit --package-lock-only --audit-level=high
