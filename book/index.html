@@ -428,7 +428,12 @@ window.dataLayer = window.dataLayer || [];
 /* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
 .btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
 .pay-btn{background:#15803d;color:#fff;font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
-.pay-btn:hover:not(:disabled){background:#166534}
+/* Owner rule Dec 28, 2026: Request gray/disabled while any required field is
+   missing, GREEN/enabled only when all 8 required are complete; Turnstile
+   never gates it. ID specificity beats site.css `body .btn-navy` navy. */
+#requestButton.pay-btn:disabled{background:#94a3b8;box-shadow:none;cursor:not-allowed}
+#requestButton.pay-btn:not(:disabled){background:#15803d;color:#fff}
+#requestButton.pay-btn:hover:not(:disabled){background:#166534}
 .trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
 .trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
 .trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
