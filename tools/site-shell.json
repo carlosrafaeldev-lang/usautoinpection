@@ -14,6 +14,7 @@
     "How It Works",
     "EV & Hybrid Inspection",
     "Out-of-State Buyers",
+    "Watch: How It Works (video)",
     "Gallery",
     "Licensed & Insured",
     "Free Buyer Tools",
@@ -22,11 +23,11 @@
     "Contact"
   ],
   "mobile_menu_groups": [
-    "Inspection (Prices, Sample Report, Google Reviews, Locations)",
+    "Inspection (Prices, Sample Report, Google Reviews, Locations, Watch: How It Works (video))",
     "VIN Review $25 + DIY Guide $9.99 cards",
     "More services (accordion)",
     "Company (accordion)"
   ],
   "source": "pagina-web/fase2/site_shell.py (apply_shell) - generators must import it, never embed header/menu/CSS",
-  "updated": "2026-12-27 Block2: EV & Hybrid label (/electric-vehicle-inspection/), Out-of-State Buyers (/out-of-state-buyers/) in More; CSS unchanged ?v=301"
+  "updated": "2026-12-30: Watch: How It Works (video) (/pre-purchase-inspection-video/) in desktop More (before Gallery) + mobile menu (after Locations) on every page with site menu; CSS unchanged"
 }
