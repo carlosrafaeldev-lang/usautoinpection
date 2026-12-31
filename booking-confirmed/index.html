@@ -72,6 +72,8 @@ window.dataLayer = window.dataLayer || [];
   } catch (e) {}
   window.__usaiInternal = internal;
   if (internal) return;
+  var __pendingConv = false;
+  try { __pendingConv = !!sessionStorage.getItem('usai_pending_conversion'); } catch (e) {}
   var done = false;
   function loadTags(){
     if (done) return; done = true;
@@ -81,6 +83,7 @@ window.dataLayer = window.dataLayer || [];
     g.src = 'https://www.googletagmanager.com/gtag/js?id=AW-16919642557';
     document.head.appendChild(g);
   }
+  if (__pendingConv) { loadTags(); return; }
   ['pointerdown','keydown','touchstart','scroll'].forEach(function(ev){ window.addEventListener(ev, loadTags, {once:true, passive:true}); });
   window.addEventListener('load', function(){ setTimeout(loadTags, 2500); });
   setTimeout(loadTags, 6000);
@@ -245,6 +248,25 @@ function toggleMobileMenu(open){
  if(show)menu.scrollTop=0;
 }
  document.addEventListener('keydown',function(e){if(e.key==='Escape'){toggleMobileMenu(false);}});
+</script>
+<script>
+/* Pending conversion (Dec 30, 2026): /book/ stores it before redirect;
+   push exactly once here, removing it first so reload/back never
+   re-fires. Internal browsers never fire. */
+(function(){
+  try {
+    var raw = sessionStorage.getItem('usai_pending_conversion');
+    if (!raw) return;
+    sessionStorage.removeItem('usai_pending_conversion');
+    if (window.__usaiInternal === true) return;
+    try { if (localStorage.getItem('usai_internal') === '1') return; } catch (e) {}
+    var p = JSON.parse(raw) || {};
+    if (p.ts && Date.now() - p.ts > 30 * 60 * 1000) return;
+    window.dataLayer = window.dataLayer || [];
+    window.dataLayer.push({ event: 'request_submit', form_source: p.form_source || 'book', value: 280, currency: 'USD', page_location: location.origin + '/book/' });
+    window.dataLayer.push({ event: 'inspection_form_submitted', form_source: p.form_source || 'book', value: 280, currency: 'USD' });
+  } catch (e) {}
+})();
 </script>
 <script>
 (function(){
