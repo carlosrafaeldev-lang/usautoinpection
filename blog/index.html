@@ -409,74 +409,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 .hw-benefits{margin:8px 2px 0;font-size:.8rem;color:#DBE1E8;text-align:center}
 </style></div>
 <script src="/assets/vehicle-models-202612295.js?v=295"></script>
-    <script>
-    var HW_MODELS = window.HW_MODELS || {};
-    (function(){
-      var yearSel = document.getElementById('hwYear');
-      for (var y = 2027; y >= 1980; y--) {
-        var yo = document.createElement('option'); yo.value = y; yo.textContent = y; yearSel.appendChild(yo);
-      }
-      var makeSel = document.getElementById('hwMake');
-      Object.keys(HW_MODELS).forEach(function(mk){
-        var o = document.createElement('option'); o.value = mk; o.textContent = mk; makeSel.appendChild(o);
-      });
-      var modelSel = document.getElementById('hwModel');
-      makeSel.addEventListener('change', function(){
-        modelSel.innerHTML = '';
-        var ph = document.createElement('option'); ph.value = ''; ph.disabled = true; ph.selected = true; ph.textContent = 'Model'; modelSel.appendChild(ph);
-        (HW_MODELS[makeSel.value] || []).forEach(function(md){
-          var o = document.createElement('option'); o.value = md; o.textContent = md; modelSel.appendChild(o);
-        });
-        var other = document.createElement('option'); other.value = 'Other model'; other.textContent = 'Other model'; modelSel.appendChild(other);
-        modelSel.disabled = false;
-      });
-      var hwBtn = document.querySelector('.hero-widget .btn');
-      function hwSync(){
-        // Fix 44: Request step states — the first incomplete step
-        // is ACTIVE (full light + its "Step X of 4" tag), steps after
-        // it that are not done yet render WAITING (muted), completed
-        // steps keep the Fix 31 green done state. Fix 31/32 behavior
-        // (ready pulse + body.hw-all-done sweep) is unchanged.
-        var ids = ['hwYear','hwMake','hwModel','hwCity'];
-        var states = ids.map(function(id){ return !!document.getElementById(id).value; });
-        var done = states.filter(Boolean).length;
-        var activeIdx = states.indexOf(false);
-        ids.forEach(function(id, i){
-          var w = document.getElementById(id).closest('.hw-field');
-          w.classList.toggle('is-done', states[i]);
-          w.classList.toggle('is-active', i === activeIdx);
-          w.classList.toggle('is-waiting', !states[i] && activeIdx !== -1 && i > activeIdx);
-        });
-        if (hwBtn) hwBtn.classList.toggle('hw-ready', done === 4);
-        document.body.classList.toggle('hw-all-done', done === 4);
-      }
-      ['hwYear','hwMake','hwModel','hwCity'].forEach(function(id){
-        document.getElementById(id).addEventListener('change', function(){ this.classList.remove('hw-missing'); hwSync(); });
-      });
-      var hwPresetCity = '';
-      var hwFormEl = document.querySelector('.hero-widget');
-      if (hwFormEl) hwPresetCity = hwFormEl.getAttribute('data-city') || '';
-      if (hwPresetCity) { var hwCitySel = document.getElementById('hwCity'); if (hwCitySel) hwCitySel.value = hwPresetCity; }
-      hwSync();
-      // Addition 22 (Dec 24, 2026): green check on each completed field.
-      function hwMark(){ document.querySelectorAll('.hero-widget .hw-field').forEach(function(w){ var s = w.querySelector('select'); if (s) w.classList.toggle('hw-ok', !!s.value); }); }
-      if (hwFormEl) hwFormEl.addEventListener('change', function(){ setTimeout(hwMark, 0); });
-      hwMark();
-    })();
-    function heroVehicleGo(){
-      // Dedicated /book/ handoff (Dec 24, 2026): whatever is selected
-      // rides along as query params; /book/ validates and prefills.
-      var qs = [];
-      var y = document.getElementById('hwYear').value, mk = document.getElementById('hwMake').value,
-          md = document.getElementById('hwModel').value, ct = document.getElementById('hwCity').value;
-      if (y) qs.push('year=' + encodeURIComponent(y));
-      if (mk) qs.push('make=' + encodeURIComponent(mk));
-      if (md && md !== 'Other model') qs.push('model=' + encodeURIComponent(md));
-      if (ct && ct !== 'Other / Not listed') qs.push('city=' + encodeURIComponent(ct));
-      window.location.href = 'https://www.usautoinspection.com/book/' + (qs.length ? '?' + qs.join('&') : '');
-      return false;
-    }
-</script>
+    <script src="/assets/hero-vehicle-202612311.js"></script>
 
 <section class="content blog-list">
 <article class="post-card post-featured"><a aria-label="Pre-Purchase Inspection Prices in Florida: An Honest Comparison" class="post-thumb" href="/blog/pre-purchase-inspection-prices-florida/"><picture><source srcset="../assets/img/hero-inspection-m720.webp 720w, ../assets/img/hero-inspection.webp 1200w" type="image/webp" sizes="(max-width: 720px) 100vw, 800px"><img src="../assets/img/hero-inspection.jpg" alt="Engine bay of a car with the hood open during a pre-purchase inspection" width="1200" height="900" srcset="../assets/img/hero-inspection-m720.webp 720w, ../assets/img/hero-inspection.webp 1200w" sizes="(max-width: 720px) 100vw, 800px"></picture></a><div class="post-body">
@@ -1184,41 +1117,7 @@ document.addEventListener('DOMContentLoaded', function () {
   setupTurnstileWatchdog();
 });
 </script>
-<script>
-/* Fix 10 — seller-type selector: adapts the dealer field label and
-   prefixes the payload's dealer value with the chosen seller type.
-   The 12-key payload contract, worker and Turnstile flow are unchanged. */
-function sellerTypeValue() {
-  var st = document.querySelector('input[name="sellerType"]:checked');
-  var inp = document.getElementById('dealer');
-  var v = inp ? inp.value.trim() : '';
-  var p = st ? st.value : 'Dealership';
-  var out = v ? p + ' \u2014 ' + v : p;
-  var cInp = document.getElementById('dealerContact');
-  var c = cInp ? cInp.value.trim() : '';
-  if (c) out += ' \u00b7 ' + (p === 'Private seller' ? 'Phone: ' : 'Salesperson: ') + c;
-  return out;
-}
-(function () {
-  function syncSellerType() {
-    var st = document.querySelector('input[name="sellerType"]:checked');
-    var priv = !!st && st.value === 'Private seller';
-    var lbl = document.getElementById('dealerLabel');
-    var inp = document.getElementById('dealer');
-    if (lbl) lbl.textContent = priv ? 'Seller name & address' : 'Dealership name & address';
-    if (inp) inp.placeholder = priv ? "The private seller's name and the address where the car is" : 'Dealership name and its address';
-    var cLbl = document.getElementById('dealerContactLabel');
-    var cInp = document.getElementById('dealerContact');
-    if (cLbl) cLbl.textContent = priv ? 'Seller phone number' : 'Salesperson name & phone number';
-    if (cInp) cInp.placeholder = priv ? 'e.g. 239-555-0147' : 'e.g. Brandon \u2014 239-999-1416';
-  }
-  var radios = document.querySelectorAll('input[name="sellerType"]');
-  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', syncSellerType);
-  var form = document.getElementById('bookingForm');
-  if (form) form.addEventListener('reset', function () { setTimeout(syncSellerType, 0); });
-  syncSellerType();
-})();
-</script>
+<script src="/assets/seller-type-202612311.js"></script>
 
 <script src="/assets/track-202612306.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
@@ -1228,22 +1127,6 @@ function sellerTypeValue() {
   <a class="book" href="https://www.usautoinspection.com/book/" onclick="trackBookClick('sticky')">Book</a>
 </nav>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
-<script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */
-(function(){document.querySelectorAll('.hq-drop').forEach(function(drop,i){
- var btn=drop.querySelector('.hq-more'),panel=drop.querySelector('.hq-panel');if(!btn)return;
- if(panel&&!panel.id){panel.id='hqPanel'+i;btn.setAttribute('aria-controls',panel.id);}
- function set(o){btn.setAttribute('aria-expanded',o?'true':'false');}
- function open(){drop.classList.remove('hq-closed');set(true);}
- function close(){drop.classList.add('hq-closed');set(false);}
- drop.addEventListener('mouseenter',open);
- drop.addEventListener('mouseleave',function(){drop.classList.remove('hq-closed');set(false);});
- drop.addEventListener('focusin',function(e){if(!drop.contains(e.relatedTarget))open();});
- drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
- btn.addEventListener('click',function(){
-   if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
- document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){var inside=drop.contains(document.activeElement);close();if(inside)btn.focus();}});
- document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
-});})();
-</script>
+<script src="/assets/more-dropdown-202612311.js"></script>
 </body>
 </html>

@@ -1627,73 +1627,13 @@ document.addEventListener(
 );
 
 </script>
-<script>
-/* Fix 10 — seller-type selector: adapts the dealer field label and
-   prefixes the payload's dealer value with the chosen seller type.
-   The 12-key payload contract, worker and Turnstile flow are unchanged. */
-function sellerTypeValue() {
-  var st = document.querySelector('input[name="sellerType"]:checked');
-  var inp = document.getElementById('dealer');
-  var v = inp ? inp.value.trim() : '';
-  var p = st ? st.value : 'Dealership';
-  var out = v ? p + ' \u2014 ' + v : p;
-  var cInp = document.getElementById('dealerContact');
-  var c = cInp ? cInp.value.trim() : '';
-  if (c) out += ' \u00b7 ' + (p === 'Private seller' ? 'Phone: ' : 'Salesperson: ') + c;
-  return out;
-}
-(function () {
-  function syncSellerType() {
-    var st = document.querySelector('input[name="sellerType"]:checked');
-    var priv = !!st && st.value === 'Private seller';
-    var lbl = document.getElementById('dealerLabel');
-    var inp = document.getElementById('dealer');
-    if (lbl) lbl.textContent = priv ? 'Seller name & address' : 'Dealership name & address';
-    if (inp) inp.placeholder = priv ? "The private seller's name and the address where the car is" : 'Dealership name and its address';
-    var cLbl = document.getElementById('dealerContactLabel');
-    var cInp = document.getElementById('dealerContact');
-    if (cLbl) cLbl.textContent = priv ? 'Seller phone number' : 'Salesperson name & phone number';
-    if (cInp) cInp.placeholder = priv ? 'e.g. 239-555-0147' : 'e.g. Brandon \u2014 239-999-1416';
-  }
-  var radios = document.querySelectorAll('input[name="sellerType"]');
-  for (var i = 0; i < radios.length; i++) radios[i].addEventListener('change', syncSellerType);
-  var form = document.getElementById('bookingForm');
-  if (form) form.addEventListener('reset', function () { setTimeout(syncSellerType, 0); });
-  syncSellerType();
-})();
-</script>
-<script>
-/* FAQ accordion fix: native <details> toggling is unreliable on some mobile browsers
-   (flex-styled <summary>); bind an explicit tap toggle so every question expands/collapses. */
-document.querySelectorAll('details > summary').forEach(function(sum){
-  sum.addEventListener('click', function(e){
-    e.preventDefault();
-    var d = sum.parentNode;
-    d.open = !d.open;
-  });
-});
-</script>
+<script src="/assets/seller-type-202612311.js"></script>
+<script src="/assets/faq-accordion-202612311.js"></script>
 
 
 <script src="/assets/track-202612306.js" defer></script>
 <script src="/assets/retention-202612272.js" defer></script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
-<script>/* h1-more-a11y: More dropdown Escape closes + aria-expanded tracks open state (hover/focus/click) */
-(function(){document.querySelectorAll('.hq-drop').forEach(function(drop,i){
- var btn=drop.querySelector('.hq-more'),panel=drop.querySelector('.hq-panel');if(!btn)return;
- if(panel&&!panel.id){panel.id='hqPanel'+i;btn.setAttribute('aria-controls',panel.id);}
- function set(o){btn.setAttribute('aria-expanded',o?'true':'false');}
- function open(){drop.classList.remove('hq-closed');set(true);}
- function close(){drop.classList.add('hq-closed');set(false);}
- drop.addEventListener('mouseenter',open);
- drop.addEventListener('mouseleave',function(){drop.classList.remove('hq-closed');set(false);});
- drop.addEventListener('focusin',function(e){if(!drop.contains(e.relatedTarget))open();});
- drop.addEventListener('focusout',function(e){if(!drop.contains(e.relatedTarget)){drop.classList.remove('hq-closed');set(false);}});
- btn.addEventListener('click',function(){
-   if(drop.classList.contains('hq-closed')||btn.getAttribute('aria-expanded')!=='true')open();else close();});
- document.addEventListener('keydown',function(e){if(e.key==='Escape'&&btn.getAttribute('aria-expanded')==='true'){var inside=drop.contains(document.activeElement);close();if(inside)btn.focus();}});
- document.addEventListener('click',function(e){if(!drop.contains(e.target))set(false);});
-});})();
-</script>
+<script src="/assets/more-dropdown-202612311.js"></script>
 </body>
 </html>
