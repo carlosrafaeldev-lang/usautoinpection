@@ -1524,7 +1524,7 @@ var CARS = [
     return "$" + n.toLocaleString("en-US", opts);
   }
   function fmtMiles(n, approx){ return (approx ? "\u2248" : "") + Number(n).toLocaleString("en-US"); }
-  function esc(s){ return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
 
   function fillYears(sel, anyLabel, selected){
     sel.innerHTML = "";
@@ -1632,16 +1632,16 @@ var CARS = [
   function inspLine(city){
     var p = INSP_PRICE[city];
     if (!p) return "Pre-Purchase Inspection";
-    return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + city + (TRAVEL_NOTE[p] || "");
+    return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + esc(city) + (TRAVEL_NOTE[p] || "");
   }
   function factLine(label, val){ return val ? "<li>" + label + " <b>" + esc(val) + "</b></li>" : ""; }
   function cardHTML(car){
     var total = car.total ? "<small>Dealer\u2019s page total: " + fmtPrice(car.total) + "</small>" : "<small>Price shown on the dealer\u2019s page</small>";
     var note = car.note ? '<p class="cf-note">' + esc(car.note) + "</p>" : "";
-    var photo = car.photo_url ? '<div class="cf-photowrap"><a class="cf-photo" href="' + car.url + '" target="_blank" rel="noopener"><img src="' + car.photo_url + '" alt="' + esc(car.y + " " + car.name) + ' at ' + esc(car.dealer) + '" loading="lazy" onerror="var w=this.closest(\'.cf-photowrap\'); if(w) w.style.display=\'none\';"></a><div class="cf-credit">Photo: dealer listing</div></div>' : "";
+    var photo = car.photo_url ? '<div class="cf-photowrap"><a class="cf-photo" href="' + esc(car.url) + '" target="_blank" rel="noopener"><img src="' + esc(car.photo_url) + '" alt="' + esc(car.y + " " + car.name) + ' at ' + esc(car.dealer) + '" loading="lazy" onerror="var w=this.closest(\'.cf-photowrap\'); if(w) w.style.display=\'none\';"></a><div class="cf-credit">Photo: dealer listing</div></div>' : "";
     return '<article class="cf-card">'
       + photo
-      + '<div class="car">' + car.y + " " + esc(car.name) + "</div>"
+      + '<div class="car">' + esc(car.y) + " " + esc(car.name) + "</div>"
       + '<div class="price">' + fmtPrice(car.price) + total + "</div>"
       + '<ul class="cf-facts">'
       + "<li>Miles <b>" + fmtMiles(car.miles, car.approx) + "</b></li>"
@@ -1656,8 +1656,8 @@ var CARS = [
       + "</ul>" + note
       + '<div class="cf-notinsp"><div class="tag">Not inspected yet</div><p>This vehicle has not been inspected by U.S. Auto Inspection. The listing, photos and price are the dealer\u2019s.</p></div>'
       + '<div class="cf-actions">'
-      + '<a class="cf-abtn cf-inspect" href="' + bookURL(car) + '">Inspect This Car Before You Buy<small>' + inspLine(car.city) + "</small></a>"
-      + '<a class="cf-abtn cf-dealer" href="' + car.url + '" target="_blank" rel="noopener">View at dealer</a>'
+      + '<a class="cf-abtn cf-inspect" href="' + esc(bookURL(car)) + '">Inspect This Car Before You Buy<small>' + inspLine(car.city) + "</small></a>"
+      + '<a class="cf-abtn cf-dealer" href="' + esc(car.url) + '" target="_blank" rel="noopener">View at dealer</a>'
       + "</div>"
       + '<div class="cf-found">Found ' + SEARCH_DATE + ' on the dealer\u2019s website</div>'
       + "</article>";

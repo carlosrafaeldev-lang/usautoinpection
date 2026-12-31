@@ -24,7 +24,7 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
     return "$" + Number(n).toLocaleString("en-US", opts);
   }
   function fmtMiles(n, approx){ return (approx ? "\u2248" : "") + Number(n).toLocaleString("en-US"); }
-  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
+  function esc(s){ return String(s == null ? "" : s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;").replace(/'/g,"&#39;"); }
   function fmtDate(iso){
     if (!iso) return "";
     var p = String(iso).split("-");
@@ -72,7 +72,7 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
   function inspLine(city){
     var p = INSP_PRICE[city];
     if (!p) return "Pre-Purchase Inspection";
-    return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + city + (TRAVEL_NOTE[p] || "");
+    return "Pre-Purchase Inspection \u2014 " + fmtPrice(p) + " in " + esc(city) + (TRAVEL_NOTE[p] || "");
   }
   function factLine(label, val){ return val ? "<li>" + label + " <b>" + esc(val) + "</b></li>" : ""; }
 
@@ -83,13 +83,13 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
   function cardHTML(car, sharedId){
     var total = car.total ? "<small>Dealer\u2019s page total: " + fmtPrice(car.total) + "</small>" : "<small>Price shown on the dealer\u2019s page</small>";
     var note = car.note ? '<p class="cf-note">' + esc(car.note) + "</p>" : "";
-    var photo = car.photo_url ? '<div class="cf-photowrap"><a class="cf-photo" data-cf="' + car.id + '" href="' + esc(car.url) + '" target="_blank" rel="noopener"><img src="' + esc(car.photo_url) + '" alt="' + esc(car.y + " " + car.name) + ' at ' + esc(car.dealer) + '" loading="lazy" onerror="var w=this.closest(\'.cf-photowrap\'); if(w) w.style.display=\'none\';"></a><div class="cf-credit">Photo: dealer listing</div></div>' : "";
+    var photo = car.photo_url ? '<div class="cf-photowrap"><a class="cf-photo" data-cf="' + esc(car.id) + '" href="' + esc(car.url) + '" target="_blank" rel="noopener"><img src="' + esc(car.photo_url) + '" alt="' + esc(car.y + " " + car.name) + ' at ' + esc(car.dealer) + '" loading="lazy" onerror="var w=this.closest(\'.cf-photowrap\'); if(w) w.style.display=\'none\';"></a><div class="cf-credit">Photo: dealer listing</div></div>' : "";
     var shared = sharedId && sharedId === car.id ? '<span class="cf-minetag">Shared with you</span>' : "";
     var stamps = '<div class="cf-stamps"><span class="cf-stamp">\u2713 Verified link</span>'
-      + (car.seen ? '<span class="cf-stamp">Last seen ' + fmtDate(car.seen) + "</span>" : "") + "</div>";
-    return '<article class="cf-card" id="car-' + car.id + '">'
+      + (car.seen ? '<span class="cf-stamp">Last seen ' + esc(fmtDate(car.seen)) + "</span>" : "") + "</div>";
+    return '<article class="cf-card" id="car-' + esc(car.id) + '">'
       + photo + shared
-      + '<div class="car">' + car.y + " " + esc(car.name) + "</div>"
+      + '<div class="car">' + esc(car.y) + " " + esc(car.name) + "</div>"
       + '<div class="price">' + fmtPrice(car.price) + total + "</div>"
       + '<ul class="cf-facts">'
       + "<li>Miles <b>" + fmtMiles(car.miles, car.approx) + "</b></li>"
@@ -104,20 +104,20 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
       + "</ul>" + note
       + '<div class="cf-notinsp"><div class="tag">Not inspected yet</div><p>This vehicle has not been inspected by U.S. Auto Inspection. The listing, photos and price are the dealer\u2019s.</p></div>'
       + '<div class="cf-actions">'
-      + '<a class="cf-abtn cf-inspect" data-cf="' + car.id + '" href="' + bookURL(car) + '">Inspect This Car Before You Buy<small>' + inspLine(car.city) + "</small></a>"
-      + '<a class="cf-abtn cf-dealer" data-cf="' + car.id + '" href="' + esc(car.url) + '" target="_blank" rel="noopener">View at dealer</a>'
+      + '<a class="cf-abtn cf-inspect" data-cf="' + esc(car.id) + '" href="' + esc(bookURL(car)) + '">Inspect This Car Before You Buy<small>' + inspLine(car.city) + "</small></a>"
+      + '<a class="cf-abtn cf-dealer" data-cf="' + esc(car.id) + '" href="' + esc(car.url) + '" target="_blank" rel="noopener">View at dealer</a>'
       + "</div>"
       + '<div class="cf-share"><span>Share this car:</span>'
       + '<a href="sms:?&body=' + encodeURIComponent(shareText(car)) + '">Text</a>'
       + '<a href="https://wa.me/?text=' + encodeURIComponent(shareText(car)) + '" target="_blank" rel="noopener">WhatsApp</a></div>'
-      + '<div class="cf-alert" data-alert="' + car.id + '"><button type="button" class="cf-alertbtn" data-alert-open="' + car.id + '">Price-drop alert \u2014 text me if it drops</button>'
-      + '<form class="cf-alertform" data-alert-form="' + car.id + '" hidden>'
-      + '<input type="tel" inputmode="tel" autocomplete="tel" placeholder="Your cell phone" aria-label="Your cell phone" data-alert-phone="' + car.id + '">'
-      + '<span class="cf-hp" aria-hidden="true"><input type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-alert-hp="' + car.id + '"></span>'
+      + '<div class="cf-alert" data-alert="' + esc(car.id) + '"><button type="button" class="cf-alertbtn" data-alert-open="' + esc(car.id) + '">Price-drop alert \u2014 text me if it drops</button>'
+      + '<form class="cf-alertform" data-alert-form="' + esc(car.id) + '" hidden>'
+      + '<input type="tel" inputmode="tel" autocomplete="tel" placeholder="Your cell phone" aria-label="Your cell phone" data-alert-phone="' + esc(car.id) + '">'
+      + '<span class="cf-hp" aria-hidden="true"><input type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-alert-hp="' + esc(car.id) + '"></span>'
       + '<button type="submit" class="cf-alertgo">Alert me</button>'
-      + '<span class="cf-alertmsg" data-alert-msg="' + car.id + '" role="status"></span></form></div>'
+      + '<span class="cf-alertmsg" data-alert-msg="' + esc(car.id) + '" role="status"></span></form></div>'
       + stamps
-      + '<div class="cf-found">Found ' + fmtDate(car.found) + ' on the dealer\u2019s website</div>'
+      + '<div class="cf-found">Found ' + esc(fmtDate(car.found)) + ' on the dealer\u2019s website</div>'
       + "</article>";
   }
   var DISCLAIMER = '<p class="cf-sellfast">Cars sell fast \u2014 if the one you pick is gone, we\u2019ll tell you right away and your options are in our Terms.</p>'
@@ -272,7 +272,7 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
   }
 
   function showNoMatch(line, why, poolCount, what){
-    var head = "<h2>Options we found for you \u2014 <span>searched " + fmtDate(latestSeen()) + "</span></h2>"
+    var head = "<h2>Options we found for you \u2014 <span>searched " + esc(fmtDate(latestSeen())) + "</span></h2>"
       + '<div class="cf-nomatch"><p>' + line + "</p>"
       + "<small>Our latest search did find " + poolCount + (poolCount===1 ? " car" : " cars") + " (" + esc(what) + ") \u2014 " + why + "</small></div>";
     showResults(head, "", DISCLAIMER);
@@ -319,7 +319,7 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
       if (sharedId){ if (a.id === sharedId) return -1; if (b.id === sharedId) return 1; }
       return a.price - b.price || a.miles - b.miles;
     });
-    var head = "<h2>Options we found for you \u2014 <span>searched " + fmtDate(latestSeen()) + "</span></h2>"
+    var head = "<h2>Options we found for you \u2014 <span>searched " + esc(fmtDate(latestSeen())) + "</span></h2>"
       + '<p class="cf-honest">We searched dealer websites across the Cape Coral &amp; Fort Myers area for cars matching your request. Listings, photos and prices belong to the dealers \u2014 tap through to see each car on the dealer\u2019s own site.</p>'
       + CONVENTION
       + '<p class="cf-summary">Showing ' + out.length + (out.length===1 ? " option" : " options") + " from our latest search.</p>";
@@ -339,10 +339,10 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
       + (mine.miles != null ? "<li>Miles <b>" + fmtMiles(mine.miles, false) + "</b></li>" : "")
       + "<li>Dealer <b>" + esc(mine.dealer || "Your find") + "</b></li>";
     return '<article class="cf-card mine"><span class="cf-minetag">Your deal</span>'
-      + '<div class="car">' + mine.y + " " + esc(mine.mk) + " " + esc(mine.md) + "</div>"
+      + '<div class="car">' + esc(mine.y) + " " + esc(mine.mk) + " " + esc(mine.md) + "</div>"
       + '<div class="price">' + fmtPrice(mine.price) + "<small>The car you already found</small></div>"
       + '<ul class="cf-facts">' + facts + "</ul>"
-      + '<div class="cf-actions"><a class="cf-abtn cf-inspect" href="' + q + '">Inspect This Car Before You Buy<small>Pre-Purchase Inspection \u2014 from $280</small></a></div>'
+      + '<div class="cf-actions"><a class="cf-abtn cf-inspect" href="' + esc(q) + '">Inspect This Car Before You Buy<small>Pre-Purchase Inspection \u2014 from $280</small></a></div>'
       + '<div class="cf-found">Entered by you just now</div></article>';
   }
   function runCompare(){
@@ -452,7 +452,7 @@ var VEHICLE_MODELS = {"Acura": ["ADX", "CL", "ILX", "Integra", "Legend", "MDX", 
       cardsEl.innerHTML = ""; footEl.innerHTML = "";
       return;
     }
-    headEl.innerHTML = '<p class="cf-summary">Showing ' + out.length + (out.length===1 ? " option" : " options") + " from our latest search \u2014 searched " + fmtDate(latestSeen()) + ".</p>" + CONVENTION;
+    headEl.innerHTML = '<p class="cf-summary">Showing ' + out.length + (out.length===1 ? " option" : " options") + " from our latest search \u2014 searched " + esc(fmtDate(latestSeen())) + ".</p>" + CONVENTION;
     cardsEl.innerHTML = out.map(function(c){ return cardHTML(c); }).join("");
     footEl.innerHTML = DISCLAIMER;
   }

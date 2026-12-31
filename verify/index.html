@@ -699,6 +699,7 @@ function chipClass(word){
   const w = String(word || '').toUpperCase();
   return (w === 'GOOD' || w === 'HIGH' || w === 'EXCELLENT') ? 'good' : 'amber';
 }
+function esc(v){ return String(v == null ? '' : v).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;'); }
 function norm(v){ return String(v || '').trim().toUpperCase().replace(/\s+/g, ''); }
 
 async function loadIndex(){
@@ -725,10 +726,10 @@ async function verify(num){
     return;
   }
   out.innerHTML = '<div class="card"><div class="ok">✓ GENUINE REPORT — ON RECORD</div>'
-    + '<h2>' + rec.vehicle + '</h2>'
-    + '<div class="drow"><span class="k">INSPECTED</span><span>' + rec.date + '</span></div>'
-    + '<div class="drow"><span class="k">OVERALL CONDITION</span><span class="st ' + chipClass(rec.overall) + '">' + rec.overall + '</span></div>'
-    + '<div class="drow"><span class="k">BUYER CONFIDENCE</span><span class="st ' + chipClass(rec.confidence) + '">' + rec.confidence + '</span></div>'
+    + '<h2>' + esc(rec.vehicle) + '</h2>'
+    + '<div class="drow"><span class="k">INSPECTED</span><span>' + esc(rec.date) + '</span></div>'
+    + '<div class="drow"><span class="k">OVERALL CONDITION</span><span class="st ' + chipClass(rec.overall) + '">' + esc(rec.overall) + '</span></div>'
+    + '<div class="drow"><span class="k">BUYER CONFIDENCE</span><span class="st ' + chipClass(rec.confidence) + '">' + esc(rec.confidence) + '</span></div>'
     + '</div>'
     + '<p class="fine">This confirms the report number, vehicle, date and verdict in our records. '
     + 'It does not certify the vehicle itself — the full report carries the findings behind this verdict.</p>';
