@@ -648,7 +648,7 @@ function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.pus
       return res.json().catch(function () { return {}; }).then(function (data) { return { status: res.status, data: data }; });
     }).then(function (r) {
       if (r.status === 201 && r.data && r.data.ok) {
-        try { if (typeof window.usaiTrack === 'function') window.usaiTrack('contact_submit','contact'); if (!usaiIsInternal()) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'contact_submit', form_source: 'contact', page_location: location.origin + location.pathname }); } } catch (e) {}
+        try { if (typeof window.usaiTrack === 'function') window.usaiTrack('contact_submit','contact'); if (!usaiIsInternal()) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'contact_submit', form_source: 'contact', value: 280, currency: 'USD', page_location: location.origin + location.pathname }); } } catch (e) {}
         var now = new Date();
         var parts = {};
         try {
