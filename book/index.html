@@ -1353,7 +1353,12 @@ function inspToggleReview(btn) {
         trackReq('submit_error', 'retry-ok');
       }
       trackReq('request_submit', 'book');
-      try { if (!usaiIsInternal()) { window.dataLayer = window.dataLayer || []; window.dataLayer.push({ event: 'request_submit', form_source: 'book', value: 280, currency: 'USD', page_location: location.origin + location.pathname }); window.dataLayer.push({ event: 'inspection_form_submitted', form_source: 'book', value: 280, currency: 'USD' }); } } catch (e4) {}
+      /* Conversion pending (Dec 30, 2026): pushing dataLayer here and
+         redirecting in the same tick killed GTM/Ads tags before they
+         could send (TEST 7:11 PM: GA4 saw only the confirmation
+         pageview, no generate_lead). Store the pending conversion;
+         /booking-confirmed/ pushes it once on load. */
+      try { if (!usaiIsInternal()) sessionStorage.setItem('usai_pending_conversion', JSON.stringify({ form_source: 'book', value: 280, currency: 'USD', ts: Date.now() })); } catch (e4) {}
       try {
         sessionStorage.setItem('inspConfirmation', JSON.stringify({
           name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
