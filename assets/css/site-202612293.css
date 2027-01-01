@@ -2327,3 +2327,40 @@ footer a{display:inline-block;padding-top:6px;padding-bottom:6px}
 /* Menu all main pages Jan 1 2027: 6 top links + More fit 1024-1366 */
 @media(min-width:1024px) and (max-width:1279px){body .hq-nav{gap:10px;margin-left:10px}body .hq-nav a,body .hq-more{font-size:12.5px}body .brand .b-tag{display:none}body .hdr-call,body .hdr-text,body .hp-header .hp-book{padding:12px 10px}}
 @media(min-width:1280px) and (max-width:1366px){body .hq-nav{gap:13px;margin-left:16px}}
+
+/* ===== PREMIUM ALL SECTIONS — Jan 1 2027 (Maikel: formato premium todas las secciones) ===== */
+.section{padding:72px 0}
+.section.soft{background:linear-gradient(180deg,#F4F6F9,#EEF1F6)}
+.section h2{font-size:30px;font-weight:800;letter-spacing:-.025em;line-height:1.2;color:#101827;margin-bottom:14px}
+.section .lede{font-size:17px;line-height:1.65;color:#43536B}
+.eyebrow{color:#8A6D14!important;font-weight:700;letter-spacing:.14em}
+.band-navy .eyebrow,.hero .eyebrow,.owner-strip .eyebrow{color:#E9CE7A!important}
+.section .card{border:1px solid #DBE1E8;border-radius:16px;box-shadow:0 10px 30px rgba(16,24,39,.08);padding:28px}
+.section .card[style*="orange-cta"]{border-top:4px solid #C9A227!important;background:linear-gradient(180deg,#FFFFFF,#FBF8F0)}
+.section .card h3{font-size:20px;font-weight:800;letter-spacing:-.02em;color:#101827}
+.popular-vehicles ul{list-style:none;display:flex;flex-wrap:wrap;gap:10px;padding:0;margin:14px 0 18px}
+.popular-vehicles li{margin:0}
+.popular-vehicles a{display:inline-block;padding:10px 16px;border:1px solid #C9A227;border-radius:999px;background:#101827;color:#fff!important;font-weight:700;font-size:14px;text-decoration:none}
+.popular-vehicles a:hover{background:#1B2740;color:#E9CE7A!important}
+.section a[style*="border:1px solid #d9dee8"]{border:1px solid #DBE1E8!important;border-left:4px solid #C9A227!important;border-radius:14px!important;padding:18px!important;box-shadow:0 6px 18px rgba(16,24,39,.06);font-weight:700;color:#101827!important}
+.section a[style*="border:1px solid #d9dee8"]:hover{border-color:#C9A227!important;box-shadow:0 10px 24px rgba(16,24,39,.12)}
+.second-car-priority p{color:#E8EDF5!important}
+.band-navy p,.band-navy li{color:#D7DEE9}
+.band-navy h2,.band-navy h3{color:#fff}
+.owner-strip p,.owner-strip li{color:#D7DEE9}
+.check-list svg{stroke:#B78F1D}
+.section .check-list li{padding:6px 0}
+.faq-item,.faq details,.section details{border:1px solid #DBE1E8;border-radius:14px;background:#fff;box-shadow:0 6px 18px rgba(16,24,39,.05)}
+.section details summary{font-weight:700;color:#101827;padding:16px 18px;cursor:pointer}
+.section details[open]{border-color:#C9A227}
+.blog-list .card,.section .grid .card{border-top:4px solid #C9A227}
+.section .btn{border-radius:10px;font-weight:700}
+.section .btn-gold{background:linear-gradient(180deg,#D9B53A,#C9A227);color:#101827!important;box-shadow:0 8px 20px rgba(201,162,39,.35)}
+.section .btn-outline{border:2px solid #101827;color:#101827}
+.section table{border-collapse:separate;border-spacing:0;width:100%;background:#fff;border:1px solid #DBE1E8;border-radius:14px;overflow:hidden;box-shadow:0 8px 24px rgba(16,24,39,.07)}
+.section th{background:#101827;color:#E9CE7A;text-align:left;padding:14px 16px;font-size:13px;letter-spacing:.08em;text-transform:uppercase}
+.section td{padding:13px 16px;border-top:1px solid #E6EBF1;color:#24344D}
+.section tr:nth-child(even) td{background:#F7F9FC}
+.ck-sec{border:1px solid #DBE1E8;border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(16,24,39,.06);padding:24px;margin-bottom:18px}
+.ck-sec h2,.ck-sec h3{color:#101827}
+@media(max-width:640px){.section{padding:48px 0}.section h2{font-size:24px}.section .card{padding:22px}.popular-vehicles a{padding:9px 13px;font-size:13px}}
