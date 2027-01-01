@@ -324,81 +324,1518 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 
 
 <!-- ================= MESSAGE FORM ================= -->
-<section class="section soft" id="message-form" style="padding-top:8px">
-  <div class="wrap">
-    <div class="lead-card">
-      <h2>Contact Us</h2>
-      <p class="lead-framing">Send us the details — no payment and no obligation. You only pay once your inspection is confirmed.</p>
+<section class="section soft" id="contact" style="padding-top:8px"><style id="requestform-css">
 
-      <form id="leadForm" novalidate>
-        <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
+  /* ===== Mockup-only additions (new pay-at-form components) ===== */
+  
+  [hidden]{display:none!important}
+  .form-field select{width:100%;padding:14px;border:1px solid var(--line-ctl,#cbd5e1);border-radius:12px;font:inherit;background:#fff;color:var(--ink);appearance:none;-webkit-appearance:none;background-image:url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1.5L6 6.5L11 1.5' fill='none' stroke='%235f6368' stroke-width='2' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center}
+  .form-field select:focus{outline:3px solid #bfdbfe;border-color:var(--blue,#2563eb)}
+  .field-hint{font-size:.82rem;color:var(--muted);margin-top:6px}
+  .vin-field input{border:2px solid var(--navy);background:#f8fafc;font-weight:600;letter-spacing:.04em;text-transform:uppercase}
+  /* Price summary */
+  .price-summary{background:var(--navy);color:#fff;border-radius:16px;padding:20px 22px;margin-top:26px}
+  .price-summary h3{margin:0 0 12px;font-size:1rem;letter-spacing:.02em;color:#fff}
+  .price-row{display:flex;justify-content:space-between;gap:14px;padding:5px 0;font-size:.98rem;color:#dbeafe}
+  .price-row b{color:#fff;white-space:nowrap}
+  .price-breakdown{font-size:.85rem;color:#93c5fd;margin-top:2px}
+  .price-total{display:flex;justify-content:space-between;align-items:baseline;gap:14px;border-top:1px solid #334155;margin-top:12px;padding-top:12px}
+  .price-total span{font-weight:700}
+  .price-total b{font-size:1.7rem;color:var(--gold);white-space:nowrap}
+  /* (terms checkbox removed by owner Dec 27) */
+  /* Request form components */
+  .pay-btn{margin-top:18px;font-size:1.15rem;padding:17px 24px}
+  .pay-btn:disabled{background:#94a3b8;box-shadow:none;cursor:not-allowed}
+  /* What's Included / What You Receive card (at the payment point) */
+  .included-card{background:#fff;border:1px solid var(--line,#dbe3ee);border-radius:16px;padding:20px 22px;margin-top:26px}
+  .included-card h3{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
+  .included-card .check-list{margin-top:12px}
+  @media(min-width:760px){.included-list{grid-template-columns:1fr 1fr}}
+  .included-sub{margin-top:20px;padding-top:16px;border-top:1px solid var(--line-soft,#e8eaed)}
+  .sample-btn{margin-top:20px}
+  
+  .tp-btn{margin-top:12px}
+  .tp-note{margin-top:12px;font-size:.9rem;color:var(--muted)}
+  /* Sticky mobile pay bar — mirrors the in-form Pay button (mobile only) */
+  @media(max-width:760px){
+    body{padding-bottom:88px}
+  }
+  .secure-line{margin-top:6px;text-align:center;font-size:.82rem;color:var(--muted)}
+  /* Google reviews carousel in the payment area (same carousel + reviews as the live home page) */
+  /* What Happens Next (3 steps, site process-step cards) */
+  .next-card{background:#fff;border:1px solid var(--line,#dbe3ee);border-radius:16px;padding:20px 22px;margin-top:26px}
+  .next-card h3{margin:0;font-size:1rem;letter-spacing:.02em;color:var(--navy)}
+  .next-grid{display:grid;gap:14px;margin-top:14px}
+  @media(min-width:760px){.next-grid{grid-template-columns:repeat(3,1fr)}}
+  .next-grid .process-step{padding:20px}
+  .next-grid .process-step p{margin:0}
+  
+
+  .pay-status{display:none;margin-top:14px;border-radius:12px;padding:13px 16px;font-size:.95rem;font-weight:600}
+  .pay-status.show{display:block}
+  .pay-status.error{background:#fef2f2;border:1px solid #fecaca;color:#991b1b}
+  .pay-status.info{background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a}
+
+  /* ===== Compaction pass (Dec 24, 2026): carousel height follows the
+     visible slide; tighter vertical rhythm on phone AND desktop;
+     Included / Receive side by side on desktop. Nothing removed. ===== */
+  #requestForm .rc-track{align-items:flex-start}
+  #requestForm .rc-slide .review-card{height:auto}
+  /* Compact review cards in the pay-form carousel — BOTH widths
+     (owner, Dec 24, 2026): padding ~half, 36px avatar, tight rows,
+     text clamped (3 lines desktop / 4 phone) with the Read-on-Google
+     button as the full-text path; an expanded Read-more text unclamps. */
+  #requestForm .rc-slide .review-card{padding:12px 14px}
+  #requestForm .review-card .who{padding-left:46px;min-height:36px;font-size:.95rem}
+  #requestForm .review-card .who::before{left:14px;top:12px;width:36px;height:36px;font-size:.95rem}
+  #requestForm .review-card .meta{padding-left:46px;font-size:.8rem;margin-top:0}
+  #requestForm .review-card p{margin-top:6px;font-size:.93rem;line-height:1.45;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:3;overflow:hidden}
+  #requestForm .review-card p.review-text:not(.is-clamped){display:block;overflow:visible}
+  #requestForm .review-card::after{font-size:2.1rem;right:10px;bottom:2px}
+  #requestForm .review-toggle{margin-top:8px;padding:4px 10px;font-size:.8rem}
+  #requestForm .review-glink{margin-top:8px}
+  @media(max-width:760px){#requestForm .review-card p{-webkit-line-clamp:4}}
+  @media(min-width:761px){
+    .form-card:has(#requestForm){padding:24px}
+    #requestForm .form-grid{gap:14px}
+    .included-cols{display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+    .included-cols .included-list{grid-template-columns:1fr}
+    .included-col .included-sub{margin-top:0;padding-top:0;border-top:0}
+    .included-card,.next-card{padding:18px 20px;margin-top:20px}
+    .included-card .check-list{margin-top:10px}
+    #requestForm .check-list{gap:8px}
+    .sample-btn{margin-top:16px}
+    .next-grid{gap:12px;margin-top:12px}
+    .next-grid .process-step{padding:16px}
+    .price-summary{padding:18px 20px;margin-top:20px}
+    .pay-btn{margin-top:16px}
+  }
+  @media(max-width:760px){
+    .form-card:has(#requestForm){padding:18px 14px}
+    #requestForm .form-grid{gap:11px}
+    #requestForm .form-field label{margin-bottom:4px}
+    #requestForm .form-field input,#requestForm .form-field select,#requestForm .form-field textarea{padding:.72rem .9rem}
+    .included-card,.next-card{padding:16px;margin-top:18px}
+    .included-card .check-list{margin-top:10px}
+    #requestForm .check-list{gap:8px}
+    .included-sub{margin-top:16px;padding-top:14px}
+    .sample-btn{margin-top:16px}
+    .next-grid{gap:10px;margin-top:12px}
+    .next-grid .process-step{padding:14px 16px}
+    .price-summary{padding:16px 18px;margin-top:18px}
+    .tp-btn{margin-top:10px}
+    .tp-note{margin-top:10px}
+    .pay-btn{margin-top:14px;padding:15px 20px}
+  }
+
+</style><style id="book-css">
+  .book-header{background:var(--navy,#0f2040);color:#fff}
+  .book-header-in{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+  .book-brand{display:flex;align-items:center;gap:12px}
+  a.book-brand{color:#fff;text-decoration:none;cursor:pointer}
+  .book-brand img{border-radius:10px;display:block}
+  .book-brand-txt{font-weight:900;font-size:1.15rem;line-height:1.15}
+  .book-brand-txt small{display:block;font-weight:700;font-size:.72rem;letter-spacing:.08em;color:var(--gold,#c9a227);text-transform:uppercase}
+  .book-phone{font-weight:800;font-size:1.05rem;white-space:nowrap}
+  .hero-book .hero-in{padding-top:34px;padding-bottom:28px}
+  .hero-book h1{font-size:2.1rem;line-height:1.12;margin:0 0 10px}
+  .hero-book .sub{font-size:1.06rem;max-width:620px;margin:0 0 16px}
+  .book-trust{display:inline-flex;margin-bottom:16px}
+  .book-points{margin-top:2px}
+  .hero-book .check-list span{color:#e8edf5}
+  .hero-book .check-list svg{stroke:var(--gold,#c9a227)}
+  .book-price-line{margin:16px 0 0;font-weight:700;color:#fff}
+  .book-footer{background:var(--navy,#0f2040);color:#cbd5e1;text-align:center;padding:20px 0;font-size:.9rem}
+  .book-footer p{margin:0}
+  .form-step{display:flex;align-items:center;gap:10px;margin:14px 0 4px}
+  .form-step-badge{background:var(--navy,#0f2040);color:#fff;font-size:.68rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:999px}
+  .form-step-name{font-weight:800;font-size:1.02rem;color:var(--ink,#101827)}
+  .form-step-rail{margin:22px 0 10px}
+  .secure-note{display:flex;align-items:center;gap:8px;font-size:.9rem;color:var(--muted,#64748b);margin:16px 0 8px}
+  .secure-note svg{flex:none}
+  .pay-btn-wrap.is-off #requestButton{pointer-events:none}
+  #stickyBar.is-off #stickyBookButton{pointer-events:none}
+  .sticky-help{display:none}
+  .gate-hint{position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:200;background:var(--navy,#0f2040);color:#fff;font-weight:700;font-size:.92rem;padding:12px 18px;border-radius:12px;box-shadow:0 12px 32px rgba(15,23,42,.35);max-width:min(92vw,520px);text-align:center}
+  .field-nudge{animation:fieldNudge 1.6s ease}
+  @keyframes fieldNudge{0%,100%{box-shadow:none}25%,60%{box-shadow:0 0 0 3px var(--gold,#c9a227)}}
+  @media(max-width:760px){
+    .sticky-help{display:block;flex:1 1 100%;text-align:center;font-size:.8rem;color:#e8edf5;padding-bottom:2px}
+    .sticky-help a{color:#fff;font-weight:800}
+    #stickyBar{flex-wrap:wrap}
+  }
+  @media(min-width:1024px){
+    #requestForm{display:grid;grid-template-columns:minmax(0,1fr) 355px;column-gap:34px;align-items:start}
+    #requestForm>*{grid-column:1;min-width:0}
+    .gate-hint{bottom:32px}
+  }
+</style><style id="book-css2">
+  .form-section{background:#fcfdff;border:1px solid var(--line-soft,#e2e8f0);border-radius:16px;padding:20px 22px;margin:0 0 20px}
+  .form-section .form-step{margin:0 0 14px}
+  .covered-line{margin:14px 0 0;font-size:.92rem;color:var(--muted,#64748b)}
+  .product-inc-title{margin:12px 0 4px;font-size:.98rem}
+  .product-card .check-list{margin-top:6px}
+  @media(max-width:1023px){.price-summary .included-list{grid-template-columns:1fr}}
+  .leave-actions{display:flex;gap:12px;justify-content:center;margin-top:20px;flex-wrap:wrap}
+  .pay-rescue{margin-top:16px;border:1px solid var(--line-soft,#e2e8f0);border-left:4px solid var(--gold,#c9a227);border-radius:12px;padding:16px 18px;background:#fff;text-align:left}
+  .pay-rescue[hidden]{display:none}
+  .pay-rescue .pr-title{margin:0 0 6px;font-size:1rem;color:var(--ink,#101827)}
+  .pay-rescue .pr-body{margin:0 0 6px;color:var(--muted,#64748b);line-height:1.5}
+  .pay-rescue .pr-actions{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0 0}
+</style><style id="book-redesign-css">
+/* ============================================================
+   BOOK REDESIGN — live presentation layer (approved redesign, ported to live Dec 24, 2026).
+   Aligned to the adoption spec (competitor-code-analysis §8):
+   LS checkout geometry + Rizq trust-row pattern, our navy/gold.
+   Tokens first (spec §8.1) — the navy product card's text is
+   white BY TOKEN, closing the Dec 24 contrast defect by
+   construction, not by patch.
+   ============================================================ */
+:root{
+  --pv-navy:#101827; --pv-deep:#0B1220; --pv-gold:#C9A227; --pv-gold-hover:#B78F1D;
+  --pv-slate:#5B6B82; --pv-label:#3D4B61; --pv-border:#DBE1E8; --pv-page:#F4F6F9;
+  --pv-shadow-sm:0 1px 2px rgb(0 0 0/.05);
+  --pv-shadow-lg:0 10px 15px -3px rgb(16 24 39/.18),0 4px 6px -4px rgb(16 24 39/.12);
+  --pv-ease:cubic-bezier(.4,0,.2,1);
+}
+/* --- Page frame: one 1120px grid line for header, hero and form (spec §8.7) --- */
+.book-header{border-bottom:1px solid rgba(255,255,255,.08)}
+.book-header-in,.hero-book .wrap,.book-main .wrap{max-width:1120px}
+.book-main{background:var(--pv-page)!important;padding:32px 0 64px}
+/* --- Hero: ONE focal point (spec §8.2/§8.5 transposed to the checkout):
+       eyebrow pill -> 54px headline -> subline -> quiet trust line -> price line --- */
+.hero-book{background:radial-gradient(920px 430px at 16% -60px,rgba(201,162,39,.16),rgba(201,162,39,0) 62%),linear-gradient(180deg,#0B1220 0%,#17293F 100%);color:#fff}
+.hero-book .hero-in{padding:36px 0 32px;text-align:left;display:flex;flex-direction:column;align-items:flex-start}
+.hero-book .book-trust{order:-1;margin:0}
+.hero-book h1{color:#fff;font-size:clamp(2.25rem,5.2vw,3.375rem);font-weight:800;line-height:1.08;letter-spacing:-.035em;margin:18px 0 10px;max-width:none}
+.hero-book h1 .gold{color:var(--pv-gold);display:block}
+.hero-book .sub{margin:0 0 28px;color:#C9D4E6;max-width:580px;font-size:17px;line-height:1.625}
+.hero-book .book-points{display:flex;flex-wrap:wrap;gap:8px 24px;margin:0 0 16px;font-size:14px;color:rgba(255,255,255,.78)}
+.hero-book .book-points li{align-items:center}
+.hero-book .book-points svg{margin-top:0;width:16px;height:16px}
+.hero-book .book-price-line{margin:0;font-size:14px;font-weight:600;color:#fff}
+/* --- Layout: LS geometry — flex/grid gap 24, rail 340 (spec §8.7) --- */
+#requestForm{grid-template-columns:minmax(0,1fr) 340px;gap:24px}
+.form-col{gap:16px}
+/* --- Section cards: radius 16, border token, shadow-sm, padding 20/24 (spec §8.7) --- */
+.form-section{background:#fff;border:1px solid var(--pv-border);border-radius:16px;box-shadow:var(--pv-shadow-sm);padding:20px 24px}
+.form-step-head{margin-bottom:14px}
+.form-step-name{font-size:17px;font-weight:700;color:var(--pv-navy)}
+/* --- Form fields: labels 13/600, inputs radius 8, padding 10x14 (spec §8.2) --- */
+.field label{font-size:13px;font-weight:600;color:var(--pv-label);margin-bottom:6px}
+.field input,.field select,.field textarea{border-radius:8px;padding:10px 14px}
+@media(min-width:761px){.field input,.field select,.field textarea{font-size:14px}}
+/* --- Notes textarea: FIXED template (owner rule, Dec 24, 2026) — one fixed
+       height at every width; never draggable, never auto-grows or shrinks --- */
+#requestForm .form-field textarea{width:100%;height:120px;min-height:120px;max-height:120px;resize:none}
+/* --- Value section (What's Included / What You Receive) — left column, with room --- */
+.value-title{margin:0;font-size:17px;font-weight:700;letter-spacing:-.025em;color:var(--pv-navy)}
+.value-title::after{content:"";display:block;width:34px;height:3px;border-radius:2px;background:var(--pv-gold);margin-top:7px}
+.value-section .value-sub{margin:24px 0 0;padding-top:20px;border-top:1px solid var(--pv-border)}
+.value-section .check-list{margin-top:12px}
+.value-section .check-list li{line-height:1.45}
+@media(min-width:761px){.value-section .value-grid{grid-template-columns:1fr 1fr;gap:12px 24px}}
+/* --- What Happens Next: full-width horizontal rows in the left column --- */
+.next-section .next-grid{display:flex;flex-direction:column;gap:12px;margin-top:14px;max-width:none}
+.next-section .next-step{display:flex;gap:14px;align-items:flex-start;text-align:left;padding:16px 18px}
+.next-section .next-step p{max-width:none}
+/* --- Rail: reviews carousel with COMPACT slides that fit the 340px rail --- */
+/* --- Review cards: ONE uniform size (owner rule, Dec 24, 2026) — every card the
+       same fixed height by default; long texts clamp and carry Read more; ONLY the
+       Read more control expands a card (the one sanctioned exception) and Read less
+       restores the uniform size. Nothing else opens a card. --- */
+/* --- Rail: navy product card — white text BY TOKEN, gold keyline (spec §8.7) --- */
+.product-card{border-radius:12px;padding:20px 24px;background:linear-gradient(180deg,#13294E 0%,var(--pv-deep) 100%);color:#fff;box-shadow:inset 0 3px 0 var(--pv-gold),0 20px 36px -20px rgba(11,18,32,.6)}
+.product-card h3{font-size:14px;font-weight:700;color:#fff}
+/* --- Pay area: gold Place-Order button (spec §8.7) + Rizq trust row under it --- */
+.btn{transition:background-color 200ms var(--pv-ease),color 200ms var(--pv-ease),box-shadow 200ms var(--pv-ease),transform 200ms var(--pv-ease)}
+.pay-btn{background:#15803d;color:#fff;font-size:17px;font-weight:700;padding:18px;border:0;border-radius:12px;box-shadow:var(--pv-shadow-sm);letter-spacing:.01em}
+/* Owner rule Dec 28, 2026: Request gray/disabled while any required field is
+   missing, GREEN/enabled only when all 8 required are complete; Turnstile
+   never gates it. ID specificity beats site.css `body .btn-navy` navy. */
+#requestButton.pay-btn:disabled{background:#94a3b8;box-shadow:none;cursor:not-allowed}
+#requestButton.pay-btn:not(:disabled){background:#15803d;color:#fff}
+#requestButton.pay-btn:hover:not(:disabled){background:#166534}
+.trust-row{display:flex;flex-wrap:wrap;gap:10px 24px;list-style:none;margin:16px 0 0;padding:0}
+.trust-row li{display:flex;align-items:center;gap:7px;font-size:13.5px;font-weight:600;color:var(--pv-label)}
+.trust-row svg{width:16px;height:16px;flex:none;stroke:var(--pv-gold)}
+/* --- Terms: 6px custom scrollbar (spec §8.7) --- */
+/* --- Modals: radius 16 + shadow-lg tokens (spec §8.7), gentle entrance (§8.8) --- */
+.sample-modal{animation:pvFade .22s var(--pv-ease)}
+.sample-modal-card{animation:pvUp .26s var(--pv-ease)}
+@keyframes pvFade{from{opacity:0}}
+@keyframes pvUp{from{opacity:0;transform:translateY(10px)}}
+@media (prefers-reduced-motion: reduce){
+  .sample-modal,.sample-modal-card{animation:none}
+}
+/* --- Mobile: single column, everything full width --- */
+@media(max-width:760px){
+  .hero-book .hero-in{padding:28px 0 24px}
+  .hero-book .sub{margin-bottom:22px}
+  .hero-book .book-points{gap:8px 18px}
+  .form-section{padding:18px}
+  .trust-row{gap:8px 16px}
+}
+/* --- Sample modal loading/failure overlays (resilient loader) --- */
+  .sample-overlay{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;gap:14px;align-items:center;justify-content:center;background:#fff;color:var(--ink,#101827);font-size:.95rem;font-weight:600;text-align:center;padding:24px}
+  .sample-overlay[hidden]{display:none}
+  .sample-spinner{width:36px;height:36px;border-radius:50%;border:3px solid #e2e8f0;border-top-color:var(--gold,#c9a227);animation:sampleSpin .8s linear infinite}
+  @keyframes sampleSpin{to{transform:rotate(360deg)}}
+  @media (prefers-reduced-motion: reduce){.sample-spinner{animation:none}}
+  .sample-overlay p{margin:0;max-width:420px;line-height:1.5;font-weight:500;color:#475569}
+</style><style id="book-single-column-css">
+/* Point 50 (owner Dec 27, 2026): right rail removed — premium single
+   column. Hero and form share one centered 800px column; no dead
+   right space at any width. */
+.hero-book .wrap{max-width:800px;margin-left:auto;margin-right:auto}
+#contact .wrap{max-width:800px;margin-left:auto;margin-right:auto}
+#requestForm{display:block}
+.hero-book .book-trust-line{margin:0;font-size:14px;font-weight:600;color:#fff;line-height:1.6}
+@media(min-width:760px){
+  .next-section .next-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+}
+</style><style id="premium-20261227">
+/* Premium pass Dec 27: no old-newspaper blocks anywhere */
+.section p,.wrap>p{text-align:left}
+html.js .reveal{opacity:1!important;transform:none!important}
+.section h2{letter-spacing:-.02em;line-height:1.12}
+details{border:1px solid #e3e8f0!important;border-radius:16px!important;background:#fff;box-shadow:0 10px 30px rgba(16,24,39,.06);padding:18px 20px!important;margin-bottom:12px}
+details summary{font-weight:800;color:#101827;cursor:pointer;line-height:1.4}
+details p{line-height:1.65;color:#3c4657}
+div[style*="border:1px solid #d9dee8"]{border:1px solid #e3e8f0!important;border-radius:16px!important;background:linear-gradient(180deg,#ffffff,#fbfcfe)!important;box-shadow:0 12px 32px rgba(16,24,39,.07);padding:22px!important}
+div[style*="border:1px solid #d9dee8"] h3{letter-spacing:-.01em;line-height:1.3}
+div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
+</style><style id="premium-todo-20270101">
+/* Premium todo — badge, buttons, toggles, cards, spacing, typography */
+#contact{background:linear-gradient(180deg,#EEF2F7 0%,#F7F9FC 100%)!important}
+.form-card{background:linear-gradient(180deg,#FFFFFF,#FCFDFE)!important;border:1px solid #E4E9F1!important;border-radius:26px!important;box-shadow:0 24px 60px rgba(11,18,32,.12),0 4px 14px rgba(11,18,32,.06)!important;padding:22px 16px!important}
+.required-legend{font-size:12.5px!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:#7A8699!important;margin:2px 4px 16px!important}
+.required-legend span{color:#C9A227!important}
+.form-section{background:#fff!important;border:1px solid #E6EAF1!important;border-radius:20px!important;box-shadow:0 14px 34px rgba(11,18,32,.07),0 2px 6px rgba(11,18,32,.04)!important;padding:22px 18px!important;margin-bottom:18px!important}
+.form-step{gap:12px!important;margin:0 0 18px!important;padding-bottom:16px!important;border-bottom:1px solid #EEF1F6!important}
+.form-step-badge{background:linear-gradient(135deg,#16233C,#0B1220)!important;color:#F3D97B!important;font-size:.66rem!important;font-weight:800!important;letter-spacing:.14em!important;padding:7px 12px!important;border:1px solid rgba(201,162,39,.45)!important;box-shadow:0 6px 16px rgba(11,18,32,.22)!important}
+.form-step-name{font-size:19px!important;font-weight:800!important;letter-spacing:-.015em!important;color:#0B1220!important;line-height:1.25!important}
+.form-grid{gap:16px!important}
+.form-field label,.seller-type-label{font-size:13.5px!important;font-weight:700!important;letter-spacing:.01em!important;color:#1B2740!important;margin-bottom:8px!important}
+.required-label::after{color:#C9A227!important}
+.form-field input,.form-field select,.form-field textarea{min-height:54px!important;border:1.5px solid #DCE3ED!important;border-radius:14px!important;background:linear-gradient(180deg,#FFFFFF,#FAFBFD)!important;padding:13px 15px!important;font-size:16px!important;font-weight:500!important;color:#101827!important;box-shadow:inset 0 1px 2px rgba(11,18,32,.03)!important;transition:border-color .18s,box-shadow .18s!important}
+.form-field textarea{min-height:104px!important;line-height:1.55!important}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#9AA6B8!important;font-weight:400!important}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:#C9A227!important;box-shadow:0 0 0 4px rgba(201,162,39,.16),0 8px 20px rgba(11,18,32,.07)!important;outline:none!important;background:#fff!important}
+.field-hint{font-size:13px!important;font-weight:600!important;color:#66748C!important;line-height:1.5!important}
+.opt-toggle{border:1px solid #E3E8F0!important;border-radius:16px!important;background:linear-gradient(180deg,#FCFDFE,#F6F8FB)!important;padding:16px!important;box-shadow:0 6px 18px rgba(11,18,32,.045)!important}
+.opt-toggle summary{font-size:14.5px!important;font-weight:700!important;color:#16233C!important}
+.opt-toggle .switch{width:50px!important;height:29px!important;background:#D5DCE7!important;box-shadow:inset 0 1px 3px rgba(11,18,32,.18)!important}
+.opt-toggle .switch::after{width:23px!important;height:23px!important;box-shadow:0 2px 6px rgba(11,18,32,.28)!important}
+.opt-toggle[open]{border-color:rgba(201,162,39,.5)!important;background:#fff!important}
+.opt-toggle[open] .switch{background:linear-gradient(135deg,#16233C,#0B1220)!important}
+.opt-toggle[open] .switch::after{left:24px!important;background:linear-gradient(180deg,#F3D97B,#C9A227)!important}
+.seller-type{display:flex!important;flex-wrap:nowrap!important;gap:10px!important}
+body .form-field label.seller-pill{flex:1 1 0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:56px!important;margin:0!important;padding:13px 8px!important;border:1.5px solid #DCE3ED!important;border-radius:15px!important;background:linear-gradient(180deg,#fff,#FAFBFD)!important;font-size:15px!important;font-weight:700!important;color:#334155!important;box-shadow:0 4px 12px rgba(11,18,32,.045)!important;cursor:pointer!important;transition:all .18s!important}
+body .form-field label.seller-pill::before{width:17px!important;height:17px!important;border:2px solid #C3CEDD!important;background:#fff!important}
+body .form-field label.seller-pill:has(input:checked){background:linear-gradient(135deg,#18263F,#0B1220)!important;border-color:#C9A227!important;color:#fff!important;box-shadow:0 12px 26px rgba(11,18,32,.26),inset 0 1px 0 rgba(255,255,255,.14)!important}
+body .form-field label.seller-pill:has(input:checked)::before{border-color:#E3B93E!important;background:#E3B93E!important;box-shadow:inset 0 0 0 3px #0B1220!important}
+.seller-pill span{display:inline!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;min-height:0!important;font:inherit!important;color:inherit!important}
+.step-nav{margin:16px 0 4px!important}
+.ts-placeholder{border-radius:16px!important;padding:16px!important;box-shadow:0 8px 22px rgba(22,101,52,.08)!important}
+#requestButton{min-height:62px!important;border-radius:16px!important;font-size:17px!important;font-weight:800!important;letter-spacing:.01em!important;background:linear-gradient(180deg,#8FA0B5,#71839B)!important;color:#fff!important;box-shadow:0 14px 30px rgba(71,85,105,.28),inset 0 1px 0 rgba(255,255,255,.35)!important;border:1px solid rgba(255,255,255,.25)!important}
+.trust-line{font-size:14px!important;font-weight:700!important;color:#334155!important;text-align:center!important;margin:16px 0 0!important;letter-spacing:.005em!important}
+.google-badge{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;margin:16px auto 0;padding:13px 20px 13px 16px;background:linear-gradient(180deg,#FFFFFF,#FBFCFE);border:1px solid #E4E9F1;border-radius:18px;box-shadow:0 14px 32px rgba(11,18,32,.10),0 2px 6px rgba(11,18,32,.05)}
+.google-badge .g-mark{flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #EEF1F6;border-radius:50%;box-shadow:0 4px 12px rgba(11,18,32,.08)}
+.google-badge .g-divider{flex:none;width:1px;align-self:stretch;background:linear-gradient(180deg,transparent,#E1E7F0,transparent)}
+.google-badge .g-body{text-align:left;line-height:1.25}
+.google-badge .g-top{display:flex;align-items:center;gap:8px}
+.google-badge .g-stars{display:inline-flex;gap:1.5px}
+.google-badge .g-score{font-size:19px;font-weight:800;letter-spacing:-.01em;color:#0B1220}
+.google-badge .g-count{margin-top:2px;font-size:13px;font-weight:600;color:#66748C;letter-spacing:.01em;white-space:nowrap}
+.sample-line{margin:16px 0 2px!important;text-align:center!important}
+.sample-line a{display:inline-flex!important;align-items:center!important;gap:7px!important;padding:11px 20px!important;border:1.5px solid rgba(201,162,39,.55)!important;border-radius:999px!important;background:linear-gradient(180deg,#FFFDF5,#FFF9E8)!important;color:#16233C!important;font-size:14.5px!important;font-weight:800!important;text-decoration:none!important;box-shadow:0 8px 20px rgba(201,162,39,.14)!important}
+.hero-trust-card{box-shadow:0 14px 34px rgba(0,0,0,.28)!important;border:1px solid rgba(201,162,39,.4)!important}
+</style><style id="form-3step-20270101">
+#requestButton:not(:disabled){background:linear-gradient(180deg,#1B9A4B,#12753A)!important;box-shadow:0 14px 30px rgba(18,117,58,.32),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.turnstile-wrap{margin:18px 0 4px}
+.turnstile-status.ok{display:flex;align-items:center;gap:10px;background:#F0FDF4;border:1px solid #BBF7D0;color:#166534;border-radius:16px;padding:14px 16px;font-weight:700;box-shadow:0 8px 22px rgba(22,101,52,.08)}
+.turnstile-status.ok::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:#16A34A;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+.form-section{scroll-margin-top:96px}
+.seller-pill input{position:absolute;opacity:0;pointer-events:none}
+.turnstile-status:not(.ok):not(.fallback){display:none}
+</style><style id="turnstile-fallback-css">.turnstile-status{margin:8px 0 0;font-size:.92rem;color:#475569}.turnstile-status.ok{color:#166534;font-weight:700}.turnstile-status.fallback{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.45}#turnstileRetry{margin-top:8px;background:#fff;border:1.5px solid #0f2040;color:#0f2040;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}#turnstileRetry[hidden]{display:none}</style><style>
+.opt-toggle{border:1px solid #DBE1E8;border-radius:12px;padding:14px 16px;background:#FBFCFE}
+.opt-toggle summary{padding:0!important;margin:0!important;min-height:0!important;font-weight:700;color:#101827;cursor:pointer;font-size:15px;list-style:none;display:flex;align-items:center;gap:12px}
+.opt-toggle summary::-webkit-details-marker{display:none}
+.opt-toggle .switch{flex:none;width:48px;height:28px;border-radius:999px;background:#CBD5E1;position:relative;transition:background .2s}
+.opt-toggle .switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(16,24,39,.35);transition:left .2s}
+.opt-toggle[open] .switch{background:#101827}
+.opt-toggle[open] .switch::after{left:23px;background:#E3B93E}
+.ts-placeholder{border:1px solid #DBE1E8;border-radius:10px;padding:14px 16px;color:#475569;font-size:.92rem;background:#fff;margin:14px 0}
+.trust-line{font-size:14px;font-weight:700;color:#101827;text-align:center;margin:14px 0 0;line-height:1.5}
+.sample-line{text-align:center;margin:8px 0 0}
+.sample-line a{color:#101827;font-weight:700;text-decoration:underline;text-decoration-color:#E3B93E;text-decoration-thickness:2px}
+.form-section{margin-bottom:18px;padding:20px}
+.form-step-badge{white-space:nowrap}
+.opt-toggle{padding:14px 16px!important}
+</style><style>.step-nav{display:flex;gap:12px;margin:18px 16px 4px}.step-nav .btn{flex:1;min-height:52px;padding:10px 8px;font-size:15px;font-weight:700;border-radius:12px;cursor:pointer;white-space:nowrap}</style><div class="wrap" style="margin-top:28px"><div class="form-card">
+<form id="requestForm" data-revert-request="v1" novalidate>
+        <div class="hp" aria-hidden="true">
           <label for="fieldRef">Leave this field blank</label>
           <input id="fieldRef" type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true">
         </div>
-
-        <div class="form-grid">
+        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
+        <div class="form-section" id="step1"><div class="form-step"><span class="form-step-badge">Step 1 of 3</span><span class="form-step-name">Vehicle &amp; City</span></div><div class="form-grid"><!-- ===== 2 · Vehicle information (with VIN) ===== -->
           <div class="form-field">
-            <label for="firstName" class="required-label">Your Name</label>
-            <input id="firstName" type="text" name="firstName" placeholder="John Doe" autocomplete="name" required aria-required="true" enterkeyhint="next">
+            <label for="year" class="required-label">Year</label>
+            <select id="year" name="year" required aria-required="true">
+              <option value="" selected disabled>Select year</option>
+              <option value="2027">2027</option>
+              <option value="2026">2026</option>
+              <option value="2025">2025</option>
+              <option value="2024">2024</option>
+              <option value="2023">2023</option>
+              <option value="2022">2022</option>
+              <option value="2021">2021</option>
+              <option value="2020">2020</option>
+              <option value="2019">2019</option>
+              <option value="2018">2018</option>
+              <option value="2017">2017</option>
+              <option value="2016">2016</option>
+              <option value="2015">2015</option>
+              <option value="2014">2014</option>
+              <option value="2013">2013</option>
+              <option value="2012">2012</option>
+              <option value="2011">2011</option>
+              <option value="2010">2010</option>
+              <option value="2009">2009</option>
+              <option value="2008">2008</option>
+              <option value="2007">2007</option>
+              <option value="2006">2006</option>
+              <option value="2005">2005</option>
+              <option value="2004">2004</option>
+              <option value="2003">2003</option>
+              <option value="2002">2002</option>
+              <option value="2001">2001</option>
+              <option value="2000">2000</option>
+              <option value="1999">1999</option>
+              <option value="1998">1998</option>
+              <option value="1997">1997</option>
+              <option value="1996">1996</option>
+              <option value="1995">1995</option>
+              <option value="1994">1994</option>
+              <option value="1993">1993</option>
+              <option value="1992">1992</option>
+              <option value="1991">1991</option>
+              <option value="1990">1990</option>
+              <option value="1989">1989</option>
+              <option value="1988">1988</option>
+              <option value="1987">1987</option>
+              <option value="1986">1986</option>
+              <option value="1985">1985</option>
+              <option value="1984">1984</option>
+              <option value="1983">1983</option>
+              <option value="1982">1982</option>
+              <option value="1981">1981</option>
+              <option value="1980">1980</option>
+            </select>
           </div>
           <div class="form-field">
-            <label for="phone">Phone Number</label>
-            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" enterkeyhint="next">
+            <label for="make" class="required-label">Make</label>
+            <select id="make" name="make" required aria-required="true">
+              <option value="" selected disabled>Select make</option>
+              <option value="Acura">Acura</option>
+              <option value="Alfa Romeo">Alfa Romeo</option>
+              <option value="Aston Martin">Aston Martin</option>
+              <option value="Audi">Audi</option>
+              <option value="BMW">BMW</option>
+              <option value="Buick">Buick</option>
+              <option value="Cadillac">Cadillac</option>
+              <option value="Chevrolet">Chevrolet</option>
+              <option value="Chrysler">Chrysler</option>
+              <option value="Dodge">Dodge</option>
+              <option value="Ford">Ford</option>
+              <option value="Genesis">Genesis</option>
+              <option value="GMC">GMC</option>
+              <option value="Honda">Honda</option>
+              <option value="Hyundai">Hyundai</option>
+              <option value="Infiniti">Infiniti</option>
+              <option value="Jaguar">Jaguar</option>
+              <option value="Jeep">Jeep</option>
+              <option value="Kia">Kia</option>
+              <option value="Land Rover">Land Rover</option>
+              <option value="Lexus">Lexus</option>
+              <option value="Lincoln">Lincoln</option>
+              <option value="Lotus">Lotus</option>
+              <option value="Mazda">Mazda</option>
+              <option value="Mercedes-Benz">Mercedes-Benz</option>
+              <option value="MINI">MINI</option>
+              <option value="Mitsubishi">Mitsubishi</option>
+              <option value="Nissan">Nissan</option>
+              <option value="Porsche">Porsche</option>
+              <option value="Ram">Ram</option>
+              <option value="Rolls-Royce">Rolls-Royce</option>
+              <option value="Subaru">Subaru</option>
+              <option value="Tesla">Tesla</option>
+              <option value="Toyota">Toyota</option>
+              <option value="Volkswagen">Volkswagen</option>
+              <option value="Volvo">Volvo</option>
+              <option value="Fiat">Fiat</option>
+              <option value="Maserati">Maserati</option>
+              <option value="Bentley">Bentley</option>
+              <option value="Ferrari">Ferrari</option>
+              <option value="Lamborghini">Lamborghini</option>
+              <option value="McLaren">McLaren</option>
+              <option value="Rivian">Rivian</option>
+              <option value="Lucid">Lucid</option>
+              <option value="Scion">Scion</option>
+              <option value="Pontiac">Pontiac</option>
+              <option value="Saturn">Saturn</option>
+              <option value="Hummer">Hummer</option>
+              <option value="Other">Other</option>
+            </select>
+          </div>
+          <div class="form-field" id="makeOtherField" hidden>
+            <label for="makeOther" class="required-label">Make</label>
+            <input id="makeOther" type="text" name="makeOther" placeholder="Type the make">
           </div>
           <div class="form-field">
-            <label for="email">Email</label>
-            <input id="email" type="email" name="email" placeholder="you@example.com" autocomplete="email" enterkeyhint="next">
+            <label for="model" class="required-label">Model</label>
+            <select id="model" name="model" required aria-required="true" disabled>
+              <option value="" selected disabled>Select a make first</option>
+            </select>
+          </div>
+          <div class="form-field" id="modelOtherField" hidden>
+            <label for="modelOther" class="required-label">Model</label>
+            <input id="modelOther" type="text" name="modelOther" placeholder="Type the model">
           </div>
           <div class="form-field">
+            <label for="mileage" class="required-label">Vehicle Mileage</label>
+            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" enterkeyhint="next" required aria-required="true">
+          </div>
+          <div class="form-field full">
             <label for="city" class="required-label">City Where the Car Is</label>
             <select id="city" name="city" required aria-required="true">
               <option value="" selected disabled>Select the city where the car is</option>
-              <option value="Cape Coral">Cape Coral</option>
-              <option value="Fort Myers">Fort Myers</option>
-              <option value="North Fort Myers">North Fort Myers</option>
-              <option value="Estero">Estero</option>
-              <option value="Punta Gorda">Punta Gorda</option>
-              <option value="Lehigh Acres">Lehigh Acres</option>
-              <option value="Fort Myers Beach">Fort Myers Beach</option>
-              <option value="Pine Island">Pine Island</option>
-              <option value="Bonita Springs">Bonita Springs</option>
-              <option value="Naples">Naples</option>
-              <option value="Port Charlotte">Port Charlotte</option>
-              <option value="Sanibel">Sanibel</option>
-              <option value="North Port">North Port</option>
-              <option value="Captiva Island">Captiva Island</option>
+                <option value="Cape Coral" data-travel="0">Cape Coral</option>
+                <option value="Fort Myers" data-travel="0">Fort Myers</option>
+                <option value="North Fort Myers" data-travel="0">North Fort Myers</option>
+              
+                <option value="Estero" data-travel="50">Estero</option>
+                <option value="Punta Gorda" data-travel="50">Punta Gorda</option>
+                <option value="Lehigh Acres" data-travel="50">Lehigh Acres</option>
+                <option value="Fort Myers Beach" data-travel="50">Fort Myers Beach</option>
+                <option value="Pine Island" data-travel="50">Pine Island</option>
+              
+                <option value="Bonita Springs" data-travel="50">Bonita Springs</option>
+                <option value="Naples" data-travel="80">Naples</option>
+                <option value="Port Charlotte" data-travel="80">Port Charlotte</option>
+                <option value="Sanibel" data-travel="80">Sanibel</option>
+                <option value="North Port" data-travel="80">North Port</option>
+                <option value="Captiva Island" data-travel="80">Captiva Island</option>
+              
             </select>
           </div>
-          <div class="form-field full">
-            <label for="vehicle" class="required-label">Vehicle</label>
-            <input id="vehicle" type="text" name="vehicle" placeholder="Year, make and model — e.g. 2022 Honda Pilot" autocomplete="off" required aria-required="true" enterkeyhint="next">
-            <p class="field-hint">Just the basics for now — we will ask for the rest when we reply. Add a phone number or an email above (one is enough) so we can get back to you.</p>
-          </div>
-          <div class="form-field full">
-            <label for="notes">Message <span style="font-weight:400">(optional)</span></label>
-            <textarea id="notes" name="notes" rows="4" placeholder="Anything we should know about the car, or your questions"></textarea>
-          </div>
-        </div>
+          <div class="form-field full"><details class="opt-toggle" id="vinToggle"><summary><span class="switch" aria-hidden="true"></span>Add VIN (optional)</summary><div style="margin-top:14px"><div class="form-field full"><label for="vin">VIN (optional)</label><input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN"></div></div></details></div>
 
+          </div></div>
+        <div class="form-section" id="step2"><div class="form-step"><span class="form-step-badge">Step 2 of 3</span><span class="form-step-name">Your Information</span></div><div class="form-grid"><!-- ===== 1 · Client information ===== -->
+          <div class="form-field">
+            <label for="firstName" class="required-label">First Name</label>
+            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
+          </div>
+          <div class="form-field">
+            <label for="lastName" class="required-label">Last Name</label>
+            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
+          </div>
+          <div class="form-field">
+            <label for="phone" class="required-label">Phone Number</label>
+            <input id="phone" type="text" inputmode="tel" name="phone" placeholder="Example: 239-555-1234" autocomplete="tel" required aria-required="true" enterkeyhint="next">
+          </div>
+          <div class="form-field">
+            <label for="email" class="required-label">Email</label>
+            <input id="email" type="text" inputmode="email" name="email" placeholder="Example: john@email.com" autocomplete="email" required aria-required="true" enterkeyhint="next">
+          </div>
+
+          <div class="form-field full"><p class="field-hint" style="margin-top:0">Only used to send your quote and inspection updates. No spam.</p></div>
+          <div class="form-field full"><details class="opt-toggle" id="notesToggle"><summary><span class="switch" aria-hidden="true"></span>Add anything you want us to focus on (optional)</summary><div style="margin-top:14px"><div class="form-field full"><label for="notes">Anything you want us to focus on? (optional)</label><textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea></div></div></details></div>
+        </div></div>
+        <div class="form-section" id="step3"><div class="form-step"><span class="form-step-badge">Step 3 of 3</span><span class="form-step-name">Seller Details (Optional) &amp; Send</span></div>
+        <div class="form-grid"><!-- ===== 4 · Seller block ===== -->
+          <div class="form-field full">
+            <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
+            <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
+              <label class="seller-pill">
+                <input type="radio" name="sellerType" value="Dealership" checked>
+                <span>Dealership</span>
+              </label>
+              <label class="seller-pill">
+                <input type="radio" name="sellerType" value="Private seller">
+                <span>Private seller</span>
+              </label>
+            </div>
+          </div>
+          <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
+            <div class="form-field">
+              <label for="dealer">Dealership name (optional)</label>
+              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" enterkeyhint="next">
+            </div>
+            <div class="form-field">
+              <label for="salesperson">Salesperson name (optional)</label>
+              <input id="salesperson" type="text" name="salesperson" placeholder="Salesperson name" enterkeyhint="next">
+            </div>
+            <div class="form-field">
+              <label for="salespersonPhone">Salesperson phone number (optional)</label>
+              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="Example: 239-555-1234">
+            </div>
+          </div>
+          <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
+            <div class="form-field">
+              <label for="sellerAddress">Seller address (optional)</label>
+              <input id="sellerAddress" type="text" name="sellerAddress" placeholder="Seller address" autocomplete="street-address" enterkeyhint="next">
+            </div>
+            <div class="form-field">
+              <label for="sellerName">Seller name (optional)</label>
+              <input id="sellerName" type="text" name="sellerName" placeholder="Seller name" enterkeyhint="next">
+            </div>
+            <div class="form-field">
+              <label for="sellerPhone">Seller phone number (optional)</label>
+              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Example: 239-555-1234">
+            </div>
+          </div>
+          </div>
+        
+        <style id="turnstile-fallback-css">.turnstile-status{margin:8px 0 0;font-size:.92rem;color:#475569}.turnstile-status.ok{color:#166534;font-weight:700}.turnstile-status.fallback{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.45}#turnstileRetry{margin-top:8px;background:#fff;border:1.5px solid #0f2040;color:#0f2040;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}#turnstileRetry[hidden]{display:none}</style>
         <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="contact" data-callback="contactTsSuccess" data-expired-callback="contactTsExpired" data-error-callback="contactTsError"></div>
-          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="interaction-only" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError" data-timeout-callback="inspTsError" data-unsupported-callback="inspTsError"></div>
+          <p id="turnstileStatus" class="turnstile-status" role="status">Security verification</p>
+          <button type="button" id="turnstileRetry" hidden>Retry security check</button>
         </div>
+        <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Skip &amp; Send my free request</button><p class="trust-line">Free to request · Pay nothing until confirmed.</p><div class="google-badge" role="img" aria-label="Rated 5.0 from 191 Google reviews"><span class="g-mark"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></span><span class="g-divider" aria-hidden="true"></span><span class="g-body"><span class="g-top"><span class="g-score">5.0</span><span class="g-stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg></span></span><span class="g-count">191 Google reviews</span></span></div>
+<p class="sample-line"><a href="https://www.usautoinspection.com/sample-report/">See a real sample report →</a></p></div>
+        <p id="requestStatus" class="pay-status" role="alert"></p>
+        <div id="gateHint" class="gate-hint" hidden role="alert"></div>
+        <div id="requestRescue" class="pay-rescue" hidden role="alert">
+          <h2 class="pr-title">Your request could not be sent.</h2>
+          <p class="pr-body">Contact us and we will take your request directly.</p>
+          <p class="pr-body">Your information is saved — there is no need to start over.</p>
+          <p class="pr-actions"><a class="oc-btn oc-btn-text" href="sms:+12396725543?&body=Hi%20%E2%80%94%20my%20inspection%20request%20could%20not%20be%20sent%20on%20the%20booking%20page.%20Please%20help%20me%20complete%20my%20request.">Text Us</a><a class="oc-btn oc-btn-call" href="tel:+12396725543">Call (239) 672-5543</a></p>
+        </div></div>
 
-        <p id="leadError" class="lead-error" role="alert" hidden></p>
-        <p style="margin-top:18px"><button type="submit" class="btn btn-gold" id="leadSubmit" style="min-width:240px">Send Message</button></p>
-        <p class="lead-fineprint">No payment is taken on this page, and sending this form is not a booking — we reply with your quote and the available times, and you only pay once your inspection is confirmed.</p>
-      </form>
+        </form>
+</div></div><script src="https://challenges.cloudflare.com/turnstile/v0/api.js" async defer></script><script>
 
-      <div id="leadSuccess" class="lead-success" hidden>
-        <div class="ls-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h3>Message received.</h3>
-        <p data-success-open>We'll get back to you shortly — we're available Mon–Fri · 8 AM–4 PM ET. And remember: you don't pay anything until your inspection is confirmed.</p>
-        <p data-success-closed hidden>Our office is currently closed — we'll get back to you the next business day. And remember: you don't pay anything until your inspection is confirmed.</p>
-      </div>
-    </div>
-  </div>
-</section>
+/* Measurement actions (Fase 2, Dec 30, 2026): one dataLayer event
+   per action — GTM is the single channel to GA4/Google Ads (no
+   duplicate gtag event, no invented lead values, no Meta Pixel /
+   Microsoft UET code). Internal browsers push nothing. */
+window.dataLayer = window.dataLayer || [];
+function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
+function trackAction(actionName, labelKey, extraParams){
+  if (usaiIsInternal()) return;
+  var p = { event: actionName, action: actionName, action_type: labelKey || '',
+    event_category: 'lead_generation', event_label: labelKey || actionName,
+    page_location: location.origin + location.pathname, page_title: document.title };
+  if (extraParams) for (var k in extraParams) p[k] = extraParams[k];
+  window.dataLayer.push(p);
+}
+function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
+
+</script><script>
+// Request-form logic (revert Dec 27, 2026): gate + price display + seller toggle +
+// Turnstile state + free request submit via worker POST /contact
+// (source /book/). No payment is taken on this page.
+//
+// Turnstile freshness (Dec 24, 2026, retry fix): a Turnstile token is
+// SINGLE-USE — the worker's siteverify consumes it on the first
+// request submit attempt — and it expires about 5 minutes after it is
+// minted. The original code minted one token at page load and resent it
+// on every attempt, so any retry (e.g. after a failed send) failed
+// with "Security verification expired or failed." The submit handler
+// now calls inspTsEnsureFresh() before every submit attempt, and every
+// failed attempt resets the widget so the next try starts fresh.
+var inspTsToken = '', inspTsStatus = '', inspTsMintedAt = 0, inspTsRefreshTimer = null;
+// Visible never-block fallback (Dec 30, 2026, D20261230-01): if the
+// automatic security check fails, times out or never loads, the client
+// SEES that the request can still be sent (same pattern as the VIN/DIY
+// checkouts) instead of a bare "Verification failed" widget. The submit
+// button is gated only by the required fields, never by Turnstile.
+function inspTsShowFallback(msg) {
+  var s = document.getElementById('turnstileStatus');
+  if (s) { s.textContent = msg; s.className = 'turnstile-status fallback'; }
+  var r = document.getElementById('turnstileRetry');
+  if (r) r.hidden = false;
+}
+function inspTsHideFallback() {
+  var r = document.getElementById('turnstileRetry');
+  if (r) r.hidden = true;
+}
+
+function inspTsSuccess(token) {
+  inspTsToken = token || ''; inspTsStatus = ''; inspTsMintedAt = token ? Date.now() : 0;
+  inspTsExpiredRetries = 0;
+  if (window.__tsWatchReset) window.__tsWatchReset();
+  // Slow-fill guard (Dec 28, 2026): a token lives ~5 minutes, but a
+  // careful client can take longer (Paul DeLandra: ~13). Refresh the
+  // widget in the background at 3.5 minutes so a fresh token is
+  // already waiting whenever they press Request — and if the refresh
+  // cannot solve, the submit still goes out unverified (never-block).
+  if (inspTsRefreshTimer) clearTimeout(inspTsRefreshTimer);
+  if (token) inspTsRefreshTimer = setTimeout(function () {
+    if (inspTsToken && (Date.now() - inspTsMintedAt) >= 200000) inspTsReset();
+  }, 210000);
+  if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
+  var s = document.getElementById('turnstileStatus');
+  if (s) { s.textContent = 'Security verification complete'; s.className = 'turnstile-status ok'; }
+  inspTsHideFallback();
+}
+var inspTsExpiredRetries = 0;
+function inspTsExpired() {
+  inspTsToken = ''; inspTsStatus = 'expired'; inspTsMintedAt = 0;
+  if (window.__tsWatchReset) window.__tsWatchReset();
+  if (inspTsExpiredRetries < 3 && window.turnstile) {
+    inspTsExpiredRetries++;
+    setTimeout(function () { inspTsReset(); }, 400 * inspTsExpiredRetries);
+  } else {
+    inspTsShowFallback('Security check could not finish — you can still send your request.');
+  }
+}
+function inspTsError() {
+  inspTsToken = ''; inspTsStatus = 'unavailable'; inspTsMintedAt = 0;
+  inspTsShowFallback('Security check could not finish — you can still send your request.');
+  if (typeof onTurnstileError === 'function') { try { onTurnstileError(); } catch (e) {} }
+}
+// Reset the widget so it mints a brand-new token. Only ever touches live
+// widget state: when the widget could not load at all (the Fix-62
+// fallback), token/status are left exactly as they are so the worker's
+// flagged fallback path keeps working.
+function inspTsReset() {
+  if (!window.turnstile) return;
+  inspTsToken = ''; inspTsStatus = ''; inspTsMintedAt = 0;
+  if (window.__tsWatchReset) window.__tsWatchReset();
+  try { window.turnstile.reset(); } catch (e) {}
+  var s = document.getElementById('turnstileStatus');
+  if (s) { s.textContent = 'Security verification'; s.className = 'turnstile-status'; }
+  inspTsHideFallback();
+}
+// Resolve with a token that is fresh for THIS pay attempt: reuse the
+// current one only if it is under 4 minutes old; otherwise reset the
+// widget and wait briefly for the new challenge to solve. When the
+// widget cannot run, resolves with the current state untouched and the
+// worker's fallback semantics decide (Fix 62 — never hard-gated).
+document.addEventListener('visibilitychange', function () {
+  if (document.visibilityState === 'visible' && inspTsToken && (Date.now() - inspTsMintedAt) > 210000) inspTsReset();
+});
+function inspTsEnsureFresh() {
+  function current() { return { token: inspTsToken, status: inspTsStatus }; }
+  if (inspTsToken && (Date.now() - inspTsMintedAt) < 240000) return Promise.resolve(current());
+  // NEVER-BLOCK (Dec 28, 2026): no token is never a reason to stop
+  // the client. Whatever happens here resolves to either a fresh
+  // token or status 'unverified', which the worker accepts on its
+  // flagged fallback path (lead marked UNVERIFIED-TURNSTILE).
+  if (!window.turnstile) return Promise.resolve({ token: '', status: inspTsStatus || 'unverified' });
+  inspTsReset();
+  return new Promise(function (resolve) {
+    var waited = 0;
+    var iv = setInterval(function () {
+      waited += 200;
+      if (inspTsToken) { clearInterval(iv); resolve(current()); }
+      else if (waited >= 5000) { clearInterval(iv); resolve({ token: '', status: 'unverified' }); }
+    }, 200);
+  });
+}
+function inspToggleReview(btn) {
+  var p = btn.previousElementSibling;
+  var expanded = p.classList.toggle('is-clamped') === false;
+  btn.textContent = expanded ? 'Read less' : 'Read more';
+  btn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+  if (btn.hasAttribute('data-more')) { btn.setAttribute('aria-label', (expanded ? 'Read less' : 'Read more') + btn.getAttribute('data-more')); }
+}
+(function () {
+  var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
+  var form = document.getElementById('requestForm');
+  if (!form) return;
+  var citySel = document.getElementById('city');
+  var travelRow = document.getElementById('travelRow');
+  var travelLabel = document.getElementById('travelLabel');
+  var travelAmount = document.getElementById('travelAmount');
+  var breakdown = document.getElementById('priceBreakdown');
+  var totalEl = document.getElementById('priceTotal');
+  var requestBtn = document.getElementById('requestButton');
+  var stickyBtn = document.getElementById('stickyBookButton');
+  var statusEl = document.getElementById('requestStatus');
+  // NO arrival gate (owner correction, Dec 24, 2026): /book/
+  // ALWAYS presents the form. A client who already paid and
+  // presses Book anywhere must land on a fresh, empty booking
+  // form — never bounced back to his confirmation. What keeps
+  // that form pristine is the post-request wipe (below): the
+  // success path erases the page before leaving it, so any
+  // return — Back, refresh, a Book button — shows the wiped,
+  // empty form, and the pageshow reset clears any in-flight UI.
+  // Vehicle selects (Dec 24, 2026): models by make (NHTSA vPIC, curated),
+  // and the "Other" model free-text escape hatch.
+  var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","RDX","RL","RLX","RSX","SLX","TL","TLX","TSX","Vigor","ZDX"],"Alfa Romeo":["164","4C","8C","Giulia","GTV6","Milano","Spider","Stelvio","Tonale"],"Aston Martin":["DB11","DB12","DB7","DB9","DBS","DBX","DBX707","Lagonda","Rapide","V12 Vantage","V8 Vantage","Valhalla","Valiant","Vanquish","Vanquish Zagato","Vantage","Virage"],"Audi":["100","200","4000","5000","80","90","A3","A4","A4 allroad","A5","A6","A6 allroad","A7","A8","A8 L","allroad","Cabriolet","Coupe","e-tron","e-tron GT","e-tron Sportback","Q3","Q4","Q5","Q5 e","Q6","Q7","Q8","R8","RS 3","RS 4","RS 5","RS 6","RS 6 Avant","RS 7","RS e-tron GT","RS Q8","S e-tron GT","S3","S4","S5","S6","S7","S8","SQ5","SQ6","SQ7","SQ8","TT","TT RS","TTS","V8"],"BMW":["1 Series","2 Series","2002","3 Series","4 Series","5 Series","6 Series","7 Series","8 Series","i3","i4","i5","i7","i8","iX","iX1","iX3","M2","M3","M4","M5","M6","M8","X1","X2","X3","X4","X5","X6","X7","XM","Z3","Z4","Z8"],"Buick":["Allure","Cascada","Century","Electra","Enclave","Encore","Encore GX","Envision","Envista","LaCrosse","LeSabre","Lucerne","Park Avenue","Rainier","Reatta","Regal","Regal TourX","Rendezvous","Riviera","Roadmaster","Skyhawk","Skylark","Somerset","Terraza","Verano"],"Cadillac":["60 Special","Allante","ATS","Brougham","Catera","Celestiq","Cimarron","CT4","CT5","CT6","CTS","Deville","DTS","Eldorado","ELR","Escalade","Escalade ESV","Escalade IQ","Escalade IQL","Fleetwood","Lyriq","Optiq","Seville","SRX","STS","Vistiq","XLR","XT4","XT5","XT6","XTS"],"Chevrolet":["Astro","Avalanche","Aveo","Beretta","Blazer","Bolt EUV","Bolt EV","Camaro","Caprice","Cavalier","Chevette","Citation","Cobalt","Colorado","Corvette","Cruze","El Camino","Equinox","HHR","Impala","Lumina","Malibu","Metro","Monte Carlo","Nova","Prizm","S-10","Silverado 1500","Silverado 2500HD","Silverado 3500HD","Silverado EV","Sonic","Spark","Spectrum","SSR","Suburban","Tahoe","Tracker","Trailblazer","Traverse","Trax","Vega","Volt"],"Chrysler":["200","300","300C","Aspen","Caravan","Cirrus","Concorde","Conquest","Cordoba","Crossfire","Daytona","Dynasty","FIFTH AVENUE","Grand Caravan","Grand Voyager","Imperial","Intrepid","Laser","LeBaron","LHS","Neon","New Yorker","NEWPORT","Pacifica","Prowler","PT Cruiser","Sebring","Shadow","Stratus","TC","Town and Country","Viper","Vision","Voyager"],"Dodge":["400","600","ARIES","Avenger","Caliber","Caravan","Challenger","Charger","Colt","Conquest","D-Series","D50","Dakota","Dart","Daytona","DIPLOMAT","Durango","Dynasty","Grand Caravan","Hornet","Intrepid","Journey","LANCER","Magnum","Mini Ram","Mirada","Monaco","Neon","Nitro","OMNI","Raider","Ram","RAM 50","Ramcharger","Rampage","Shadow","Shelby Charger","Spirit","ST.REGIS","Stealth","Stratus","Viper","W-Series"],"Ford":["Aerostar","Aspire","Bronco","Bronco Sport","Contour","Crown Victoria","Edge","Escape","Escort","Excursion","Expedition","Explorer","F-150","F-250 Super Duty","F-350 Super Duty","Fiesta","Five Hundred","Flex","Focus","Freestar","Freestyle","Fusion","GT","Maverick","Mustang","Mustang Mach-E","Probe","Ranger","Taurus","Taurus X","Tempo","Thunderbird","Transit Connect","Windstar"],"Genesis":["G70","G80","G90","GV60","GV70","GV80","GV90"],"GMC":["Acadia","Canyon","Envoy","Hummer EV","Jimmy","Sierra 1500","Sierra 2500HD","Sierra 3500HD","Sonoma","Syclone","Terrain","Typhoon","Yukon","Yukon XL"],"Honda":["Accord","Civic","Clarity","CR-V","CR-Z","Crosstour","Del Sol","Element","Fit","HR-V","Insight","Odyssey","Passport","Pilot","Prelude","Prologue","Ridgeline","S2000"],"Hyundai":["Accent","Azera","Elantra","Elantra GT","Elantra N","Elantra Touring","Entourage","Equus","Excel","Genesis","Genesis Coupe","Ioniq","Ioniq 5","Ioniq 5 N","Ioniq 6","Ioniq 6 N","Ioniq 9","Kona","Kona N","Nexo","Palisade","Santa Cruz","Santa Fe","Santa Fe Sport","Santa Fe XL","Scoupe","Sonata","Stellar","Tiburon","Tucson","Veloster","Veloster N","Venue","Veracruz","XG300","XG350"],"Infiniti":["EX35","FX35","FX37","FX45","FX50","G20","G25","G35","G37","I30","I35","J30","JX35","M30","M35","M35h","M37","M45","M56","Q40","Q45","Q50","Q60","Q70","Q70L","QX30","QX4","QX50","QX55","QX56","QX60","QX65","QX70","QX80"],"Jaguar":["E-PACE","F-PACE","F-TYPE","I-PACE","S-Type","X-Type","XE","XF","XJ","XK"],"Jeep":["Cherokee","CJ-5","CJ-6","CJ-7","CJ-8 Scrambler","Comanche","Commander","Compass","Gladiator","Grand Cherokee","Grand Cherokee L","Grand Wagoneer","Grand Wagoneer L","J-10","J-20","Liberty","Patriot","Recon","Renegade","Wagoneer","Wagoneer L","Wagoneer S","Wrangler"],"Kia":["Amanti","Borrego","Cadenza","Carnival","EV3","EV6","EV9","Forte","Forte Koup","K4","K5","K900","Niro","Optima","Rio","Rondo","Sedona","Seltos","Sephia","Sorento","Soul","Spectra","Sportage","Stinger","Telluride"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","LR2","LR3","LR4","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","GS","GX","HS","IS","LC","LFA","LS","LX","NX","RC","RX","RZ","SC","TX","TZ","UX"],"Lincoln":["Aviator","Blackwood","Continental","Corsair","LS","Mark","Mark LT","MKC","MKS","MKT","MKX","MKZ","Nautilus","Navigator","Navigator L","Town Car","Zephyr"],"Lotus":["2-Eleven","340R","Eclat","Elan","Eletre","Elise","Elite","Emira","Esprit","Europa","Evora","Exige","Turbo Esprit"],"Mazda":["323","626","929","B-Series","CX-3","CX-30","CX-5","CX-50","CX-7","CX-70","CX-9","CX-90","GLC","Mazda2","Mazda3","Mazda5","Mazda6","Millenia","MPV","MX-3","MX-30","MX-5","MX-6","Navajo","Protege","RX-7","RX-8","Tribute"],"Mercedes-Benz":["190","240","260","280","300","350","380","400","420","500","560","600","A-Class","AMG GT","B-Class","C-Class","CL-Class","CLA-Class","CLE","CLK-Class","CLS-Class","E-Class","EQB-Class","EQC-Class","EQE-Class","EQS-Class","G-Class","GL-Class","GLA-Class","GLB-Class","GLC-Class","GLE-Class","GLK-Class","GLS-Class","M-Class","ML-Class","R-Class","S-Class","SL-Class","SLC-Class","SLK-Class","SLR McLaren","SLS-Class"],"MINI":["Clubman","Convertible","Cooper","Cooper Convertible","Cooper Coupe","Cooper Roadster","Countryman","Hardtop","Paceman"],"Mitsubishi":["3000GT","Cordia","Diamante","Eclipse","Eclipse Cross","Endeavor","Expo","Galant","i-MiEV","Lancer","Lancer Evolution","Mighty Max","Mirage","Mirage G4","Montero","Montero Sport","Outlander","Outlander PHEV","Outlander Sport","Precis","Raider","Sigma","Starion","Tredia"],"Nissan":["200SX","240SX","300ZX","350Z","370Z","Altima","Ariya","Armada","Axxess","Cube","Frontier","GT-R","Juke","Kicks","Kicks Play","Leaf","Maxima","Micra","Murano","Nissan Z","NX","Pathfinder","Pickup","PULSAR","Quest","Rogue","Rogue Select","Rogue Sport","Sentra","Sentra Classic","Stanza","Stanza Wagon","Titan","Versa","Versa Note","X-Trail","Xterra"],"Porsche":["718 Boxster","718 Cayman","718 Spyder","911","918","924","928","944","968","Boxster","Cayenne","Cayman","Macan","Panamera","Taycan"],"Ram":["1500","2500","3500","Dakota"],"Rolls-Royce":["Camargue","Corniche","Cullinan","Dawn","Flying Spur","Ghost","Park Ward","Phantom","Silver Dawn","Silver Seraph","Silver Spirit","Silver Spur","Spectre","Touring Limousine","Wraith"],"Subaru":["Ascent","B9 Tribeca","Baja","Brat","BRZ","Crosstrek","Forester","Impreza","Justy","Legacy","Loyale","Outback","Solterra","SVX","Trailseeker","Uncharted","WRX","XT","XT6","XV CrossTrek"],"Tesla":["Cybertruck","Model 3","Model S","Model X","Model Y","Roadster"],"Toyota":["4Runner","86","Avalon","bZ","bZ Woodland","bZ4X","C-HR","Camry","Camry Solara","Celica","Corolla","Corolla Cross","Corolla iM","Corolla Matrix","Corona","Cressida","Crown","Crown Signia","Echo","FJ Cruiser","GR Corolla","GR86","Grand Highlander","Highlander","Land Cruiser","Mirai","MR2","Paseo","Previa","Prius","Prius C","Prius Prime","Prius V","RAV4","RAV4 Prime","Sequoia","Sienna","Starlet","Supra","T100","Tacoma","Tercel","Tundra","Venza","Yaris","Yaris iA"],"Volkswagen":["Arteon","Atlas","Atlas Cross Sport","Beetle","Cabrio","CABRIOLET","CC","Corrado","Dasher","e-Golf","Eos","EuroVan","FOX","Golf","Golf Alltrack","Golf GTI","Golf R","Golf SportWagen","GTI","ID. Buzz","ID.4","Jetta","Jetta GLI","Jetta SportWagen","Jetta Wagon","Passat","Phaeton","Quantum","R32","Rabbit","Routan","Scirocco","Taos","Tiguan","Tiguan Limited","Touareg","Vanagon"],"Volvo":["240","740","760","850","940","960","C30","C40","C70","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Fiat":["124 Spider","500","500e","500L","500X","Brava","Spider 2000","X 1/9"],"Maserati":["Biturbo","Coupe","Ghibli","Grancabrio","Granturismo","Grecale","Levante","MC20","MCPura","Merak","Quattroporte","Spyder"],"Bentley":["Arnage","Azure","Bentayga","Brooklands","Continental","Continental Flying Spur","Continental GT","Flying Spur","Mulsanne"],"Ferrari":["12Cilindri","296","308","328","348","355","360","430","456","458","488","512 TR","550 Maranello","575M Maranello","599","612 Scaglietti","812","California","California T","Daytona SP3","Enzo","F12","F40","F430","F50","F8","FF","GTC4Lusso","LaFerrari","Mondial","Portofino","Portofino M","Purosangue","Roma","SF90","Testarossa"],"Lamborghini":["Aventador","Countach","Diablo","Gallardo","Huracan","Murcielago","Revuelto","Roadster","Temerario","URUS"],"McLaren":["540C","570GT","570S","600LT","620R","625C","650S","675LT","720S","750S","765LT","Artura","ELVA","GT","GTS","MP4-12C","P1","SENNA","SENNA GTR"],"Rivian":["R1S","R1T","R2"],"Lucid":["Air","Gravity"],"Scion":["FR-S","iA","iM","iQ","tC","xA","xB","xD"],"Pontiac":["6000","Aztek","Bonneville","Catalina","Fiero","Firebird","G3","G5","G6","G8","Grand AM","Grand Lemans","Grand Prix","GTO","J2000","Lemans","Montana","Montana SV6","Parisienne","Phoenix","Safari","Solstice","Sunbird","Sunfire","T1000","Tempest","Torrent","Trans Sport","Vibe"],"Saturn":["Astra","Aura","Ion","L200","L300","LS","LS1","LS2","LW1","LW2","LW200","LW300","Outlook","Relay","SC1","SC2","Sky","SL","SL1","SL2","SW1","SW2","Vue"],"Hummer":["H1","H2","H3","H3T"]};
+  var makeSel = document.getElementById('make');
+  var modelSel = document.getElementById('model');
+  var modelOtherField = document.getElementById('modelOtherField');
+  var modelOtherInput = document.getElementById('modelOther');
+  var makeOtherField = document.getElementById('makeOtherField');
+  var makeOtherInput = document.getElementById('makeOther');
+  function effectiveMake() {
+    if (!makeSel) return '';
+    if (makeSel.value === 'Other') return makeOtherInput ? makeOtherInput.value.trim() : '';
+    return (makeSel.value || '').trim();
+  }
+  function effectiveModel() {
+    if (!modelSel) return '';
+    if (modelSel.value === 'Other') return modelOtherInput ? modelOtherInput.value.trim() : '';
+    return (modelSel.value || '').trim();
+  }
+  function populateModels() {
+    var mk = makeSel.value;
+    modelOtherField.hidden = true;
+    if (modelOtherInput) modelOtherInput.value = '';
+    if (!mk) {
+      modelSel.innerHTML = '<option value="" selected disabled>Select a make first</option>';
+      modelSel.disabled = true;
+    } else if (mk === 'Other') {
+      modelSel.innerHTML = '<option value="Other" selected>Other</option>';
+      modelSel.disabled = false;
+      modelOtherField.hidden = false;
+    } else {
+      var list = VEHICLE_MODELS[mk] || [];
+      var opts = '<option value="" selected disabled>Select model</option>';
+      for (var k = 0; k < list.length; k++) opts += '<option value="' + list[k] + '">' + list[k] + '</option>';
+      opts += '<option value="Other">Other</option>';
+      modelSel.innerHTML = opts;
+      modelSel.disabled = false;
+    }
+    validateGate();
+  }
+  makeSel.addEventListener('change', populateModels);
+  makeSel.addEventListener('change', function () {
+    var isOtherMake = makeSel.value === 'Other';
+    if (makeOtherField) makeOtherField.hidden = !isOtherMake;
+    if (!isOtherMake && makeOtherInput) makeOtherInput.value = '';
+    if (isOtherMake && makeOtherInput) makeOtherInput.focus();
+    validateGate();
+  });
+  modelSel.addEventListener('change', function () {
+    var isOther = modelSel.value === 'Other';
+    modelOtherField.hidden = !isOther;
+    if (!isOther && modelOtherInput) modelOtherInput.value = '';
+    if (isOther && modelOtherInput) modelOtherInput.focus();
+    validateGate();
+  });
+  function updatePrice() {
+    var opt = citySel.options[citySel.selectedIndex];
+    var hasCity = !!(opt && opt.value);
+    var travel = hasCity ? parseInt(opt.getAttribute('data-travel') || '0', 10) : 0;
+    var city = hasCity ? opt.value : '';
+    if (hasCity && travel > 0) {
+      if (travelRow) travelRow.hidden = false;
+      
+      
+      
+    } else if (hasCity) {
+      if (travelRow) travelRow.hidden = true;
+      
+    } else {
+      if (travelRow) travelRow.hidden = true;
+      
+    }
+    var totalText = '';
+    if (totalEl) totalEl.textContent = totalText;
+    syncSendLabel();
+  }
+  function syncSendLabel() {
+    if (requestBtn.textContent === 'Sending…') return;
+    var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+    var ids = isDealer ? ['dealer','salesperson','salespersonPhone'] : ['sellerAddress','sellerName','sellerPhone'];
+    var any = ids.some(function (id) { var e = document.getElementById(id); return e && e.value.trim() !== ''; });
+    requestBtn.textContent = any ? 'Send my free request' : 'Skip & Send my free request';
+  }
+  function fieldFilled(id) { var el = document.getElementById(id); return !!el && el.value.trim() !== ''; }
+  function gateOk() {
+    var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+    var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make', 'mileage']
+    return !!citySel.value && effectiveMake() !== '' && effectiveModel() !== '' && requiredIds.every(fieldFilled);
+  }
+  function validateGate() {
+    var ok = gateOk();
+    // Owner rule (Dec 28, 2026): gray and disabled while any required
+    // field is missing (Turnstile success alone does not enable it);
+    // green and enabled once every required field is filled.
+    requestBtn.disabled = !ok;
+    syncSendLabel();
+    return ok;
+  }
+  form.addEventListener('input', validateGate);
+  form.addEventListener('change', validateGate);
+  citySel.addEventListener('change', function () { updatePrice(); validateGate(); });
+  if (stickyBtn) stickyBtn.addEventListener('click', function () { if (!requestBtn.disabled) { requestBtn.click(); } });
+  var dealerFields = document.getElementById('dealerFields');
+  var privateFields = document.getElementById('privateFields');
+  document.querySelectorAll('input[name="sellerType"]').forEach(function (r) {
+    r.addEventListener('change', function () {
+      var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+      dealerFields.hidden = !isDealer;
+      privateFields.hidden = isDealer;
+      validateGate();
+    });
+  });
+  updatePrice();
+  validateGate();
+
+  // Turnstile watchdog (Dec 30, 2026, D20261230-01; same pattern as
+  // the VIN/DIY checkouts): poll every 600 ms and adopt the widget
+  // response if the success callback was lost; if the challenge API
+  // never loads (6 s) or no token arrives within 15 s, show the
+  // visible never-block fallback and mark the request to go out on
+  // the worker's flagged UNVERIFIED-TURNSTILE path. The submit
+  // button stays gated only by the required fields.
+  var tsStartedAt = Date.now(), tsFallbackShown = false;
+  window.__tsWatchReset = function () { tsStartedAt = Date.now(); tsFallbackShown = false; };
+  var tsRetryBtn = document.getElementById('turnstileRetry');
+  if (tsRetryBtn) tsRetryBtn.addEventListener('click', function () {
+    tsStartedAt = Date.now(); tsFallbackShown = false;
+    inspTsReset();
+  });
+  setInterval(function () {
+    if (!inspTsToken && !inspTsStatus && window.turnstile) {
+      try {
+        var adopted = window.turnstile.getResponse();
+        if (adopted) inspTsSuccess(adopted);
+      } catch (e) {}
+    }
+    if (inspTsToken || tsFallbackShown) return;
+    var waited = Date.now() - tsStartedAt;
+    if (!window.turnstile && waited >= 6000) {
+      if (!inspTsStatus) inspTsStatus = 'unavailable';
+      tsFallbackShown = true;
+      inspTsShowFallback('Security check could not finish — you can still send your request.');
+    } else if (waited >= 15000) {
+      if (!inspTsStatus) inspTsStatus = 'unavailable';
+      tsFallbackShown = true;
+      inspTsShowFallback('Security check could not finish — you can still send your request.');
+    }
+  }, 600);
+
+  function showStatus(msg, kind) {
+    statusEl.textContent = msg;
+    statusEl.className = 'pay-status show ' + (kind || 'error');
+    statusEl.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+  function readGclid() {
+    try {
+      var raw = window.localStorage.getItem('usai_gclid');
+      if (!raw) return '';
+      var parsed = JSON.parse(raw);
+      return parsed && parsed.value ? String(parsed.value) : '';
+    } catch (e) { return ''; }
+  }
+  function val(id) { var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  // Mirrors the worker's isFallbackStatus (Fix 62 fallback statuses).
+  function isTsFallback(s) { return s === 'unavailable' || s === 'expired' || s === 'unverified'; }
+  // JSON fetch with a hard timeout and PLAIN-WORDS failures only: a
+  // non-JSON error page (e.g. a raw 500) or a network failure must never
+  // surface a browser/SyntaxError string to a paying client.
+  async function fetchJson(url, opts, timeoutMs, failMsg, timeoutMsg) {
+    var ctrl = ('AbortController' in window) ? new AbortController() : null;
+    var timer = null;
+    if (ctrl) { opts = Object.assign({}, opts, { signal: ctrl.signal }); timer = setTimeout(function () { ctrl.abort(); }, timeoutMs); }
+    try {
+      var r = await fetch(url, opts);
+      try { return await r.json(); }
+      catch (e) { throw new Error(failMsg); }
+    } catch (e) {
+      if (e && e.message === failMsg) throw e;
+      if (ctrl && e && e.name === 'AbortError') { var t = new Error(timeoutMsg || failMsg); t.timedOut = true; throw t; }
+      throw new Error(failMsg);
+    } finally { if (timer) clearTimeout(timer); }
+  }
+  // Post-request wipe (Dec 24, 2026, owner: "la book page se borra
+  // completa... aunque no se vea, en segundo plano"): the moment a
+  // payment is CONFIRMED, before this page navigates to the
+  // confirmation, erase the book page itself so no copy of the filled
+  // form survives anywhere — including the snapshot the browser keeps
+  // for Back/Forward, which is taken from the DOM as it stands when
+  // the page is left. Erased here: every field value (inputs,
+  // textareas, selects back to their placeholder, checkboxes/radios
+  // unchecked), the
+  // status banner, the price/rail readouts, the localStorage draft
+  // (bookFormState) and the session's leave-modal flag. The
+  // inspConfirmation record itself is NOT touched — the confirmation
+  // page reads it. Field values are set directly, without firing
+  // input/change events, so the draft autosave cannot re-save them.
+  function wipeRequestForm() {
+    try {
+      var els = form.elements;
+      for (var i = 0; i < els.length; i++) {
+        var fx = els[i];
+        if (!fx || !fx.tagName) continue;
+        var tg = fx.tagName.toLowerCase();
+        if (tg === 'select') { fx.selectedIndex = 0; }
+        else if (fx.type === 'checkbox' || fx.type === 'radio') { fx.checked = false; }
+        else if (tg === 'input' || tg === 'textarea') { fx.value = ''; }
+      }
+      if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+      sending = false;
+      updatePrice();
+      var rv = document.getElementById('railVehicle');
+      if (rv) rv.textContent = '';
+    } catch (e) {}
+    try { window.localStorage.removeItem('bookFormState'); } catch (e) {}
+    try { window.sessionStorage.removeItem('bookLeaveShown'); } catch (e) {}
+  }
+  // Payment measurement + failure rescue (Dec 25, 2026) — see the
+  // patch note in build_book.py. Fire-and-forget only.
+  function trackReq(t, d) { try { if (window.usaiTrack) window.usaiTrack(t, d); } catch (e) {} }
+  function showRequestRescue() { var r = document.getElementById('requestRescue'); if (r) r.hidden = false; }
+  function hideRequestRescue() { var r = document.getElementById('requestRescue'); if (r) r.hidden = true; }
+  // First-touch attribution (Dec 25, 2026): the browser's persisted
+  // first-touch record (localStorage usai_ft, written by the beacon)
+  // rides along with order creation; the worker stores it on the
+  // order row, best-effort. Returns null when there is no record.
+  function readFtAttribution() {
+    try {
+      var ft = JSON.parse(window.localStorage.getItem('usai_ft') || 'null');
+      if (!ft) return null;
+      return { source: ft.us || '', medium: ft.um || '', campaign: ft.uc || '', term: ft.ut || '', content: ft.un || '', gclid: ft.g || '', wbraid: ft.wb || '', gbraid: ft.gb || '', referrer: ft.r || '', landing: ft.lp || '' };
+    } catch (e) { return null; }
+  }
+  function reportFieldErrors() {
+    var bad = [];
+    var isDealerNow = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+    var req = ['firstName', 'lastName', 'phone', 'email', 'year', 'mileage']
+    req.forEach(function (id) { if (!fieldFilled(id)) bad.push(id); });
+    if (!citySel.value) bad.push('city');
+    if (effectiveMake() === '') bad.push(makeSel.value === 'Other' ? 'makeOther' : 'make');
+    if (effectiveModel() === '') bad.push(modelSel.value === 'Other' ? 'modelOther' : 'model');
+    bad.forEach(function (id) { trackReq('field_error', id); });
+  }
+  var sending = false;
+  var _clientRequestId = '';
+  function clientRequestId() {
+    if (!_clientRequestId) {
+      _clientRequestId = (window.crypto && crypto.randomUUID) ? crypto.randomUUID()
+        : 'req-' + Date.now() + '-' + Math.random().toString(36).slice(2, 12);
+    }
+    return _clientRequestId;
+  }
+  form.addEventListener('submit', async function (e) {
+    e.preventDefault();
+    window.__bookRequestAttempt = true;
+    if (sending) return;
+    if (!validateGate()) { try { reportFieldErrors(); } catch (e) {} trackReq('submit_error', 'validation'); showStatus('Please complete the required fields and pick the city where the car is.'); return; }
+    sending = true;
+    hideRequestRescue();
+    requestBtn.disabled = true;
+    requestBtn.textContent = 'Sending…';
+    try {
+      var ts = await inspTsEnsureFresh();
+      // NEVER-BLOCK: a missing/expired security token never stops a
+      // complete request — it goes out flagged 'unverified' and the
+      // worker stores it marked UNVERIFIED-TURNSTILE.
+      if (!ts.token) {
+        if (!isTsFallback(ts.status)) ts = { token: '', status: 'unverified' };
+        trackReq('submit_error', 'turnstile-fallback');
+      }
+      var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+      var opt = citySel.options[citySel.selectedIndex];
+      var travel = opt ? parseInt(opt.getAttribute('data-travel') || '0', 10) : 0;
+      var payload = {
+        firstName: val('firstName'), lastName: val('lastName'),
+        name: (val('firstName') + ' ' + val('lastName')).trim(),
+        phone: val('phone'), email: val('email'),
+        year: val('year'), make: effectiveMake(), model: effectiveModel(), mileage: val('mileage'),
+        vin: val('vin'), city: citySel.value,
+        sellerType: isDealer ? 'Dealership' : 'Private seller',
+        dealer: val('dealer'), salesperson: val('salesperson'), salespersonPhone: val('salespersonPhone'),
+        sellerName: val('sellerName'), sellerPhone: val('sellerPhone'),
+        sellerAddress: isDealer ? '' : val('sellerAddress'),
+        carStreet: isDealer ? '' : val('sellerAddress'), carState: 'FL',
+        notes: val('notes'), gclid: readGclid(), fieldRef: '' /* forced empty: autofill must never reject a real client */,
+        turnstileToken: ts.token, turnstileStatus: ts.status,
+        clientRequestId: clientRequestId(),
+        source: '/contact/', priceQuoted: 280 + travel,
+        ft: readFtAttribution()
+      };
+      // Automatic one-time retry (never-block): a security rejection,
+      // a network drop, a timeout or a server error retries ONCE on
+      // the unverified path with the SAME clientRequestId (the worker
+      // dedupes, so a retry can never create a second lead). The
+      // client only ever sees an error if both attempts fail.
+      async function sendOnce(p) {
+        var rr = await fetchJson(WORKER + '/contact', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(p) },
+          30000, 'We could not reach the request service. Please check your connection and try again — no payment was taken.');
+        if (!rr.ok) { var se = new Error(rr.error || 'Unable to send your request. Please try again.'); se.serverError = rr.error || ''; throw se; }
+        return rr;
+      }
+      function submitReason(err) {
+        var m = String((err && (err.serverError || err.message)) || '');
+        if (/security|verification|turnstile/i.test(m)) return 'turnstile-rejected';
+        if (err && err.timedOut) return 'timeout';
+        if (/could not reach/i.test(m)) return 'network';
+        return 'server';
+      }
+      var r;
+      try {
+        r = await sendOnce(payload);
+      } catch (firstErr) {
+        trackReq('submit_error', submitReason(firstErr));
+        await new Promise(function (res) { setTimeout(res, 1200); });
+        var retryPayload = Object.assign({}, payload, { turnstileToken: '', turnstileStatus: 'unverified' });
+        r = await sendOnce(retryPayload);
+        trackReq('submit_error', 'retry-ok');
+      }
+      trackReq('request_submit', 'book');
+      /* Conversion pending (Dec 30, 2026): pushing dataLayer here and
+         redirecting in the same tick killed GTM/Ads tags before they
+         could send (TEST 7:11 PM: GA4 saw only the confirmation
+         pageview, no generate_lead). Store the pending conversion;
+         /booking-confirmed/ pushes it once on load. */
+      try { if (!usaiIsInternal()) sessionStorage.setItem('usai_pending_conversion', JSON.stringify({ form_source: 'book', value: 280, currency: 'USD', ts: Date.now() })); } catch (e4) {}
+      try {
+        sessionStorage.setItem('inspConfirmation', JSON.stringify({
+          name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model).trim(),
+          city: payload.city,
+          leadId: r.leadId || '', request: true
+        }));
+      } catch (e3) {}
+      wipeRequestForm();
+      try { localStorage.removeItem('bookFormState'); localStorage.removeItem('usai_partial_book'); } catch (e) {}
+      window.__bookRequestSent = true;
+      window.location.href = '/booking-confirmed/';
+      return;
+    } catch (err) {
+      // Both attempts failed: instrument the coarse reason (never
+      // user data) and show the rescue path. No security-check
+      // instruction is ever shown to the client again.
+      try { trackReq('submit_error', /security|verification|turnstile/i.test(String((err && err.message) || '')) ? 'turnstile-rejected' : (err && err.timedOut) ? 'timeout' : 'server'); } catch (e) {}
+      showStatus('We could not send your request just now. Please press Send once more, or text us at (239) 672-5543 and we will take your request directly.');
+      showRequestRescue();
+      inspTsReset();
+    }
+    sending = false;
+    syncSendLabel();
+    validateGate();
+  });
+  // Clean state on EVERY arrival (Dec 24, 2026; the paid-
+  // session redirect that originally shipped with this handler
+  // was REMOVED the same night on the owner's correction —
+  // /book/ always presents the form). pageshow fires for fresh
+  // loads, refreshes, link re-entries AND back-forward cache
+  // restores, so every return path gets the same treatment:
+  window.addEventListener('pageshow', function (ev) {
+    // Any arrival (any path — fresh load, refresh, Back mid-flow,
+    // Back after a failed attempt): no in-flight UI state may
+    // survive. A cache restore in particular can bring the page back
+    // FROZEN as it was left — button stuck on "Processing…", a stale
+    // "Your card was not charged…" banner still showing — so the
+    // payment UI resets to exactly its fresh-load state. Field values
+    // and the saved draft are untouched — only the payment UI resets.
+    sending = false;
+    if (statusEl) { statusEl.textContent = ''; statusEl.className = 'pay-status'; }
+    hideRequestRescue();
+    updatePrice();
+    validateGate();
+  });
+})();
+
+</script><script>
+// /book/ layer (Dec 24, 2026): query-param prefill, sessionStorage
+// persistence, friendly gate hint, rail vehicle echo.
+(function(){
+  var form = document.getElementById('requestForm'); if(!form) return;
+  var KEY = 'bookFormState';
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','vin','mileage','city','dealer','salesperson','salespersonPhone','sellerAddress','sellerName','sellerPhone','notes','vehicle'];
+  function el(id){ return document.getElementById(id); }
+  function setVal(id, v){ var e = el(id); if(e && v != null && v !== '') { e.value = v; } }
+  function fire(e, type){ if(e) e.dispatchEvent(new Event(type, {bubbles:true})); }
+  function applyState(st){
+    if(!st) return;
+    if(st.sellerType){ var r = form.querySelector('input[name="sellerType"][value="' + st.sellerType + '"]'); if(r && !r.checked){ r.checked = true; fire(r, 'change'); } }
+    setVal('year', st.year);
+    if(st.make){ setVal('make', st.make); fire(el('make'), 'change'); }
+    if(st.model){ setVal('model', st.model); fire(el('model'), 'change'); }
+    setVal('modelOther', st.modelOther);
+    IDS.forEach(function(id){ if(id !== 'make' && id !== 'model' && id !== 'year') setVal(id, st[id]); });
+    if(st.city){ setVal('city', st.city); fire(el('city'), 'change'); }
+    fire(form, 'input'); fire(form, 'change');
+  }
+  function save(){
+    var st = { sellerType: (form.querySelector('input[name="sellerType"]:checked') || {}).value || '' };
+    IDS.forEach(function(id){ var e = el(id); st[id] = e ? e.value : ''; });
+    try { localStorage.setItem(KEY, JSON.stringify({ts: Date.now(), st: st})); } catch(e){}
+  }
+  var saveT = null;
+  form.addEventListener('input', function(){ clearTimeout(saveT); saveT = setTimeout(save, 150); syncSoon(); });
+  form.addEventListener('change', function(){ clearTimeout(saveT); saveT = setTimeout(save, 150); syncSoon(); });
+  // restore saved work first (localStorage draft, 7-day expiry — Addition 15),
+  // then let fresh URL params win
+  try { var savedDraft = JSON.parse(localStorage.getItem(KEY) || 'null');
+    if (savedDraft && savedDraft.ts && (Date.now() - savedDraft.ts) < 7 * 24 * 3600 * 1000) applyState(savedDraft.st);
+    else if (savedDraft) localStorage.removeItem(KEY); } catch(e){}
+  (function applyParams(){
+    var q = new URLSearchParams(window.location.search);
+    var y = q.get('year'), mk = q.get('make'), md = q.get('model'), ct = q.get('city');
+    function hasOption(sel, v){ if(!sel || !v) return false; for(var i=0;i<sel.options.length;i++) if(sel.options[i].value === v) return true; return false; }
+    if(y && hasOption(el('year'), y)) setVal('year', y);
+    if(mk && hasOption(el('make'), mk)){ setVal('make', mk); fire(el('make'), 'change'); }
+    else if(mk){ setVal('make', 'Other'); fire(el('make'), 'change'); setVal('makeOther', mk); }
+    if(md && hasOption(el('model'), md)){ setVal('model', md); fire(el('model'), 'change'); }
+    else if(md && el('model').value === 'Other'){ setVal('modelOther', md); }
+    if(ct && hasOption(el('city'), ct)){ setVal('city', ct); fire(el('city'), 'change'); }
+    // Smart Car Finder hand-off (Dec 26, 2026): a Finder card passes
+    // everything it knows about the car. Every param is optional and
+    // never blocks your request; an absent param leaves the form untouched.
+    var dl = q.get('dealer'), mi = q.get('miles'),
+        vn = q.get('vin'), sp = q.get('sellerphone');
+    if(dl){ var dr = form.querySelector('input[name="sellerType"][value="Dealership"]'); if(dr && !dr.checked){ dr.checked = true; fire(dr, 'change'); } setVal('dealer', dl); }
+    if(mi && isFinite(Number(mi))) setVal('mileage', String(Math.round(Number(mi))));
+    if(vn) setVal('vin', vn.toUpperCase().slice(0, 17));
+    if(sp) setVal('salespersonPhone', sp);
+    fire(form, 'input'); fire(form, 'change'); save();
+  })();
+  // rail: vehicle echo
+  var railVehicle = el('railVehicle'), travelRow = el('travelRow');
+  function syncRail(){
+    var parts = [el('year').value, (el('make').value === 'Other' ? el('makeOther').value.trim() : el('make').value), (el('model').value === 'Other' ? el('modelOther').value.trim() : el('model').value)].filter(Boolean).join(' ');
+    var city = el('city').value;
+    var txt = parts + (city ? (parts ? ' — ' : '') + city : '');
+    if(railVehicle){ railVehicle.textContent = txt; railVehicle.hidden = !txt; }
+    var opt = el('city').options[el('city').selectedIndex];
+    if(travelRow && city && opt && (opt.getAttribute('data-travel') || '0') === '0'){
+      travelRow.hidden = false;
+      
+      
+    }
+  }
+  // friendly gate feedback
+  var requestBtn = el('requestButton'), stickyBtn = el('stickyBookButton'), wrap = el('requestBtnWrap'),
+      sticky = el('stickyBar'), hint = el('gateHint'), hintT = null;
+  function syncOff(){
+    if(wrap) wrap.classList.toggle('is-off', !!requestBtn.disabled);
+    if(sticky) sticky.classList.toggle('is-off', !!requestBtn.disabled);
+    syncRail();
+  }
+  var syncPend = false;
+  function syncSoon(){ if(syncPend) return; syncPend = true; setTimeout(function(){ syncPend = false; syncOff(); }, 30); }
+  new MutationObserver(syncSoon).observe(requestBtn, {attributes:true, attributeFilter:['disabled']});
+  function missing(){
+    var out = [];
+    function filled(id){ var e = el(id); return !!e && e.value.trim() !== ''; }
+    var effModel = el('model').value === 'Other' ? el('modelOther').value.trim() : el('model').value;
+    if(!filled('year')) out.push(['the car’s year', 'year']);
+    var effMake = el('make').value === 'Other' ? el('makeOther').value.trim() : el('make').value;
+    if(!effMake) out.push(['the car’s make', el('make').value === 'Other' ? 'makeOther' : 'make']);
+    if(!effModel) out.push(['the car’s model', el('model').value === 'Other' ? 'modelOther' : 'model']);
+    if(!el('city').value) out.push(['the car’s city', 'city']);
+    if(!filled('mileage')) out.push(['the car’s mileage', 'mileage']);
+    var isDealerNow = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
+    var isDealer = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
+    if(!filled('firstName')) out.push(['your first name', 'firstName']);
+    if(!filled('lastName')) out.push(['your last name', 'lastName']);
+    if(!filled('phone')) out.push(['your phone', 'phone']);
+    if(!filled('email')) out.push(['your email', 'email']);
+    return out;
+  }
+  function showHint(){
+    if(!requestBtn.disabled) return;
+    var m = missing(); if(!m.length) return;
+    var words = m.map(function(x){ return x[0]; });
+    var list = words.length > 1 ? words.slice(0, -1).join(', ') + ' and ' + words[words.length - 1] : words[0];
+    hint.textContent = 'Almost there — we still need: ' + list + '.';
+    hint.hidden = false;
+    clearTimeout(hintT); hintT = setTimeout(function(){ hint.hidden = true; }, 5000);
+    var target = el(m[0][1]);
+    if(target){
+      target.scrollIntoView({behavior:'smooth', block:'center'});
+      var box = target.closest('.form-field') || target;
+      box.classList.remove('field-nudge'); void box.offsetWidth; box.classList.add('field-nudge');
+    }
+  }
+  if(wrap) wrap.addEventListener('click', showHint);
+  if(sticky) sticky.addEventListener('click', showHint);
+  // Sample views (Dec 25, 2026): opening the on-page sample modal is
+  // a sample_view with source 'modal' — fire-and-forget via the
+  // beacon, once per click (the digest counts sessions, not clicks).
+  var sampleBtn2 = el('sampleOpen');
+  if (sampleBtn2) sampleBtn2.addEventListener('click', function(){
+    try { if (window.usaiTrack) window.usaiTrack('sample_view', 'modal'); } catch(e){}
+  });
+  // Step progression (Dec 25, 2026): one step_reached event per form
+  // step per session, fired as each step section first enters the
+  // viewport. The five step sections are the ones carrying a
+  // .form-step head, in DOM order = steps 1..5. Abandonment needs no
+  // event of its own: the digest derives it from the deepest step a
+  // session reached. Fire-and-forget; a missing beacon loses the
+  // event silently after a short retry window, never an error.
+  (function(){
+    try {
+      if (!('IntersectionObserver' in window)) return;
+      var heads = form.querySelectorAll('.form-step');
+      if (!heads.length) return;
+      var doneSteps = {};
+      try { (JSON.parse(sessionStorage.getItem('usai_steps') || '[]')).forEach(function(n){ doneSteps[n] = true; }); } catch(e){}
+      function fireStep(n){
+        var tries = 0;
+        (function go(){
+          if (window.usaiTrack) { window.usaiTrack('step_reached', n); return; }
+          if (++tries < 15) setTimeout(go, 200);
+        })();
+      }
+      var ioSteps = new IntersectionObserver(function(entries){
+        entries.forEach(function(en){
+          if (!en.isIntersecting) return;
+          var n = en.target.getAttribute('data-step-n');
+          if (!n || doneSteps[n]) return;
+          doneSteps[n] = true;
+          try { sessionStorage.setItem('usai_steps', JSON.stringify(Object.keys(doneSteps))); } catch(e){}
+          fireStep(n);
+          ioSteps.unobserve(en.target);
+        });
+      }, { threshold: 0.2 });
+      var stepCount = 0;
+      heads.forEach(function(h){
+        var sec = h.closest ? h.closest('.form-section') : null;
+        if (!sec) return;
+        stepCount++;
+        sec.setAttribute('data-step-n', String(stepCount));
+        if (!doneSteps[String(stepCount)]) ioSteps.observe(sec);
+      });
+    } catch(e){}
+  })();
+  syncOff();
+})();
+</script><script>
+/* Partial-lead autosave (Dec 27, 2026): as the visitor fills the
+   form, the filled fields save server-side (debounced) so an
+   abandoned form is a follow-up lead, not lost data. Contact-field
+   completion and step changes save promptly; leaving the tab saves
+   immediately (keepalive). Restore-on-return: /book/ already keeps
+   its localStorage draft; /contact/ gains the same here. A resume
+   link (?resume=id.token, from the recovery email) restores the
+   saved fields on any device, then strips the token from the URL.
+   No payment fields exist on this form. */
+(function () {
+  var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
+  var form = document.getElementById('requestForm') || document.getElementById('leadForm');
+  if (!form) return;
+  var FORM = form.id === 'requestForm' ? 'book' : 'contact';
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','vin','mileage','city','dealer','salesperson','salespersonPhone','sellerAddress','sellerName','sellerPhone','notes','vehicle'];
+  function el(id) { return document.getElementById(id); }
+  function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
+  function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
+  function lget(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
+  function lset(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
+  function ldel(k) { try { localStorage.removeItem(k); } catch (e) {} }
+
+  var sid = sget('usai_sid');
+  if (!sid) {
+    sid = 's-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+    sset('usai_sid', sid);
+  }
+  var partialId = lget('usai_partial_' + FORM) || '';
+  var touched = false;
+  var lastStep = 1;
+  var saveTimer = null;
+  var lastSentJson = '';
+
+  function collect() {
+    var fields = {};
+    IDS.forEach(function (id) { var e = el(id); fields[id] = e ? String(e.value || '').trim() : ''; });
+    var st = form.querySelector('input[name="sellerType"]:checked');
+    fields.sellerType = st ? st.value : '';
+    return fields;
+  }
+  function stepOf(target) {
+    try {
+      var heads = form.querySelectorAll('.form-step');
+      var sec = target && target.closest ? target.closest('.form-section') : null;
+      if (!sec) return lastStep;
+      for (var i = 0; i < heads.length; i++) {
+        if (heads[i].closest && heads[i].closest('.form-section') === sec) return i + 1;
+      }
+    } catch (e) {}
+    return lastStep;
+  }
+  function worthSaving(f) {
+    // Dec 28, 2026 (owner order): save ANY typed field, even with
+    // no contact info yet — an abandoned form must never be
+    // invisible. sellerType alone (preselected) does not count.
+    return IDS.some(function (id) { return !!(f[id] && String(f[id]).trim()); });
+  }
+  function send(immediate) {
+    if (!touched) return;
+    var fields = collect();
+    if (!worthSaving(fields)) return;
+    var ft = null;
+    try { ft = JSON.parse(lget('usai_ft') || 'null'); } catch (e) {}
+    var body = {
+      form: FORM, sessionId: sid, partialId: partialId || undefined,
+      step: lastStep, fields: fields, ft: ft,
+      visitorId: lget('usai_vid') || undefined,
+      internal: lget('usai_internal') === '1' ? 1 : 0,
+      webdriver: navigator.webdriver === true ? 1 : 0,
+      fieldRef: ''
+    };
+    var json = JSON.stringify(body);
+    if (json === lastSentJson && !immediate) return;
+    lastSentJson = json;
+    try {
+      fetch(WORKER + '/inspection/partial', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: json, keepalive: true
+      }).then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (d) {
+          if (d && d.partialId) { partialId = d.partialId; lset('usai_partial_' + FORM, partialId); }
+        }).catch(function () {});
+    } catch (e) {}
+  }
+  function schedule(ms) {
+    clearTimeout(saveTimer);
+    saveTimer = setTimeout(function () { send(false); }, ms);
+  }
+  form.addEventListener('pointerdown', function () { touched = true; }, true);
+  form.addEventListener('keydown', function () { touched = true; }, true);
+  form.addEventListener('input', function (ev) {
+    touched = true;
+    lastStep = Math.max(lastStep, stepOf(ev.target));
+    schedule(1200);
+  });
+  form.addEventListener('change', function (ev) {
+    touched = true;
+    lastStep = Math.max(lastStep, stepOf(ev.target));
+    schedule(400);
+  });
+  // Contact-field completion saves promptly — that is the moment the
+  // lead becomes followable.
+  ['firstName', 'lastName', 'phone', 'email'].forEach(function (id) {
+    var e = el(id);
+    if (e) e.addEventListener('blur', function () { if (touched) schedule(150); });
+  });
+  document.addEventListener('visibilitychange', function () {
+    if (document.visibilityState === 'hidden') send(true);
+  });
+  window.addEventListener('pagehide', function () { send(true); });
+
+  // Conversion link: the request/contact payload carries the partial
+  // id so the worker marks the row converted on submit.
+  if (window.fetch && !window.__usaiPartialFetch) {
+    window.__usaiPartialFetch = true;
+    var origFetch = window.fetch;
+    window.fetch = function (input, init) {
+      try {
+        var url = typeof input === 'string' ? input : (input && input.url) || '';
+        if (partialId && init && typeof init.body === 'string' &&
+            (url.indexOf('/contact') !== -1) &&
+            url.indexOf('/inspection/partial') === -1) {
+          var data = JSON.parse(init.body);
+          if (data && typeof data === 'object' && !data.partialId) {
+            data.partialId = partialId;
+            init = Object.assign({}, init, { body: JSON.stringify(data) });
+          }
+        }
+      } catch (e) {}
+      return origFetch.call(this, input, init);
+    };
+  }
+
+  function applyFields(f) {
+    if (!f) return;
+    function fire(e, type) { if (e) e.dispatchEvent(new Event(type, { bubbles: true })); }
+    function setVal(id, v) { var e = el(id); if (e && v != null && v !== '') e.value = v; }
+    if (f.sellerType) {
+      var r = form.querySelector('input[name="sellerType"][value="' + f.sellerType + '"]');
+      if (r && !r.checked) { r.checked = true; fire(r, 'change'); }
+    }
+    setVal('year', f.year);
+    if (f.make) { setVal('make', f.make); fire(el('make'), 'change'); }
+    if (f.model) { setVal('model', f.model); fire(el('model'), 'change'); }
+    IDS.forEach(function (id) {
+      if (id !== 'make' && id !== 'model' && id !== 'year') setVal(id, f[id]);
+    });
+    if (f.city) { setVal('city', f.city); fire(el('city'), 'change'); }
+    fire(form, 'input'); fire(form, 'change');
+  }
+
+  // /contact/ restore-on-return (same browser): localStorage draft,
+  // 7-day expiry, mirroring /book/'s bookFormState. Cleared on a
+  // successful send (the success box becoming visible).
+  if (FORM === 'contact') {
+    var DKEY = 'contactFormState';
+    try {
+      var saved = JSON.parse(lget(DKEY) || 'null');
+      if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 24 * 3600 * 1000) applyFields(saved.st);
+      else if (saved) ldel(DKEY);
+    } catch (e) {}
+    var draftTimer = null;
+    form.addEventListener('input', function () {
+      clearTimeout(draftTimer);
+      draftTimer = setTimeout(function () {
+        try { lset(DKEY, JSON.stringify({ ts: Date.now(), st: collect() })); } catch (e) {}
+      }, 200);
+    });
+    var successBox = el('leadSuccess');
+    if (successBox && window.MutationObserver) {
+      new MutationObserver(function () {
+        if (!successBox.hidden) { ldel(DKEY); ldel('usai_partial_contact'); }
+      }).observe(successBox, { attributes: true, attributeFilter: ['hidden'] });
+    }
+  }
+  if (FORM === 'book') {
+    window.addEventListener('beforeunload', function () {
+      if (window.__bookRequestSent) ldel('usai_partial_book');
+    });
+  }
+
+  // Resume link from the recovery email: restore the saved fields on
+  // any device, then strip the token from the address bar.
+  try {
+    var resume = new URLSearchParams(window.location.search).get('resume') || '';
+    if (!resume) { try { resume = sessionStorage.getItem('usai_resume') || ''; sessionStorage.removeItem('usai_resume'); } catch (e) {} }
+    var m = resume.match(/^([a-f0-9-]{36})\.([a-f0-9-]{36})$/);
+    if (m) {
+      fetch(WORKER + '/inspection/resume', {
+        method: 'POST', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ id: m[1], token: m[2] })
+      }).then(function (r) { return r.json().catch(function () { return {}; }); })
+        .then(function (d) {
+          if (d && d.ok && d.fields) {
+            touched = true;
+            partialId = d.partialId || m[1];
+            lset('usai_partial_' + FORM, partialId);
+            lastStep = Math.max(lastStep, d.step || 1);
+            applyFields(d.fields);
+            var first = el('firstName');
+            if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+          }
+        }).catch(function () {});
+      try {
+        var u = new URL(window.location.href);
+        u.searchParams.delete('resume');
+        history.replaceState(null, '', u.toString());
+      } catch (e) {}
+    }
+  } catch (e) {}
+})();
+</script><script>
+/* 3-step flow (Jan 1, 2027): no Continue buttons. A step
+   auto-advances (scrolls to the next step) once its required
+   fields are complete; Back scrolls to the previous step. */
+(function(){
+  var form=document.getElementById('requestForm'); if(!form) return;
+  function el(id){return document.getElementById(id);}
+  function filled(id){var e=el(id);return !!e&&e.value.trim()!=='';}
+  function eff(id,other){var e=el(id);if(!e)return '';return e.value==='Other'?(el(other)?el(other).value.trim():''):e.value.trim();}
+  function step1Ok(){return filled('year')&&eff('make','makeOther')!==''&&eff('model','modelOther')!==''&&filled('mileage')&&filled('city');}
+  function step2Ok(){return filled('firstName')&&filled('lastName')&&filled('phone')&&filled('email');}
+  var advanced={};
+  function go(id){var t=el(id);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});}
+  form.addEventListener('change',function(ev){
+    if(!advanced.step2&&step1Ok()){advanced.step2=true;setTimeout(function(){go('step2');},350);return;}
+    if(advanced.step2&&!advanced.step3&&step2Ok()){advanced.step3=true;setTimeout(function(){go('step3');},350);}
+  });
+})();
+</script></section>
 
 <!-- ================= OTHER WAYS / INFO ================= -->
 <section class="section">
@@ -571,6 +2008,7 @@ function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.pus
 (function () {
   var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
   function el(id) { return document.getElementById(id); }
+  if (!el('leadForm')) return;
 
   var tsToken = '', tsStatus = '';
   window.contactTsSuccess = function (token) {
