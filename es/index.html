@@ -560,7 +560,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Contacto</h3>
         <ul>
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Llamar o texto: (239) 672-5543</a></li>
-          <li><a href="/cdn-cgi/l/email-protection#600d060c0115140f0d0f1409160507120f151020070d01090c4e030f0d5f1315020a0503145d3012054d3015120308011305455250290e1310050314090f0e455250220f0f0b090e074552503205111505131446020f04195d28050c0c0f455250354e334e4552502115140f455250290e1310050314090f0e45522345502145502129455250170f150c044552500c090b05455250140f455250020f0f0b455250014552501012054d1015120308011305455250090e1310050314090f0e4e4552502d1945525004051401090c1345525001120545525002050c0f174553214550214550212e010d0545532145502136050809030c05455250455258190501124552234552500d010b054552234552500d0f04050c45525945532145502123091419455250170805120545525014080545525016050809030c0545525009134552500c0f03011405044553214550213012050605121205044552500401140545532145502130080f0e054553214550214550213408010e0b455250190f154e" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="553833393420213a383a213c233032273a2025153238343c397b363a38">[email&#160;protected]</span></a></li>
+          <li><a href="mailto:mflautomotivegroup@gmail.com?subject=Inspecci%C3%B3n%20antes%20de%20comprar&body=Hola%2C%20U.S.%20Auto%20Inspection.%0A%0AQuiero%20informaci%C3%B3n%20sobre%20una%20inspecci%C3%B3n%20antes%20de%20comprar.%0A%0AVeh%C3%ADculo%3A%20%5Ba%C3%B1o%20/%20marca%20/%20modelo%5D%0ACiudad%20donde%20est%C3%A1%20el%20carro%3A%20%5Bciudad%5D%0AVendedor%20o%20concesionario%3A%20%5Bnombre%20y%20tel%C3%A9fono%5D%0A%0AGracias." onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
           <li>Lun–Vie · 8 AM–4 PM ET</li>
           <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
           <li><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="" aria-hidden="true">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>· 191 reseñas</a></li>
@@ -570,7 +570,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Servicios</h3>
         <ul>
           <li><a href="https://www.usautoinspection.com/book/">Inspección antes de comprar</a></li>
-          <li><a href="./">Fotos de inspecciones</a></li>
+          <li><a href="/gallery/">Fotos de inspecciones</a></li>
           <li><a href="https://www.usautoinspection.com/vin-review/">VIN Review — $25</a></li>
           <li><a href="https://www.usautoinspection.com/diy-guide/">Guía de inspección DIY — $9.99</a></li>
           <li><a href="https://app.usautoinspection.com/">Herramientas gratuitas</a></li>
@@ -590,7 +590,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
           <li><a href="/pre-purchase-inspection-north-fort-myers/">North Fort Myers</a></li>
           <li><a href="/pre-purchase-inspection-sanibel/">Sanibel</a></li>
           <li><a href="/pre-purchase-inspection-fort-myers-beach/">Fort Myers Beach</a></li>
-          <li><a href="../#areas">Todas las zonas</a></li>
+          <li><a href="/locations/">Todas las zonas</a></li>
         </ul>
       </div>
     </div>
@@ -631,6 +631,8 @@ window.dataLayer = window.dataLayer || [];
 function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
 function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
 function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
+function trackCallClick(src){ trackAction('phone_click_' + (src || 'unknown'), 'phone'); }
+function trackTextClick(src){ trackAction('text_click_' + (src || 'unknown'), 'sms'); }
 (function(){
   document.documentElement.classList.add('js');var els = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('is-visible')}); return; }
