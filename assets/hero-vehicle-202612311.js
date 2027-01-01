@@ -2,11 +2,11 @@
     var HW_MODELS = window.HW_MODELS || {};
     (function(){
       var yearSel = document.getElementById('hwYear');
-      for (var y = 2027; y >= 1980; y--) {
+      for (var y = (yearSel.options.length<2?2027:1979); y >= 1980; y--) {
         var yo = document.createElement('option'); yo.value = y; yo.textContent = y; yearSel.appendChild(yo);
       }
       var makeSel = document.getElementById('hwMake');
-      Object.keys(HW_MODELS).forEach(function(mk){
+      (makeSel.options.length<2?Object.keys(HW_MODELS):[]).forEach(function(mk){
         var o = document.createElement('option'); o.value = mk; o.textContent = mk; makeSel.appendChild(o);
       });
       var modelSel = document.getElementById('hwModel');
