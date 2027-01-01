@@ -542,7 +542,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
-          <li><a href="/cdn-cgi/l/email-protection#600d060c0115140f0d0f1409160507120f151020070d01090c4e030f0d5f1315020a0503145d3012054d3015120308011305455250290e1310050314090f0e455250220f0f0b090e074552503205111505131446020f04195d28050c0c0f455250354e334e4552502115140f455250290e1310050314090f0e45522345502145502129455250170f150c044552500c090b05455250140f455250020f0f0b455250014552501012054d1015120308011305455250090e1310050314090f0e4e4552502d1945525004051401090c1345525001120545525002050c0f174553214550214550212e010d0545532145502136050809030c05455250455258190501124552234552500d010b054552234552500d0f04050c45525945532145502123091419455250170805120545525014080545525016050809030c0545525009134552500c0f03011405044553214550213012050605121205044552500401140545532145502130080f0e054553214550214550213408010e0b455250190f154e" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="553833393420213a383a213c233032273a2025153238343c397b363a38">[email&#160;protected]</span></a></li>
+          <li><a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you." onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
           <li>Mon–Fri · 8 AM–4 PM ET</li>
           <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
           <li><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="" aria-hidden="true">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>· 191 reviews</a></li>
@@ -552,7 +552,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Services</h3>
         <ul>
           <li><a href="https://www.usautoinspection.com/book/">Pre-Purchase Inspection</a></li>
-          <li><a href="./">Inspection Photos</a></li>
+          <li><a href="/gallery/">Inspection Photos</a></li>
           <li><a href="https://www.usautoinspection.com/vin-review/">VIN Review — $25</a></li>
           <li><a href="https://www.usautoinspection.com/diy-guide/">DIY Inspection Guide — $9.99</a></li>
           <li><a href="https://app.usautoinspection.com/">Free Buyer Tools</a></li>
@@ -573,7 +573,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
           <li><a href="/pre-purchase-inspection-north-fort-myers/">North Fort Myers</a></li>
           <li><a href="/pre-purchase-inspection-sanibel/">Sanibel</a></li>
           <li><a href="/pre-purchase-inspection-fort-myers-beach/">Fort Myers Beach</a></li>
-          <li><a href="../#areas">All service areas</a></li>
+          <li><a href="/locations/">All service areas</a></li>
         </ul>
       </div>
     </div>
@@ -614,6 +614,8 @@ window.dataLayer = window.dataLayer || [];
 function usaiIsInternal(){ try { return window.__usaiInternal === true || localStorage.getItem('usai_internal') === '1'; } catch (e) { return false; } }
 function trackAction(name, type){ if (usaiIsInternal()) return; window.dataLayer.push({event:'site_action', action:name, action_type:type||'', page_location:location.origin+location.pathname}); }
 function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.push({event:'book_click', source:src||'', page_location:location.origin+location.pathname}); }
+function trackCallClick(src){ trackAction('phone_click_' + (src || 'unknown'), 'phone'); }
+function trackTextClick(src){ trackAction('text_click_' + (src || 'unknown'), 'sms'); }
 (function(){
   document.documentElement.classList.add('js');var els = document.querySelectorAll('.reveal');
   if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('is-visible')}); return; }
