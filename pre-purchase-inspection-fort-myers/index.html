@@ -645,7 +645,7 @@ sync();});})();</script>
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
-          <li><a href="/cdn-cgi/l/email-protection#9bf6fdf7faeeeff4f6f4eff2edfefce9f4eeebdbfcf6faf2f7b5f8f4f6a4e8eef9f1fef8efa6cbe9feb6cbeee9f8f3fae8febea9abd2f5e8ebfef8eff2f4f5bea9abd9f4f4f0f2f5fcbea9abc9feeaeefee8efbdf9f4ffe2a6d3fef7f7f4bea9abceb5c8b5bea9abdaeeeff4bea9abd2f5e8ebfef8eff2f4f5bea9d8beabdabeabdad2bea9abecf4eef7ffbea9abf7f2f0febea9abeff4bea9abf9f4f4f0bea9abfabea9abebe9feb6ebeee9f8f3fae8febea9abf2f5e8ebfef8eff2f4f5b5bea9abd6e2bea9abfffeeffaf2f7e8bea9abfae9febea9abf9fef7f4ecbea8dabeabdabeabdad5faf6febea8dabeabdacdfef3f2f8f7febea9abbea9a3e2fefae9bea9d8bea9abf6faf0febea9d8bea9abf6f4fffef7bea9a2bea8dabeabdad8f2efe2bea9abecf3fee9febea9abeff3febea9abedfef3f2f8f7febea9abf2e8bea9abf7f4f8faeffeffbea8dabeabdacbe9fefdfee9e9feffbea9abfffaeffebea8dabeabdacbf3f4f5febea8dabeabdabeabdacff3faf5f0bea9abe2f4eeb5" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="2b464d474a5e5f4446445f425d4e4c59445e5b6b4c464a424705484446">[email&#160;protected]</span></a></li>
+          <li><a href="mailto:mflautomotivegroup@gmail.com" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="2b464d474a5e5f4446445f425d4e4c59445e5b6b4c464a424705484446">mflautomotivegroup@gmail.com</span></a></li>
           <li>Mon–Fri · 8 AM–4 PM ET</li>
           <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
           <li><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="" aria-hidden="true">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>· 191 reviews</a></li>
@@ -703,6 +703,8 @@ function trackAction(actionName, labelKey, extraParams){
   window.dataLayer.push(p);
 }
 function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
+function trackCallClick(source){ trackAction('call_click', 'callClick', { cta_location: source || 'unknown' }); }
+function trackTextClick(source){ trackAction('text_click', 'textClick', { cta_location: source || 'unknown' }); }
 
 </script>
 <script>
