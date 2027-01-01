@@ -193,6 +193,18 @@
         form.addEventListener('focusin', mark);
         form.addEventListener('input', mark);
       }
+    } else if (document.getElementById('requestForm')) {
+      // Measurement audit Jan 1, 2027: the 3-step request form now
+      // also lives on / (#contact) and /contact/; form_start only
+      // fired on /book/, so starts on the embedded form were
+      // invisible in D1. Same once-per-pageview guard as /book/.
+      send('pageview');
+      var rForm = document.getElementById('requestForm');
+      var rStarted = false;
+      var rMark = function () { if (!rStarted) { rStarted = true; send('form_start'); } };
+      rForm.addEventListener('pointerdown', rMark);
+      rForm.addEventListener('focusin', rMark);
+      rForm.addEventListener('input', rMark);
     } else if (path === '/booking-confirmed/') {
       send('pageview');
       // Request hand-off: request_submit fires on /book/ at submit;
@@ -301,6 +313,13 @@
     try {
       var details = document.querySelectorAll('details');
       for (var di = 0; di < details.length; di++) {
+        // Measurement audit Jan 1, 2027: menu accordions (.mm-details
+        // "More services"/"Company"), blog TOC, video transcript and
+        // form option toggles (.opt-toggle "Add VIN...") are NOT FAQ
+        // questions; counting them inflated faq_open (35 of 51 rows in
+        // 7 days were menu opens). Real FAQ <details> carry no class.
+        if (details[di].className) continue;
+        if (details[di].closest && details[di].closest('form, header, nav, footer, .mobile-menu')) continue;
         (function (det) {
           det.addEventListener('toggle', function () {
             try {
