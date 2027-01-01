@@ -790,6 +790,8 @@ function trackAction(actionName, labelKey, extraParams){
   window.dataLayer.push(p);
 }
 function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
+function trackCallClick(source){ trackAction('phone_click_' + (source || 'unknown'), 'phone'); }
+function trackTextClick(source){ trackAction('text_click_' + (source || 'unknown'), 'sms'); }
 
 </script>
 <script>
