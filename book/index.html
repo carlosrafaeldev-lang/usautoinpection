@@ -536,7 +536,77 @@ div[style*="border:1px solid #d9dee8"]{border:1px solid #e3e8f0!important;border
 div[style*="border:1px solid #d9dee8"] h3{letter-spacing:-.01em;line-height:1.3}
 div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </style>
-</head>
+<style>
+.opt-toggle{border:1px solid #DBE1E8;border-radius:12px;padding:14px 16px;background:#FBFCFE}
+.opt-toggle summary{padding:0!important;margin:0!important;min-height:0!important;font-weight:700;color:#101827;cursor:pointer;font-size:15px;list-style:none;display:flex;align-items:center;gap:12px}
+.opt-toggle summary::-webkit-details-marker{display:none}
+.opt-toggle .switch{flex:none;width:48px;height:28px;border-radius:999px;background:#CBD5E1;position:relative;transition:background .2s}
+.opt-toggle .switch::after{content:"";position:absolute;top:3px;left:3px;width:22px;height:22px;border-radius:50%;background:#fff;box-shadow:0 1px 4px rgba(16,24,39,.35);transition:left .2s}
+.opt-toggle[open] .switch{background:#101827}
+.opt-toggle[open] .switch::after{left:23px;background:#E3B93E}
+.ts-placeholder{border:1px solid #DBE1E8;border-radius:10px;padding:14px 16px;color:#475569;font-size:.92rem;background:#fff;margin:14px 0}
+.trust-line{font-size:14px;font-weight:700;color:#101827;text-align:center;margin:14px 0 0;line-height:1.5}
+.sample-line{text-align:center;margin:8px 0 0}
+.sample-line a{color:#101827;font-weight:700;text-decoration:underline;text-decoration-color:#E3B93E;text-decoration-thickness:2px}
+.form-section{margin-bottom:18px;padding:20px}
+.form-step-badge{white-space:nowrap}
+.opt-toggle{padding:14px 16px!important}
+</style><style>.step-nav{display:flex;gap:12px;margin:18px 16px 4px}.step-nav .btn{flex:1;min-height:52px;padding:10px 8px;font-size:15px;font-weight:700;border-radius:12px;cursor:pointer;white-space:nowrap}.step-nav .back-btn{flex:0 0 30%}</style><style id="premium-todo-20270101">
+/* Premium todo — badge, buttons, toggles, cards, spacing, typography */
+#contact{background:linear-gradient(180deg,#EEF2F7 0%,#F7F9FC 100%)!important}
+.form-card{background:linear-gradient(180deg,#FFFFFF,#FCFDFE)!important;border:1px solid #E4E9F1!important;border-radius:26px!important;box-shadow:0 24px 60px rgba(11,18,32,.12),0 4px 14px rgba(11,18,32,.06)!important;padding:22px 16px!important}
+.required-legend{font-size:12.5px!important;font-weight:700!important;letter-spacing:.08em!important;text-transform:uppercase!important;color:#7A8699!important;margin:2px 4px 16px!important}
+.required-legend span{color:#C9A227!important}
+.form-section{background:#fff!important;border:1px solid #E6EAF1!important;border-radius:20px!important;box-shadow:0 14px 34px rgba(11,18,32,.07),0 2px 6px rgba(11,18,32,.04)!important;padding:22px 18px!important;margin-bottom:18px!important}
+.form-step{gap:12px!important;margin:0 0 18px!important;padding-bottom:16px!important;border-bottom:1px solid #EEF1F6!important}
+.form-step-badge{background:linear-gradient(135deg,#16233C,#0B1220)!important;color:#F3D97B!important;font-size:.66rem!important;font-weight:800!important;letter-spacing:.14em!important;padding:7px 12px!important;border:1px solid rgba(201,162,39,.45)!important;box-shadow:0 6px 16px rgba(11,18,32,.22)!important}
+.form-step-name{font-size:19px!important;font-weight:800!important;letter-spacing:-.015em!important;color:#0B1220!important;line-height:1.25!important}
+.form-grid{gap:16px!important}
+.form-field label,.seller-type-label{font-size:13.5px!important;font-weight:700!important;letter-spacing:.01em!important;color:#1B2740!important;margin-bottom:8px!important}
+.required-label::after{color:#C9A227!important}
+.form-field input,.form-field select,.form-field textarea{min-height:54px!important;border:1.5px solid #DCE3ED!important;border-radius:14px!important;background:linear-gradient(180deg,#FFFFFF,#FAFBFD)!important;padding:13px 15px!important;font-size:16px!important;font-weight:500!important;color:#101827!important;box-shadow:inset 0 1px 2px rgba(11,18,32,.03)!important;transition:border-color .18s,box-shadow .18s!important}
+.form-field textarea{min-height:104px!important;line-height:1.55!important}
+.form-field input::placeholder,.form-field textarea::placeholder{color:#9AA6B8!important;font-weight:400!important}
+.form-field input:focus,.form-field select:focus,.form-field textarea:focus{border-color:#C9A227!important;box-shadow:0 0 0 4px rgba(201,162,39,.16),0 8px 20px rgba(11,18,32,.07)!important;outline:none!important;background:#fff!important}
+.field-hint{font-size:13px!important;font-weight:600!important;color:#66748C!important;line-height:1.5!important}
+.opt-toggle{border:1px solid #E3E8F0!important;border-radius:16px!important;background:linear-gradient(180deg,#FCFDFE,#F6F8FB)!important;padding:16px!important;box-shadow:0 6px 18px rgba(11,18,32,.045)!important}
+.opt-toggle summary{font-size:14.5px!important;font-weight:700!important;color:#16233C!important}
+.opt-toggle .switch{width:50px!important;height:29px!important;background:#D5DCE7!important;box-shadow:inset 0 1px 3px rgba(11,18,32,.18)!important}
+.opt-toggle .switch::after{width:23px!important;height:23px!important;box-shadow:0 2px 6px rgba(11,18,32,.28)!important}
+.opt-toggle[open]{border-color:rgba(201,162,39,.5)!important;background:#fff!important}
+.opt-toggle[open] .switch{background:linear-gradient(135deg,#16233C,#0B1220)!important}
+.opt-toggle[open] .switch::after{left:24px!important;background:linear-gradient(180deg,#F3D97B,#C9A227)!important}
+.seller-type{display:flex!important;flex-wrap:nowrap!important;gap:10px!important}
+body .form-field label.seller-pill{flex:1 1 0!important;display:inline-flex!important;align-items:center!important;justify-content:center!important;gap:9px!important;min-height:56px!important;margin:0!important;padding:13px 8px!important;border:1.5px solid #DCE3ED!important;border-radius:15px!important;background:linear-gradient(180deg,#fff,#FAFBFD)!important;font-size:15px!important;font-weight:700!important;color:#334155!important;box-shadow:0 4px 12px rgba(11,18,32,.045)!important;cursor:pointer!important;transition:all .18s!important}
+body .form-field label.seller-pill::before{width:17px!important;height:17px!important;border:2px solid #C3CEDD!important;background:#fff!important}
+body .form-field label.seller-pill:has(input:checked){background:linear-gradient(135deg,#18263F,#0B1220)!important;border-color:#C9A227!important;color:#fff!important;box-shadow:0 12px 26px rgba(11,18,32,.26),inset 0 1px 0 rgba(255,255,255,.14)!important}
+body .form-field label.seller-pill:has(input:checked)::before{border-color:#E3B93E!important;background:#E3B93E!important;box-shadow:inset 0 0 0 3px #0B1220!important}
+.seller-pill span{display:inline!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;min-height:0!important;font:inherit!important;color:inherit!important}
+.step-nav{margin:16px 0 4px!important}
+.step-nav .back-btn{min-height:50px!important;border:1.5px solid #DCE3ED!important;border-radius:999px!important;background:#fff!important;font-weight:700!important;color:#16233C!important;box-shadow:0 6px 16px rgba(11,18,32,.06)!important;padding:12px 22px!important}
+.ts-placeholder{border-radius:16px!important;padding:16px!important;box-shadow:0 8px 22px rgba(22,101,52,.08)!important}
+#requestButton{min-height:62px!important;border-radius:16px!important;font-size:17px!important;font-weight:800!important;letter-spacing:.01em!important;background:linear-gradient(180deg,#8FA0B5,#71839B)!important;color:#fff!important;box-shadow:0 14px 30px rgba(71,85,105,.28),inset 0 1px 0 rgba(255,255,255,.35)!important;border:1px solid rgba(255,255,255,.25)!important}
+.trust-line{font-size:14px!important;font-weight:700!important;color:#334155!important;text-align:center!important;margin:16px 0 0!important;letter-spacing:.005em!important}
+.google-badge{display:flex;align-items:center;gap:14px;width:fit-content;max-width:100%;margin:16px auto 0;padding:13px 20px 13px 16px;background:linear-gradient(180deg,#FFFFFF,#FBFCFE);border:1px solid #E4E9F1;border-radius:18px;box-shadow:0 14px 32px rgba(11,18,32,.10),0 2px 6px rgba(11,18,32,.05)}
+.google-badge .g-mark{flex:none;width:34px;height:34px;display:flex;align-items:center;justify-content:center;background:#fff;border:1px solid #EEF1F6;border-radius:50%;box-shadow:0 4px 12px rgba(11,18,32,.08)}
+.google-badge .g-divider{flex:none;width:1px;align-self:stretch;background:linear-gradient(180deg,transparent,#E1E7F0,transparent)}
+.google-badge .g-body{text-align:left;line-height:1.25}
+.google-badge .g-top{display:flex;align-items:center;gap:8px}
+.google-badge .g-stars{display:inline-flex;gap:1.5px}
+.google-badge .g-score{font-size:19px;font-weight:800;letter-spacing:-.01em;color:#0B1220}
+.google-badge .g-count{margin-top:2px;font-size:13px;font-weight:600;color:#66748C;letter-spacing:.01em;white-space:nowrap}
+.sample-line{margin:16px 0 2px!important;text-align:center!important}
+.sample-line a{display:inline-flex!important;align-items:center!important;gap:7px!important;padding:11px 20px!important;border:1.5px solid rgba(201,162,39,.55)!important;border-radius:999px!important;background:linear-gradient(180deg,#FFFDF5,#FFF9E8)!important;color:#16233C!important;font-size:14.5px!important;font-weight:800!important;text-decoration:none!important;box-shadow:0 8px 20px rgba(201,162,39,.14)!important}
+.hero-trust-card{box-shadow:0 14px 34px rgba(0,0,0,.28)!important;border:1px solid rgba(201,162,39,.4)!important}
+</style><style id="form-3step-20270101">
+#requestButton:not(:disabled){background:linear-gradient(180deg,#1B9A4B,#12753A)!important;box-shadow:0 14px 30px rgba(18,117,58,.32),inset 0 1px 0 rgba(255,255,255,.35)!important}
+.turnstile-wrap{margin:18px 0 4px}
+.turnstile-status.ok{display:flex;align-items:center;gap:10px;background:#F0FDF4;border:1px solid #BBF7D0;color:#166534;border-radius:16px;padding:14px 16px;font-weight:700;box-shadow:0 8px 22px rgba(22,101,52,.08)}
+.turnstile-status.ok::before{content:"✓";flex:none;width:28px;height:28px;border-radius:50%;background:#16A34A;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:16px}
+.form-section{scroll-margin-top:96px}
+.seller-pill input{position:absolute;opacity:0;pointer-events:none}
+.turnstile-status:not(.ok):not(.fallback){display:none}
+</style></head>
 <body>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <a class="skip-link" href="#main">Skip to main content</a>
@@ -598,7 +668,7 @@ function toggleMobileMenu(open){
           <input id="fieldRef" type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true">
         </div>
         <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 1 of 4</span><span class="form-step-name">Vehicle Information</span></div><div class="form-grid"><!-- ===== 2 · Vehicle information (with VIN) ===== -->
+        <div class="form-section" id="step1"><div class="form-step"><span class="form-step-badge">Step 1 of 3</span><span class="form-step-name">Vehicle &amp; City</span></div><div class="form-grid"><!-- ===== 2 · Vehicle information (with VIN) ===== -->
           <div class="form-field">
             <label for="year" class="required-label">Year</label>
             <select id="year" name="year" required aria-required="true">
@@ -723,32 +793,9 @@ function toggleMobileMenu(open){
             <input id="modelOther" type="text" name="modelOther" placeholder="Type the model">
           </div>
           <div class="form-field">
-            <label for="mileage">Vehicle Mileage (optional)</label>
-            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" enterkeyhint="next">
+            <label for="mileage" class="required-label">Vehicle Mileage</label>
+            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" enterkeyhint="next" required aria-required="true">
           </div>
-          <div class="form-field">
-            <label for="trim">Trim / Version (optional)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="listing">Listing Link (optional)</label>
-            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="stockNumber">Stock Number (optional)</label>
-            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it" enterkeyhint="next">
-          </div>
-          <div class="form-field full vin-field">
-            <label for="vin">VIN — Vehicle Identification Number (optional)</label>
-            <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it">
-            <p class="field-hint">It’s on the listing, the driver’s door sticker, and the plate at the bottom of the windshield. No VIN handy? Leave it blank — send your free request and we’ll get it from you after.</p>
-          </div>
-          <div class="form-field full">
-            <p class="field-hint" style="margin-top:0">This service covers cars, SUVs and pickup trucks — we do not inspect RVs, motorcycles or commercial vehicles.</p>
-          </div>
-
-          </div></div>
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 2 of 4</span><span class="form-step-name">Where the Car Is</span></div><div class="form-grid"><!-- ===== 3 · City ===== -->
           <div class="form-field full">
             <label for="city" class="required-label">City Where the Car Is</label>
             <select id="city" name="city" required aria-required="true">
@@ -772,21 +819,32 @@ function toggleMobileMenu(open){
               
             </select>
           </div>
+          <div class="form-field full"><details class="opt-toggle" id="vinToggle"><summary><span class="switch" aria-hidden="true"></span>Add VIN (optional)</summary><div style="margin-top:14px"><div class="form-field full"><label for="vin">VIN (optional)</label><input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN"></div></div></details></div>
 
-          <div class="form-field full">
-            <label for="carStreet" id="carStreetLabel">Street Address — Where the Car Is (optional)</label>
-            <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
+          </div></div>
+        <div class="form-section" id="step2"><div class="form-step"><span class="form-step-badge">Step 2 of 3</span><span class="form-step-name">Your Information</span></div><div class="form-grid"><!-- ===== 1 · Client information ===== -->
+          <div class="form-field">
+            <label for="firstName" class="required-label">First Name</label>
+            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
-            <label for="carState">State</label>
-            <input id="carState" type="text" name="carState" value="FL" readonly tabindex="-1">
+            <label for="lastName" class="required-label">Last Name</label>
+            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
           </div>
           <div class="form-field">
-            <label for="carZip" id="carZipLabel">ZIP Code (optional)</label>
-            <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" enterkeyhint="next">
+            <label for="phone" class="required-label">Phone Number</label>
+            <input id="phone" type="text" inputmode="tel" name="phone" placeholder="Example: 239-555-1234" autocomplete="tel" required aria-required="true" enterkeyhint="next">
+          </div>
+          <div class="form-field">
+            <label for="email" class="required-label">Email</label>
+            <input id="email" type="text" inputmode="email" name="email" placeholder="Example: john@email.com" autocomplete="email" required aria-required="true" enterkeyhint="next">
           </div>
 
-          <!-- ===== 4 · Seller block ===== -->
+          <div class="form-field full"><p class="field-hint" style="margin-top:0">Only used to send your quote and inspection updates. No spam.</p></div>
+          <div class="form-field full"><details class="opt-toggle" id="notesToggle"><summary><span class="switch" aria-hidden="true"></span>Add anything you want us to focus on (optional)</summary><div style="margin-top:14px"><div class="form-field full"><label for="notes">Anything you want us to focus on? (optional)</label><textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea></div></div></details></div>
+        </div><div class="step-nav"><button type="button" class="btn btn-outline back-btn" data-back-to="step1">← Back</button></div></div>
+        <div class="form-section" id="step3"><div class="form-step"><span class="form-step-badge">Step 3 of 3</span><span class="form-step-name">Seller Details (Optional) &amp; Send</span></div>
+        <div class="form-grid"><!-- ===== 4 · Seller block ===== -->
           <div class="form-field full">
             <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
             <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
@@ -807,60 +865,37 @@ function toggleMobileMenu(open){
             </div>
             <div class="form-field">
               <label for="salesperson">Salesperson name (optional)</label>
-              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" enterkeyhint="next">
+              <input id="salesperson" type="text" name="salesperson" placeholder="Salesperson name" enterkeyhint="next">
             </div>
             <div class="form-field">
-              <label for="salespersonPhone">Salesperson direct phone (optional)</label>
-              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="e.g. 239-999-1416">
+              <label for="salespersonPhone">Salesperson phone number (optional)</label>
+              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="Example: 239-555-1234">
             </div>
           </div>
           <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
             <div class="form-field">
-              <label for="sellerName">Seller name (optional — recommended, it speeds up scheduling)</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
+              <label for="sellerAddress">Seller address (optional)</label>
+              <input id="sellerAddress" type="text" name="sellerAddress" placeholder="Seller address" autocomplete="street-address" enterkeyhint="next">
+            </div>
+            <div class="form-field">
+              <label for="sellerName">Seller name (optional)</label>
+              <input id="sellerName" type="text" name="sellerName" placeholder="Seller name" enterkeyhint="next">
             </div>
             <div class="form-field">
               <label for="sellerPhone">Seller phone number (optional)</label>
-              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Seller's phone number">
+              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Example: 239-555-1234">
             </div>
           </div>
-          <div class="form-field full">
-            <label for="askingPrice">Seller's Asking Price (optional)</label>
-            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric" enterkeyhint="next">
           </div>
-
-          </div></div>
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 3 of 4</span><span class="form-step-name">Your Information</span></div><div class="form-grid"><!-- ===== 1 · Client information ===== -->
-          <div class="form-field">
-            <label for="firstName" class="required-label">First Name</label>
-            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="lastName" class="required-label">Last Name</label>
-            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(___) ___-____" autocomplete="tel" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true" enterkeyhint="next">
-          </div>
-
-          <!-- ===== 5 · Notes ===== -->
-          <div class="form-field full">
-            <label for="notes">Anything you want us to focus on? (optional)</label>
-            <textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea>
-          </div>
-        </div></div>        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 4 of 4</span><span class="form-step-name">Review &amp; Send Your Free Request</span></div>
+        <div class="step-nav"><button type="button" class="btn btn-outline back-btn" data-back-to="step2">← Back</button></div>
         <style id="turnstile-fallback-css">.turnstile-status{margin:8px 0 0;font-size:.92rem;color:#475569}.turnstile-status.ok{color:#166534;font-weight:700}.turnstile-status.fallback{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.45}#turnstileRetry{margin-top:8px;background:#fff;border:1.5px solid #0f2040;color:#0f2040;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}#turnstileRetry[hidden]{display:none}</style>
         <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError" data-timeout-callback="inspTsError" data-unsupported-callback="inspTsError"></div>
-          <p id="turnstileStatus" class="turnstile-status" role="status">Automatic security verification</p>
+          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="interaction-only" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError" data-timeout-callback="inspTsError" data-unsupported-callback="inspTsError"></div>
+          <p id="turnstileStatus" class="turnstile-status" role="status">Security verification</p>
           <button type="button" id="turnstileRetry" hidden>Retry security check</button>
         </div>
-        <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled aria-describedby="bookReadyHint">Request My Inspection</button><p id="bookReadyHint" class="book-ready-hint">Fill the required fields above — the button turns green when your request is ready. Requesting is free; you pay nothing until your inspection is confirmed.</p></div>
+        <div class="pay-btn-wrap" id="requestBtnWrap"><button id="requestButton" class="btn btn-navy btn-block pay-btn" type="submit" disabled>Skip &amp; Send my free request</button><p class="trust-line">Free to request · Pay nothing until confirmed.</p><div class="google-badge" role="img" aria-label="Rated 5.0 from 191 Google reviews"><span class="g-mark"><svg width="21" height="21" viewBox="0 0 24 24" aria-hidden="true"><path d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z" fill="#4285F4"/><path d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z" fill="#34A853"/><path d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z" fill="#FBBC05"/><path d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z" fill="#EA4335"/></svg></span><span class="g-divider" aria-hidden="true"></span><span class="g-body"><span class="g-top"><span class="g-score">5.0</span><span class="g-stars" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path fill="#E8B93C" stroke="#C9A227" stroke-width="0.7" d="M12 2.6l2.9 5.9 6.5.95-4.7 4.58 1.1 6.47L12 17.45l-5.8 3.05 1.1-6.47L2.6 9.45l6.5-.95z"/></svg></span></span><span class="g-count">191 Google reviews</span></span></div>
+<p class="sample-line"><a href="https://www.usautoinspection.com/sample-report/">See a real sample report →</a></p></div>
         <p id="requestStatus" class="pay-status" role="alert"></p>
         <div id="gateHint" class="gate-hint" hidden role="alert"></div>
         <div id="requestRescue" class="pay-rescue" hidden role="alert">
@@ -945,6 +980,8 @@ function inspTsHideFallback() {
 
 function inspTsSuccess(token) {
   inspTsToken = token || ''; inspTsStatus = ''; inspTsMintedAt = token ? Date.now() : 0;
+  inspTsExpiredRetries = 0;
+  if (window.__tsWatchReset) window.__tsWatchReset();
   // Slow-fill guard (Dec 28, 2026): a token lives ~5 minutes, but a
   // careful client can take longer (Paul DeLandra: ~13). Refresh the
   // widget in the background at 3.5 minutes so a fresh token is
@@ -956,17 +993,23 @@ function inspTsSuccess(token) {
   }, 210000);
   if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
   var s = document.getElementById('turnstileStatus');
-  if (s) { s.textContent = '✓ Secure verification complete'; s.className = 'turnstile-status ok'; }
+  if (s) { s.textContent = 'Security verification complete'; s.className = 'turnstile-status ok'; }
   inspTsHideFallback();
 }
+var inspTsExpiredRetries = 0;
 function inspTsExpired() {
   inspTsToken = ''; inspTsStatus = 'expired'; inspTsMintedAt = 0;
-  inspTsShowFallback('The security verification expired and is refreshing — you can still send your request below. It will not be blocked.');
-  if (typeof onTurnstileExpired === 'function') { try { onTurnstileExpired(); } catch (e) {} }
+  if (window.__tsWatchReset) window.__tsWatchReset();
+  if (inspTsExpiredRetries < 3 && window.turnstile) {
+    inspTsExpiredRetries++;
+    setTimeout(function () { inspTsReset(); }, 400 * inspTsExpiredRetries);
+  } else {
+    inspTsShowFallback('Security check could not finish — you can still send your request.');
+  }
 }
 function inspTsError() {
   inspTsToken = ''; inspTsStatus = 'unavailable'; inspTsMintedAt = 0;
-  inspTsShowFallback('The automatic security check could not finish here — you can still send your request below. It will not be blocked.');
+  inspTsShowFallback('Security check could not finish — you can still send your request.');
   if (typeof onTurnstileError === 'function') { try { onTurnstileError(); } catch (e) {} }
 }
 // Reset the widget so it mints a brand-new token. Only ever touches live
@@ -976,9 +1019,10 @@ function inspTsError() {
 function inspTsReset() {
   if (!window.turnstile) return;
   inspTsToken = ''; inspTsStatus = ''; inspTsMintedAt = 0;
+  if (window.__tsWatchReset) window.__tsWatchReset();
   try { window.turnstile.reset(); } catch (e) {}
   var s = document.getElementById('turnstileStatus');
-  if (s) { s.textContent = 'Automatic security verification'; s.className = 'turnstile-status'; }
+  if (s) { s.textContent = 'Security verification'; s.className = 'turnstile-status'; }
   inspTsHideFallback();
 }
 // Resolve with a token that is fresh for THIS pay attempt: reuse the
@@ -986,6 +1030,9 @@ function inspTsReset() {
 // widget and wait briefly for the new challenge to solve. When the
 // widget cannot run, resolves with the current state untouched and the
 // worker's fallback semantics decide (Fix 62 — never hard-gated).
+document.addEventListener('visibilitychange', function () {
+  if (document.visibilityState === 'visible' && inspTsToken && (Date.now() - inspTsMintedAt) > 210000) inspTsReset();
+});
 function inspTsEnsureFresh() {
   function current() { return { token: inspTsToken, status: inspTsStatus }; }
   if (inspTsToken && (Date.now() - inspTsMintedAt) < 240000) return Promise.resolve(current());
@@ -1033,18 +1080,14 @@ function inspToggleReview(btn) {
   // return — Back, refresh, a Book button — shows the wiped,
   // empty form, and the pageshow reset clears any in-flight UI.
   // Vehicle selects (Dec 24, 2026): models by make (NHTSA vPIC, curated),
-  // dynamic trim examples, and the "Other" model free-text escape hatch.
+  // and the "Other" model free-text escape hatch.
   var VEHICLE_MODELS = {"Acura":["ADX","CL","ILX","Integra","Legend","MDX","NSX","RDX","RL","RLX","RSX","SLX","TL","TLX","TSX","Vigor","ZDX"],"Alfa Romeo":["164","4C","8C","Giulia","GTV6","Milano","Spider","Stelvio","Tonale"],"Aston Martin":["DB11","DB12","DB7","DB9","DBS","DBX","DBX707","Lagonda","Rapide","V12 Vantage","V8 Vantage","Valhalla","Valiant","Vanquish","Vanquish Zagato","Vantage","Virage"],"Audi":["100","200","4000","5000","80","90","A3","A4","A4 allroad","A5","A6","A6 allroad","A7","A8","A8 L","allroad","Cabriolet","Coupe","e-tron","e-tron GT","e-tron Sportback","Q3","Q4","Q5","Q5 e","Q6","Q7","Q8","R8","RS 3","RS 4","RS 5","RS 6","RS 6 Avant","RS 7","RS e-tron GT","RS Q8","S e-tron GT","S3","S4","S5","S6","S7","S8","SQ5","SQ6","SQ7","SQ8","TT","TT RS","TTS","V8"],"BMW":["1 Series","2 Series","2002","3 Series","4 Series","5 Series","6 Series","7 Series","8 Series","i3","i4","i5","i7","i8","iX","iX1","iX3","M2","M3","M4","M5","M6","M8","X1","X2","X3","X4","X5","X6","X7","XM","Z3","Z4","Z8"],"Buick":["Allure","Cascada","Century","Electra","Enclave","Encore","Encore GX","Envision","Envista","LaCrosse","LeSabre","Lucerne","Park Avenue","Rainier","Reatta","Regal","Regal TourX","Rendezvous","Riviera","Roadmaster","Skyhawk","Skylark","Somerset","Terraza","Verano"],"Cadillac":["60 Special","Allante","ATS","Brougham","Catera","Celestiq","Cimarron","CT4","CT5","CT6","CTS","Deville","DTS","Eldorado","ELR","Escalade","Escalade ESV","Escalade IQ","Escalade IQL","Fleetwood","Lyriq","Optiq","Seville","SRX","STS","Vistiq","XLR","XT4","XT5","XT6","XTS"],"Chevrolet":["Astro","Avalanche","Aveo","Beretta","Blazer","Bolt EUV","Bolt EV","Camaro","Caprice","Cavalier","Chevette","Citation","Cobalt","Colorado","Corvette","Cruze","El Camino","Equinox","HHR","Impala","Lumina","Malibu","Metro","Monte Carlo","Nova","Prizm","S-10","Silverado 1500","Silverado 2500HD","Silverado 3500HD","Silverado EV","Sonic","Spark","Spectrum","SSR","Suburban","Tahoe","Tracker","Trailblazer","Traverse","Trax","Vega","Volt"],"Chrysler":["200","300","300C","Aspen","Caravan","Cirrus","Concorde","Conquest","Cordoba","Crossfire","Daytona","Dynasty","FIFTH AVENUE","Grand Caravan","Grand Voyager","Imperial","Intrepid","Laser","LeBaron","LHS","Neon","New Yorker","NEWPORT","Pacifica","Prowler","PT Cruiser","Sebring","Shadow","Stratus","TC","Town and Country","Viper","Vision","Voyager"],"Dodge":["400","600","ARIES","Avenger","Caliber","Caravan","Challenger","Charger","Colt","Conquest","D-Series","D50","Dakota","Dart","Daytona","DIPLOMAT","Durango","Dynasty","Grand Caravan","Hornet","Intrepid","Journey","LANCER","Magnum","Mini Ram","Mirada","Monaco","Neon","Nitro","OMNI","Raider","Ram","RAM 50","Ramcharger","Rampage","Shadow","Shelby Charger","Spirit","ST.REGIS","Stealth","Stratus","Viper","W-Series"],"Ford":["Aerostar","Aspire","Bronco","Bronco Sport","Contour","Crown Victoria","Edge","Escape","Escort","Excursion","Expedition","Explorer","F-150","F-250 Super Duty","F-350 Super Duty","Fiesta","Five Hundred","Flex","Focus","Freestar","Freestyle","Fusion","GT","Maverick","Mustang","Mustang Mach-E","Probe","Ranger","Taurus","Taurus X","Tempo","Thunderbird","Transit Connect","Windstar"],"Genesis":["G70","G80","G90","GV60","GV70","GV80","GV90"],"GMC":["Acadia","Canyon","Envoy","Hummer EV","Jimmy","Sierra 1500","Sierra 2500HD","Sierra 3500HD","Sonoma","Syclone","Terrain","Typhoon","Yukon","Yukon XL"],"Honda":["Accord","Civic","Clarity","CR-V","CR-Z","Crosstour","Del Sol","Element","Fit","HR-V","Insight","Odyssey","Passport","Pilot","Prelude","Prologue","Ridgeline","S2000"],"Hyundai":["Accent","Azera","Elantra","Elantra GT","Elantra N","Elantra Touring","Entourage","Equus","Excel","Genesis","Genesis Coupe","Ioniq","Ioniq 5","Ioniq 5 N","Ioniq 6","Ioniq 6 N","Ioniq 9","Kona","Kona N","Nexo","Palisade","Santa Cruz","Santa Fe","Santa Fe Sport","Santa Fe XL","Scoupe","Sonata","Stellar","Tiburon","Tucson","Veloster","Veloster N","Venue","Veracruz","XG300","XG350"],"Infiniti":["EX35","FX35","FX37","FX45","FX50","G20","G25","G35","G37","I30","I35","J30","JX35","M30","M35","M35h","M37","M45","M56","Q40","Q45","Q50","Q60","Q70","Q70L","QX30","QX4","QX50","QX55","QX56","QX60","QX65","QX70","QX80"],"Jaguar":["E-PACE","F-PACE","F-TYPE","I-PACE","S-Type","X-Type","XE","XF","XJ","XK"],"Jeep":["Cherokee","CJ-5","CJ-6","CJ-7","CJ-8 Scrambler","Comanche","Commander","Compass","Gladiator","Grand Cherokee","Grand Cherokee L","Grand Wagoneer","Grand Wagoneer L","J-10","J-20","Liberty","Patriot","Recon","Renegade","Wagoneer","Wagoneer L","Wagoneer S","Wrangler"],"Kia":["Amanti","Borrego","Cadenza","Carnival","EV3","EV6","EV9","Forte","Forte Koup","K4","K5","K900","Niro","Optima","Rio","Rondo","Sedona","Seltos","Sephia","Sorento","Soul","Spectra","Sportage","Stinger","Telluride"],"Land Rover":["Defender","Discovery","Discovery Sport","Freelander","LR2","LR3","LR4","Range Rover","Range Rover Evoque","Range Rover Sport","Range Rover Velar"],"Lexus":["CT","ES","GS","GX","HS","IS","LC","LFA","LS","LX","NX","RC","RX","RZ","SC","TX","TZ","UX"],"Lincoln":["Aviator","Blackwood","Continental","Corsair","LS","Mark","Mark LT","MKC","MKS","MKT","MKX","MKZ","Nautilus","Navigator","Navigator L","Town Car","Zephyr"],"Lotus":["2-Eleven","340R","Eclat","Elan","Eletre","Elise","Elite","Emira","Esprit","Europa","Evora","Exige","Turbo Esprit"],"Mazda":["323","626","929","B-Series","CX-3","CX-30","CX-5","CX-50","CX-7","CX-70","CX-9","CX-90","GLC","Mazda2","Mazda3","Mazda5","Mazda6","Millenia","MPV","MX-3","MX-30","MX-5","MX-6","Navajo","Protege","RX-7","RX-8","Tribute"],"Mercedes-Benz":["190","240","260","280","300","350","380","400","420","500","560","600","A-Class","AMG GT","B-Class","C-Class","CL-Class","CLA-Class","CLE","CLK-Class","CLS-Class","E-Class","EQB-Class","EQC-Class","EQE-Class","EQS-Class","G-Class","GL-Class","GLA-Class","GLB-Class","GLC-Class","GLE-Class","GLK-Class","GLS-Class","M-Class","ML-Class","R-Class","S-Class","SL-Class","SLC-Class","SLK-Class","SLR McLaren","SLS-Class"],"MINI":["Clubman","Convertible","Cooper","Cooper Convertible","Cooper Coupe","Cooper Roadster","Countryman","Hardtop","Paceman"],"Mitsubishi":["3000GT","Cordia","Diamante","Eclipse","Eclipse Cross","Endeavor","Expo","Galant","i-MiEV","Lancer","Lancer Evolution","Mighty Max","Mirage","Mirage G4","Montero","Montero Sport","Outlander","Outlander PHEV","Outlander Sport","Precis","Raider","Sigma","Starion","Tredia"],"Nissan":["200SX","240SX","300ZX","350Z","370Z","Altima","Ariya","Armada","Axxess","Cube","Frontier","GT-R","Juke","Kicks","Kicks Play","Leaf","Maxima","Micra","Murano","Nissan Z","NX","Pathfinder","Pickup","PULSAR","Quest","Rogue","Rogue Select","Rogue Sport","Sentra","Sentra Classic","Stanza","Stanza Wagon","Titan","Versa","Versa Note","X-Trail","Xterra"],"Porsche":["718 Boxster","718 Cayman","718 Spyder","911","918","924","928","944","968","Boxster","Cayenne","Cayman","Macan","Panamera","Taycan"],"Ram":["1500","2500","3500","Dakota"],"Rolls-Royce":["Camargue","Corniche","Cullinan","Dawn","Flying Spur","Ghost","Park Ward","Phantom","Silver Dawn","Silver Seraph","Silver Spirit","Silver Spur","Spectre","Touring Limousine","Wraith"],"Subaru":["Ascent","B9 Tribeca","Baja","Brat","BRZ","Crosstrek","Forester","Impreza","Justy","Legacy","Loyale","Outback","Solterra","SVX","Trailseeker","Uncharted","WRX","XT","XT6","XV CrossTrek"],"Tesla":["Cybertruck","Model 3","Model S","Model X","Model Y","Roadster"],"Toyota":["4Runner","86","Avalon","bZ","bZ Woodland","bZ4X","C-HR","Camry","Camry Solara","Celica","Corolla","Corolla Cross","Corolla iM","Corolla Matrix","Corona","Cressida","Crown","Crown Signia","Echo","FJ Cruiser","GR Corolla","GR86","Grand Highlander","Highlander","Land Cruiser","Mirai","MR2","Paseo","Previa","Prius","Prius C","Prius Prime","Prius V","RAV4","RAV4 Prime","Sequoia","Sienna","Starlet","Supra","T100","Tacoma","Tercel","Tundra","Venza","Yaris","Yaris iA"],"Volkswagen":["Arteon","Atlas","Atlas Cross Sport","Beetle","Cabrio","CABRIOLET","CC","Corrado","Dasher","e-Golf","Eos","EuroVan","FOX","Golf","Golf Alltrack","Golf GTI","Golf R","Golf SportWagen","GTI","ID. Buzz","ID.4","Jetta","Jetta GLI","Jetta SportWagen","Jetta Wagon","Passat","Phaeton","Quantum","R32","Rabbit","Routan","Scirocco","Taos","Tiguan","Tiguan Limited","Touareg","Vanagon"],"Volvo":["240","740","760","850","940","960","C30","C40","C70","EX30","EX90","S40","S60","S70","S80","S90","V40","V50","V60","V70","V90","XC40","XC60","XC70","XC90"],"Fiat":["124 Spider","500","500e","500L","500X","Brava","Spider 2000","X 1/9"],"Maserati":["Biturbo","Coupe","Ghibli","Grancabrio","Granturismo","Grecale","Levante","MC20","MCPura","Merak","Quattroporte","Spyder"],"Bentley":["Arnage","Azure","Bentayga","Brooklands","Continental","Continental Flying Spur","Continental GT","Flying Spur","Mulsanne"],"Ferrari":["12Cilindri","296","308","328","348","355","360","430","456","458","488","512 TR","550 Maranello","575M Maranello","599","612 Scaglietti","812","California","California T","Daytona SP3","Enzo","F12","F40","F430","F50","F8","FF","GTC4Lusso","LaFerrari","Mondial","Portofino","Portofino M","Purosangue","Roma","SF90","Testarossa"],"Lamborghini":["Aventador","Countach","Diablo","Gallardo","Huracan","Murcielago","Revuelto","Roadster","Temerario","URUS"],"McLaren":["540C","570GT","570S","600LT","620R","625C","650S","675LT","720S","750S","765LT","Artura","ELVA","GT","GTS","MP4-12C","P1","SENNA","SENNA GTR"],"Rivian":["R1S","R1T","R2"],"Lucid":["Air","Gravity"],"Scion":["FR-S","iA","iM","iQ","tC","xA","xB","xD"],"Pontiac":["6000","Aztek","Bonneville","Catalina","Fiero","Firebird","G3","G5","G6","G8","Grand AM","Grand Lemans","Grand Prix","GTO","J2000","Lemans","Montana","Montana SV6","Parisienne","Phoenix","Safari","Solstice","Sunbird","Sunfire","T1000","Tempest","Torrent","Trans Sport","Vibe"],"Saturn":["Astra","Aura","Ion","L200","L300","LS","LS1","LS2","LW1","LW2","LW200","LW300","Outlook","Relay","SC1","SC2","Sky","SL","SL1","SL2","SW1","SW2","Vue"],"Hummer":["H1","H2","H3","H3T"]};
-  var TRIM_BY_MODEL = {"Toyota|Camry":"Example: SE, XLE, XSE, TRD","Toyota|Corolla":"Example: L, LE, SE, XSE","Toyota|RAV4":"Example: LE, XLE, Adventure, Limited","Toyota|Tacoma":"Example: SR, SR5, TRD Sport, TRD Off-Road","Toyota|Tundra":"Example: SR, SR5, Limited, Platinum","Toyota|Highlander":"Example: LE, XLE, Limited, Platinum","Toyota|4Runner":"Example: SR5, TRD Off-Road, Limited, TRD Pro","Ford|F-150":"Example: XL, XLT, Lariat, King Ranch, Platinum","Ford|F-250 Super Duty":"Example: XL, XLT, Lariat, King Ranch, Platinum","Ford|Mustang":"Example: EcoBoost, GT, Dark Horse","Ford|Explorer":"Example: XLT, ST, Limited, Platinum","Ford|Escape":"Example: S, SE, Titanium","Ford|Bronco":"Example: Big Bend, Black Diamond, Badlands","Chevrolet|Silverado 1500":"Example: WT, LT, RST, LTZ, High Country","Chevrolet|Colorado":"Example: WT, LT, Z71, ZR2","Chevrolet|Equinox":"Example: LS, LT, RS, Premier","Chevrolet|Tahoe":"Example: LS, LT, RST, Premier, High Country","Chevrolet|Corvette":"Example: Stingray, Z06, E-Ray","Chevrolet|Malibu":"Example: LS, RS, LT, Premier","Honda|Civic":"Example: LX, Sport, EX, Touring","Honda|Accord":"Example: LX, Sport, EX-L, Touring","Honda|CR-V":"Example: LX, EX, Sport, Touring","Honda|Pilot":"Example: LX, EX-L, Touring, Elite","Honda|Ridgeline":"Example: Sport, RTL, TrailSport, Black Edition","Tesla|Model 3":"Example: Standard Range, Long Range, Performance","Tesla|Model Y":"Example: Long Range, Performance","Tesla|Model S":"Example: Long Range, Plaid","Tesla|Model X":"Example: Long Range, Plaid","Jeep|Wrangler":"Example: Sport, Sahara, Rubicon","Jeep|Grand Cherokee":"Example: Laredo, Limited, Overland, Summit","Jeep|Compass":"Example: Sport, Latitude, Limited, Trailhawk","Ram|1500":"Example: Tradesman, Big Horn, Laramie, Limited","GMC|Sierra 1500":"Example: Pro, SLE, SLT, AT4, Denali","Nissan|Altima":"Example: S, SV, SR, SL","Nissan|Rogue":"Example: S, SV, SL, Platinum","Hyundai|Elantra":"Example: SE, SEL, Limited","Hyundai|Tucson":"Example: SE, SEL, Limited","Kia|Telluride":"Example: LX, S, EX, SX","Kia|Sorento":"Example: LX, S, EX, SX","BMW|3 Series":"Example: 330i, M340i, M3","Subaru|Outback":"Example: Base, Premium, Limited, Touring","Subaru|Forester":"Example: Base, Premium, Sport, Limited","Volkswagen|Jetta":"Example: S, Sport, SE, SEL","Volkswagen|Tiguan":"Example: S, SE, SEL","Mazda|CX-5":"Example: Select, Preferred, Premium, Turbo","Mazda|Mazda3":"Example: Select, Preferred, Premium","Lexus|RX":"Example: 350, 350h, F Sport","Lexus|ES":"Example: 250, 350, F Sport","Dodge|Charger":"Example: SXT, GT, R/T, Scat Pack","Dodge|Durango":"Example: SXT, GT, R/T, Citadel","Porsche|911":"Example: Carrera, Carrera S, Turbo, GT3","Mercedes-Benz|C-Class":"Example: C 300, AMG C 43","Mercedes-Benz|E-Class":"Example: E 350, E 450, AMG E 53","Mercedes-Benz|GLE-Class":"Example: GLE 350, GLE 450, AMG GLE 53","Mercedes-Benz|S-Class":"Example: S 500, S 580"};
-  var TRIM_BY_MAKE = {"Toyota":"Example: LE, SE, XLE, Limited, SR5","Ford":"Example: XL, XLT, Lariat, Platinum","Chevrolet":"Example: LT, RS, LTZ, Premier","Honda":"Example: LX, Sport, EX-L, Touring","Jeep":"Example: Sport, Latitude, Limited, Rubicon","Tesla":"Example: Long Range, Performance, Plaid","BMW":"Example: 330i, M340i, xDrive40","Mercedes-Benz":"Example: 350, 450, AMG 53","Nissan":"Example: S, SV, SR, Platinum","Hyundai":"Example: SE, SEL, Limited","Kia":"Example: LX, S, EX, SX","Ram":"Example: Tradesman, Big Horn, Laramie, Limited","GMC":"Example: SLE, SLT, AT4, Denali","Dodge":"Example: SXT, GT, R/T","Subaru":"Example: Base, Premium, Limited","Volkswagen":"Example: S, SE, SEL","Mazda":"Example: Select, Preferred, Premium","Lexus":"Example: F Sport, Luxury","Audi":"Example: Premium, Premium Plus, Prestige","Cadillac":"Example: Luxury, Premium Luxury, Platinum","Acura":"Example: Base, A-Spec, Advance","Lincoln":"Example: Standard, Reserve, Black Label"};
-  var TRIM_GENERIC = 'Example: XLE, Limited, Sport, SR5, 4WD';
   var makeSel = document.getElementById('make');
   var modelSel = document.getElementById('model');
   var modelOtherField = document.getElementById('modelOtherField');
   var modelOtherInput = document.getElementById('modelOther');
   var makeOtherField = document.getElementById('makeOtherField');
   var makeOtherInput = document.getElementById('makeOther');
-  var trimInput = document.getElementById('trim');
   function effectiveMake() {
     if (!makeSel) return '';
     if (makeSel.value === 'Other') return makeOtherInput ? makeOtherInput.value.trim() : '';
@@ -1054,12 +1097,6 @@ function inspToggleReview(btn) {
     if (!modelSel) return '';
     if (modelSel.value === 'Other') return modelOtherInput ? modelOtherInput.value.trim() : '';
     return (modelSel.value || '').trim();
-  }
-  function updateTrimHint() {
-    if (!trimInput) return;
-    var mk = makeSel ? makeSel.value : '';
-    var md = modelSel ? modelSel.value : '';
-    trimInput.placeholder = TRIM_BY_MODEL[mk + '|' + md] || TRIM_BY_MAKE[mk] || TRIM_GENERIC;
   }
   function populateModels() {
     var mk = makeSel.value;
@@ -1080,7 +1117,6 @@ function inspToggleReview(btn) {
       modelSel.innerHTML = opts;
       modelSel.disabled = false;
     }
-    updateTrimHint();
     validateGate();
   }
   makeSel.addEventListener('change', populateModels);
@@ -1096,10 +1132,8 @@ function inspToggleReview(btn) {
     modelOtherField.hidden = !isOther;
     if (!isOther && modelOtherInput) modelOtherInput.value = '';
     if (isOther && modelOtherInput) modelOtherInput.focus();
-    updateTrimHint();
     validateGate();
   });
-  updateTrimHint();
   function updatePrice() {
     var opt = citySel.options[citySel.selectedIndex];
     var hasCity = !!(opt && opt.value);
@@ -1119,12 +1153,19 @@ function inspToggleReview(btn) {
     }
     var totalText = '';
     if (totalEl) totalEl.textContent = totalText;
-    requestBtn.textContent = 'Request My Inspection';
+    syncSendLabel();
+  }
+  function syncSendLabel() {
+    if (requestBtn.textContent === 'Sending…') return;
+    var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
+    var ids = isDealer ? ['dealer','salesperson','salespersonPhone'] : ['sellerAddress','sellerName','sellerPhone'];
+    var any = ids.some(function (id) { var e = document.getElementById(id); return e && e.value.trim() !== ''; });
+    requestBtn.textContent = any ? 'Send my free request' : 'Skip & Send my free request';
   }
   function fieldFilled(id) { var el = document.getElementById(id); return !!el && el.value.trim() !== ''; }
   function gateOk() {
     var isDealer = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
-    var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make']
+    var requiredIds = ['firstName', 'lastName', 'phone', 'email', 'year', 'make', 'mileage']
     return !!citySel.value && effectiveMake() !== '' && effectiveModel() !== '' && requiredIds.every(fieldFilled);
   }
   function validateGate() {
@@ -1133,6 +1174,7 @@ function inspToggleReview(btn) {
     // field is missing (Turnstile success alone does not enable it);
     // green and enabled once every required field is filled.
     requestBtn.disabled = !ok;
+    syncSendLabel();
     return ok;
   }
   form.addEventListener('input', validateGate);
@@ -1160,6 +1202,7 @@ function inspToggleReview(btn) {
   // the worker's flagged UNVERIFIED-TURNSTILE path. The submit
   // button stays gated only by the required fields.
   var tsStartedAt = Date.now(), tsFallbackShown = false;
+  window.__tsWatchReset = function () { tsStartedAt = Date.now(); tsFallbackShown = false; };
   var tsRetryBtn = document.getElementById('turnstileRetry');
   if (tsRetryBtn) tsRetryBtn.addEventListener('click', function () {
     tsStartedAt = Date.now(); tsFallbackShown = false;
@@ -1177,11 +1220,11 @@ function inspToggleReview(btn) {
     if (!window.turnstile && waited >= 6000) {
       if (!inspTsStatus) inspTsStatus = 'unavailable';
       tsFallbackShown = true;
-      inspTsShowFallback('The automatic security check could not load here — you can still send your request below. It will not be blocked.');
+      inspTsShowFallback('Security check could not finish — you can still send your request.');
     } else if (waited >= 15000) {
       if (!inspTsStatus) inspTsStatus = 'unavailable';
       tsFallbackShown = true;
-      inspTsShowFallback('The automatic security check did not finish here — you can still send your request below. It will not be blocked.');
+      inspTsShowFallback('Security check could not finish — you can still send your request.');
     }
   }, 600);
 
@@ -1271,7 +1314,7 @@ function inspToggleReview(btn) {
   function reportFieldErrors() {
     var bad = [];
     var isDealerNow = document.querySelector('input[name="sellerType"]:checked').value === 'Dealership';
-    var req = ['firstName', 'lastName', 'phone', 'email', 'year']
+    var req = ['firstName', 'lastName', 'phone', 'email', 'year', 'mileage']
     req.forEach(function (id) { if (!fieldFilled(id)) bad.push(id); });
     if (!citySel.value) bad.push('city');
     if (effectiveMake() === '') bad.push(makeSel.value === 'Other' ? 'makeOther' : 'make');
@@ -1313,12 +1356,12 @@ function inspToggleReview(btn) {
         name: (val('firstName') + ' ' + val('lastName')).trim(),
         phone: val('phone'), email: val('email'),
         year: val('year'), make: effectiveMake(), model: effectiveModel(), mileage: val('mileage'),
-        trim: val('trim'), listing: val('listing'), vin: val('vin'), city: citySel.value,
+        vin: val('vin'), city: citySel.value,
         sellerType: isDealer ? 'Dealership' : 'Private seller',
         dealer: val('dealer'), salesperson: val('salesperson'), salespersonPhone: val('salespersonPhone'),
         sellerName: val('sellerName'), sellerPhone: val('sellerPhone'),
-        carStreet: val('carStreet'), carState: 'FL', carZip: val('carZip'),
-        stockNumber: val('stockNumber'), askingPrice: val('askingPrice'),
+        sellerAddress: isDealer ? '' : val('sellerAddress'),
+        carStreet: isDealer ? '' : val('sellerAddress'), carState: 'FL',
         notes: val('notes'), gclid: readGclid(), fieldRef: '' /* forced empty: autofill must never reject a real client */,
         turnstileToken: ts.token, turnstileStatus: ts.status,
         clientRequestId: clientRequestId(),
@@ -1362,7 +1405,7 @@ function inspToggleReview(btn) {
       try { if (!usaiIsInternal()) sessionStorage.setItem('usai_pending_conversion', JSON.stringify({ form_source: 'book', value: 280, currency: 'USD', ts: Date.now() })); } catch (e4) {}
       try {
         sessionStorage.setItem('inspConfirmation', JSON.stringify({
-          name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model + (payload.trim ? ' ' + payload.trim : '')).trim(),
+          name: payload.name, vehicle: (payload.year + ' ' + payload.make + ' ' + payload.model).trim(),
           city: payload.city,
           leadId: r.leadId || '', request: true
         }));
@@ -1377,12 +1420,12 @@ function inspToggleReview(btn) {
       // user data) and show the rescue path. No security-check
       // instruction is ever shown to the client again.
       try { trackReq('submit_error', /security|verification|turnstile/i.test(String((err && err.message) || '')) ? 'turnstile-rejected' : (err && err.timedOut) ? 'timeout' : 'server'); } catch (e) {}
-      showStatus('We could not send your request just now. Please press Request My Inspection once more, or text us at (239) 672-5543 and we will take your request directly.');
+      showStatus('We could not send your request just now. Please press Send once more, or text us at (239) 672-5543 and we will take your request directly.');
       showRequestRescue();
       inspTsReset();
     }
     sending = false;
-    requestBtn.textContent = 'Request My Inspection';
+    syncSendLabel();
     validateGate();
   });
   // Clean state on EVERY arrival (Dec 24, 2026; the paid-
@@ -1414,7 +1457,7 @@ function inspToggleReview(btn) {
 (function(){
   var form = document.getElementById('requestForm'); if(!form) return;
   var KEY = 'bookFormState';
-  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','vin','mileage','city','dealer','salesperson','salespersonPhone','sellerAddress','sellerName','sellerPhone','notes','vehicle'];
   function el(id){ return document.getElementById(id); }
   function setVal(id, v){ var e = el(id); if(e && v != null && v !== '') { e.value = v; } }
   function fire(e, type){ if(e) e.dispatchEvent(new Event(type, {bubbles:true})); }
@@ -1455,14 +1498,11 @@ function inspToggleReview(btn) {
     // Smart Car Finder hand-off (Dec 26, 2026): a Finder card passes
     // everything it knows about the car. Every param is optional and
     // never blocks your request; an absent param leaves the form untouched.
-    var dl = q.get('dealer'), pr = q.get('price'), mi = q.get('miles'),
-        vn = q.get('vin'), stk = q.get('stock'), li = q.get('listing'), sp = q.get('sellerphone');
+    var dl = q.get('dealer'), mi = q.get('miles'),
+        vn = q.get('vin'), sp = q.get('sellerphone');
     if(dl){ var dr = form.querySelector('input[name="sellerType"][value="Dealership"]'); if(dr && !dr.checked){ dr.checked = true; fire(dr, 'change'); } setVal('dealer', dl); }
-    if(pr && isFinite(Number(pr))) setVal('askingPrice', String(Math.round(Number(pr))));
     if(mi && isFinite(Number(mi))) setVal('mileage', String(Math.round(Number(mi))));
     if(vn) setVal('vin', vn.toUpperCase().slice(0, 17));
-    if(stk) setVal('stockNumber', stk);
-    if(li) setVal('listing', li);
     if(sp) setVal('salespersonPhone', sp);
     fire(form, 'input'); fire(form, 'change'); save();
   })();
@@ -1500,6 +1540,7 @@ function inspToggleReview(btn) {
     if(!effMake) out.push(['the car’s make', el('make').value === 'Other' ? 'makeOther' : 'make']);
     if(!effModel) out.push(['the car’s model', el('model').value === 'Other' ? 'modelOther' : 'model']);
     if(!el('city').value) out.push(['the car’s city', 'city']);
+    if(!filled('mileage')) out.push(['the car’s mileage', 'mileage']);
     var isDealerNow = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
     var isDealer = (form.querySelector('input[name="sellerType"]:checked') || {}).value === 'Dealership';
     if(!filled('firstName')) out.push(['your first name', 'firstName']);
@@ -1666,24 +1707,6 @@ function inspToggleReview(btn) {
 </script>
 <script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script src="/assets/track-202612307.js" defer></script>
 
-<script>
-/* Round 2 (A8): street/ZIP required only for a private seller. */
-(function(){
-  function mv2ToggleAddress(){
-    var dealer = document.querySelector('input[name="sellerType"][value="Dealership"]');
-    var isDealer = !dealer || dealer.checked;
-    var zipEl = document.getElementById('carZip');
-    if(zipEl){ zipEl.required = false; zipEl.removeAttribute('aria-required'); }
-    var sl = document.getElementById('carStreetLabel'), zl = document.getElementById('carZipLabel');
-    if(sl) sl.textContent = 'Street Address — Where the Car Is (optional)';
-    if(zl) zl.textContent = 'ZIP Code (optional)';
-    if(sl) sl.classList.remove('required-label');
-    if(zl) zl.classList.remove('required-label');
-  }
-  document.querySelectorAll('input[name="sellerType"]').forEach(function(r){ r.addEventListener('change', mv2ToggleAddress); });
-  mv2ToggleAddress();
-})();
-</script>
 <style>
 </style>
 
@@ -1702,7 +1725,7 @@ function inspToggleReview(btn) {
   var form = document.getElementById('requestForm') || document.getElementById('leadForm');
   if (!form) return;
   var FORM = form.id === 'requestForm' ? 'book' : 'contact';
-  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
+  var IDS = ['firstName','lastName','phone','email','year','make','makeOther','model','modelOther','vin','mileage','city','dealer','salesperson','salespersonPhone','sellerAddress','sellerName','sellerPhone','notes','vehicle'];
   function el(id) { return document.getElementById(id); }
   function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
   function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
@@ -1902,5 +1925,27 @@ function inspToggleReview(btn) {
 </script>
 <style>/* h1-more-a11y */body .hq-drop.hq-closed .hq-panel{opacity:0!important;visibility:hidden!important;transform:translateY(6px)!important}</style>
 <script src="/assets/more-dropdown-202612311.js"></script>
-<style id="shell-unify-h2">/* shell vigente: burger cuadrado, Call/Text sin subrayar, sticky rectangular (como resto del sitio) */.hdr-call,.hdr-text{text-decoration:none!important}.menu-btn{border-radius:8px!important}@media(max-width:959px){.sticky-bar,.sticky-bar.top-bar,.sticky-bar-book{height:auto!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))!important}.sticky-bar a,.sticky-bar.top-bar a,.sticky-bar-book a,.sticky-bar-book button{border-radius:8px!important;min-height:48px;box-sizing:border-box}}</style></body>
+<style id="shell-unify-h2">/* shell vigente: burger cuadrado, Call/Text sin subrayar, sticky rectangular (como resto del sitio) */.hdr-call,.hdr-text{text-decoration:none!important}.menu-btn{border-radius:8px!important}@media(max-width:959px){.sticky-bar,.sticky-bar.top-bar,.sticky-bar-book{height:auto!important;padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))!important}.sticky-bar a,.sticky-bar.top-bar a,.sticky-bar-book a,.sticky-bar-book button{border-radius:8px!important;min-height:48px;box-sizing:border-box}}</style><script>
+/* 3-step flow (Jan 1, 2027): no Continue buttons. A step
+   auto-advances (scrolls to the next step) once its required
+   fields are complete; Back scrolls to the previous step. */
+(function(){
+  var form=document.getElementById('requestForm'); if(!form) return;
+  function el(id){return document.getElementById(id);}
+  function filled(id){var e=el(id);return !!e&&e.value.trim()!=='';}
+  function eff(id,other){var e=el(id);if(!e)return '';return e.value==='Other'?(el(other)?el(other).value.trim():''):e.value.trim();}
+  function step1Ok(){return filled('year')&&eff('make','makeOther')!==''&&eff('model','modelOther')!==''&&filled('mileage')&&filled('city');}
+  function step2Ok(){return filled('firstName')&&filled('lastName')&&filled('phone')&&filled('email');}
+  var advanced={};
+  function go(id){var t=el(id);if(t)t.scrollIntoView({behavior:'smooth',block:'start'});}
+  form.addEventListener('change',function(ev){
+    if(!advanced.step2&&step1Ok()){advanced.step2=true;setTimeout(function(){go('step2');},350);return;}
+    if(advanced.step2&&!advanced.step3&&step2Ok()){advanced.step3=true;setTimeout(function(){go('step3');},350);}
+  });
+  document.querySelectorAll('[data-back-to]').forEach(function(b){
+    b.addEventListener('click',function(){go(b.getAttribute('data-back-to'));});
+  });
+})();
+</script>
+</body>
 </html>
