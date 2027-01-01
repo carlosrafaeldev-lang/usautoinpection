@@ -962,6 +962,8 @@ var inspTsToken = '', inspTsStatus = '', inspTsMintedAt = 0, inspTsRefreshTimer 
 // checkouts) instead of a bare "Verification failed" widget. The submit
 // button is gated only by the required fields, never by Turnstile.
 function inspTsShowFallback(msg) {
+  var w = document.querySelector('.cf-turnstile');
+  if (w) w.style.display = 'none';
   var s = document.getElementById('turnstileStatus');
   if (s) { s.textContent = msg; s.className = 'turnstile-status fallback'; }
   var r = document.getElementById('turnstileRetry');
@@ -986,6 +988,8 @@ function inspTsSuccess(token) {
     if (inspTsToken && (Date.now() - inspTsMintedAt) >= 200000) inspTsReset();
   }, 210000);
   if (typeof onTurnstileSuccess === 'function') { try { onTurnstileSuccess(token); } catch (e) {} }
+  var w = document.querySelector('.cf-turnstile');
+  if (w) w.style.display = 'none';
   var s = document.getElementById('turnstileStatus');
   if (s) { s.textContent = 'Security verification complete'; s.className = 'turnstile-status ok'; }
   inspTsHideFallback();
@@ -1003,14 +1007,16 @@ function inspTsExpired() {
 }
 function inspTsError() {
   inspTsToken = ''; inspTsStatus = 'unavailable'; inspTsMintedAt = 0;
-  inspTsShowFallback('Security check could not finish — you can still send your request.');
   if (typeof onTurnstileError === 'function') { try { onTurnstileError(); } catch (e) {} }
+  inspTsShowFallback('Security check could not finish — you can still send your request.');
 }
 // Reset the widget so it mints a brand-new token. Only ever touches live
 // widget state: when the widget could not load at all (the Fix-62
 // fallback), token/status are left exactly as they are so the worker's
 // flagged fallback path keeps working.
 function inspTsReset() {
+  var w = document.querySelector('.cf-turnstile');
+  if (w) w.style.display = '';
   if (!window.turnstile) return;
   inspTsToken = ''; inspTsStatus = ''; inspTsMintedAt = 0;
   if (window.__tsWatchReset) window.__tsWatchReset();
@@ -1191,7 +1197,7 @@ function inspToggleReview(btn) {
   // Turnstile watchdog (Dec 30, 2026, D20261230-01; same pattern as
   // the VIN/DIY checkouts): poll every 600 ms and adopt the widget
   // response if the success callback was lost; if the challenge API
-  // never loads (6 s) or no token arrives within 15 s, show the
+  // never loads (6 s) or no token arrives within 10 s, show the
   // visible never-block fallback and mark the request to go out on
   // the worker's flagged UNVERIFIED-TURNSTILE path. The submit
   // button stays gated only by the required fields.
@@ -1215,7 +1221,7 @@ function inspToggleReview(btn) {
       if (!inspTsStatus) inspTsStatus = 'unavailable';
       tsFallbackShown = true;
       inspTsShowFallback('Security check could not finish — you can still send your request.');
-    } else if (waited >= 15000) {
+    } else if (waited >= 10000) {
       if (!inspTsStatus) inspTsStatus = 'unavailable';
       tsFallbackShown = true;
       inspTsShowFallback('Security check could not finish — you can still send your request.');
