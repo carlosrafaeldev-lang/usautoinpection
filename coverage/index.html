@@ -301,7 +301,7 @@ div[style*="border:1px solid #d9dee8"]{border:1px solid #e3e8f0!important;border
 div[style*="border:1px solid #d9dee8"] h3{letter-spacing:-.01em;line-height:1.3}
 div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 </style>
-</head>
+<style>body.hw-all-done .hp-header .hp-book{background:#166534!important;box-shadow:0 12px 26px rgba(21,128,61,.28)}</style></head>
 <body>
   <a class="skip-link" href="#main">Skip to main content</a>
 <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5FMZBB9B" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
@@ -367,7 +367,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
     </div>
   </div>
 </section>
-<div class="wrap" style="padding-bottom:28px"><form class="hero-widget" onsubmit="event.preventDefault(); return heroVehicleGo();">
+<div class="wrap" style="padding-bottom:28px"><form class="hero-widget" action="https://www.usautoinspection.com/book/" method="get" onsubmit="try{event.preventDefault();var b=document.getElementById('hwBookBtn');if(b){b.click();return false;}}catch(e){} return true;">
       <div class="hw-fields">
         <div class="hw-field"><span class="hw-badge" aria-hidden="true">1</span><select id="hwYear" aria-label="Vehicle year">
           <option value="" disabled selected>Year</option>
@@ -395,7 +395,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
           <option value="Other / Not listed">Other / Not listed</option>
         </select><svg class="hw-check" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10" fill="#16A34A"/><path d="M8.2 12.6l2.5 2.5 5-5.4" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="hw-steptag" aria-hidden="true">Step 4 of 4</span></div>
       </div>
-      <button class="btn btn-gold book-attention" type="submit" onclick="trackBookClick('hero_widget')">Book My Inspection</button>
+      <a class="btn btn-gold book-attention" id="hwBookBtn" href="https://www.usautoinspection.com/book/" onclick="try{trackBookClick('hero_widget')}catch(e){} try{var qs=[];var y=document.getElementById('hwYear').value,mk=document.getElementById('hwMake').value,md=document.getElementById('hwModel').value,ct=document.getElementById('hwCity').value;if(y)qs.push('year='+encodeURIComponent(y));if(mk)qs.push('make='+encodeURIComponent(mk));if(md&&md!=='Other model')qs.push('model='+encodeURIComponent(md));if(ct&&ct!=='Other / Not listed')qs.push('city='+encodeURIComponent(ct));this.href='https://www.usautoinspection.com/book/'+(qs.length?'?'+qs.join('&'):'');}catch(e){} return true;">Book My Inspection</a>
     </form>
 <p class="hw-benefits">Booking &amp; contacting us are free &middot; Report in about 2 hours &middot; Vehicle history report included &middot; No hidden fees</p>
 <style>
