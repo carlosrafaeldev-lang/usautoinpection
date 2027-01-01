@@ -1159,195 +1159,14 @@ function toggleFindingText(btn){var p=btn.previousElementSibling;var expanded=p.
   </div>
 </div>
 </div>
-<div class="wrap" style="margin-top:28px">
-    <div class="lead-card">
-      <h2>Contact Us</h2>
-      <p class="lead-framing">Send us the details — no payment and no obligation. You only pay once your inspection is confirmed.</p>
-
-      <form id="leadForm" data-source="home #contact" novalidate>
-        <div style="position:absolute;left:-9999px;top:-9999px" aria-hidden="true">
-          <label for="fieldRef">Leave this field blank</label>
-          <input id="fieldRef" type="text" name="fieldRef" tabindex="-1" autocomplete="off" data-lpignore="true" data-1p-ignore="true">
-        </div>
-        <p class="required-legend"><span aria-hidden="true">*</span> Required fields</p>
-
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 1 of 4</span><span class="form-step-name">Your Information</span></div><div class="form-grid">
-          <div class="form-field">
-            <label for="firstName" class="required-label">First Name</label>
-            <input id="firstName" type="text" name="firstName" placeholder="John" autocomplete="given-name" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="lastName" class="required-label">Last Name</label>
-            <input id="lastName" type="text" name="lastName" placeholder="Doe" autocomplete="family-name" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="phone" class="required-label">Phone Number</label>
-            <input id="phone" type="tel" inputmode="tel" name="phone" placeholder="(239) 555-0123" autocomplete="tel" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="email" class="required-label">Email</label>
-            <input id="email" type="email" name="email" autocomplete="email" required aria-required="true" enterkeyhint="next">
-          </div>
-        </div></div>
-
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 2 of 4</span><span class="form-step-name">Vehicle Information</span></div><div class="form-grid">
-          <div class="form-field">
-            <label for="year" class="required-label">Year</label>
-            <select id="year" name="year" required aria-required="true">
-              <option value="" selected disabled>Select year</option>
-            </select>
-          </div>
-          <div class="form-field">
-            <label for="make" class="required-label">Make</label>
-            <select id="make" name="make" required aria-required="true">
-              <option value="" selected disabled>Select make</option>
-            </select>
-          </div>
-          <div class="form-field" id="makeOtherField" hidden>
-            <label for="makeOther" class="required-label">Make</label>
-            <input id="makeOther" type="text" name="makeOther" placeholder="Type the make">
-          </div>
-          <div class="form-field">
-            <label for="model" class="required-label">Model</label>
-            <select id="model" name="model" required aria-required="true" disabled>
-              <option value="" selected disabled>Select a make first</option>
-            </select>
-          </div>
-          <div class="form-field" id="modelOtherField" hidden>
-            <label for="modelOther" class="required-label">Model</label>
-            <input id="modelOther" type="text" name="modelOther" placeholder="Type the model">
-          </div>
-          <div class="form-field">
-            <label for="mileage" class="required-label">Vehicle Mileage</label>
-            <input id="mileage" type="text" inputmode="numeric" name="mileage" placeholder="Example: 62500" required aria-required="true" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="trim">Trim / Version (optional)</label>
-            <input id="trim" type="text" name="trim" placeholder="Example: XLE, Limited, Sport, SR5, 4WD" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="listing">Listing Link (optional)</label>
-            <input id="listing" type="url" name="listing" placeholder="Paste the ad / listing URL if you have it" enterkeyhint="next">
-          </div>
-          <div class="form-field">
-            <label for="stockNumber">Stock Number (optional)</label>
-            <input id="stockNumber" type="text" name="stockNumber" placeholder="Dealer stock #, if you have it" enterkeyhint="next">
-          </div>
-          <div class="form-field full vin-field">
-            <label for="vin">VIN — Vehicle Identification Number (optional)</label>
-            <input id="vin" type="text" name="vin" maxlength="17" placeholder="17-character VIN, if you have it" enterkeyhint="next">
-            <p class="field-hint">It’s on the listing, the driver’s door sticker, and the plate at the bottom of the windshield. No VIN handy? Leave it blank — we’ll get it from you when we reply.</p>
-          </div>
-          <div class="form-field full">
-            <p class="field-hint" style="margin-top:0">This service covers cars, SUVs and pickup trucks — we do not inspect RVs, motorcycles or commercial vehicles.</p>
-          </div>
-        </div></div>
-
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 3 of 4</span><span class="form-step-name">Where the Car Is</span></div><div class="form-grid">
-          <div class="form-field full">
-            <label for="city" class="required-label">City Where the Car Is</label>
-            <select id="city" name="city" required aria-required="true">
-              <option value="" selected disabled>Select the city where the car is</option>
-              <option value="Cape Coral">Cape Coral</option>
-              <option value="Fort Myers">Fort Myers</option>
-              <option value="North Fort Myers">North Fort Myers</option>
-              <option value="Estero">Estero</option>
-              <option value="Punta Gorda">Punta Gorda</option>
-              <option value="Lehigh Acres">Lehigh Acres</option>
-              <option value="Fort Myers Beach">Fort Myers Beach</option>
-              <option value="Pine Island">Pine Island</option>
-              <option value="Bonita Springs">Bonita Springs</option>
-              <option value="Naples">Naples</option>
-              <option value="Port Charlotte">Port Charlotte</option>
-              <option value="Sanibel">Sanibel</option>
-              <option value="North Port">North Port</option>
-              <option value="Captiva Island">Captiva Island</option>
-            </select>
-          </div>
-          <div class="form-field full">
-            <span class="seller-type-label" id="sellerTypeLabel">The Seller — Who's selling it?</span>
-            <div class="seller-type" role="radiogroup" aria-labelledby="sellerTypeLabel">
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Dealership" checked>
-                <span>Dealership</span>
-              </label>
-              <label class="seller-pill">
-                <input type="radio" name="sellerType" value="Private seller">
-                <span>Private seller</span>
-              </label>
-            </div>
-          </div>
-          <div id="dealerFields" class="form-grid" style="grid-column:1/-1">
-            <div class="form-field">
-              <label for="dealer">Dealership name (optional)</label>
-              <input id="dealer" type="text" name="dealer" placeholder="Dealership name" autocomplete="organization" enterkeyhint="next">
-            </div>
-            <div class="form-field">
-              <label for="salesperson">Salesperson name (optional)</label>
-              <input id="salesperson" type="text" name="salesperson" placeholder="e.g. Brandon" enterkeyhint="next">
-            </div>
-            <div class="form-field">
-              <label for="salespersonPhone">Salesperson direct phone (optional)</label>
-              <input id="salespersonPhone" type="tel" inputmode="tel" name="salespersonPhone" placeholder="e.g. 239-999-1416">
-            </div>
-          </div>
-          <div id="privateFields" class="form-grid" style="grid-column:1/-1" hidden>
-            <div class="form-field">
-              <label for="sellerName">Seller name (optional)</label>
-              <input id="sellerName" type="text" name="sellerName" placeholder="Private seller's name" enterkeyhint="next">
-            </div>
-            <div class="form-field">
-              <label for="sellerPhone">Seller phone number (optional)</label>
-              <input id="sellerPhone" type="tel" inputmode="tel" name="sellerPhone" placeholder="Seller's phone number">
-            </div>
-            <div class="form-field full">
-              <label for="carStreet">Street Address — Where the Car Is (optional)</label>
-              <input id="carStreet" type="text" name="carStreet" placeholder="Street address where the car is located" autocomplete="street-address" enterkeyhint="next">
-            </div>
-            <div class="form-field">
-              <label for="carState">State</label>
-              <input id="carState" type="text" name="carState" value="FL" readonly tabindex="-1">
-            </div>
-            <div class="form-field">
-              <label for="carZip">ZIP Code (optional)</label>
-              <input id="carZip" type="text" name="carZip" placeholder="Example: 34109" inputmode="numeric" autocomplete="postal-code" maxlength="5" enterkeyhint="next">
-            </div>
-          </div>
-          <div class="form-field full">
-            <label for="askingPrice">Seller's Asking Price (optional)</label>
-            <input id="askingPrice" type="text" name="askingPrice" placeholder="Example: 18500" inputmode="numeric" enterkeyhint="next">
-          </div>
-        </div></div>
-
-        <div class="form-section"><div class="form-step"><span class="form-step-badge">Step 4 of 4</span><span class="form-step-name">Your Message</span></div><div class="form-grid">
-          <div class="form-field full">
-            <label for="notes">Message</label>
-            <textarea id="notes" name="notes" rows="7">Hello U.S. Auto Inspection, I would like to book a pre-purchase inspection. My details are below:
-
-Anything we should know about the car or your questions:</textarea>
-            <p class="field-hint">Edit the message any way you like — or just leave it as it is and send the form. We reply to every message we receive.</p>
-          </div>
-        </div></div>
-
-        <div class="turnstile-wrap">
-          <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="always" data-action="contact" data-callback="contactTsSuccess" data-expired-callback="contactTsExpired" data-error-callback="contactTsError"></div>
-          <p id="turnstileStatus" class="turnstile-status">Automatic security verification</p>
-        </div>
-
-        <p id="leadError" class="lead-error" role="alert" hidden></p>
-        <p style="margin-top:18px"><button type="submit" class="btn btn-gold" id="leadSubmit" style="min-width:240px">Send Message</button></p>
-        <p class="lead-fineprint">No payment is taken on this page, and sending this form is not a booking — we reply with your quote and the available times, and you only pay once your inspection is confirmed.</p>
-      </form>
-
-      <div id="leadSuccess" class="lead-success" hidden>
-        <div class="ls-badge" aria-hidden="true"><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></div>
-        <h3>Message received.</h3>
-        <p data-success-open>We'll get back to you shortly — we're available Mon–Fri · 8 AM–4 PM ET. And remember: you don't pay anything until your inspection is confirmed.</p>
-        <p data-success-closed hidden>Our office is currently closed — we'll get back to you the next business day. And remember: you don't pay anything until your inspection is confirmed.</p>
-      </div>
-    </div>
-  </div>
-
+<div class="wrap" style="margin-top:28px"><div class="lead-card" style="background:linear-gradient(160deg,#0b1526,#050a14);border:1px solid rgba(201,162,39,.55);border-radius:24px;box-shadow:0 24px 54px rgba(5,10,20,.35);padding:38px 28px;text-align:center;color:#fff">
+<p style="color:#e8c766;letter-spacing:.22em;font-weight:800;font-size:.8rem;margin:0 0 12px">FREE TO REQUEST</p>
+<h2 style="color:#fff;margin:0 0 12px">Request Your Inspection</h2>
+<p style="color:#e8eaed;max-width:52ch;margin:0 auto 22px;line-height:1.6">Pay nothing until confirmed. Report in about 2 hours.</p>
+<a href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;background:#fff;color:#101827;border-radius:999px;padding:10px 20px;font-weight:800;text-decoration:none;box-shadow:0 14px 34px rgba(0,0,0,.35)"><img src="assets/img/google-logo.svg" width="20" height="20" alt="" aria-hidden="true">5.0 <span style="color:#e8a812;letter-spacing:2px" aria-hidden="true">★★★★★</span><span style="font-weight:600;color:#3c4657">191 Google reviews</span></a>
+<p style="margin:26px 0 0"><a class="btn btn-gold book-attention" href="https://www.usautoinspection.com/book/" onclick="try{trackBookClick('home_contact')}catch(e){}" style="display:inline-block;min-width:min(420px,100%)">Book My Inspection</a></p>
+<p style="margin:16px 0 0;color:#cbd5e1;font-size:.92rem">Free to request · Pay nothing until confirmed</p>
+</div></div>
 </section>
 <footer class="site-footer">
   <div class="wrap">
@@ -1535,7 +1354,7 @@ const BOOKING_REQUIRED_FIELDS = [
     }
   },
   { id: 'location', label: 'Vehicle Location / Dealership Address' },
-  { id: 'vehicle', label: 'VIN, Listing Link, or Year/Make/Model' },
+  { id: 'vehicle', label: 'VIN or Year/Make/Model' },
   // Fix 42: mileage is free text ("120k", "about 90,000 miles") —
   // non-empty is the only rule, so this entry has no validate fn.
   { id: 'mileage', label: 'Vehicle Mileage' }
@@ -2548,6 +2367,7 @@ var VEHICLE_MODELS = HW_MODELS;
 (function () {
   var WORKER = 'https://usautoinspection-booking.mflautomotivegroup.workers.dev';
   function el(id) { return document.getElementById(id); }
+  if (!el('leadForm')) return;
 
   // ---- Year / make / model (mirrors /book/) ----
   var yearSel = el('year');
