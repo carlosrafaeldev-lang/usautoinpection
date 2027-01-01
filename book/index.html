@@ -551,7 +551,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
 .form-section{margin-bottom:18px;padding:20px}
 .form-step-badge{white-space:nowrap}
 .opt-toggle{padding:14px 16px!important}
-</style><style>.step-nav{display:flex;gap:12px;margin:18px 16px 4px}.step-nav .btn{flex:1;min-height:52px;padding:10px 8px;font-size:15px;font-weight:700;border-radius:12px;cursor:pointer;white-space:nowrap}.step-nav .back-btn{flex:0 0 30%}</style><style id="premium-todo-20270101">
+</style><style>.step-nav{display:flex;gap:12px;margin:18px 16px 4px}.step-nav .btn{flex:1;min-height:52px;padding:10px 8px;font-size:15px;font-weight:700;border-radius:12px;cursor:pointer;white-space:nowrap}</style><style id="premium-todo-20270101">
 /* Premium todo — badge, buttons, toggles, cards, spacing, typography */
 #contact{background:linear-gradient(180deg,#EEF2F7 0%,#F7F9FC 100%)!important}
 .form-card{background:linear-gradient(180deg,#FFFFFF,#FCFDFE)!important;border:1px solid #E4E9F1!important;border-radius:26px!important;box-shadow:0 24px 60px rgba(11,18,32,.12),0 4px 14px rgba(11,18,32,.06)!important;padding:22px 16px!important}
@@ -583,7 +583,6 @@ body .form-field label.seller-pill:has(input:checked){background:linear-gradient
 body .form-field label.seller-pill:has(input:checked)::before{border-color:#E3B93E!important;background:#E3B93E!important;box-shadow:inset 0 0 0 3px #0B1220!important}
 .seller-pill span{display:inline!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important;min-height:0!important;font:inherit!important;color:inherit!important}
 .step-nav{margin:16px 0 4px!important}
-.step-nav .back-btn{min-height:50px!important;border:1.5px solid #DCE3ED!important;border-radius:999px!important;background:#fff!important;font-weight:700!important;color:#16233C!important;box-shadow:0 6px 16px rgba(11,18,32,.06)!important;padding:12px 22px!important}
 .ts-placeholder{border-radius:16px!important;padding:16px!important;box-shadow:0 8px 22px rgba(22,101,52,.08)!important}
 #requestButton{min-height:62px!important;border-radius:16px!important;font-size:17px!important;font-weight:800!important;letter-spacing:.01em!important;background:linear-gradient(180deg,#8FA0B5,#71839B)!important;color:#fff!important;box-shadow:0 14px 30px rgba(71,85,105,.28),inset 0 1px 0 rgba(255,255,255,.35)!important;border:1px solid rgba(255,255,255,.25)!important}
 .trust-line{font-size:14px!important;font-weight:700!important;color:#334155!important;text-align:center!important;margin:16px 0 0!important;letter-spacing:.005em!important}
@@ -842,7 +841,7 @@ function toggleMobileMenu(open){
 
           <div class="form-field full"><p class="field-hint" style="margin-top:0">Only used to send your quote and inspection updates. No spam.</p></div>
           <div class="form-field full"><details class="opt-toggle" id="notesToggle"><summary><span class="switch" aria-hidden="true"></span>Add anything you want us to focus on (optional)</summary><div style="margin-top:14px"><div class="form-field full"><label for="notes">Anything you want us to focus on? (optional)</label><textarea id="notes" name="notes" rows="4" placeholder="Warning lights, oil leaks, accident history, transmission shifting, suspension noise, rust, brake condition, anything you want us to look at closely"></textarea></div></div></details></div>
-        </div><div class="step-nav"><button type="button" class="btn btn-outline back-btn" data-back-to="step1">← Back</button></div></div>
+        </div></div>
         <div class="form-section" id="step3"><div class="form-step"><span class="form-step-badge">Step 3 of 3</span><span class="form-step-name">Seller Details (Optional) &amp; Send</span></div>
         <div class="form-grid"><!-- ===== 4 · Seller block ===== -->
           <div class="form-field full">
@@ -887,7 +886,7 @@ function toggleMobileMenu(open){
             </div>
           </div>
           </div>
-        <div class="step-nav"><button type="button" class="btn btn-outline back-btn" data-back-to="step2">← Back</button></div>
+        
         <style id="turnstile-fallback-css">.turnstile-status{margin:8px 0 0;font-size:.92rem;color:#475569}.turnstile-status.ok{color:#166534;font-weight:700}.turnstile-status.fallback{background:#fff7ed;border:1px solid #fdba74;color:#7c2d12;border-radius:10px;padding:10px 12px;font-weight:600;line-height:1.45}#turnstileRetry{margin-top:8px;background:#fff;border:1.5px solid #0f2040;color:#0f2040;border-radius:999px;padding:8px 16px;font:inherit;font-weight:700;cursor:pointer;min-height:42px}#turnstileRetry[hidden]{display:none}</style>
         <div class="turnstile-wrap">
           <div class="cf-turnstile" data-sitekey="0x4AAAAAAE8ck_XuaZ-MoPYb" data-appearance="interaction-only" data-action="inspection_request" data-callback="inspTsSuccess" data-expired-callback="inspTsExpired" data-error-callback="inspTsError" data-timeout-callback="inspTsError" data-unsupported-callback="inspTsError"></div>
@@ -1941,9 +1940,6 @@ function inspToggleReview(btn) {
   form.addEventListener('change',function(ev){
     if(!advanced.step2&&step1Ok()){advanced.step2=true;setTimeout(function(){go('step2');},350);return;}
     if(advanced.step2&&!advanced.step3&&step2Ok()){advanced.step3=true;setTimeout(function(){go('step3');},350);}
-  });
-  document.querySelectorAll('[data-back-to]').forEach(function(b){
-    b.addEventListener('click',function(){go(b.getAttribute('data-back-to'));});
   });
 })();
 </script>
