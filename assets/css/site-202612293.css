@@ -1521,7 +1521,6 @@ form label,.bk-field label,.field label{font-size:13px;font-weight:600}
   .hq-nav a:hover{color:#8A6D14}
 }
 @media(min-width:1024px) and (max-width:1279px){
-  .hq-nav a:nth-child(n+5){display:none}
   .hq-nav{gap:14px;margin-left:16px}
 }
 @media(min-width:1024px){
@@ -2324,3 +2323,7 @@ footer a{display:inline-block;padding-top:6px;padding-bottom:6px}
 @media(min-width:700px) and (max-width:1023px){
   .hero-widget form,.hero-widget .hw-grid{grid-template-columns:1fr 1fr!important}
 }
+
+/* Menu all main pages Jan 1 2027: 6 top links + More fit 1024-1366 */
+@media(min-width:1024px) and (max-width:1279px){body .hq-nav{gap:10px;margin-left:10px}body .hq-nav a,body .hq-more{font-size:12.5px}body .brand .b-tag{display:none}body .hdr-call,body .hdr-text,body .hp-header .hp-book{padding:12px 10px}}
+@media(min-width:1280px) and (max-width:1366px){body .hq-nav{gap:13px;margin-left:16px}}
