@@ -516,7 +516,7 @@ window.addEventListener('pagehide',function(){progress(true);});})();
           <li><a href="/pre-purchase-inspection-naples/">Naples</a></li>
           <li><a href="/pre-purchase-inspection-lehigh-acres/">Lehigh Acres</a></li>
           <li><a href="/pre-purchase-inspection-north-port/">North Port</a></li>
-          <li><a href="../#areas">All service areas</a></li>
+          <li><a href="/locations/">All service areas</a></li>
         </ul>
       </div>
     </div>
@@ -549,6 +549,8 @@ function trackAction(actionName, labelKey, extraParams){
   window.dataLayer.push(p);
 }
 function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
+function trackCallClick(src){ trackAction('phone_click_' + (src || 'unknown'), 'phone'); }
+function trackTextClick(src){ trackAction('text_click_' + (src || 'unknown'), 'sms'); }
 
 </script>
 <script>
