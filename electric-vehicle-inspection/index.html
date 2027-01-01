@@ -473,7 +473,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
         <h3>Contact</h3>
         <ul>
           <li><a href="tel:+12396725543" onclick="trackAction('phone_click_footer','phone')">Call/Text: (239) 672-5543</a></li>
-          <li><a href="/cdn-cgi/l/email-protection#b2dfd4ded3c7c6dddfddc6dbc4d7d5c0ddc7c2f2d5dfd3dbde9cd1dddf8dc1c7d0d8d7d1c68fe2c0d79fe2c7c0d1dad3c1d7978082fbdcc1c2d7d1c6dbdddc978082f0ddddd9dbdcd5978082e0d7c3c7d7c1c694d0ddd6cb8ffad7dededd978082e79ce19c978082f3c7c6dd978082fbdcc1c2d7d1c6dbdddc9780f19782f39782f3fb978082c5ddc7ded6978082dedbd9d7978082c6dd978082d0ddddd9978082d3978082c2c0d79fc2c7c0d1dad3c1d7978082dbdcc1c2d7d1c6dbdddc9c978082ffcb978082d6d7c6d3dbdec1978082d3c0d7978082d0d7deddc59781f39782f39782f3fcd3dfd79781f39782f3e4d7dadbd1ded797808297808acbd7d3c09780f1978082dfd3d9d79780f1978082dfddd6d7de97808b9781f39782f3f1dbc6cb978082c5dad7c0d7978082c6dad7978082c4d7dadbd1ded7978082dbc1978082deddd1d3c6d7d69781f39782f3e2c0d7d4d7c0c0d7d6978082d6d3c6d79781f39782f3e2dadddcd79781f39782f39782f3e6dad3dcd9978082cbddc79c" onclick="trackAction('email_click_footer','email')"><span class="__cf_email__" data-cfemail="18757e74796d6c7775776c716e7d7f6a776d68587f75797174367b7775">[email&#160;protected]</span></a></li>
+          <li><a href="mailto:mflautomotivegroup@gmail.com?subject=Pre-Purchase%20Inspection%20Booking%20Request&body=Hello%20U.S.%20Auto%20Inspection%2C%0A%0AI%20would%20like%20to%20book%20a%20pre-purchase%20inspection.%20My%20details%20are%20below%3A%0A%0AName%3A%0AVehicle%20%28year%2C%20make%2C%20model%29%3A%0ACity%20where%20the%20vehicle%20is%20located%3A%0APreferred%20date%3A%0APhone%3A%0A%0AThank%20you." onclick="trackAction('email_click_footer','email')">mflautomotivegroup@gmail.com</a></li>
           <li>Mon–Fri · 8 AM–4 PM ET</li>
           <li><a href="https://share.google/1oUbB8XQR8v7MXddo">Google Business Profile</a></li>
           <li><a class="hero-trust-card" href="https://share.google/1oUbB8XQR8v7MXddo" target="_blank" rel="noopener"><img src="../assets/img/google-logo.svg" width="16" height="16" alt="" aria-hidden="true">5.0<span class="hero-trust-stars" aria-hidden="true">★★★★★</span>· 191 reviews</a></li>
@@ -497,7 +497,7 @@ div[style*="border:1px solid #d9dee8"] p{color:#3c4657}
           <li><a href="/pre-purchase-inspection-naples/">Naples</a></li>
           <li><a href="/pre-purchase-inspection-lehigh-acres/">Lehigh Acres</a></li>
           <li><a href="/pre-purchase-inspection-north-port/">North Port</a></li>
-          <li><a href="../#areas">All service areas</a></li>
+          <li><a href="/locations/">All service areas</a></li>
         </ul>
       </div>
     </div>
@@ -530,6 +530,8 @@ function trackAction(actionName, labelKey, extraParams){
   window.dataLayer.push(p);
 }
 function trackBookClick(source){ trackAction('book_cta_click', 'bookClick', { cta_location: source || 'unknown' }); }
+function trackCallClick(src){ trackAction('phone_click_' + (src || 'unknown'), 'phone'); }
+function trackTextClick(src){ trackAction('text_click_' + (src || 'unknown'), 'sms'); }
 
 </script>
 <script>
