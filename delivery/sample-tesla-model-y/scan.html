@@ -945,7 +945,7 @@ function buildSection(def){
   const sumEl=sec.querySelector('.sumcard');
   let sumTop=null;
   if(sumEl){ sumTop=sumEl; while(sumTop.parentNode && sumTop.parentNode!==sec) sumTop=sumTop.parentNode; }
-  if (typeof CHECKLISTS !== 'undefined' && CHECKLISTS && CHECKLISTS[def.id] && CHECKLISTS[def.id].length) {
+  if (typeof CHECKLISTS !== 'undefined' && CHECKLISTS && (CHECKLISTS[def.id] && CHECKLISTS[def.id].length || def.id==='trunk')) {
     const cd=document.createElement('div'); cd.className='secbody';
     cd.innerHTML=checklistCard(def.id);
     if(sumTop) sec.insertBefore(cd, sumTop); else sec.appendChild(cd);
@@ -953,9 +953,15 @@ function buildSection(def){
 
 }
 function checklistCard(key){
-  const rows=(typeof CHECKLISTS!=='undefined'&&CHECKLISTS)?CHECKLISTS[key]:null;
+  let rows=(typeof CHECKLISTS!=='undefined'&&CHECKLISTS)?CHECKLISTS[key]:null;
+  let note='';
+  if(key==='trunk'&&typeof CHECKLISTS!=='undefined'&&CHECKLISTS&&CHECKLISTS.exterior){
+    rows=CHECKLISTS.exterior.filter(r=>/^(Trunk\/|Cargo carpet|Spare|Under trunk|Jack and tools|No water stains)/.test(r.t));
+    note='<div class="drow"><span class="k">These trunk rows are part of the Exterior checklist and are counted there \u2014 the 171-point total is unchanged.</span></div>';
+  }
   if(!rows||!rows.length) return '';
   return '<div class="dcard" data-checklist="'+key+'"><div class="dcard-hd"><span class="t">WHAT WAS CHECKED IN THIS SECTION</span></div>'
+    + note
     + rows.map(r=>'<div class="drow"><span class="k">'+r.t+'</span><span class="st '+r.c+'">'+r.s+'</span></div>').join('')
     + '</div>';
 }
