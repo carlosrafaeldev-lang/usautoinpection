@@ -687,8 +687,27 @@ function createStage(shell, opts){
       panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+t('spareT')+'</span><span class="st good">'+L_JOB.tires.spare.chip+'</span></div>'
         + L_JOB.tires.spare.rows.map(r=>'<div class="drow"><span class="k">'+r[0]+'</span><span class="v">'+r[1]+'</span></div>').join('')
         + '</div>' + summaryCard('tires');
+      panel.querySelectorAll('[data-pager]').forEach(b=>b.addEventListener('click',()=>{const cs=L_CORNERS.filter(x=>!x.spare);if(!cs.length)return;let i=cs.findIndex(x=>x.id===s.corner().id);i=Math.max(0,Math.min(cs.length-1,i+Number(b.dataset.pager)));s.cornerIdx=L_CORNERS.indexOf(cs[i]);s.detail='wheel';s.showTire();}));
     } else {
-      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>'
+      const _floor=(L_JOB.tires && L_JOB.tires.treadGreenFloor) || 5;
+      const _band=(v,isTread)=>{const m=/(\d+(?:\.\d+)?)/.exec(v||''); if(!m) return 'gray'; const n=parseFloat(m[1]); const g=isTread?_floor:7; return n>=g?'good':n>=4?'amber':'bad';};
+      const _col={good:'#1e7d46',amber:'#b07d10',bad:'#b02a20',gray:'#8a8f98'};
+      const _corners=L_CORNERS.filter(x=>!x.spare);
+      const _posByKey={TL:[52,34],TR:[248,34],BL:[52,118],BR:[248,118]};
+      const _diagram='<svg viewBox="0 0 300 170" style="width:100%;max-width:420px;display:block;margin:6px auto" role="img" aria-label="Tire and brake diagram by corner">'
+        +'<rect x="105" y="18" width="90" height="134" rx="26" fill="#101827"/><rect x="118" y="52" width="64" height="52" rx="12" fill="#2b3648"/>'
+        +'<text x="150" y="82" text-anchor="middle" fill="#c9a227" font-size="10" font-weight="700">FRONT</text>'
+        +_corners.map((x)=>{const _pp=_posByKey[x.dPos]||[52,34];const cx=_pp[0],cy=_pp[1];const tc=_col[_band(x.tread,true)],bc=_col[_band(x.pad)];const _sel=x.id===c.id;
+          return '<rect x="'+(cx-42)+'" y="'+(cy-22)+'" width="84" height="46" rx="8" fill="'+(_sel?'#fdf6dd':'#fff')+'" stroke="'+(_sel?'#c9a227':tc)+'" stroke-width="'+(_sel?4:2.5)+'"/>'
+            +'<text x="'+cx+'" y="'+(cy-7)+'" text-anchor="middle" font-size="9.5" font-weight="700" fill="#101827">'+x.name+'</text>'
+            +'<text x="'+cx+'" y="'+(cy+7)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+tc+'">'+(x.dTread||x.tread)+'</text>'
+            +'<text x="'+cx+'" y="'+(cy+20)+'" text-anchor="middle" font-size="10.5" font-weight="700" fill="'+bc+'">'+(x.dPad||x.pad)+'</text>';}).join('')
+        +'</svg><div style="text-align:center;font-size:var(--t12);color:var(--mut)">Tread (top) and brake pad (bottom) at each corner — green '+_floor+' and up, amber 4 to under '+_floor+', red under 4.</div>';
+      const _ci=_corners.findIndex(x=>x.id===c.id);
+      const _pager='<div class="stagenav" style="margin:8px 0 2px"><button class="navbtn prev'+(_ci<=0?' dim':'')+'" type="button" data-pager="-1">'+t('prevW')+'</button>'
+        +'<span class="posctr">'+(_ci+1)+' / '+_corners.length+' · '+c.name+'</span>'
+        +'<button class="navbtn next'+(_ci>=_corners.length-1?' dim':'')+'" type="button" data-pager="1">'+t('nextW')+'</button></div>';
+      panel.innerHTML = '<div class="dcard"><div class="dcard-hd"><span class="t">'+c.name.toUpperCase()+'</span><span class="st '+(c.chipClass||'good')+'">'+vw(c.chip||'GOOD')+'</span></div>' + _diagram + _pager
         +'<div class="drow"><span class="k">'+t('tireT')+'</span><span class="v">'+L_JOB.tires.spec+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireBuilt')+'</span><span class="v">'+L_JOB.tires.dotLine+'</span></div>'
         +'<div class="drow"><span class="k">'+t('tireTread')+'</span><span class="v big">'+c.tread+'</span></div>'
