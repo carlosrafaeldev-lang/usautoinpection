@@ -1,7 +1,7 @@
 /* U.S. Auto Inspection — first-party site measurement (Dec 24, 2026; Fase 2 Dec 30, 2026: unified asset, paid-click attribution, Clarity form masking;
    Round 3 Dec 26, 2026: CTA position, 404s, contact-form funnel,
    scroll depth + dwell, return-visitor id, sample engagement,
-   outbound clicks).
+   outbound clicks; Jan 2, 2027: full-page section/link/button/form/select measurement + section & page dwell seconds).
    Sends tiny beacons to the booking worker's /track endpoint, which
    stores them in D1 `site_events`. Async and failure-silent: a
    tracking failure never affects the page. No personal data. */
@@ -504,6 +504,156 @@
     }
     if (document.readyState === 'complete') sendPerf();
     else window.addEventListener('load', function () { setTimeout(sendPerf, 0); });
+
+    // Full-page measurement (Jan 2, 2027, owner order: TODO ES TODO
+    // — every section, button, link, form and page measured; dwell
+    // per user/session/page/section; where each user clicks
+    // (element, text, section, page, destination); what they read
+    // (sections seen, time per section, scroll, FAQ). Details are
+    // slugs and paths only — never typed/personal data.
+    (function () {
+      try {
+        if (is404) return;
+        var pageStartAll = Date.now();
+        function elText(el) {
+          try {
+            var t = (el.getAttribute && (el.getAttribute('aria-label') || '')) || el.textContent || '';
+            return slug(String(t).replace(/\s+/g, ' ').trim(), 60);
+          } catch (e) { return ''; }
+        }
+        function sectionKey(sec, idx) {
+          try {
+            if (sec.id) return slug(sec.id, 80);
+            var al = sec.getAttribute && sec.getAttribute('aria-label');
+            if (al) return slug(al, 80);
+            var h = sec.querySelector ? sec.querySelector('h1,h2,h3') : null;
+            if (h && h.textContent.trim()) return slug(h.textContent, 80);
+            var cls = (sec.className && typeof sec.className === 'string') ? sec.className.split(/\s+/).filter(function (c) { return c && c !== 'section'; })[0] : '';
+            return slug((sec.tagName || 'section').toLowerCase() + '-' + (cls || (idx + 1)), 80);
+          } catch (e) { return 'section-' + (idx + 1); }
+        }
+        function nearestSectionKey(el) {
+          try {
+            if (el.closest('header, .site-header')) return 'header';
+            if (el.closest('.mobile-menu')) return 'mobile-menu';
+            if (el.closest('.sticky-bar, .sticky-pay')) return 'sticky-bar';
+            if (el.closest('footer, .site-footer, .book-footer')) return 'footer';
+            var sec = el.closest ? el.closest('section, article, form, [data-section]') : null;
+            if (sec) {
+              var all = document.querySelectorAll('section, article, [data-section]');
+              return sectionKey(sec, Math.max(0, Array.prototype.indexOf.call(all, sec)));
+            }
+          } catch (e) {}
+          return 'page';
+        }
+        // --- Sections: view once per pageview + visible dwell ---
+        var secEls = document.querySelectorAll('section, article, [data-section]');
+        var secState = [];
+        for (var i = 0; i < secEls.length; i++) {
+          secState.push({ el: secEls[i], key: sectionKey(secEls[i], i), seen: false, since: 0, total: 0 });
+        }
+        // Dedupe identical keys on one page with an index suffix so
+        // two same-heading sections stay distinguishable.
+        var keyCount = {};
+        secState.forEach(function (s) {
+          keyCount[s.key] = (keyCount[s.key] || 0) + 1;
+          if (keyCount[s.key] > 1) s.key = (s.key + '-' + keyCount[s.key]).slice(0, 80);
+        });
+        if (window.IntersectionObserver && secState.length) {
+          var secObs = new IntersectionObserver(function (entries) {
+            entries.forEach(function (en) {
+              var st = null;
+              for (var j = 0; j < secState.length; j++) if (secState[j].el === en.target) { st = secState[j]; break; }
+              if (!st) return;
+              if (en.isIntersecting && en.intersectionRatio >= 0.25) {
+                if (!st.seen) { st.seen = true; send('section_view', st.key); }
+                if (!st.since) st.since = Date.now();
+              } else if (st.since) {
+                st.total += Date.now() - st.since;
+                st.since = 0;
+              }
+            });
+          }, { threshold: [0, 0.25, 0.5] });
+          secState.forEach(function (s) { secObs.observe(s.el); });
+        }
+        var dwellFlushed = false;
+        function flushDwell() {
+          if (dwellFlushed) return;
+          dwellFlushed = true;
+          try {
+            var now = Date.now();
+            secState.forEach(function (s) {
+              var ms = s.total + (s.since ? now - s.since : 0);
+              if (s.seen && ms >= 1000) send('section_dwell', s.key + '|' + Math.min(3600, Math.round(ms / 1000)));
+            });
+            var pageSec = Math.round((now - pageStartAll) / 1000);
+            if (pageSec >= 1) send('page_seconds', String(Math.min(3600, pageSec)));
+          } catch (e) {}
+        }
+        window.addEventListener('pagehide', flushDwell);
+        document.addEventListener('visibilitychange', function () {
+          if (document.visibilityState === 'hidden') flushDwell();
+        });
+        // --- Every link click: destination | text | section ---
+        document.addEventListener('click', function (ev) {
+          try {
+            var t = ev.target;
+            var a = t && t.closest ? t.closest('a') : null;
+            if (a) {
+              var href = a.getAttribute('href') || '';
+              var dest = '';
+              if (href.indexOf('tel:') === 0) dest = 'tel';
+              else if (href.indexOf('sms:') === 0) dest = 'sms';
+              else if (href.indexOf('mailto:') === 0) dest = 'mailto';
+              else if (href.charAt(0) === '#') dest = 'hash';
+              else {
+                try {
+                  var u = new URL(href, location.href);
+                  dest = (u.hostname === location.hostname)
+                    ? u.pathname.toLowerCase().replace(/[^a-z0-9\-\/]/g, '').slice(0, 120)
+                    : 'ext:' + u.hostname.toLowerCase().replace(/^www\./, '').slice(0, 60);
+                } catch (e2) { dest = ''; }
+              }
+              if (dest) send('link_click', dest + '|' + elText(a) + '|' + nearestSectionKey(a));
+              return;
+            }
+            var btn = t && t.closest ? t.closest('button, [role="button"], input[type="submit"], input[type="button"]') : null;
+            if (btn) {
+              var bt = elText(btn) || slug(btn.id || btn.className || 'button', 60) || 'button';
+              send('button_click', bt + '|' + nearestSectionKey(btn));
+            }
+          } catch (e) { /* silent */ }
+        }, true);
+        // --- Every form: view (once when 25% visible) + submit ---
+        var forms = document.querySelectorAll('form');
+        forms.forEach(function (f, fi) {
+          var fk = slug(f.id || f.getAttribute('aria-label') || f.className || ('form-' + (fi + 1)), 80) || ('form-' + (fi + 1));
+          f.addEventListener('submit', function () { send('form_submit', fk); }, true);
+          if (window.IntersectionObserver) {
+            var fo = new IntersectionObserver(function (entries) {
+              entries.forEach(function (en) {
+                if (en.isIntersecting && en.intersectionRatio >= 0.25) {
+                  send('form_view', fk);
+                  fo.disconnect();
+                }
+              });
+            }, { threshold: [0.25] });
+            fo.observe(f);
+          }
+        });
+        // --- Every select: field + published option chosen ---
+        document.addEventListener('change', function (ev) {
+          try {
+            var el = ev.target;
+            if (!el || el.tagName !== 'SELECT') return;
+            var field = slug(el.id || el.name || el.getAttribute('aria-label') || 'select', 40) || 'select';
+            var opt = el.options && el.selectedIndex >= 0 ? el.options[el.selectedIndex] : null;
+            var val = slug(opt ? (opt.textContent || opt.value) : el.value, 60);
+            send('select_change', field + '|' + val);
+          } catch (e) { /* silent */ }
+        }, true);
+      } catch (e) { /* silent */ }
+    })();
 
     // Core Web Vitals beacon (Fase2-A Dec 30, 2026; scope fix Dec 31,
     // 2026): LCP/CLS/INP via PerformanceObserver, sent once on
