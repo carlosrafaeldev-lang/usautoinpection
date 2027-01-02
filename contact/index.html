@@ -2136,7 +2136,7 @@ function trackBookClick(src){ if (usaiIsInternal()) return; window.dataLayer.pus
   var form = document.getElementById('payForm') || document.getElementById('leadForm');
   if (!form) return;
   var FORM = form.id === 'payForm' ? 'book' : 'contact';
-  var IDS = ['firstName','lastName','phone','email','vehicle','year','make','makeOther','model','modelOther','trim','listing','vin','stockNumber','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
+  var IDS = ['firstName','lastName','phone','email','vehicle','year','make','makeOther','model','modelOther','vin','mileage','city','carStreet','carZip','dealer','salesperson','salespersonPhone','sellerName','sellerPhone','askingPrice','notes','vehicle'];
   function el(id) { return document.getElementById(id); }
   function sget(k) { try { return sessionStorage.getItem(k); } catch (e) { return null; } }
   function sset(k, v) { try { sessionStorage.setItem(k, v); } catch (e) {} }
