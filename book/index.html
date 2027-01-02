@@ -1480,11 +1480,30 @@ function inspToggleReview(btn) {
   var saveT = null;
   form.addEventListener('input', function(){ clearTimeout(saveT); saveT = setTimeout(save, 150); syncSoon(); });
   form.addEventListener('change', function(){ clearTimeout(saveT); saveT = setTimeout(save, 150); syncSoon(); });
-  // restore saved work first (localStorage draft, 7-day expiry — Addition 15),
-  // then let fresh URL params win
-  try { var savedDraft = JSON.parse(localStorage.getItem(KEY) || 'null');
-    if (savedDraft && savedDraft.ts && (Date.now() - savedDraft.ts) < 7 * 24 * 3600 * 1000) applyState(savedDraft.st);
-    else if (savedDraft) localStorage.removeItem(KEY); } catch(e){}
+  // Fresh-arrival rule (owner Jan 2, 2027): arriving at the form —
+  // empty Book click, widget hand-off, or direct navigation — starts
+  // EMPTY, except a real widget selection carried in URL params.
+  // The localStorage draft is restored ONLY on a reload of the same
+  // fill session (so a slow client never loses typed work to a
+  // refresh); a navigation arrival clears the stale draft so an old
+  // car/seller choice can never resurrect. Server partial autosave
+  // and the recovery-email resume link are untouched.
+  var __q0 = new URLSearchParams(window.location.search);
+  var __hasParams = ['year','make','model','city','dealer','miles','vin','sellerphone'].some(function(k){ return !!__q0.get(k); });
+  var __navType = '';
+  try { var __nav = performance.getEntriesByType && performance.getEntriesByType('navigation')[0]; __navType = __nav ? __nav.type : ''; } catch(e){}
+  var __isReload = __navType === 'reload' && !__q0.get('resume');
+  if (__isReload) {
+    try { var savedDraft = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (savedDraft && savedDraft.ts && (Date.now() - savedDraft.ts) < 7 * 24 * 3600 * 1000) applyState(savedDraft.st);
+      else if (savedDraft) localStorage.removeItem(KEY); } catch(e){}
+  } else if (!__q0.get('resume')) {
+    try { localStorage.removeItem(KEY); localStorage.removeItem('contactFormState'); } catch(e){}
+    // Explicit empty state: defeat any browser form-value restoration.
+    IDS.forEach(function(id){ var e = el(id); if(e) e.value = ''; });
+    var __dr = form.querySelector('input[name="sellerType"][value="Dealership"]');
+    if(__dr && !__dr.checked){ __dr.checked = true; fire(__dr, 'change'); }
+  }
   (function applyParams(){
     var q = new URLSearchParams(window.location.search);
     var y = q.get('year'), mk = q.get('make'), md = q.get('model'), ct = q.get('city');
@@ -1504,7 +1523,7 @@ function inspToggleReview(btn) {
     if(mi && isFinite(Number(mi))) setVal('mileage', String(Math.round(Number(mi))));
     if(vn) setVal('vin', vn.toUpperCase().slice(0, 17));
     if(sp) setVal('salespersonPhone', sp);
-    fire(form, 'input'); fire(form, 'change'); save();
+    fire(form, 'input'); fire(form, 'change'); if (__hasParams) save();
   })();
   // rail: vehicle echo
   var railVehicle = el('railVehicle'), travelRow = el('travelRow');
@@ -1867,11 +1886,17 @@ function inspToggleReview(btn) {
   // successful send (the success box becoming visible).
   if (FORM === 'contact') {
     var DKEY = 'contactFormState';
-    try {
-      var saved = JSON.parse(lget(DKEY) || 'null');
-      if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 24 * 3600 * 1000) applyFields(saved.st);
-      else if (saved) ldel(DKEY);
-    } catch (e) {}
+    // Fresh-arrival rule (Jan 2, 2027): restore only on reload of the
+    // same fill session; navigation arrival starts empty.
+    var __navT = '';
+    try { var __nv = performance.getEntriesByType && performance.getEntriesByType('navigation')[0]; __navT = __nv ? __nv.type : ''; } catch (e) {}
+    if (__navT === 'reload' && !new URLSearchParams(window.location.search).get('resume')) {
+      try {
+        var saved = JSON.parse(lget(DKEY) || 'null');
+        if (saved && saved.ts && (Date.now() - saved.ts) < 7 * 24 * 3600 * 1000) applyFields(saved.st);
+        else if (saved) ldel(DKEY);
+      } catch (e) {}
+    } else if (!new URLSearchParams(window.location.search).get('resume')) { ldel(DKEY); }
     var draftTimer = null;
     form.addEventListener('input', function () {
       clearTimeout(draftTimer);
